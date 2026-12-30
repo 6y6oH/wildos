@@ -1406,6 +1406,25 @@ Pertahankan semua yang Anda lakukan.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Buka %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Instal</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Instal ulang</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 aplikasi, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Pertahankan semua yang Anda lakukan.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, menginstal</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Instal</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Instal ulang</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Menghapus instalasi</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Memperbarui</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Menginstal</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Menginstal ulang</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Belum terinstal</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Dihapus</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Pertahankan semua yang Anda lakukan.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Aplikasi buatan kami. Disertakan bersama Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Instal ulang semua</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Semua %1 aplikasi</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, dihapus</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>File Office Anda, terbuka dengan benar</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Dapatkan</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables, dan Slides membuka file Word, Excel, dan PowerPoint lalu menyimpannya seperti semula. Tanpa akun dan tanpa langganan.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Instal ulang</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Setiap server dan PC yang Anda urus</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Memasang</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Desktop Jarak Jauh dan SSH dalam satu jendela, dengan terminal, desktop, kunci, dan penyalinan file berdampingan.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Menginstal ulang</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Kraken Anda, dikendalikan dari Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Dihapus</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Pilih tampilan untuk layar pendingin, atur pompa dan kipas, dan pantau suhunya. Tidak perlu aplikasi pabrikan.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Agen pengodean dengan kendali ketat</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Rencanakan tujuan, bagi menjadi tugas, dan biarkan agen mengerjakannya di sandbox yang memblokir setiap koneksi yang belum Anda izinkan. Masih beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Aplikasi buatan kami. Gratis, sudah terpasang, dan bebas Anda hapus atau kembalikan.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 aplikasi, semuanya terpasang</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 dari %2 terpasang</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Unggulan</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Sehari-hari</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Untuk waktu luang</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Game dari semua peluncur dalam satu pustaka, jadi tidak perlu mencari di Steam, Epic, dan lainnya.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Memutar file musik Anda sendiri, tanpa akun streaming dan tanpa iklan.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Hapus yang mana pun dari halamannya. File Anda tetap ada.</translation>
         </message>
     </context>
     <context>

@@ -1406,6 +1406,25 @@ Säilita kõik, mida teed.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Ava %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Installi</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installi uuesti</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 rakendust, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Säilita kõik, mida teed.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, installimine</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Installi</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installi uuesti</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Desinstallimine</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Värskendamine</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installimine</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Uuesti installimine</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Pole installitud</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Eemaldatud</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Säilita kõik, mida teed.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Rakendused, mille me teeme. Need tulevad Wild OS-iga.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Installi kõik uuesti</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Kõik %1 rakendust</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, eemaldatud</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Sinu Office'i failid, korralikult avatud</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Hangi</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables ja Slides avavad Wordi, Exceli ja PowerPointi failid ning salvestavad need nii, nagu need olid. Ilma konto ja tellimuseta.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Installi uuesti</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Kõik serverid ja arvutid, mille eest hoolitsed</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Installimine</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Kaugtöölaud ja SSH ühes aknas, terminalid, töölauad, võtmed ja failide kopeerimine kõrvuti.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Uuesti installimine</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Sinu Kraken, juhitud Wild OS-ist</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Eemaldatud</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Vali jahuti ekraanile kujundus, seadista pump ja ventilaatorid ning hoia temperatuuridel silma peal. Tootja rakendust pole vaja.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Programmeerimisagendid lühikese rihma otsas</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Kavanda eesmärk, jaga see töödeks ja lase agentidel neid teha liivakastis, mis blokeerib iga ühenduse, mida sa pole lubanud. Beetaversioon.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Meie tehtud rakendused. Tasuta, sisseehitatud ning sina võid need eemaldada või tagasi tuua.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 rakendust, kõik paigaldatud</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Paigaldatud %1/%2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Esiletõstetud</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Igapäevane</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Vabaks ajaks</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Kõigi käivitajate mängud ühes kogus, nii et Steamis, Epicus ja mujal pole vaja otsida.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Esitab sinu enda muusikafaile, ilma voogedastuskonto ja reklaamideta.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Eemalda ükskõik milline selle lehelt. Sinu failid jäävad alles.</translation>
         </message>
     </context>
     <context>

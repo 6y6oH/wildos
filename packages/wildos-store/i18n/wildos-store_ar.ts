@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>فتح %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>تثبيت</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>إعادة التثبيت</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 تطبيقات، %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1، جارٍ التثبيت</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1، %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>تثبيت</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>إعادة التثبيت</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>جارٍ إلغاء التثبيت</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>جارٍ التحديث</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>جارٍ التثبيت</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>جارٍ إعادة التثبيت</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>غير مثبّتة</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>تمت الإزالة</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>التطبيقات التي نصنعها. تأتي مع Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>إعادة تثبيت الكل</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>كل التطبيقات %1</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1، %2، تمت إزالته</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1، %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>ملفات Office تُفتح كما يجب</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>الحصول على</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>يفتح Write وTables وSlides ملفات Word وExcel وPowerPoint ويحفظها كما كانت. بلا حساب وبلا اشتراك.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>إعادة التثبيت</translation>
+            <source>Every server and PC you look after</source>
+            <translation>كل خادم وكل كمبيوتر تعتني به</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>جارٍ التثبيت</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>سطح المكتب البعيد وSSH في نافذة واحدة، مع الطرفيات وأسطح المكتب والمفاتيح ونسخ الملفات جنبًا إلى جنب.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>جارٍ إعادة التثبيت</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>مبرّد Kraken الخاص بك، تديره من Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>تمت الإزالة</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>اختر واجهة لشاشة المبرّد، واضبط المضخة والمراوح، وراقب درجات الحرارة. لا حاجة إلى تطبيق الشركة المصنّعة.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>وكلاء برمجة تحت سيطرتك</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>خطّط لهدف وقسّمه إلى مهام ودع الوكلاء ينجزونها داخل بيئة معزولة تحظر كل اتصال لم تسمح به. إصدار تجريبي.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>التطبيقات التي نصنعها. مجانية ومدمجة، ولك أن تزيلها أو تعيدها.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 تطبيقًا، كلها مثبتة</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 من %2 مثبتة</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>مميزة</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>الاستخدام اليومي</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>لوقت الراحة</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>ألعاب كل المشغّلات في مكتبة واحدة، فلا حاجة إلى البحث في Steam وEpic وغيرهما.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>يشغّل ملفات الموسيقى الخاصة بك، بلا حساب بث وبلا إعلانات.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>يمكنك إزالة أي منها من صفحته. تبقى ملفاتك كما هي.</translation>
         </message>
     </context>
     <context>

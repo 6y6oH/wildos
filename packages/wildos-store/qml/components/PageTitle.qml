@@ -8,7 +8,11 @@ Item {
     id: header
 
     property string title
+    property real titleSize: 32
+    property int titleWeight: UI.Style.weightBold
     property string subtitle
+    property real subtitleSize: 15
+    property color subtitleColor: Metrics.inkSecondary
     default property alias actions: actionRow.data
     // Pills too wide to sit beside the title go under it instead.
     readonly property bool stacked: actionRow.implicitWidth > 0 && textColumn.titleWidth + actionRow.implicitWidth + 32 > width
@@ -26,9 +30,9 @@ Item {
             id: titleLabel
             width: parent.width
             text: header.title
-            size: 32
-            font.weight: UI.Style.weightBold
-            font.letterSpacing: -0.64
+            size: header.titleSize
+            font.weight: header.titleWeight
+            font.letterSpacing: -0.02 * header.titleSize
             Accessible.role: Accessible.Heading
         }
 
@@ -37,8 +41,8 @@ Item {
             visible: header.subtitle.length > 0
             width: parent.width
             text: header.subtitle
-            size: 15
-            color: Metrics.inkSecondary
+            size: header.subtitleSize
+            color: header.subtitleColor
             wrapMode: Text.Wrap
             elide: Text.ElideNone
         }

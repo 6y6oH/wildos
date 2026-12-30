@@ -1406,6 +1406,25 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Atidaryti %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Įdiegti</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Įdiegti iš naujo</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 programos, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, diegiama</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Įdiegti</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Įdiegti iš naujo</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Šalinama</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Naujinama</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Diegiama</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Diegiama iš naujo</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Neįdiegta</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Pašalinta</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Pasilaikykite viską, ką darote.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Mūsų kuriamos programos. Jos pateikiamos kartu su Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Įdiegti visas iš naujo</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Visos programos: %1</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, pašalinta</translation>
+            <source>Office</source>
+            <translation>Biuras</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Jūsų „Office“ failai, atverti kaip reikia</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Gauti</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables ir Slides atveria „Word“, „Excel“ ir „PowerPoint“ failus ir įrašo juos tokius, kokie buvo. Be paskyros ir be prenumeratos.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Įdiegti iš naujo</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Visi serveriai ir kompiuteriai, kuriais rūpinatės</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Diegiama</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Nuotolinis darbalaukis ir SSH viename lange, su terminalais, darbalaukiais, raktais ir failų kopijavimu greta.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Diegiama iš naujo</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Jūsų Kraken, valdomas iš Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Pašalinta</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Pasirinkite aušintuvo ekrano vaizdą, nustatykite siurblį ir ventiliatorius ir stebėkite temperatūrą. Gamintojo programos nereikia.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Programavimo agentai su trumpu pavadėliu</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Suplanuokite tikslą, padalykite jį į užduotis ir leiskite agentams jas atlikti izoliuotoje aplinkoje, kuri blokuoja kiekvieną jūsų neleistą ryšį. Beta versija.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Mūsų kuriamos programos. Nemokamos, integruotos, o jūs galite jas pašalinti arba grąžinti.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 programų, visos įdiegtos</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Įdiegta %1 iš %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Rekomenduojama</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Kasdieniai</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Laisvalaikiui</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Visų paleidyklių žaidimai vienoje bibliotekoje, tad nereikia ieškoti „Steam“, „Epic“ ir kitur.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Groja jūsų pačių muzikos failus, be srautinio perdavimo paskyros ir be reklamų.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Bet kurią galite pašalinti jos puslapyje. Jūsų failai lieka.</translation>
         </message>
     </context>
     <context>

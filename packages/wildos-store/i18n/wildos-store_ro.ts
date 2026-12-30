@@ -1406,6 +1406,25 @@ Păstrați tot ce faceți.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Deschidere %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Instalare</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Reinstalare</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 aplicații, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, se instalează</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Instalare</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Reinstalare</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Se dezinstalează</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Se actualizează</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Se instalează</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Se reinstalează</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Neinstalat</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Eliminat</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Păstrați tot ce faceți.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Aplicațiile create de noi. Vin cu Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Reinstalare toate</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Toate cele %1 aplicații</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, eliminat</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Fișierele tale Office, deschise cum trebuie</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Obține</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables și Slides deschid fișiere Word, Excel și PowerPoint și le salvează așa cum erau. Fără cont și fără abonament.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Reinstalare</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Toate serverele și PC-urile de care ai grijă</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Se instalează</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Desktop la distanță și SSH într-o singură fereastră, cu terminale, desktopuri, chei și copieri de fișiere una lângă alta.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Se reinstalează</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Kraken-ul tău, controlat din Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Eliminat</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Alege un cadran pentru ecranul coolerului, reglează pompa și ventilatoarele și urmărește temperaturile. Fără aplicația producătorului.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Agenți de programare, ținuți din scurt</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Planifică un obiectiv, împarte-l în sarcini și lasă agenții să le facă într-un mediu izolat care blochează orice conexiune pe care nu ai permis-o. În beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Aplicațiile făcute de noi. Gratuite, integrate, iar tu le poți elimina sau aduce înapoi.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 aplicații, toate instalate</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 din %2 instalate</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Recomandate</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Zilnic</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Pentru timpul liber</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Jocurile din toate lansatoarele într-o singură bibliotecă, fără să cauți prin Steam, Epic și celelalte.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Redă propriile tale fișiere muzicale, fără cont de streaming și fără reclame.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Elimin-o pe oricare din pagina ei. Fișierele tale rămân.</translation>
         </message>
     </context>
     <context>

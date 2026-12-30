@@ -1406,6 +1406,25 @@ Conserva tot el que fas.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Obre %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Instal·la</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Torna a instal·lar</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 aplicacions, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Conserva tot el que fas.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, s'està instal·lant</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Instal·la</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Torna a instal·lar</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>S'està desinstal·lant</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>S'està actualitzant</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>S'està instal·lant</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>S'està tornant a instal·lar</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>No instal·lat</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Eliminat</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Conserva tot el que fas.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Les aplicacions que fem nosaltres. Vénen amb Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Torna-ho a instal·lar tot</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Totes les %1 aplicacions</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, eliminat</translation>
+            <source>Office</source>
+            <translation>Oficina</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Els teus fitxers de l'Office, ben oberts</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Obtén</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables i Slides obren fitxers del Word, l'Excel i el PowerPoint i els desen tal com eren. Sense compte ni subscripció.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Torna a instal·lar</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Tots els servidors i PC que portes</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>S'està instal·lant</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Escriptori remot i SSH en una sola finestra, amb terminals, escriptoris, claus i còpies de fitxers de costat.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>S'està tornant a instal·lar</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>El teu Kraken, controlat des de Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Eliminat</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Tria una esfera per a la pantalla del refrigerador, ajusta la bomba i els ventiladors i vigila les temperatures. Sense l'aplicació del fabricant.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Agents de programació, lligats curt</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Planifica un objectiu, divideix-lo en tasques i deixa que els agents les facin en un entorn aïllat que bloqueja totes les connexions que no hagis permès. En beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Les aplicacions que fem. Gratuïtes, integrades, i les pots eliminar o recuperar quan vulguis.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 aplicacions, totes instal·lades</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 de %2 instal·lades</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Destacades</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Ús diari</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Per a l'estona lliure</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Els jocs de tots els llançadors en una sola biblioteca, sense haver de buscar per Steam, Epic i la resta.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Reprodueix els teus fitxers de música, sense compte de streaming i sense anuncis.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Elimina'n qualsevol des de la seva pàgina. Els teus fitxers es queden.</translation>
         </message>
     </context>
     <context>

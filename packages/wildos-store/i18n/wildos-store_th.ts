@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>เปิด %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>ติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>ติดตั้งใหม่</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 แอป, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1 กำลังติดตั้ง</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>ติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>ติดตั้งใหม่</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>กำลังถอนการติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>กำลังอัปเดต</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>กำลังติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>กำลังติดตั้งใหม่</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>ยังไม่ได้ติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>ลบแล้ว</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>แอปที่เราสร้าง มาพร้อม Wild OS</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>ติดตั้งใหม่ทั้งหมด</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>แอปทั้ง %1</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, ลบแล้ว</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>ไฟล์ Office ของคุณ เปิดได้ถูกต้อง</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>รับ</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables และ Slides เปิดไฟล์ Word, Excel และ PowerPoint แล้วบันทึกกลับในรูปแบบเดิม ไม่ต้องมีบัญชีและไม่ต้องสมัครสมาชิก</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>ติดตั้งใหม่</translation>
+            <source>Every server and PC you look after</source>
+            <translation>ทุกเซิร์ฟเวอร์และพีซีที่คุณดูแล</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>กำลังติดตั้ง</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>เดสก์ท็อประยะไกลและ SSH ในหน้าต่างเดียว พร้อมเทอร์มินัล เดสก์ท็อป คีย์ และการคัดลอกไฟล์เคียงข้างกัน</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>กำลังติดตั้งใหม่</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Kraken ของคุณ ควบคุมจาก Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>ลบแล้ว</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>เลือกหน้าปัดสำหรับจอของชุดระบายความร้อน ตั้งค่าปั๊มและพัดลม และคอยดูอุณหภูมิ ไม่ต้องใช้แอปของผู้ผลิต</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>เอเจนต์เขียนโค้ดที่อยู่ในการควบคุม</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>วางเป้าหมาย แบ่งเป็นงาน แล้วให้เอเจนต์ทำงานในแซนด์บ็อกซ์ที่บล็อกทุกการเชื่อมต่อที่คุณไม่ได้อนุญาต อยู่ในช่วงเบต้า</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>แอปที่เราสร้าง ฟรี มีมาให้ในตัว และคุณจะลบหรือนำกลับมาก็ได้</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 แอป ติดตั้งครบแล้ว</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>ติดตั้งแล้ว %1 จาก %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>แนะนำ</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>ใช้ทุกวัน</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>สำหรับเวลาว่าง</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>เกมจากทุกตัวเปิดเกมในคลังเดียว ไม่ต้องไล่หาใน Steam, Epic และที่อื่น</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>เล่นไฟล์เพลงของคุณเอง ไม่ต้องมีบัญชีสตรีมมิงและไม่มีโฆษณา</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>ลบแอปใดก็ได้จากหน้าของแอปนั้น ไฟล์ของคุณยังอยู่</translation>
         </message>
     </context>
     <context>

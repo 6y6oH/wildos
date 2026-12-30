@@ -1,3 +1,13 @@
+wildos-store (0.1.84) trixie; urgency=medium
+
+  * The Wild OS page shows our apps off properly: pictures of Office, Remote,
+    Cooler and Ganger at the top, cards for the everyday ones, and every app
+    we make in one list at the bottom.
+  * Reinstall on the Office banner puts back whichever of Write, Tables and
+    Slides was removed.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 18:10:00 +0000
+
 wildos-store (0.1.83) trixie; urgency=medium
 
   * Messages is listed with Wild OS's own apps.

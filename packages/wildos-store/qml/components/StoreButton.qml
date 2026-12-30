@@ -15,13 +15,23 @@ T.AbstractButton {
 
     property var app
     property bool big: false
-    property bool alignRight: !big
-    property bool showStatus: !big
+    property bool alignRight: !big && !squared
+    property bool showStatus: !big && !squared
     // A curated line for when there is no status to give ("Opens PSD").
     property string note
     property color noteColor: Metrics.inkTertiary
     // What Get says: "Reinstall" for one of Wild OS's own apps.
     property string getLabel: qsTr("Get")
+    // What Open says: "Open Write" where the button stands for more than
+    // one app.
+    property string openLabel: qsTr("Open")
+    // The Wild OS page's squarer buttons: "primary", 38px in the accent on
+    // a feature's banner, and "small", 30px in ink on a card. Both keep to
+    // the left and leave the status line to whatever is beside them.
+    property string look: "pill"
+    readonly property bool squared: look !== "pill"
+    // On a card that stays dark in either scheme.
+    property bool onDark: false
 
     // Turned into Open (or Update, or Installed) from a ring: the app page
     // gives its icon a small bounce.
@@ -33,16 +43,16 @@ T.AbstractButton {
     property bool asked: false
     readonly property string shown: asked && (realState === "get" || realState === "retry" || realState === "paused") ? "waiting" : realState
     readonly property bool ring: ["waiting", "preparing", "downloading", "installing", "removing", "paused"].indexOf(shown) >= 0
-    readonly property string label: shown === "open" ? qsTr("Open")
+    readonly property string label: shown === "open" ? openLabel
         : shown === "installed" ? qsTr("Installed")
         : shown === "update" ? qsTr("Update")
         : shown === "retry" ? qsTr("Retry")
         : getLabel
 
-    readonly property int buttonHeight: big ? 34 : 28
-    readonly property int minWidth: big ? 84 : 66
-    readonly property int sidePadding: big ? 22 : 16
-    readonly property real fontSize: big ? 14 : 13
+    readonly property int buttonHeight: look === "primary" ? 38 : look === "small" ? 30 : big ? 34 : 28
+    readonly property int minWidth: look === "primary" ? 84 : look === "small" ? 60 : big ? 84 : 66
+    readonly property int sidePadding: look === "primary" ? 18 : look === "small" ? 14 : big ? 22 : 16
+    readonly property real fontSize: big || look === "primary" ? 14 : 13
     readonly property real pillWidth: Math.max(minWidth, Math.ceil(labelText.implicitWidth) + 2 * sidePadding + (retryIcon.visible ? retryIcon.width + 6 : 0))
     // The widest the pill gets in a list ("Installed"), so every state
     // fits the same slot.
@@ -50,7 +60,11 @@ T.AbstractButton {
 
     implicitWidth: alignRight ? Math.max(slotWidth, pillWidth, statusLabel.visible ? Math.ceil(statusLabel.implicitWidth) : 0) : (ring ? minWidth : pillWidth)
     implicitHeight: buttonHeight + (statusLabel.visible ? statusLabel.implicitHeight + 3 : 0)
-    transform: UI.Press { pressed: control.pressed }
+    transform: UI.Press { pressed: control.pressed && !control.squared }
+    scale: squared && pressed && !UI.Style.reducedMotion ? 0.97 : 1
+    Behavior on scale {
+        NumberAnimation { duration: UI.Style.motionFaster }
+    }
     hoverEnabled: true
     focusPolicy: Qt.TabFocus
     enabled: !!app && ["nospace", "installed", "installing", "removing"].indexOf(shown) < 0
@@ -133,6 +147,9 @@ T.AbstractButton {
     }
 
     onClicked: act()
+    Keys.enabled: squared
+    Keys.onReturnPressed: click()
+    Keys.onEnterPressed: click()
 
     TextMetrics {
         id: widest
@@ -168,10 +185,11 @@ T.AbstractButton {
             Rectangle {
                 id: pill
                 anchors.fill: parent
-                radius: height / 2
-                readonly property bool filled: control.big && control.shown === "get"
+                radius: control.squared ? 8 : height / 2
                 readonly property bool live: ["get", "open", "update", "retry"].indexOf(control.shown) >= 0
+                readonly property bool filled: control.look === "primary" ? live : control.big && control.shown === "get"
                 color: filled ? (control.down ? UI.Style.accentPressed : control.hovered ? UI.Style.accentHover : UI.Style.accent)
+                    : control.onDark ? Metrics.onPhotoAlpha(live && control.down ? 0.18 : live && control.hovered ? 0.14 : 0.10)
                     : live && control.down ? Metrics.buttonPressed
                     : live && control.hovered ? Metrics.buttonHover
                     : Metrics.buttonFill
@@ -204,11 +222,13 @@ T.AbstractButton {
                     anchors.verticalCenter: parent.verticalCenter
                     text: control.label
                     size: control.fontSize
-                    font.weight: UI.Style.weightBold
+                    font.weight: control.look === "small" ? UI.Style.weightSemiBold : UI.Style.weightBold
                     color: pill.filled ? UI.Style.textOnAccent
                         : control.shown === "retry" ? Metrics.danger
-                        : control.shown === "nospace" ? Metrics.inkDim
-                        : control.shown === "installed" ? Metrics.inkTertiary
+                        : control.shown === "nospace" ? (control.onDark ? Metrics.onPhotoAlpha(0.45) : Metrics.inkDim)
+                        : control.shown === "installed" ? (control.onDark ? Metrics.onPhotoAlpha(0.55) : Metrics.inkTertiary)
+                        : control.onDark ? Metrics.onPhoto
+                        : control.squared ? UI.Style.ink
                         : UI.Style.accent
                 }
             }

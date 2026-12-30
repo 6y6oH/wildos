@@ -1406,6 +1406,25 @@ Zachovejte vše, co děláte.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Otevřít %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Nainstalovat</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Přeinstalovat</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 aplikace, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Zachovejte vše, co děláte.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, instaluje se</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Nainstalovat</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Přeinstalovat</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Odinstalování</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Aktualizace</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Instalace</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Přeinstalování</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Není nainstalováno</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Odebráno</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Zachovejte vše, co děláte.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Aplikace, které vyrábíme. Jsou součástí Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Přeinstalovat vše</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Všechny aplikace (%1)</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, odebráno</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Vaše soubory Office, otevřené jak mají být</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Získat</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables a Slides otevírají soubory Wordu, Excelu a PowerPointu a ukládají je tak, jak byly. Bez účtu a bez předplatného.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Přeinstalovat</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Každý server a počítač, o který se staráte</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Instaluje se</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Vzdálená plocha a SSH v jednom okně, s terminály, plochami, klíči a kopírováním souborů vedle sebe.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Přeinstalování</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Váš Kraken, řízený z Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Odebráno</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Vyberte vzhled pro displej chladiče, nastavte čerpadlo a ventilátory a sledujte teploty. Aplikaci výrobce nepotřebujete.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Programovací agenti na krátkém vodítku</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Naplánujte cíl, rozdělte ho na úkoly a nechte agenty pracovat v izolovaném prostředí, které blokuje každé připojení, které jste nepovolili. V beta verzi.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Aplikace, které vytváříme. Zdarma, vestavěné a můžete je odebrat i vrátit.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 aplikací, všechny nainstalované</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Nainstalováno %1 z %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Vybrané</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Každodenní</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Pro volný čas</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Hry ze všech spouštěčů v jedné knihovně, takže nemusíte hledat ve Steamu, Epicu a dalších.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Přehrává vaše vlastní hudební soubory, bez účtu ke streamování a bez reklam.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Kteroukoli odeberete na její stránce. Vaše soubory zůstanou.</translation>
         </message>
     </context>
     <context>

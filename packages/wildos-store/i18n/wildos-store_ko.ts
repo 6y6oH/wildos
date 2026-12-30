@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 열기</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>설치</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>다시 설치</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>앱 %1개, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1, 설치하는 중</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>설치</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>다시 설치</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>제거하는 중</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>업데이트하는 중</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>설치하는 중</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>다시 설치하는 중</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>설치되지 않음</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>제거됨</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>우리가 만든 앱입니다. Wild OS에 포함되어 있습니다.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>모두 다시 설치</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>앱 %1개 모두</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, 제거됨</translation>
+            <source>Office</source>
+            <translation>오피스</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Office 파일을 제대로 엽니다</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>받기</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables, Slides는 Word, Excel, PowerPoint 파일을 열고 원래 모습 그대로 저장합니다. 계정도 구독도 필요 없습니다.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>다시 설치</translation>
+            <source>Every server and PC you look after</source>
+            <translation>관리하는 모든 서버와 PC</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>설치 중</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>원격 데스크톱과 SSH를 한 창에서. 터미널, 데스크톱, 키, 파일 복사를 나란히 사용합니다.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>다시 설치하는 중</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Wild OS에서 다루는 나의 Kraken</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>제거됨</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>쿨러 화면에 표시할 페이스를 고르고, 펌프와 팬을 설정하고, 온도를 살펴보세요. 제조사 앱은 필요 없습니다.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>고삐를 쥐고 쓰는 코딩 에이전트</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>목표를 세우고 작업으로 나눈 뒤, 허용하지 않은 모든 연결을 차단하는 샌드박스에서 에이전트가 처리하게 하세요. 베타 버전입니다.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>저희가 만든 앱입니다. 무료이고 기본으로 들어 있으며, 언제든 제거하거나 되돌릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>앱 %1개, 모두 설치됨</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2개 중 %1개 설치됨</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>추천</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>일상</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>쉬는 시간에</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>모든 런처의 게임을 한 라이브러리에 모아, Steam과 Epic 등을 뒤질 필요가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>내 음악 파일을 재생합니다. 스트리밍 계정도 광고도 없습니다.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>각 앱의 페이지에서 제거할 수 있습니다. 파일은 그대로 남습니다.</translation>
         </message>
     </context>
     <context>

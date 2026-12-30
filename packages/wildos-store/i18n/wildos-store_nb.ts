@@ -1406,6 +1406,25 @@ Behold alt du gjør.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Åpne %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Installer</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installer på nytt</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 apper, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Behold alt du gjør.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, installerer</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Installer</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installer på nytt</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Avinstallerer</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Oppdaterer</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installerer</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Installerer på nytt</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Ikke installert</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Fjernet</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Behold alt du gjør.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Appene vi lager. De følger med Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Installer alle på nytt</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Alle %1 apper</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, fjernet</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Office-filene dine, åpnet skikkelig</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Hent</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables og Slides åpner filer fra Word, Excel og PowerPoint og lagrer dem slik de var. Ingen konto og ikke noe abonnement.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Installer på nytt</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Alle tjenerne og PC-ene du passer på</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Installerer</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Eksternt skrivebord og SSH i ett vindu, med terminaler, skrivebord, nøkler og filkopiering side om side.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Installerer på nytt</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Din Kraken, styrt fra Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Fjernet</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Velg en skive til skjermen på kjøleren, still inn pumpen og viftene, og følg med på temperaturene. Du trenger ikke produsentens app.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Kodeagenter i kort bånd</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Planlegg et mål, del det opp i jobber og la agenter jobbe seg gjennom dem i en sandkasse som blokkerer alle tilkoblinger du ikke har tillatt. I beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Appene vi lager. Gratis, innebygd, og du kan fjerne dem eller hente dem tilbake.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 apper, alle installert</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 av %2 installert</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Utvalgte</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Hverdag</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Til fritiden</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Spill fra alle startprogrammer i ett bibliotek, så du slipper å lete i Steam, Epic og resten.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Spiller dine egne musikkfiler, uten strømmekonto og uten reklame.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Fjern hvilken som helst fra siden dens. Filene dine blir værende.</translation>
         </message>
     </context>
     <context>

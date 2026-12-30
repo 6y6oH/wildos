@@ -1406,6 +1406,25 @@ Yaptığınız her şeyi koruyun.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 uygulamasını aç</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Yükle</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Yeniden yükle</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 uygulama, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, yükleniyor</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Yükle</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Yeniden yükle</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Kaldırılıyor</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Güncelleştiriliyor</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Yükleniyor</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Yeniden yükleniyor</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Yüklü değil</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Kaldırıldı</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Yaptığınız her şeyi koruyun.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Bizim yaptığımız uygulamalar. Wild OS ile birlikte gelir.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Tümünü yeniden yükle</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Tüm %1 uygulama</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, kaldırıldı</translation>
+            <source>Office</source>
+            <translation>Ofis</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Office dosyalarınız, düzgünce açılır</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Al</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables ve Slides; Word, Excel ve PowerPoint dosyalarını açar ve oldukları gibi kaydeder. Hesap yok, abonelik yok.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Yeniden yükle</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Baktığınız her sunucu ve bilgisayar</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Yükleniyor</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Uzak Masaüstü ve SSH tek pencerede; terminaller, masaüstleri, anahtarlar ve dosya kopyalama yan yana.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Yeniden yükleniyor</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Kraken'iniz, Wild OS'ten yönetilir</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Kaldırıldı</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Soğutucunun ekranı için bir kadran seçin, pompayı ve fanları ayarlayın, sıcaklıkları izleyin. Üreticinin uygulaması gerekmez.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Kodlama aracıları, kısa tasmada</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Bir hedef planlayın, işlere bölün ve aracıların, izin vermediğiniz her bağlantıyı engelleyen bir korumalı alanda çalışmasına izin verin. Beta sürümünde.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Bizim yaptığımız uygulamalar. Ücretsiz, yerleşik; kaldırmak ya da geri getirmek size kalmış.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 uygulama, hepsi yüklü</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2 uygulamadan %1 tanesi yüklü</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Öne çıkanlar</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Günlük kullanım</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Boş zaman için</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Tüm başlatıcıların oyunları tek kitaplıkta; Steam, Epic ve diğerlerinde aramak yok.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Kendi müzik dosyalarınızı çalar; yayın hesabı yok, reklam yok.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>İstediğinizi sayfasından kaldırın. Dosyalarınız kalır.</translation>
         </message>
     </context>
     <context>

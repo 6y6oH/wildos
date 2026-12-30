@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 を開く</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>インストール</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>再インストール</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 個のアプリ、%2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1、インストール中</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1、%2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>インストール</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>再インストール</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>アンインストールしています</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>更新しています</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>インストールしています</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>再インストールしています</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>未インストール</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>削除済み</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>私たちが作ったアプリです。Wild OS に付属しています。</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>すべて再インストール</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>%1 個すべてのアプリ</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1、%2、削除済み</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1、%2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Office ファイルを、きちんと開く</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>入手</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write、Tables、Slides は Word、Excel、PowerPoint のファイルを開き、元のままの形で保存します。アカウントもサブスクリプションも不要です。</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>再インストール</translation>
+            <source>Every server and PC you look after</source>
+            <translation>管理しているすべてのサーバーと PC</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>インストール中</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>リモートデスクトップと SSH を 1 つのウィンドウに。ターミナル、デスクトップ、鍵、ファイルのコピーを並べて使えます。</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>再インストールしています</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>お使いの Kraken を Wild OS から操作</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>削除済み</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>クーラーの画面の文字盤を選び、ポンプとファンを設定し、温度を確認できます。メーカーのアプリは不要です。</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>手綱を握って使うコーディングエージェント</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>目標を立てて作業に分け、許可していない接続をすべてブロックするサンドボックスの中でエージェントに任せます。ベータ版です。</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>私たちが作ったアプリです。無料で最初から入っていて、削除も復元も自由です。</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 個のアプリ、すべてインストール済み</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2 個中 %1 個をインストール済み</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>注目</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>日常</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>息抜きに</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>すべてのランチャーのゲームを 1 つのライブラリに。Steam や Epic などを探し回る必要はありません。</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>自分の音楽ファイルを再生します。ストリーミングのアカウントも広告もありません。</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>どれも各アプリのページから削除できます。ファイルは残ります。</translation>
         </message>
     </context>
     <context>

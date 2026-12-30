@@ -1406,6 +1406,25 @@ Houd alles wat je doet.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 openen</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Installeren</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Opnieuw installeren</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 apps, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Houd alles wat je doet.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, wordt geïnstalleerd</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Installeren</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Opnieuw installeren</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Bijwerken</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installeren</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Opnieuw installeren</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Niet geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Verwijderd</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Houd alles wat je doet.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>De apps die wij maken. Ze worden met Wild OS meegeleverd.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Alles opnieuw installeren</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Alle %1 apps</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, verwijderd</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Je Office-bestanden, goed geopend</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Ophalen</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables en Slides openen bestanden van Word, Excel en PowerPoint en slaan ze op zoals ze waren. Geen account en geen abonnement.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Opnieuw installeren</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Alle servers en pc's die je beheert</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Installeren</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Extern bureaublad en SSH in één venster, met terminals, bureaubladen, sleutels en bestandskopieën naast elkaar.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Opnieuw installeren</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Je Kraken, bediend vanuit Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Verwijderd</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Kies een wijzerplaat voor het scherm van de koeler, stel de pomp en ventilatoren in en houd de temperaturen in de gaten. De app van de fabrikant is niet nodig.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Programmeeragents, kort aangelijnd</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Plan een doel, verdeel het in taken en laat agents ze uitvoeren in een sandbox die elke verbinding blokkeert die je niet hebt toegestaan. In bèta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>De apps die wij maken. Gratis, ingebouwd, en je kunt ze verwijderen of terugzetten.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 apps, allemaal geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 van %2 geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Uitgelicht</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Dagelijks</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Voor de vrije tijd</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>De games van elke launcher in één bibliotheek, dus niet zoeken in Steam, Epic en de rest.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Speelt je eigen muziekbestanden, zonder streamingaccount en zonder reclame.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Verwijder ze vanaf hun eigen pagina. Je bestanden blijven.</translation>
         </message>
     </context>
     <context>

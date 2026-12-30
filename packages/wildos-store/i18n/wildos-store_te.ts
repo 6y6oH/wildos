@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 తెరువు</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>మళ్లీ ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 యాప్‌లు, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1, ఇన్‌స్టాల్ అవుతోంది</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>మళ్లీ ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>అన్‌ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>నవీకరిస్తోంది</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>మళ్లీ ఇన్‌స్టాల్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>ఇన్‌స్టాల్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>తీసివేయబడింది</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>మేము తయారు చేసే యాప్‌లు. అవి Wild OSతో వస్తాయి.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>అన్నీ మళ్లీ ఇన్‌స్టాల్ చేయి</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>మొత్తం %1 యాప్‌లు</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, తీసివేయబడింది</translation>
+            <source>Office</source>
+            <translation>ఆఫీస్</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>మీ Office ఫైళ్లు, సరిగ్గా తెరుచుకుంటాయి</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>పొందు</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables, Slides యాప్‌లు Word, Excel, PowerPoint ఫైళ్లను తెరిచి, అవి ఉన్నట్లుగానే సేవ్ చేస్తాయి. ఖాతా అవసరం లేదు, చందా అవసరం లేదు.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>మళ్లీ ఇన్‌స్టాల్ చేయి</translation>
+            <source>Every server and PC you look after</source>
+            <translation>మీరు చూసుకునే ప్రతి సర్వర్, ప్రతి పీసీ</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>ఇన్‌స్టాల్ చేస్తోంది</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>ఒకే విండోలో రిమోట్ డెస్క్‌టాప్, SSH, పక్కపక్కనే టెర్మినళ్లు, డెస్క్‌టాప్‌లు, కీలు, ఫైల్ కాపీలు.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>మళ్లీ ఇన్‌స్టాల్ అవుతోంది</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>మీ Kraken, Wild OS నుండి నడుస్తుంది</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>తీసివేయబడింది</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>కూలర్ స్క్రీన్ కోసం ఒక ఫేస్ ఎంచుకోండి, పంపును, ఫ్యాన్లను సెట్ చేయండి, ఉష్ణోగ్రతలను గమనించండి. తయారీదారు యాప్ అవసరం లేదు.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>కోడింగ్ ఏజెంట్లు, మీ అదుపులో</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>ఒక లక్ష్యాన్ని ప్లాన్ చేసి, పనులుగా విభజించి, మీరు అనుమతించని ప్రతి కనెక్షన్‌ను అడ్డుకునే శాండ్‌బాక్స్‌లో ఏజెంట్లను పని చేయనివ్వండి. బీటాలో ఉంది.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>మేము తయారు చేసే యాప్‌లు. ఉచితం, ముందే ఉంటాయి, మీరు తీసివేయవచ్చు లేదా తిరిగి తెచ్చుకోవచ్చు.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 యాప్‌లు, అన్నీ ఇన్‌స్టాల్ అయ్యాయి</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2లో %1 ఇన్‌స్టాల్ అయ్యాయి</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>ఎంపిక చేసినవి</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>రోజువారీ</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>విరామ సమయానికి</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>అన్ని లాంచర్ల గేమ్‌లు ఒకే లైబ్రరీలో, కాబట్టి Steam, Epic, మిగతా వాటిలో వెతకాల్సిన పని లేదు.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>మీ సొంత మ్యూజిక్ ఫైళ్లను ప్లే చేస్తుంది, స్ట్రీమింగ్ ఖాతా లేకుండా, ప్రకటనలు లేకుండా.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>దేనినైనా దాని పేజీ నుండి తీసివేయండి. మీ ఫైళ్లు అలాగే ఉంటాయి.</translation>
         </message>
     </context>
     <context>

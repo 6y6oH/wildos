@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Відкрити %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Установити</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Перевстановити</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 застосунки, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1, встановлення</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Установити</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Перевстановити</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Видалення</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Оновлення</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Встановлення</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Перевстановлення</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Не встановлено</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Видалено</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Програми, які ми створюємо. Вони постачаються з Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Перевстановити все</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Усі програми (%1)</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, видалено</translation>
+            <source>Office</source>
+            <translation>Офіс</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Ваші файли Office, відкриті як слід</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Отримати</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables і Slides відкривають файли Word, Excel і PowerPoint та зберігають їх такими, якими вони були. Без облікового запису й без підписки.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Перевстановити</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Усі сервери й комп'ютери, про які ви дбаєте</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Встановлення</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Віддалений робочий стіл і SSH в одному вікні, з терміналами, робочими столами, ключами й копіюванням файлів поруч.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Перевстановлення</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Ваш Kraken під керуванням Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Видалено</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Виберіть циферблат для екрана кулера, налаштуйте помпу й вентилятори та стежте за температурою. Застосунок виробника не потрібен.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Агенти для програмування на короткому повідку</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Сплануйте мету, розбийте її на завдання й дайте агентам виконати їх у пісочниці, яка блокує кожне з'єднання, якого ви не дозволили. Бета-версія.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Застосунки, які робимо ми. Безкоштовні, вбудовані, і ви можете вилучити їх або повернути.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 застосунків, усі встановлено</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Встановлено %1 з %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Вибране</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Щоденне</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Для дозвілля</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Ігри з усіх лаунчерів в одній бібліотеці, тож не треба шукати в Steam, Epic та інших.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Відтворює ваші музичні файли, без облікового запису стримінгу й без реклами.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Будь-який можна вилучити на його сторінці. Ваші файли залишаться.</translation>
         </message>
     </context>
     <context>

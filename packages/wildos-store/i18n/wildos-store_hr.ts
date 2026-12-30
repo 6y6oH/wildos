@@ -1406,6 +1406,25 @@ Zadržite sve što radite.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Otvori %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Instaliraj</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Ponovno instaliraj</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 aplikacije, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Zadržite sve što radite.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, instalacija</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Instaliraj</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Ponovno instaliraj</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Deinstalacija</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Ažuriranje</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Instalacija</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Ponovna instalacija</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Nije instalirano</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Uklonjeno</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Zadržite sve što radite.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Aplikacije koje izrađujemo. Dolaze sa sustavom Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Ponovno instaliraj sve</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Sve aplikacije (%1)</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, uklonjeno</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Vaše Office datoteke, otvorene kako treba</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Preuzmi</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables i Slides otvaraju datoteke iz Worda, Excela i PowerPointa i spremaju ih onakve kakve su bile. Bez računa i bez pretplate.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Ponovno instaliraj</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Svaki poslužitelj i računalo o kojem brinete</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Instalacija</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Udaljena radna površina i SSH u jednom prozoru, s terminalima, radnim površinama, ključevima i kopiranjem datoteka jedno uz drugo.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Ponovna instalacija</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Vaš Kraken, upravljan iz Wild OS-a</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Uklonjeno</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Odaberite izgled za zaslon hladnjaka, podesite pumpu i ventilatore i pratite temperature. Aplikacija proizvođača nije potrebna.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Agenti za programiranje na kratkoj uzici</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Isplanirajte cilj, podijelite ga na zadatke i pustite agente da ih odrade u izoliranom okruženju koje blokira svaku vezu koju niste dopustili. U beti.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Aplikacije koje mi radimo. Besplatne, ugrađene, a možete ih ukloniti ili vratiti.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 aplikacija, sve instalirane</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Instalirano %1 od %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Istaknuto</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Svakodnevno</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Za slobodno vrijeme</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Igre iz svih pokretača u jednoj biblioteci, bez traženja po Steamu, Epicu i ostalima.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Reproducira vaše glazbene datoteke, bez računa za streaming i bez oglasa.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Uklonite bilo koju s njezine stranice. Vaše datoteke ostaju.</translation>
         </message>
     </context>
     <context>

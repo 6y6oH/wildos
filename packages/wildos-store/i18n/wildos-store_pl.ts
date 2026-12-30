@@ -1406,6 +1406,25 @@ Zachowaj wszystko, co robisz.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Otwórz %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Zainstaluj</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Zainstaluj ponownie</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 aplikacje, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Zachowaj wszystko, co robisz.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, instalowanie</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Zainstaluj</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Zainstaluj ponownie</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Odinstalowywanie</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Aktualizowanie</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Instalowanie</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Ponowne instalowanie</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Niezainstalowana</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Usunięta</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Zachowaj wszystko, co robisz.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Aplikacje, które tworzymy. Są dołączone do Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Zainstaluj ponownie wszystkie</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Wszystkie aplikacje: %1</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, usunięto</translation>
+            <source>Office</source>
+            <translation>Biuro</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Twoje pliki Office, otwarte jak trzeba</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Pobierz</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables i Slides otwierają pliki Worda, Excela i PowerPointa i zapisują je takie, jakie były. Bez konta i bez subskrypcji.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Zainstaluj ponownie</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Każdy serwer i komputer, którym się opiekujesz</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Instalowanie</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Pulpit zdalny i SSH w jednym oknie, z terminalami, pulpitami, kluczami i kopiowaniem plików obok siebie.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Ponowne instalowanie</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Twój Kraken, sterowany z Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Usunięta</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Wybierz tarczę na ekran chłodzenia, ustaw pompę i wentylatory i obserwuj temperatury. Aplikacja producenta nie jest potrzebna.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Agenci do kodowania, trzymani krótko</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Zaplanuj cel, podziel go na zadania i pozwól agentom wykonać je w piaskownicy, która blokuje każde połączenie, na które nie pozwalasz. W wersji beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Aplikacje, które tworzymy. Darmowe, wbudowane, a Ty możesz je usunąć lub przywrócić.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 aplikacji, wszystkie zainstalowane</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Zainstalowano %1 z %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Wyróżnione</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Na co dzień</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Na wolny czas</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Gry ze wszystkich launcherów w jednej bibliotece, bez szukania w Steamie, Epicu i pozostałych.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Odtwarza Twoje własne pliki muzyczne, bez konta w serwisie i bez reklam.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Każdą usuniesz na jej stronie. Twoje pliki zostają.</translation>
         </message>
     </context>
     <context>

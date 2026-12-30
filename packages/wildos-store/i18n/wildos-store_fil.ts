@@ -1406,6 +1406,25 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Buksan ang %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>I-install</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>I-install muli</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 app, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, ini-install</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>I-install</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>I-install muli</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Ina-uninstall</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Ina-update</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Ini-install</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Ini-install muli</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Hindi naka-install</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Naalis</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Ang mga app na ginagawa namin. Kasama ang mga ito sa Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>I-install muli lahat</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Lahat ng %1 app</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, naalis</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Ang iyong mga Office file, nabubuksan nang maayos</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Kunin</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Binubuksan ng Write, Tables at Slides ang mga file ng Word, Excel at PowerPoint at sine-save ang mga ito kung ano ang dati. Walang account at walang subscription.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>I-install muli</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Bawat server at PC na inaalagaan mo</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Ini-install</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Remote Desktop at SSH sa iisang window, magkakatabi ang mga terminal, desktop, key at pagkopya ng file.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Ini-install muli</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Ang iyong Kraken, pinapatakbo mula sa Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Naalis</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Pumili ng mukha para sa screen ng cooler, itakda ang pump at mga fan, at bantayan ang temperatura. Hindi kailangan ang app ng gumawa.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Mga coding agent, hawak mo ang tali</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Magplano ng layunin, hatiin ito sa mga gawain at hayaang tapusin ng mga agent sa sandbox na hinaharang ang bawat koneksyong hindi mo pinayagan. Nasa beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Ang mga app na gawa namin. Libre, kasama na, at puwede mong alisin o ibalik.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 app, naka-install lahat</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 sa %2 ang naka-install</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Tampok</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Pang-araw-araw</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Para sa libreng oras</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Mga laro ng bawat launcher sa iisang library, kaya hindi na kailangang maghanap sa Steam, Epic at iba pa.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Pinapatugtog ang sarili mong mga music file, walang streaming account at walang ad.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Alisin ang alinman mula sa page nito. Mananatili ang mga file mo.</translation>
         </message>
     </context>
     <context>

@@ -35,6 +35,10 @@ qt_add_qml_module(wildos-store
         data/flathub.flatpakrepo
         data/sources/artcraft-oci.flatpakrepo
         data/heroes/contours.jpg
+        data/showcase/write.webp
+        data/showcase/remote.webp
+        data/showcase/cooler.webp
+        data/showcase/ganger.webp
         data/photos/create-timeline.jpg
         data/photos/make-krita.jpg
         data/photos/play-controller.jpg

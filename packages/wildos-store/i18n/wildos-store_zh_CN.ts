@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>打开 %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>安装</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>重新安装</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 个应用，%2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1，正在安装</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1，%2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>安装</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>重新安装</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>正在卸载</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>正在更新</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>正在安装</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>正在重新安装</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>未安装</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>已删除</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>我们制作的应用。它们随 Wild OS 提供。</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>全部重新安装</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>全部 %1 个应用</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1，%2，已删除</translation>
+            <source>Office</source>
+            <translation>办公</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1，%2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>正确打开你的 Office 文件</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>获取</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write、Tables 和 Slides 可以打开 Word、Excel 和 PowerPoint 文件，并按原样保存。无需账户，也无需订阅。</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>重新安装</translation>
+            <source>Every server and PC you look after</source>
+            <translation>你照看的每台服务器和电脑</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>正在安装</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>远程桌面和 SSH 同在一个窗口，终端、桌面、密钥和文件复制并排显示。</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>正在重新安装</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>在 Wild OS 中控制你的 Kraken</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>已删除</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>为散热器屏幕选择表盘，设置水泵和风扇，并留意温度。无需厂商应用。</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>编程代理，尽在掌控</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>规划一个目标，拆分成任务，让代理在沙盒中完成，凡是你没有允许的连接都会被阻止。测试版。</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>我们制作的应用。免费、内置，可随时移除或装回。</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 个应用，已全部安装</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>已安装 %1 个，共 %2 个</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>精选</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>日常</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>休闲时光</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>所有启动器的游戏都在一个库里，不必在 Steam、Epic 等平台里到处找。</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>播放你自己的音乐文件，无需流媒体账户，也没有广告。</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>可在各应用的页面中移除。你的文件会保留。</translation>
         </message>
     </context>
     <context>

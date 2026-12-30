@@ -1406,6 +1406,25 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Avaa %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Asenna</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Asenna uudelleen</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 sovellusta, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, asennetaan</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Asenna</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Asenna uudelleen</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Poistetaan</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Päivitetään</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Asennetaan</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Asennetaan uudelleen</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Ei asennettu</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Poistettu</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Säilytä kaikki, mitä teet.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Tekemämme sovellukset. Ne tulevat Wild OS:n mukana.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Asenna kaikki uudelleen</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Kaikki %1 sovellusta</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, poistettu</translation>
+            <source>Office</source>
+            <translation>Toimisto</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Office-tiedostosi, avattuna kunnolla</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Hanki</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables ja Slides avaavat Word-, Excel- ja PowerPoint-tiedostot ja tallentavat ne sellaisina kuin ne olivat. Ei tiliä eikä tilausta.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Asenna uudelleen</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Kaikki palvelimet ja tietokoneet, joista huolehdit</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Asennetaan</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Etätyöpöytä ja SSH yhdessä ikkunassa, päätteet, työpöydät, avaimet ja tiedostojen kopiointi vierekkäin.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Asennetaan uudelleen</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Krakenisi, ohjattuna Wild OS:stä</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Poistettu</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Valitse jäähdyttimen näytölle ulkoasu, säädä pumppu ja tuulettimet ja seuraa lämpötiloja. Valmistajan sovellusta ei tarvita.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Koodausagentit lyhyessä hihnassa</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Suunnittele tavoite, jaa se töiksi ja anna agenttien tehdä ne hiekkalaatikossa, joka estää jokaisen yhteyden, jota et ole sallinut. Beetavaiheessa.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Meidän tekemämme sovellukset. Ilmaisia, sisäänrakennettuja, ja voit poistaa tai palauttaa ne.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 sovellusta, kaikki asennettu</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1/%2 asennettu</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Esittelyssä</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Arki</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Vapaa-aikaan</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Kaikkien käynnistimien pelit yhdessä kirjastossa, joten Steamia, Epiciä ja muita ei tarvitse selata.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Toistaa omat musiikkitiedostosi, ilman suoratoistotiliä ja ilman mainoksia.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Poista mikä tahansa sen sivulta. Tiedostosi säilyvät.</translation>
         </message>
     </context>
     <context>

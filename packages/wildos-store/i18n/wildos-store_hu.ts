@@ -1406,6 +1406,25 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 megnyitása</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Telepítés</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Újratelepítés</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 alkalmazás, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Tartsa meg mindent, amit csinál.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, telepítés</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Telepítés</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Újratelepítés</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Frissítés</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Telepítés</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Újratelepítés folyamatban</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Nincs telepítve</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Eltávolítva</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Tartsa meg mindent, amit csinál.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Az általunk készített alkalmazások. A Wild OS-szel érkeznek.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Összes újratelepítése</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Mind a(z) %1 alkalmazás</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, eltávolítva</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Az Office-fájljai, rendesen megnyitva</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Beszerzés</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>A Write, a Tables és a Slides megnyitja a Word-, Excel- és PowerPoint-fájlokat, és úgy menti vissza, ahogy voltak. Nincs fiók és nincs előfizetés.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Újratelepítés</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Minden kiszolgáló és gép, amelyről gondoskodik</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Telepítés</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Távoli asztal és SSH egy ablakban, egymás mellett a terminálokkal, asztalokkal, kulcsokkal és fájlmásolással.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Újratelepítés folyamatban</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>A Kraken hűtője, a Wild OS-ből vezérelve</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Eltávolítva</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Válasszon számlapot a hűtő kijelzőjére, állítsa be a szivattyút és a ventilátorokat, és figyelje a hőmérsékletet. A gyártó alkalmazása nem kell.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Kódoló ügynökök, rövid pórázon</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Tervezzen meg egy célt, bontsa feladatokra, és hagyja, hogy az ügynökök elvégezzék egy elszigetelt környezetben, amely letilt minden nem engedélyezett kapcsolatot. Bétában.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Az általunk készített alkalmazások. Ingyenesek, beépítettek, és bármikor eltávolíthatók vagy visszatehetők.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 alkalmazás, mind telepítve</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2 közül %1 telepítve</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Kiemelt</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Mindennapok</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Szabadidőre</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Minden indító játékai egy könyvtárban, így nem kell keresgélni a Steamben, az Epicben és a többiben.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>A saját zenefájljait játssza le, streamelési fiók és reklámok nélkül.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Bármelyiket eltávolíthatja a saját oldaláról. A fájljai megmaradnak.</translation>
         </message>
     </context>
     <context>

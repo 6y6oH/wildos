@@ -1406,6 +1406,25 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Mở %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Cài đặt</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Cài lại</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 ứng dụng, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, đang cài đặt</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Cài đặt</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Cài lại</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Đang gỡ cài đặt</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Đang cập nhật</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Đang cài đặt</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Đang cài lại</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Chưa cài đặt</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Đã gỡ bỏ</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Giữ nguyên mọi thứ bạn làm.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Các ứng dụng do chúng tôi làm. Chúng đi kèm Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Cài lại tất cả</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Tất cả %1 ứng dụng</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, đã gỡ bỏ</translation>
+            <source>Office</source>
+            <translation>Văn phòng</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Tệp Office của bạn, mở đúng cách</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Nhận</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables và Slides mở tệp Word, Excel và PowerPoint rồi lưu lại đúng như ban đầu. Không cần tài khoản, không cần thuê bao.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Cài lại</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Mọi máy chủ và PC bạn trông coi</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Đang cài đặt</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Máy tính từ xa và SSH trong một cửa sổ, với terminal, màn hình, khóa và sao chép tệp nằm cạnh nhau.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Đang cài lại</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Kraken của bạn, điều khiển từ Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Đã gỡ bỏ</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Chọn mặt hiển thị cho màn hình tản nhiệt, chỉnh bơm và quạt, và theo dõi nhiệt độ. Không cần ứng dụng của hãng.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Tác nhân lập trình trong tầm kiểm soát</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Lên kế hoạch cho một mục tiêu, chia thành các việc và để tác nhân thực hiện trong môi trường cách ly chặn mọi kết nối bạn chưa cho phép. Đang thử nghiệm beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Những ứng dụng do chúng tôi làm. Miễn phí, có sẵn, và bạn có thể gỡ hoặc đưa trở lại.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 ứng dụng, đã cài đặt tất cả</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>Đã cài đặt %1 trên %2</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Nổi bật</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Hằng ngày</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>Cho lúc rảnh rỗi</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Trò chơi của mọi trình khởi chạy trong một thư viện, không phải tìm trong Steam, Epic và những nơi khác.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Phát các tệp nhạc của chính bạn, không cần tài khoản phát trực tuyến và không có quảng cáo.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Gỡ bất kỳ ứng dụng nào từ trang của nó. Tệp của bạn vẫn còn.</translation>
         </message>
     </context>
     <context>

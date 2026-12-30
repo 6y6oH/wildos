@@ -1406,6 +1406,25 @@ Behåll allt du gör.</translation>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>Öppna %1</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Installera</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installera om</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 appar, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Behåll allt du gör.</translation>
         <message>
             <source>%1, installing</source>
             <translation>%1, installerar</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>Installera</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installera om</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>Avinstallerar</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>Uppdaterar</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>Installerar</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>Installerar om</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>Inte installerat</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>Borttagen</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Behåll allt du gör.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Apparna vi gör. De följer med Wild OS.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>Installera om alla</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>Alla %1 appar</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, borttagen</translation>
+            <source>Office</source>
+            <translation>Office</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>Dina Office-filer, öppnade på riktigt</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>Hämta</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables och Slides öppnar filer från Word, Excel och PowerPoint och sparar dem som de var. Inget konto och ingen prenumeration.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>Installera om</translation>
+            <source>Every server and PC you look after</source>
+            <translation>Alla servrar och datorer du sköter om</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>Installerar</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>Fjärrskrivbord och SSH i ett fönster, med terminaler, skrivbord, nycklar och filkopiering sida vid sida.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>Installerar om</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>Din Kraken, styrd från Wild OS</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>Borttagen</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>Välj en urtavla till kylarens skärm, ställ in pumpen och fläktarna och håll koll på temperaturerna. Tillverkarens app behövs inte.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>Kodagenter i kort koppel</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>Planera ett mål, dela upp det i jobb och låt agenter arbeta igenom dem i en sandlåda som blockerar varje anslutning du inte har tillåtit. I beta.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>Apparna vi gör. Gratis, inbyggda, och du kan ta bort dem eller hämta tillbaka dem.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 appar, alla installerade</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%1 av %2 installerade</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>Utvalda</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>Vardag</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>För fritiden</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>Spel från alla startprogram i ett bibliotek, så du slipper leta i Steam, Epic och resten.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>Spelar dina egna musikfiler, utan strömningskonto och utan reklam.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>Ta bort vilken du vill från dess sida. Dina filer blir kvar.</translation>
         </message>
     </context>
     <context>

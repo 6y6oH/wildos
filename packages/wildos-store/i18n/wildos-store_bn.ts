@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 খুলুন</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>ইনস্টল করুন</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>আবার ইনস্টল করুন</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1টি অ্যাপ, %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1, ইনস্টল হচ্ছে</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>ইনস্টল করুন</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>আবার ইনস্টল করুন</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>আনইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>আপডেট হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>ইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>আবার ইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>ইনস্টল করা নেই</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>সরানো হয়েছে</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>আমাদের বানানো অ্যাপ। এগুলো Wild OS-এর সঙ্গে আসে।</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>সব আবার ইনস্টল করুন</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>সব %1টি অ্যাপ</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, সরানো হয়েছে</translation>
+            <source>Office</source>
+            <translation>অফিস</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>আপনার Office ফাইল, ঠিকঠাক খোলে</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>নিন</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables ও Slides Word, Excel ও PowerPoint ফাইল খোলে এবং যেমন ছিল তেমনই সংরক্ষণ করে। কোনো অ্যাকাউন্ট বা সাবস্ক্রিপশন লাগে না।</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>আবার ইনস্টল করুন</translation>
+            <source>Every server and PC you look after</source>
+            <translation>আপনার দেখাশোনার প্রতিটি সার্ভার ও পিসি</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>ইনস্টল হচ্ছে</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>এক উইন্ডোতে রিমোট ডেস্কটপ ও SSH, সঙ্গে পাশাপাশি টার্মিনাল, ডেস্কটপ, কী ও ফাইল কপি।</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>আবার ইনস্টল হচ্ছে</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>আপনার Kraken, চলে Wild OS থেকে</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>সরানো হয়েছে</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>কুলারের স্ক্রিনের জন্য একটি ফেস বেছে নিন, পাম্প ও ফ্যান ঠিক করুন, আর তাপমাত্রায় নজর রাখুন। নির্মাতার অ্যাপ লাগবে না।</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>কোডিং এজেন্ট, আপনার নিয়ন্ত্রণে</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>একটি লক্ষ্য ঠিক করুন, কাজে ভাগ করুন, আর এজেন্টদের এমন স্যান্ডবক্সে কাজ করতে দিন যা আপনার অনুমতি ছাড়া প্রতিটি সংযোগ আটকায়। বিটা সংস্করণ।</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>আমাদের তৈরি অ্যাপ। বিনামূল্যে, আগে থেকেই আছে, আর আপনি চাইলে সরাতে বা ফেরাতে পারেন।</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1টি অ্যাপ, সবগুলো ইনস্টল করা আছে</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2টির মধ্যে %1টি ইনস্টল করা আছে</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>বাছাই করা</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>প্রতিদিনের</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>অবসরের জন্য</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>সব লঞ্চারের গেম এক লাইব্রেরিতে, তাই Steam, Epic ও অন্যগুলোতে খুঁজতে হয় না।</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>আপনার নিজের মিউজিক ফাইল চালায়, স্ট্রিমিং অ্যাকাউন্ট ও বিজ্ঞাপন ছাড়াই।</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>যেকোনোটি তার পাতা থেকে সরান। আপনার ফাইল থেকে যাবে।</translation>
         </message>
     </context>
     <context>

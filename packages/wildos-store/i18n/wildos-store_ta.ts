@@ -1406,6 +1406,25 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>FeatureBanner</name>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 ஐத் திற</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>நிறுவு</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>மீண்டும் நிறுவு</translation>
+        </message>
+        <message>
+            <source>%1 apps, %2</source>
+            <translation>%1 ஆப்ஸ், %2</translation>
+        </message>
+    </context>
+    <context>
         <name>FilePage</name>
         <message>
             <source>From the file %1</source>
@@ -2093,6 +2112,48 @@ Keep everything you do.</source>
         <message>
             <source>%1, installing</source>
             <translation>%1, நிறுவுகிறது</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppRow</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>OwnAppState</name>
+        <message>
+            <source>Install</source>
+            <translation>நிறுவு</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>மீண்டும் நிறுவு</translation>
+        </message>
+        <message>
+            <source>Uninstalling</source>
+            <translation>நிறுவல் நீக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Updating</source>
+            <translation>புதுப்பிக்கிறது</translation>
+        </message>
+        <message>
+            <source>Installing</source>
+            <translation>நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Reinstalling</source>
+            <translation>மீண்டும் நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation>நிறுவப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Removed</source>
+            <translation>அகற்றப்பட்டது</translation>
         </message>
     </context>
     <context>
@@ -2942,47 +3003,80 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>நாங்கள் உருவாக்கும் பயன்பாடுகள். அவை Wild OS உடன் வருகின்றன.</translation>
-        </message>
-        <message>
-            <source>Reinstall all</source>
-            <translation>அனைத்தையும் மீண்டும் நிறுவு</translation>
-        </message>
-        <message>
             <source>All %1 apps</source>
             <translation>அனைத்து %1 பயன்பாடுகள்</translation>
         </message>
-    </context>
-    <context>
-        <name>WildOSRow</name>
         <message>
-            <source>%1, %2, removed</source>
-            <translation>%1, %2, அகற்றப்பட்டது</translation>
+            <source>Office</source>
+            <translation>அலுவலகம்</translation>
         </message>
         <message>
-            <source>%1, %2</source>
-            <translation>%1, %2</translation>
+            <source>Your Office files, opened properly</source>
+            <translation>உங்கள் Office கோப்புகள், சரியாகத் திறக்கும்</translation>
         </message>
         <message>
-            <source>Get</source>
-            <translation>பெறு</translation>
+            <source>Write, Tables and Slides open Word, Excel and PowerPoint files and save them back the way they came. No account and no subscription.</source>
+            <translation>Write, Tables மற்றும் Slides ஆகியவை Word, Excel, PowerPoint கோப்புகளைத் திறந்து, இருந்தபடியே சேமிக்கும். கணக்கும் சந்தாவும் தேவையில்லை.</translation>
         </message>
         <message>
-            <source>Reinstall</source>
-            <translation>மீண்டும் நிறுவு</translation>
+            <source>Every server and PC you look after</source>
+            <translation>நீங்கள் கவனிக்கும் ஒவ்வொரு சேவையகமும் கணினியும்</translation>
         </message>
         <message>
-            <source>Installing</source>
-            <translation>நிறுவுகிறது</translation>
+            <source>Remote Desktop and SSH in one window, with terminals, desktops, keys and file copies side by side.</source>
+            <translation>ஒரே சாளரத்தில் தொலை டெஸ்க்டாப் மற்றும் SSH, முனையங்கள், டெஸ்க்டாப்கள், விசைகள், கோப்பு நகல்கள் அருகருகே.</translation>
         </message>
         <message>
-            <source>Reinstalling</source>
-            <translation>மீண்டும் நிறுவுகிறது</translation>
+            <source>Your Kraken, run from Wild OS</source>
+            <translation>உங்கள் Kraken, Wild OS இலிருந்து இயக்கப்படுகிறது</translation>
         </message>
         <message>
-            <source>Removed</source>
-            <translation>அகற்றப்பட்டது</translation>
+            <source>Pick a face for the cooler's screen, set the pump and fans, and keep an eye on temperatures. No vendor app needed.</source>
+            <translation>குளிர்விப்பானின் திரைக்கு ஒரு முகப்பைத் தேர்ந்தெடுத்து, பம்பையும் விசிறிகளையும் அமைத்து, வெப்பநிலையைக் கவனியுங்கள். தயாரிப்பாளரின் ஆப் தேவையில்லை.</translation>
+        </message>
+        <message>
+            <source>Coding agents, kept on a short lead</source>
+            <translation>நிரலாக்க முகவர்கள், உங்கள் கட்டுப்பாட்டில்</translation>
+        </message>
+        <message>
+            <source>Plan a goal, split it into jobs and let agents work through them in a sandbox that blocks every connection you haven't allowed. In beta.</source>
+            <translation>ஓர் இலக்கைத் திட்டமிட்டு, பணிகளாகப் பிரித்து, நீங்கள் அனுமதிக்காத ஒவ்வொரு இணைப்பையும் தடுக்கும் தனிப்பட்ட சூழலில் முகவர்களைச் செயல்பட விடுங்கள். பீட்டாவில் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>The apps we make. Free, built in, and yours to remove or put back.</source>
+            <translation>நாங்கள் உருவாக்கும் ஆப்ஸ். இலவசம், உள்ளமைந்தவை, நீங்கள் அகற்றலாம் அல்லது மீண்டும் பெறலாம்.</translation>
+        </message>
+        <message>
+            <source>%1 apps, all installed</source>
+            <translation>%1 ஆப்ஸ், அனைத்தும் நிறுவப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>%1 of %2 installed</source>
+            <translation>%2 இல் %1 நிறுவப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>Featured</source>
+            <translation>சிறப்பானவை</translation>
+        </message>
+        <message>
+            <source>Everyday</source>
+            <translation>அன்றாடம்</translation>
+        </message>
+        <message>
+            <source>For downtime</source>
+            <translation>ஓய்வு நேரத்திற்கு</translation>
+        </message>
+        <message>
+            <source>Every launcher's games in one library, so there's no hunting through Steam, Epic and the rest.</source>
+            <translation>எல்லா லாஞ்சர்களின் கேம்களும் ஒரே நூலகத்தில், எனவே Steam, Epic மற்றும் பிறவற்றில் தேட வேண்டியதில்லை.</translation>
+        </message>
+        <message>
+            <source>Plays your own music files, with no streaming account and no ads.</source>
+            <translation>உங்கள் சொந்த இசைக் கோப்புகளை இயக்கும், ஸ்ட்ரீமிங் கணக்கும் விளம்பரங்களும் இல்லாமல்.</translation>
+        </message>
+        <message>
+            <source>Remove any of them from its page. Your files stay.</source>
+            <translation>எதையும் அதன் பக்கத்திலிருந்து அகற்றலாம். உங்கள் கோப்புகள் அப்படியே இருக்கும்.</translation>
         </message>
     </context>
     <context>
