@@ -52,6 +52,7 @@ Page {
 
         GridLayout {
             Layout.fillWidth: true
+            Layout.fillHeight: false
             columns: 4
             columnSpacing: 10
 
@@ -64,8 +65,10 @@ Page {
                     required property string modelData
 
                     Layout.fillWidth: true
+                    // As tall as the one with the most lines.
+                    Layout.fillHeight: true
                     Layout.preferredWidth: 1
-                    implicitHeight: stepText.implicitHeight + 24
+                    implicitHeight: stepText.implicitHeight + 20
                     radius: UI.Style.radiusMd
                     color: UI.Style.surfaceRest
                     border.width: 1
@@ -73,10 +76,10 @@ Page {
 
                     Column {
                         id: stepText
-                        x: 14
-                        y: 12
-                        width: parent.width - 28
-                        spacing: 4
+                        x: 12
+                        y: 10
+                        width: parent.width - 24
+                        spacing: 2
 
                         UI.Label {
                             text: index + 1
@@ -88,11 +91,11 @@ Page {
                         UI.Label {
                             width: parent.width
                             text: modelData
-                            size: 13
+                            size: 12
                             wrapMode: Text.Wrap
                             elide: Text.ElideNone
                             lineHeightMode: Text.FixedHeight
-                            lineHeight: Math.round(UI.Style.px(size) * 1.4)
+                            lineHeight: Math.round(UI.Style.px(size) * 1.35)
                         }
                     }
                 }
