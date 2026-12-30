@@ -74,8 +74,23 @@ entry() {
     # wildos-branding's 06_wildos_menu_look sets this when the firmware's
     # screen mode is not the screen's shape: Linux then starts in the
     # screen's own mode, so the start-up manager and the boot screen are not
-    # stretched (a 3840x1080 screen was given 1024x768).
-    echo '	if [ -n "${wildos_gfxpayload}" ]; then set gfxpayload="${wildos_gfxpayload}"; fi'
+    # stretched (a 3840x1080 screen was given 1024x768). On UEFI GRUB hands
+    # Linux to the firmware to start, which takes the screen as it is and
+    # never reads gfxpayload, so GRUB changes the mode itself. It writes
+    # nothing there: no font is loaded.
+    cat <<'EOF'
+	if [ -n "${wildos_gfxpayload}" ]; then
+	  set gfxpayload="${wildos_gfxpayload}"
+	fi
+	if [ -n "${wildos_gfxmode}" ]; then
+	  if [ "${grub_platform}" = efi ]; then
+	    set gfxmode="${wildos_gfxmode}"
+	    insmod gfxterm
+	    terminal_output gfxterm
+	    set gfxpayload=keep
+	  fi
+	fi
+EOF
     echo "	insmod gzio"
     printf '%s\n' "$prepare"
     echo "	linux	$dir/$kernel root=$root ro $4"

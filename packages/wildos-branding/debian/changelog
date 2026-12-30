@@ -1,3 +1,9 @@
+wildos-branding (0.1.358) trixie; urgency=medium
+
+  * The start-up menu tells GRUB which screen sizes to ask for on UEFI PCs.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 12:15:00 +0000
+
 wildos-branding (0.1.357) trixie; urgency=medium
 
   * Title bars change at once instead of fading, which cuts the stutter when

@@ -103,14 +103,22 @@ payload_modes() {
     for m in 2560x1440 1920x1200 1920x1080 1600x900 1280x720; do
         [ "$m" != "$native" ] && [ "${m%x*}" -le "${native%x*}" ] && [ "${m#*x}" -le "${native#*x}" ] && list="$list,$m"
     done
-    echo "$list,keep"
+    echo "$list"
 }
-if [ -n "$kept" ]; then
-    grep -m 1 -x 'set wildos_gfxpayload=[0-9][0-9x,]*,keep' /boot/grub/grub.cfg 2>/dev/null &&
-        echo "export wildos_gfxpayload"
-elif [ -n "$native" ] && grep -q "^set wildos_gfxpayload=$native,.*keep\$" /boot/grub/grub.cfg 2>/dev/null; then
-    echo "set wildos_gfxpayload=$(payload_modes)"
+# The same modes twice: Linux's setting ends in "keep", and GRUB's own, which
+# 10_wildos uses on UEFI, stops for ten seconds at that word.
+ask_for() {
+    echo "set wildos_gfxpayload=$1,keep"
     echo "export wildos_gfxpayload"
+    echo "set wildos_gfxmode=$1,auto"
+    echo "export wildos_gfxmode"
+}
+
+if [ -n "$kept" ]; then
+    before=$(sed -n 's/^set wildos_gfxpayload=\([0-9][0-9x,]*\),keep$/\1/p' /boot/grub/grub.cfg 2>/dev/null | head -n 1)
+    [ -z "$before" ] || ask_for "$before"
+elif [ -n "$native" ] && grep -q "^set wildos_gfxpayload=$native,.*keep\$" /boot/grub/grub.cfg 2>/dev/null; then
+    ask_for "$(payload_modes)"
 elif [ -n "$native" ] && [ -r "$fw/width" ] && [ -r "$fw/height" ]; then
     fw_w=$(cat "$fw/width")
     fw_h=$(cat "$fw/height")
@@ -119,8 +127,7 @@ elif [ -n "$native" ] && [ -r "$fw/width" ] && [ -r "$fw/height" ]; then
     if [ "$fw_h" -gt 0 ] && [ "$h" -gt 0 ]; then
         off=$(( (fw_w * h * 100) / (w * fw_h) ))
         if [ "$off" -lt 98 ] || [ "$off" -gt 102 ]; then
-            echo "set wildos_gfxpayload=$(payload_modes)"
-            echo "export wildos_gfxpayload"
+            ask_for "$(payload_modes)"
         fi
     fi
 fi
