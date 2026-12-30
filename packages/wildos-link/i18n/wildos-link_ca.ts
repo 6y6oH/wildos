@@ -315,38 +315,6 @@
             <translation>Telèfon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Missatges, de %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Codi de verificació</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Aquí està amagat. Si el copies, es conserva en aquest ordinador durant 30 segons.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Copia el codi</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Mostra</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Respon</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Respon a %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Envia</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Número desconegut</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>En una trucada, a %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>el teu telèfon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imatge</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fitxer</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Missatge nou</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>El codi d'inici de sessió està amagat</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostra</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Copia el codi</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Marca com a llegit</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Respon</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Respon a %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Envia</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Missatges</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telèfon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>El teu missatge a %1 no s'ha enviat</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Torna-ho a provar</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>S'enviarà quan torni el telèfon</translation>
         </message>
     </context>
 </TS>

@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>Otsing</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Sõnumid</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

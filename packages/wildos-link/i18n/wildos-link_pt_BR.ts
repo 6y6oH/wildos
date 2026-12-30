@@ -315,38 +315,6 @@
             <translation>Telefone</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Mensagens de texto, de %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Código de verificação</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Oculto aqui. Ao copiar, ele fica neste computador por 30 segundos.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Copiar código</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Mostrar</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Responder</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Responder a %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Enviar</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Número desconhecido</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Em chamada, em %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>seu telefone</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagem</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Arquivo</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nova mensagem</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Seu código de login está oculto</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostrar</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Copiar código</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Marcar como lido</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Responder</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Responder a %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Enviar</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mensagens</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefone</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Sua mensagem para %1 não foi enviada</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Tentar novamente</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Ela será enviada quando o telefone voltar</translation>
         </message>
     </context>
 </TS>

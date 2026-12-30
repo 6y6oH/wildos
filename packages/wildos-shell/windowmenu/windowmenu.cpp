@@ -7,6 +7,7 @@
 #include "windowmenu.h"
 
 #include <core/output.h>
+#include <effect/effecthandler.h>
 #include <input_event.h>
 #include <main.h>
 #include <options.h>
@@ -16,6 +17,8 @@
 
 #include <QAction>
 #include <QDBusConnection>
+#include <QDBusConnectionInterface>
+#include <QDBusReply>
 #include <QGuiApplication>
 #include <QStyleHints>
 #include <QQmlComponent>
@@ -43,7 +46,10 @@ WindowMenu::WindowMenu()
     bus.registerObject(QStringLiteral("/WindowMenu"), this, QDBusConnection::ExportScriptableSlots);
     bus.registerService(service);
     // The workspace makes its shortcuts as it starts; plugins may load first.
-    QTimer::singleShot(0, this, &WindowMenu::takeOverShortcut);
+    QTimer::singleShot(0, this, [this] {
+        takeOverShortcut();
+        connect(KWin::workspace(), &KWin::Workspace::windowAdded, this, &WindowMenu::windowAdded);
+    });
 }
 
 WindowMenu::~WindowMenu()
@@ -118,6 +124,59 @@ void WindowMenu::MaximizeEdgeAtPointer(int edges)
         window = KWin::workspace()->activeWindow();
     }
     maximizeForEdges(window, Qt::Edges(edges));
+}
+
+static uint senderPid(const QDBusMessage &message)
+{
+    const QDBusReply<uint> pid = QDBusConnection::sessionBus().interface()->servicePid(message.service());
+    return pid.isValid() ? pid.value() : 0;
+}
+
+void WindowMenu::TakePlace(double x, double y, const QDBusMessage &message)
+{
+    const uint pid = senderPid(message);
+    if (!pid) {
+        return;
+    }
+    m_places.insert(pid, QPointF(x, y));
+    // One that never comes must not move a window opened later on.
+    QTimer::singleShot(2000, this, [this, pid] {
+        m_places.remove(pid);
+    });
+}
+
+void WindowMenu::windowAdded(KWin::Window *window)
+{
+    if (m_places.isEmpty() || !window->isNormalWindow() || !m_places.contains(uint(window->pid()))) {
+        return;
+    }
+    const QPointF place = m_places.take(uint(window->pid()));
+    if (KWin::EffectWindow *shown = window->effectWindow()) {
+        shown->setData(KWin::WindowAddedGrabRole, QVariant::fromValue(static_cast<void *>(this)));
+    }
+    // One that is snapped, maximised or placed by the layouts stays put.
+    if (window->isMovable() && window->maximizeMode() == KWin::MaximizeRestore && !window->requestedTile()) {
+        window->move(KWin::workspace()->clientArea(KWin::PlacementArea, window).topLeft() + place);
+    }
+}
+
+QList<double> WindowMenu::GivePlace(const QDBusMessage &message)
+{
+    const uint pid = senderPid(message);
+    const QList<KWin::Window *> windows = KWin::workspace()->stackingOrder();
+    for (auto it = windows.crbegin(); pid && it != windows.crend(); ++it) {
+        KWin::Window *window = *it;
+        if (!window->isNormalWindow() || window->isDeleted() || window->isMinimized() || uint(window->pid()) != pid) {
+            continue;
+        }
+        if (KWin::EffectWindow *shown = window->effectWindow()) {
+            shown->setData(KWin::WindowClosedGrabRole, QVariant::fromValue(static_cast<void *>(this)));
+        }
+        const QRectF area = KWin::workspace()->clientArea(KWin::PlacementArea, window);
+        const QRectF frame = window->frameGeometry().translated(-area.topLeft());
+        return {frame.x(), frame.y(), frame.width(), frame.height(), area.width(), area.height()};
+    }
+    return {0, 0, 0, 0, 0, 0};
 }
 
 void WindowMenu::maximizeForEdges(KWin::Window *window, Qt::Edges edges)

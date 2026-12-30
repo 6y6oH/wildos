@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Valami más</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Üzenetek</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

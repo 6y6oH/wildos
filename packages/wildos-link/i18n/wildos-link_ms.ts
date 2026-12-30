@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Mesej teks, daripada %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Kod pengesahan</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Disembunyikan di sini. Jika disalin, ia kekal pada komputer ini selama 30 saat.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Salin kod</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Tunjukkan</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Balas</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Balas kepada %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Hantar</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Pemanggil tidak dikenali</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Dalam panggilan pada %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>telefon anda</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fail</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Mesej baharu</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Kod daftar masuk anda disembunyikan</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Tunjukkan</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Salin kod</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Tandakan sebagai dibaca</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Balas</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Balas kepada %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Hantar</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesej</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Mesej anda kepada %1 tidak dihantar</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Cuba lagi</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Ia akan dihantar apabila telefon anda kembali dalam jangkauan</translation>
         </message>
     </context>
 </TS>

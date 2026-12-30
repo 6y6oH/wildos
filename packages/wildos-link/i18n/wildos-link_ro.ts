@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Mesaje text, de la %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Cod de verificare</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Ascuns aici. Dacă îl copiați, rămâne pe acest computer 30 de secunde.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Copiere cod</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Afișare</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Răspuns</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Răspuns pentru %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Trimitere</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Apelant necunoscut</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>În apel, pe %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>telefonul dvs.</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagine</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fișier</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Mesaj nou</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Codul dvs. de conectare este ascuns</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Deschidere</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Afișare</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Copiere cod</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Marcare ca citit</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Răspuns</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Răspuns pentru %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Trimitere</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesaje</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Mesajul dvs. către %1 nu a fost trimis</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Încercați din nou</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Se va trimite când revine telefonul</translation>
         </message>
     </context>
 </TS>

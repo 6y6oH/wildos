@@ -315,38 +315,6 @@
             <translation>휴대폰</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>문자 메시지, %1에서 보냄</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>인증 코드</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>여기서는 숨겨져 있습니다. 복사하면 이 컴퓨터에 30초 동안 보관됩니다.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>코드 복사</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>표시</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>답장</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1에 회신</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>보내기</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>알 수 없는 발신자</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>%1에서 통화 중</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>사용자 휴대폰</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>파일</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>새 메시지</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>로그인 코드가 숨겨져 있습니다</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>표시</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>코드 복사</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>읽음으로 표시</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>답장</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1에 답장</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>보내기</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>메시지</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>휴대폰</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1에게 보낸 메시지가 전송되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>다시 시도</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>휴대폰이 다시 연결되면 전송됩니다</translation>
         </message>
     </context>
 </TS>

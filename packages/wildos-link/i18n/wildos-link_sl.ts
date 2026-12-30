@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Sporočila SMS, pošiljatelj: %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Koda za preverjanje</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Tukaj je skrito. Če kopirate, ostane v tem računalniku 30 sekund.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopiraj kodo</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Pokaži</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Odgovori</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Odgovor za: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Pošlji</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Neznan klicatelj</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Klic poteka v napravi %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>vaš telefon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Slika</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Datoteka</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Novo sporočilo</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Vaša koda za prijavo je skrita</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Odpri</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Pokaži</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopiraj kodo</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Označi kot prebrano</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Odgovori</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Odgovor za: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Pošlji</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Sporočila</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Vaše sporočilo za %1 ni bilo poslano</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Poskusi znova</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Poslano bo, ko bo telefon spet dosegljiv</translation>
         </message>
     </context>
 </TS>

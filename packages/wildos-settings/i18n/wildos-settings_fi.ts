@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>Haku</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Viestit</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

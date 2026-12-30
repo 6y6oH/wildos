@@ -315,38 +315,6 @@
             <translation>ఫోన్</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>టెక్స్ట్ సందేశాలు, %1 నుండి</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>ధృవీకరణ కోడ్</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>ఇక్కడ దాచబడింది. కాపీ చేస్తే ఇది ఈ కంప్యూటర్‌లో 30 సెకన్ల పాటు ఉంటుంది.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>కోడ్‌ను కాపీ చేయి</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>చూపించు</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>ప్రత్యుత్తరం</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1కి ప్రత్యుత్తరం ఇవ్వండి</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>పంపు</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>తెలియని కాలర్</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>కాల్‌లో ఉన్నారు, %1లో</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>మీ ఫోన్</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>చిత్రం</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ఫైల్</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>కొత్త సందేశం</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>మీ సైన్-ఇన్ కోడ్ దాచబడింది</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>తెరువు</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>చూపించు</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>కోడ్‌ను కాపీ చేయి</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>చదివినదిగా గుర్తించు</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>ప్రత్యుత్తరం ఇవ్వు</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1కి ప్రత్యుత్తరం ఇవ్వు</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>పంపు</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>సందేశాలు</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>ఫోన్</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1కి మీ సందేశం పంపబడలేదు</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>మళ్లీ ప్రయత్నించు</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>మీ ఫోన్ తిరిగి పరిధిలోకి వచ్చినప్పుడు పంపబడుతుంది</translation>
         </message>
     </context>
 </TS>

@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Meklēt</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Ziņojumi</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

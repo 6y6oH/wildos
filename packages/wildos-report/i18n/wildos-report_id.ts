@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Hal lain</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Pesan</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

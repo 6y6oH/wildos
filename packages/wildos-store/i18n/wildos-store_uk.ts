@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Фото й відео.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Повідомлення</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>SMS із вашого телефона на цьому ПК.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>புகைப்படங்களும் வீடியோக்களும்.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>செய்திகள்</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>உங்கள் ஃபோனின் SMS செய்திகள் இந்தக் கணினியில்.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

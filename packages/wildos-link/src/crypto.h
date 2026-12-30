@@ -24,6 +24,12 @@ QByteArray hmacSha256(const QByteArray &key, const QByteArray &data);
 QByteArray hkdfSha256(const QByteArray &ikm, const QByteArray &salt, const QByteArray &info, int length);
 QByteArray randomBytes(int length);
 
+// AES-256-GCM with a 32-byte key: a random nonce, the ciphertext and the
+// tag, in that order. unseal gives a null array for anything that was not
+// sealed with this key.
+QByteArray seal(const QByteArray &key, const QByteArray &plain);
+QByteArray unseal(const QByteArray &key, const QByteArray &sealed);
+
 Key generateEd25519();
 Key generateX25519();
 // The raw 32-byte public key of an Ed25519 or X25519 key.

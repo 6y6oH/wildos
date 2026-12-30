@@ -1,3 +1,9 @@
+wildos-branding (0.1.362) trixie; urgency=medium
+
+  * The Messages icon.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 18:00:00 +0000
+
 wildos-branding (0.1.361) trixie; urgency=medium
 
   * Start opens with its tiles already in place; they fanned out from the left

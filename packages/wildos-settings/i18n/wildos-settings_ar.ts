@@ -20902,6 +20902,10 @@
             <source>Search</source>
             <translation>بحث</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>الرسائل</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -1,3 +1,12 @@
+wildos-link (0.1.10) trixie; urgency=medium
+
+  * Reads the phone's text conversations, sends texts and pictures through it
+    and says whether they were sent, for the new Messages app.
+  * Clicking a text's notification opens its conversation in Messages.
+  * Sign-in codes are found in every language Wild OS speaks.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 18:00:00 +0000
+
 wildos-link (0.1.9) trixie; urgency=medium
 
   * A call answered from the PC on an Android phone says it is on the phone,

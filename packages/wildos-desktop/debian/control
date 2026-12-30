@@ -142,6 +142,7 @@ Recommends:
  wildos-pdf,
  wildos-capture,
  wildos-notes,
+ wildos-messages,
  wildos-music,
  wildos-videos,
  wildos-archive,

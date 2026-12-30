@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Szukaj</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Wiadomości</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

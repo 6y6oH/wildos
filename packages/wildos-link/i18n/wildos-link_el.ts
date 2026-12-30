@@ -315,38 +315,6 @@
             <translation>Τηλέφωνο</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Μηνύματα, από %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Κωδικός επαλήθευσης</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Δεν εμφανίζεται εδώ. Αν το αντιγράψετε, θα παραμείνει σε αυτόν τον υπολογιστή για 30 δευτερόλεπτα.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Αντιγραφή κωδικού</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Εμφάνιση</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Απάντηση</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Απάντηση: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Αποστολή</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Άγνωστος καλών</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Σε κλήση, στη συσκευή %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>το τηλέφωνό σας</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Εικόνα</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Αρχείο</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Νέο μήνυμα</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Ο κωδικός σύνδεσής σας είναι κρυμμένος</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Εμφάνιση</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Αντιγραφή κωδικού</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Επισήμανση ως αναγνωσμένου</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Απάντηση</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Απάντηση: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Αποστολή</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Μηνύματα</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Τηλέφωνο</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Το μήνυμά σας προς %1 δεν στάλθηκε</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Δοκιμάστε ξανά</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Θα σταλεί όταν επιστρέψει το τηλέφωνό σας</translation>
         </message>
     </context>
 </TS>

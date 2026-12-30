@@ -3,7 +3,7 @@
 # daemons without a desktop: the clipboard panel (org.wildos.clipboard) and a
 # notification server (org.freedesktop.Notifications). Every notification is
 # logged as one JSON line to the file named by FAKES_LOG. org.wildos.Test
-# lets a test press a notification's button, copy and paste.
+# lets a test press a notification's button, answer it, copy and paste.
 # With --notifications it stands in for the notification server only, for
 # linked-clipboard.sh, which has the real panel in a real session.
 import json
@@ -30,9 +30,11 @@ XML = """
     <method name="CloseNotification"><arg type="u" direction="in"/></method>
     <signal name="ActionInvoked"><arg type="u"/><arg type="s"/></signal>
     <signal name="NotificationClosed"><arg type="u"/><arg type="u"/></signal>
+    <signal name="NotificationReplied"><arg type="u"/><arg type="s"/></signal>
   </interface>
   <interface name="org.wildos.Test">
     <method name="Press"><arg type="u" direction="in"/><arg type="s" direction="in"/></method>
+    <method name="Reply"><arg type="u" direction="in"/><arg type="s" direction="in"/></method>
     <method name="Copy"><arg type="s" direction="in"/><arg type="b" direction="in"/></method>
     <method name="Paste"><arg type="s" direction="out"/></method>
   </interface>
@@ -91,6 +93,11 @@ def call(connection, sender, path, iface, method, params, invocation):
             invocation.return_value(None)
             emit("/org/freedesktop/Notifications", "org.freedesktop.Notifications", "ActionInvoked", GLib.Variant("(us)", (nid, key)))
             emit("/org/freedesktop/Notifications", "org.freedesktop.Notifications", "NotificationClosed", GLib.Variant("(uu)", (nid, 3)))
+            return
+        if method == "Reply":
+            invocation.return_value(None)
+            emit("/org/freedesktop/Notifications", "org.freedesktop.Notifications", "NotificationReplied", params)
+            emit("/org/freedesktop/Notifications", "org.freedesktop.Notifications", "NotificationClosed", GLib.Variant("(uu)", (params.unpack()[0], 3)))
             return
         if method == "Copy":
             # The real panel says nothing of a secret but that there is

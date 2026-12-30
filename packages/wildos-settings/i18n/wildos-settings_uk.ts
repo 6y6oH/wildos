@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Пошук</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Повідомлення</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

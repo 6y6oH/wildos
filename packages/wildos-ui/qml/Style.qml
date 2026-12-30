@@ -573,6 +573,11 @@ QtObject {
     readonly property springMotion springBar: ({ response: 0.36, damping: 0.74 })
     // A button that makes room for itself inside a box.
     readonly property springMotion springMakeRoom: ({ response: 0.32, damping: 0.74 })
+    // A panel in from the side of the screen, a panel turning into a window
+    // and back, and a list giving way to what was picked from it (Messages).
+    readonly property springMotion springSheet: ({ response: 0.40, damping: 0.9 })
+    readonly property springMotion springMorph: ({ response: 0.42, damping: 0.92 })
+    readonly property springMotion springShift: ({ response: 0.36, damping: 0.95 })
     // How far a page comes from, the way the selection went.
     readonly property real travelPage: 26
 

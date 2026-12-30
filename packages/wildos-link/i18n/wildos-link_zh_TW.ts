@@ -315,38 +315,6 @@
             <translation>手機</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>簡訊，來自 %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>驗證碼</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>已在此處隱藏。複製後會在這部電腦上保留 30 秒。</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>複製驗證碼</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>顯示</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>回覆</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>回覆 %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>傳送</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>未知的來電者</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>正在 %1 上通話</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>您的手機</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>圖片</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>檔案</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1：%2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>新訊息</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>登入驗證碼已隱藏</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>顯示</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>複製驗證碼</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>標示為已讀</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>回覆</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>回覆 %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>傳送</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>訊息</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>手機</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>傳給 %1 的訊息未傳送</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試一次</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>手機重新連上後就會傳送</translation>
         </message>
     </context>
 </TS>

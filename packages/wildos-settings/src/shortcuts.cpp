@@ -119,6 +119,7 @@ const Known known[] = {
      "Meta+V"},
     {"org.wildos.clipboard.desktop", "Emoji", QT_TRANSLATE_NOOP("Shortcuts", "Apps and tools"), QT_TRANSLATE_NOOP("Shortcuts", "Emoji"), "Meta+."},
     {"org.wildos.notes.desktop", "QuickNote", QT_TRANSLATE_NOOP("Shortcuts", "Apps and tools"), QT_TRANSLATE_NOOP("Shortcuts", "Quick note"), "Meta+Alt+N"},
+    {"org.wildos.messages.desktop", "_launch", QT_TRANSLATE_NOOP("Shortcuts", "Apps and tools"), QT_TRANSLATE_NOOP("Shortcuts", "Messages"), "Meta+Shift+T"},
     {"org.wildos.settings.desktop", "Accessibility", QT_TRANSLATE_NOOP("Shortcuts", "Apps and tools"), QT_TRANSLATE_NOOP("Shortcuts", "Accessibility settings"), nullptr},
     {"org.wildos.settings.desktop", "About", QT_TRANSLATE_NOOP("Shortcuts", "Apps and tools"), QT_TRANSLATE_NOOP("Shortcuts", "About this PC"), nullptr},
     {"kmix", "mic_mute", QT_TRANSLATE_NOOP("Shortcuts", "Apps and tools"), QT_TRANSLATE_NOOP("Shortcuts", "Mute the microphone"),

@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Fényképek és videók.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Üzenetek</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>A telefonja SMS-ei ezen a számítógépen.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Φωτογραφίες και βίντεο.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Μηνύματα</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Τα SMS του τηλεφώνου σας σε αυτόν τον υπολογιστή.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

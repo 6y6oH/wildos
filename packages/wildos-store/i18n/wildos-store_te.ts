@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>ఫోటోలు, వీడియోలు.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>సందేశాలు</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>మీ ఫోన్ టెక్స్ట్ సందేశాలు ఈ PCలో.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

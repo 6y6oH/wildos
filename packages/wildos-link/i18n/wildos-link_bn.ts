@@ -315,38 +315,6 @@
             <translation>ফোন</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>মেসেজ, %1 থেকে</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>যাচাইকরণ কোড</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>এখানে লুকানো আছে। কপি করলে এটি 30 সেকেন্ড এই কম্পিউটারে থাকবে।</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>কোড কপি করুন</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>দেখান</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>উত্তর দিন</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1 কে উত্তর দিন</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>পাঠান</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>অজানা কলার</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>কল চলছে, %1-এ</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>আপনার ফোন</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ফাইল</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>নতুন বার্তা</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>আপনার সাইন-ইন কোড লুকানো আছে</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>খুলুন</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>দেখান</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>কোড কপি করুন</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>পড়া হয়েছে হিসেবে চিহ্নিত করুন</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>উত্তর দিন</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1-কে উত্তর দিন</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>পাঠান</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>বার্তা</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>ফোন</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1-কে আপনার বার্তা পাঠানো হয়নি</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>আবার চেষ্টা করুন</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>আপনার ফোন আবার নাগালে এলে পাঠানো হবে</translation>
         </message>
     </context>
 </TS>

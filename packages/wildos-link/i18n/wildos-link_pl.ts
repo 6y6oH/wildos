@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>SMS-y od: %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Kod weryfikacyjny</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Tutaj ukryto. Po skopiowaniu pozostanie na tym komputerze przez 30 sekund.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopiuj kod</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Pokaż</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Odpowiedz</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Odpowiedz: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Wyślij</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Nieznany rozmówca</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Trwa połączenie na urządzeniu %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>Twój telefon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obraz</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Plik</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nowa wiadomość</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Twój kod logowania jest ukryty</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otwórz</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Pokaż</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopiuj kod</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Oznacz jako przeczytane</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Odpowiedz</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Odpowiedz: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Wyślij</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Wiadomości</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Nie wysłano Twojej wiadomości do: %1</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Spróbuj ponownie</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Zostanie wysłana, gdy telefon wróci w zasięg</translation>
         </message>
     </context>
 </TS>

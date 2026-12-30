@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Sms från %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Verifieringskod</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Dold här. Om du kopierar den finns den kvar på den här datorn i 30 sekunder.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopiera kod</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Visa</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Svara</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Svara %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Skicka</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Okänd uppringare</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>I samtal, på %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>din telefon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Bild</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fil</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nytt meddelande</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Din inloggningskod är dold</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Öppna</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Visa</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopiera kod</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Markera som läst</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Svara</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Svara %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Skicka</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Meddelanden</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Ditt meddelande till %1 skickades inte</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Försök igen</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Det skickas när telefonen är tillbaka</translation>
         </message>
     </context>
 </TS>

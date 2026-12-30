@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Претрага</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Поруке</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

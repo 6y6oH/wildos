@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Nuotraukos ir vaizdo įrašai.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Žinutės</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Telefono SMS šiame kompiuteryje.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

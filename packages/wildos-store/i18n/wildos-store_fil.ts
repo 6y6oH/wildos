@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Mga larawan at video.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mga Mensahe</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Ang mga text ng telepono mo sa PC na ito.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

@@ -315,38 +315,6 @@
             <translation>Telefonas</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Žinutės iš %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Patvirtinimo kodas</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Čia paslėpta. Nukopijavus šiame kompiuteryje bus saugoma 30 sekundžių.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopijuoti kodą</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Rodyti</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Atsakyti</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Atsakyti: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Siųsti</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Nežinomas skambintojas</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Kalbama įrenginyje %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>jūsų telefonas</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Paveikslėlis</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Failas</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nauja žinutė</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Jūsų prisijungimo kodas paslėptas</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atidaryti</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Rodyti</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopijuoti kodą</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Pažymėti kaip skaitytą</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Atsakyti</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Atsakyti: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Siųsti</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Žinutės</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefonas</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Jūsų žinutė gavėjui %1 neišsiųsta</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Bandyti dar kartą</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Bus išsiųsta, kai telefonas vėl bus pasiekiamas</translation>
         </message>
     </context>
 </TS>

@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>काहीतरी वेगळे</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>संदेश</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

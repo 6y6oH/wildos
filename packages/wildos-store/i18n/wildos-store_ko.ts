@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>사진과 동영상.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>메시지</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>휴대폰의 문자를 이 PC에서 확인하세요.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

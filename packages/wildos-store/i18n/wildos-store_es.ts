@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Fotos y vídeos.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mensajes</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Los SMS de tu teléfono en este equipo.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

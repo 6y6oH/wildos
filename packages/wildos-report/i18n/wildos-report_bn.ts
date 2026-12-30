@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>অন্য কিছু</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>বার্তা</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

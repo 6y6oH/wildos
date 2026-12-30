@@ -20827,6 +20827,10 @@
             <source>Search</source>
             <translation>Ara</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesajlar</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

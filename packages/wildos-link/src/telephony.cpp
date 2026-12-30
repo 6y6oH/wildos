@@ -1,15 +1,12 @@
 #include "telephony.h"
 
 #include "callaudio.h"
-#include "clipboard.h"
-#include "onetimecode.h"
 #include "packet.h"
 #include "service.h"
 
 #include <QDBusConnection>
 #include <QDBusInterface>
 #include <QDBusReply>
-#include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QSslSocket>
@@ -18,21 +15,17 @@ namespace
 {
 const QString Server = QStringLiteral("org.freedesktop.Notifications");
 const QString ServerPath = QStringLiteral("/org/freedesktop/Notifications");
-// Long enough to go from the sign-in page to the button.
-constexpr int CodeStays = 30000;
 }
 
-Telephony::Telephony(Service *service, Clipboard *clipboard)
+Telephony::Telephony(Service *service)
     : QObject(service)
     , m_service(service)
-    , m_clipboard(clipboard)
 {
     connect(service, &Service::PacketReceived, this, [this](const QString &type, const QString &id, const QString &body) {
         onPacket(type, id, body);
     });
     QDBusConnection bus = QDBusConnection::sessionBus();
     bus.connect(Server, ServerPath, Server, QStringLiteral("ActionInvoked"), this, SLOT(onActionInvoked(uint, QString)));
-    bus.connect(Server, ServerPath, Server, QStringLiteral("NotificationReplied"), this, SLOT(onReplied(uint, QString)));
     bus.connect(Server, ServerPath, Server, QStringLiteral("NotificationClosed"), this, SLOT(onClosed(uint, uint)));
 }
 
@@ -54,15 +47,7 @@ uint Telephony::notify(uint replaces, const QString &title, const QString &body,
 void Telephony::onPacket(const QString &type, const QString &deviceId, const QString &body)
 {
     const QJsonObject object = QJsonDocument::fromJson(body.toUtf8()).object();
-    if (type == QLatin1String("kdeconnect.sms.messages")) {
-        for (const QJsonValue &message : object.value(QStringLiteral("messages")).toArray()) {
-            const QJsonObject m = message.toObject();
-            // Type 1 is a text that came in; only unread ones pop up.
-            if (m.value(QStringLiteral("type")).toInt(1) == 1 && !m.value(QStringLiteral("read")).toBool()) {
-                showText(deviceId, m);
-            }
-        }
-    } else if (type == QLatin1String("kdeconnect.telephony")) {
+    if (type == QLatin1String("kdeconnect.telephony")) {
         const QString event = object.value(QStringLiteral("event")).toString();
         const QString callId = object.value(QStringLiteral("callId")).toString(object.value(QStringLiteral("phoneNumber")).toString());
         if (event == QLatin1String("ringing") && !object.value(QStringLiteral("isCancel")).toBool()) {
@@ -72,34 +57,6 @@ void Telephony::onPacket(const QString &type, const QString &deviceId, const QSt
             // its Hang up until the call is over.
             endCall(deviceId, callId, event == QLatin1String("talking") && !object.value(QStringLiteral("isCancel")).toBool());
         }
-    }
-}
-
-void Telephony::showText(const QString &deviceId, const QJsonObject &message)
-{
-    const QJsonObject from = message.value(QStringLiteral("addresses")).toArray().first().toObject();
-    const QString address = from.value(QStringLiteral("address")).toString().left(64);
-    const QString name = from.value(QStringLiteral("name")).toString().left(64);
-    const QString text = message.value(QStringLiteral("body")).toString().left(2000);
-    if (address.isEmpty() || text.isEmpty()) {
-        return;
-    }
-    const QString origin = tr("Texts, from %1").arg(deviceName(deviceId));
-    if (message.value(QStringLiteral("sensitive")).toBool()) {
-        const uint id = notify(0, tr("Verification code"), tr("Hidden here. Copying it keeps it on this computer for 30 seconds."),
-                               {QStringLiteral("copy"), tr("Copy code"), QStringLiteral("show"), tr("Show")},
-                               {{QStringLiteral("x-kde-origin-name"), origin}, {QStringLiteral("resident"), true}}, CodeStays);
-        if (id) {
-            m_shown.insert(id, {deviceId, QStringLiteral("code"), address, text, {}});
-        }
-        return;
-    }
-    const uint id = notify(0, name.isEmpty() ? address : name, text.toHtmlEscaped(), {QStringLiteral("inline-reply"), tr("Reply")},
-                           {{QStringLiteral("x-kde-origin-name"), origin},
-                            {QStringLiteral("x-kde-reply-placeholder-text"), tr("Reply to %1").arg(name.isEmpty() ? address : name)},
-                            {QStringLiteral("x-kde-reply-submit-button-text"), tr("Send")}});
-    if (id) {
-        m_shown.insert(id, {deviceId, QStringLiteral("text"), address, {}, {}});
     }
 }
 
@@ -119,7 +76,7 @@ void Telephony::showCall(const QString &deviceId, const QJsonObject &event)
                            {{QStringLiteral("urgency"), QVariant::fromValue(uchar(2))}, {QStringLiteral("category"), QStringLiteral("call.incoming")},
                             {QStringLiteral("resident"), true}});
     if (id) {
-        m_shown.insert(id, {deviceId, QStringLiteral("call"), number, {}, callId, caller});
+        m_shown.insert(id, {deviceId, QStringLiteral("call"), callId, caller});
     }
 }
 
@@ -145,17 +102,6 @@ void Telephony::onActionInvoked(uint id, const QString &key)
         return;
     }
     const Shown shown = it.value();
-    if (shown.kind == QLatin1String("code")) {
-        if (key == QLatin1String("copy")) {
-            const QString code = OneTimeCode::find(shown.text);
-            m_clipboard->copyHere(code.isEmpty() ? shown.text : code, true);
-            QDBusInterface(Server, ServerPath, Server).call(QDBus::NoBlock, QStringLiteral("CloseNotification"), id);
-        } else if (key == QLatin1String("show")) {
-            // The same notification, now with the text and only Copy.
-            notify(id, tr("Verification code"), shown.text.toHtmlEscaped(), {QStringLiteral("copy"), tr("Copy code")}, {{QStringLiteral("resident"), true}}, CodeStays);
-        }
-        return;
-    }
     if (shown.kind == QLatin1String("oncall")) {
         if (key == QLatin1String("hangup")) {
             m_service->sendPacket(shown.deviceId, Packet::make(QStringLiteral("wildos.call.control"),
@@ -189,7 +135,7 @@ void Telephony::startAudio(const QString &deviceId, const QString &callId, const
                            {QStringLiteral("hangup"), tr("Hang up")},
                            {{QStringLiteral("resident"), true}, {QStringLiteral("category"), QStringLiteral("call")}});
     if (id) {
-        m_shown.insert(id, {deviceId, QStringLiteral("oncall"), {}, {}, callId, caller});
+        m_shown.insert(id, {deviceId, QStringLiteral("oncall"), callId, caller});
     }
     m_calls.insert(callId, {nullptr, id, deviceId});
     if (onPhone) {
@@ -232,23 +178,9 @@ void Telephony::stopAudio(const QString &callId)
     }
 }
 
-void Telephony::onReplied(uint id, const QString &text)
-{
-    const auto it = m_shown.constFind(id);
-    if (it == m_shown.cend() || it->kind != QLatin1String("text") || text.trimmed().isEmpty()) {
-        return;
-    }
-    m_service->sendPacket(it->deviceId, Packet::make(QStringLiteral("kdeconnect.sms.request"), {
-        {QStringLiteral("sendSms"), true},
-        {QStringLiteral("addresses"), QJsonArray{QJsonObject{{QStringLiteral("address"), it->address}}}},
-        {QStringLiteral("messageBody"), text.left(2000)},
-    }));
-}
-
 void Telephony::onClosed(uint id, uint)
 {
-    // A closed code's notification forgets the code with it. The on-call
-    // one stays usable until the call ends.
+    // The on-call one stays usable until the call ends.
     const auto it = m_shown.constFind(id);
     if (it != m_shown.cend() && it->kind != QLatin1String("oncall")) {
         m_shown.remove(id);

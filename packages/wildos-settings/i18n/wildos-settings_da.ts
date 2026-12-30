@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>Søg</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Beskeder</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

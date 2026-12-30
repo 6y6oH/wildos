@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>写真と動画。</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>メッセージ</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>スマートフォンの SMS をこの PC で。</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

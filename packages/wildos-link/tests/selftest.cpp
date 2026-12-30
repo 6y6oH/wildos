@@ -4,6 +4,7 @@
 #include "../src/onetimecode.h"
 #include "../src/packet.h"
 #include "../src/pairing.h"
+#include "../src/texts.h"
 
 #include <QJsonArray>
 #include <QDir>
@@ -86,6 +87,35 @@ int main()
     check(codeIn("482913 is your code for the 2026 sale. Call 08001234567") == QLatin1String("482913"), "not a year or a phone number");
     check(codeIn("Your payment of £1250.00 needs code 7731. Expires 10:45") == QLatin1String("7731"), "not a price");
     check(codeIn("Your one-time code is on its way").isEmpty(), "and nothing when there is no number");
+
+    check(codeIn("Ihr Bestätigungscode lautet 482913") == QLatin1String("482913"), "a code in German");
+    check(codeIn("Votre code de vérification : 482913") == QLatin1String("482913"), "in French");
+    check(codeIn("Tu código es 4829") == QLatin1String("4829"), "in Spanish");
+    check(codeIn("Twój kod to 482913") == QLatin1String("482913"), "in Polish");
+    check(codeIn("Ваш код подтверждения: 482913") == QLatin1String("482913"), "in Russian");
+    check(codeIn("Ο κωδικός σας είναι 482913") == QLatin1String("482913"), "in Greek");
+    check(codeIn("您的验证码是482913，5分钟内有效") == QLatin1String("482913"), "in Chinese, with no spaces");
+    check(codeIn("認証コード：482913") == QLatin1String("482913"), "in Japanese");
+    check(codeIn("인증번호 [482913]") == QLatin1String("482913"), "in Korean");
+    check(codeIn("رمز التحقق الخاص بك هو 482913") == QLatin1String("482913"), "in Arabic");
+    check(codeIn("Meet at the pub, table 4829").isEmpty(), "a number in a chat is no code");
+    check(codeIn("Kodak moment, 4829 photos").isEmpty(), "nor one next to a word that only starts like one");
+
+    const QByteArray key = Crypto::randomBytes(32);
+    const QByteArray sealed = Crypto::seal(key, "a text");
+    check(Crypto::unseal(key, sealed) == "a text" && !sealed.contains("a text"), "a sealed text opens with its key");
+    check(Crypto::unseal(Crypto::randomBytes(32), sealed).isNull(), "and not with another");
+    QByteArray changed = sealed;
+    changed[14] = char(changed[14] ^ 1);
+    check(Crypto::unseal(key, changed).isNull(), "nor when it was changed");
+
+    const auto talk = [](const QStringList &who) {
+        return Texts::conversationId(QStringLiteral("phone"), who);
+    };
+    check(talk({QStringLiteral("+44 7700 900123")}) == talk({QStringLiteral("07700900123")}), "one number written two ways is one conversation");
+    check(talk({QStringLiteral("MyBank")}) == talk({QStringLiteral("mybank")}) && talk({QStringLiteral("MyBank")}) != talk({QStringLiteral("60123")}),
+          "a sender with a name has its own");
+    check(talk({QStringLiteral("1"), QStringLiteral("2")}) == talk({QStringLiteral("2"), QStringLiteral("1")}), "a group is the same in any order");
 
     return failures == 0 ? 0 : 1;
 }

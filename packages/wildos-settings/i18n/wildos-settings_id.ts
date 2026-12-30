@@ -20827,6 +20827,10 @@
             <source>Search</source>
             <translation>Pencarian</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Pesan</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

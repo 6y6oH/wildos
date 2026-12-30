@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Otra cosa</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mensajes</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

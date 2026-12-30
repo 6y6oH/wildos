@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Kažkas kita</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Žinutės</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

@@ -315,38 +315,6 @@
             <translation>Телефон</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Съобщения, от %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Код за потвърждение</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Тук е скрито. Ако го копирате, остава на този компютър за 30 секунди.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Копиране на кода</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Показване</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Отговор</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Отговор до %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Изпращане</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Непознат номер</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>В разговор на %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>вашият телефон</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Картина</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Файл</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Ново съобщение</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Кодът ви за вход е скрит</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Отваряне</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Показване</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Копиране на кода</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Отбелязване като прочетено</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Отговор</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Отговор до %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Изпращане</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Съобщения</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Съобщението ви до %1 не беше изпратено</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Опитайте отново</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Ще се изпрати, когато телефонът ви е отново в обхват</translation>
         </message>
     </context>
 </TS>

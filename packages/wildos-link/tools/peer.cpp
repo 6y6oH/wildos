@@ -23,6 +23,11 @@
 // phone's screen (--screen-size WxH, default 160x346), and with
 // --screen unavailable it answers as a locked phone does.
 //   quit
+// With --texts FILE it has conversations, as the Android app does: FILE is
+// JSON with "contacts" ({name, numbers}) and "conversations" ({thread,
+// people: [{address, name}], messages: [{id, body, ago (seconds), type, read,
+// attachments}]}). A text sent to a number ending in 13 fails. --old-texts
+// leaves out what only newer apps say (wildos.sms.*).
 // Everything received is printed as "<- type body"; a payload that comes
 // with a packet is fetched into the peer's directory and its size printed.
 
@@ -62,19 +67,29 @@ void say(const QString &text)
 class Runner : public QObject
 {
 public:
-    Runner(Service *service, QIODevice *input, const QString &dir, const QString &files, const QString &screen, const QString &screenSize)
+    Runner(Service *service, QIODevice *input, const QString &dir, const QString &files, const QString &screen, const QString &screenSize,
+           const QString &texts, bool oldTexts)
         : m_service(service)
         , m_input(input)
         , m_dir(dir)
         , m_files(files)
         , m_screen(screen)
         , m_screenSize(screenSize)
+        , m_oldTexts(oldTexts)
     {
+        if (QFile file(texts); !texts.isEmpty() && file.open(QIODevice::ReadOnly)) {
+            m_texts = QJsonDocument::fromJson(file.readAll()).object();
+        }
         connect(service, &Service::PacketReceived, this,
                 [this](const QString &type, const QString &id, const QString &body, qint64 packetId, bool hasPayload) {
                     say(QStringLiteral("<- %1 %2").arg(type, body));
                     if (type == QLatin1String("wildos.screen.request") && !m_screen.isEmpty()) {
                         answerScreen(id);
+                        return;
+                    }
+                    if (!m_texts.isEmpty() && (type.startsWith(QLatin1String("kdeconnect.sms.")) || type.startsWith(QLatin1String("wildos.sms.")))
+                        && !hasPayload) {
+                        serveTexts(id, type, QJsonDocument::fromJson(body.toUtf8()).object());
                         return;
                     }
                     if (type.startsWith(QLatin1String("wildos.files.")) && !m_files.isEmpty()) {
@@ -103,6 +118,10 @@ public:
             if (device.value(QStringLiteral("reachable")).toBool() && m_target.isEmpty()) {
                 m_target = id;
                 say(QStringLiteral("connected to %1").arg(device.value(QStringLiteral("name")).toString()));
+                if (!m_texts.isEmpty() && !m_oldTexts) {
+                    m_service->sendPacket(id, Packet::make(QStringLiteral("wildos.sms.status"),
+                                                           {{QStringLiteral("results"), true}, {QStringLiteral("pictures"), true}, {QStringLiteral("history"), true}}));
+                }
                 next();
             }
         });
@@ -182,6 +201,87 @@ private:
         }
     }
 
+    QJsonObject textOf(const QJsonObject &conversation, const QJsonObject &message) const
+    {
+        QJsonArray people;
+        for (const QJsonValue &person : conversation.value(QStringLiteral("people")).toArray()) {
+            // The one who wrote it comes first.
+            const bool first = person.toObject().value(QStringLiteral("address")) == message.value(QStringLiteral("from"));
+            people.insert(first ? 0 : people.size(), person);
+        }
+        QJsonObject out{{QStringLiteral("_id"), message.value(QStringLiteral("id"))},
+                        {QStringLiteral("thread_id"), conversation.value(QStringLiteral("thread"))},
+                        {QStringLiteral("body"), message.value(QStringLiteral("body"))},
+                        {QStringLiteral("date"), double(m_started - qint64(message.value(QStringLiteral("ago")).toDouble() * 1000))},
+                        {QStringLiteral("type"), message.value(QStringLiteral("type")).toInt(1)},
+                        {QStringLiteral("read"), message.value(QStringLiteral("read")).toInt(1)},
+                        {QStringLiteral("addresses"), people}};
+        if (message.contains(QStringLiteral("attachments"))) {
+            out.insert(QStringLiteral("attachments"), message.value(QStringLiteral("attachments")));
+        }
+        return out;
+    }
+
+    void serveTexts(const QString &id, const QString &type, const QJsonObject &body)
+    {
+        const QJsonArray conversations = m_texts.value(QStringLiteral("conversations")).toArray();
+        QJsonArray messages;
+        if (type == QLatin1String("kdeconnect.sms.request_conversations")) {
+            for (const QJsonValue &c : conversations) {
+                messages.append(textOf(c.toObject(), c.toObject().value(QStringLiteral("messages")).toArray().last().toObject()));
+            }
+            m_service->sendPacket(id, Packet::make(QStringLiteral("kdeconnect.sms.messages"), {{QStringLiteral("version"), 2}, {QStringLiteral("messages"), messages}}));
+        } else if (type == QLatin1String("kdeconnect.sms.request_conversation")) {
+            const double before = body.value(QStringLiteral("rangeStartTimestamp")).toDouble();
+            const int most = body.value(QStringLiteral("numberToRequest")).toInt(50);
+            bool end = true;
+            for (const QJsonValue &c : conversations) {
+                if (c.toObject().value(QStringLiteral("thread")) != body.value(QStringLiteral("threadID"))) {
+                    continue;
+                }
+                const QJsonArray all = c.toObject().value(QStringLiteral("messages")).toArray();
+                for (qsizetype i = all.size() - 1; i >= 0; --i) {
+                    const QJsonObject message = textOf(c.toObject(), all.at(i).toObject());
+                    if (before > 0 && message.value(QStringLiteral("date")).toDouble() >= before) {
+                        continue;
+                    }
+                    if (messages.size() == most) {
+                        end = false;
+                        break;
+                    }
+                    messages.append(message);
+                }
+            }
+            QJsonObject reply{{QStringLiteral("version"), 2}, {QStringLiteral("messages"), messages}};
+            if (!m_oldTexts) {
+                reply.insert(QStringLiteral("range"), QJsonObject{{QStringLiteral("threadID"), body.value(QStringLiteral("threadID"))}, {QStringLiteral("end"), end}});
+            }
+            m_service->sendPacket(id, Packet::make(QStringLiteral("kdeconnect.sms.messages"), reply));
+        } else if (type == QLatin1String("wildos.sms.contacts.request") && !m_oldTexts) {
+            m_service->sendPacket(id, Packet::make(QStringLiteral("wildos.sms.contacts"), {{QStringLiteral("contacts"), m_texts.value(QStringLiteral("contacts"))}}));
+        } else if (type == QLatin1String("kdeconnect.sms.request_attachment")) {
+            const QString name = body.value(QStringLiteral("unique_identifier")).toString();
+            auto *file = new QFile(QFileInfo(m_texts.value(QStringLiteral("folder")).toString() + QLatin1Char('/') + name).filePath());
+            if (!file->open(QIODevice::ReadOnly)) {
+                delete file;
+                return;
+            }
+            const qint64 size = file->size();
+            m_service->sendWithPayload(id, Packet::make(QStringLiteral("kdeconnect.sms.attachment_file"), {{QStringLiteral("filename"), name}}), file, size);
+        } else if (type == QLatin1String("kdeconnect.sms.request") && !m_oldTexts) {
+            const QString to = body.value(QStringLiteral("addresses")).toArray().first().toObject().value(QStringLiteral("address")).toString();
+            const bool fails = to.endsWith(QLatin1String("13"));
+            const QString messageId = body.value(QStringLiteral("id")).toString();
+            QTimer::singleShot(600, this, [this, id, fails, messageId] {
+                QJsonObject result{{QStringLiteral("id"), messageId}, {QStringLiteral("state"), fails ? QStringLiteral("failed") : QStringLiteral("sent")}};
+                if (fails) {
+                    result.insert(QStringLiteral("reason"), QStringLiteral("no-signal"));
+                }
+                m_service->sendPacket(id, Packet::make(QStringLiteral("wildos.sms.result"), result));
+            });
+        }
+    }
+
     void next()
     {
         while (!m_input->atEnd()) {
@@ -227,6 +327,9 @@ private:
     QString m_files;
     QString m_screen;
     QString m_screenSize;
+    QJsonObject m_texts;
+    bool m_oldTexts = false;
+    qint64 m_started = QDateTime::currentMSecsSinceEpoch();
     QString m_target;
     QString m_answer;
 };
@@ -254,7 +357,9 @@ int main(int argc, char *argv[])
     const QCommandLineOption discoveryPort(QStringLiteral("discovery-port"),
                                            QStringLiteral("UDP port to find and be found on (default 0, off; the daemon uses 1718)."),
                                            QStringLiteral("port"), QStringLiteral("0"));
-    parser.addOptions({dir, type, port, peerPort, files, screen, screenSize, discoveryPort});
+    const QCommandLineOption texts(QStringLiteral("texts"), QStringLiteral("Conversations to have, as JSON."), QStringLiteral("file"));
+    const QCommandLineOption oldTexts(QStringLiteral("old-texts"), QStringLiteral("Answer about texts as an older app does."));
+    parser.addOptions({dir, type, port, peerPort, files, screen, screenSize, discoveryPort, texts, oldTexts});
     parser.addPositionalArgument(QStringLiteral("command"), QStringLiteral("pair <host> or run [script]"));
     parser.process(app);
     const QStringList args = parser.positionalArguments();
@@ -318,10 +423,16 @@ int main(int argc, char *argv[])
         } else {
             input.open(stdin, QIODevice::ReadOnly);
         }
+        if (parser.isSet(texts)) {
+            for (const DeviceRecord &record : store.devices()) {
+                store.setEnabled(record.id, QStringLiteral("sms"), true);
+            }
+        }
         if (!service.start(false)) {
             return 1;
         }
-        Runner runner(&service, &input, parser.value(dir), parser.value(files), parser.value(screen), parser.value(screenSize));
+        Runner runner(&service, &input, parser.value(dir), parser.value(files), parser.value(screen), parser.value(screenSize),
+                      parser.value(texts), parser.isSet(oldTexts));
         return app.exec();
     }
     parser.showHelp(2);

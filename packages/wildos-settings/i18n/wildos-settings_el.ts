@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>Αναζήτηση</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Μηνύματα</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

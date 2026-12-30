@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Hledat</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Zprávy</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

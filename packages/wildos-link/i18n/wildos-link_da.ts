@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Sms'er, fra %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Bekræftelseskode</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Skjult her. Hvis du kopierer det, bliver det på denne computer i 30 sekunder.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopiér kode</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Vis</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Svar</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Svar %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Send</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Ukendt nummer</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>I samtale, på %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>din telefon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Billede</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fil</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Ny besked</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Din logonkode er skjult</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åbn</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Vis</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopiér kode</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Markér som læst</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Svar</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Svar %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Send</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Beskeder</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Din besked til %1 blev ikke sendt</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Prøv igen</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Den sendes, når din telefon er tilbage</translation>
         </message>
     </context>
 </TS>

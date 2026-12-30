@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Üzenetek, innen: %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Ellenőrző kód</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Itt rejtve van. Másolás után 30 másodpercig marad ezen a számítógépen.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kód másolása</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Megjelenítés</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Válasz</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Válasz neki: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Küldés</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Ismeretlen hívó</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Hívásban, ezen az eszközön: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>az Ön telefonja</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kép</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fájl</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Új üzenet</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>A bejelentkezési kód rejtve van</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Megjelenítés</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kód másolása</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Megjelölés olvasottként</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Válasz</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Válasz neki: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Küldés</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Üzenetek</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>A neki küldött üzenet nem ment el: %1</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Újra</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Akkor megy el, amikor a telefon újra elérhető</translation>
         </message>
     </context>
 </TS>

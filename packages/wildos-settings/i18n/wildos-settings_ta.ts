@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>தேடு</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>செய்திகள்</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

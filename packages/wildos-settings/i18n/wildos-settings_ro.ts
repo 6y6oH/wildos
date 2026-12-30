@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Căutare</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesaje</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

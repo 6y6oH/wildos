@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>Maghanap</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mga Mensahe</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

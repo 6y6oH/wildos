@@ -20827,6 +20827,10 @@
             <source>Search</source>
             <translation>Cari</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesej</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

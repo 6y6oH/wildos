@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>Търсене</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Съобщения</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

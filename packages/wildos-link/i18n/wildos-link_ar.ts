@@ -315,38 +315,6 @@
             <translation>الهاتف</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>رسائل نصية، من %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>رمز التحقق</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>مخفي هنا. عند نسخه يبقى على هذا الكمبيوتر لمدة 30 ثانية.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>نسخ الرمز</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>إظهار</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>رد</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>الرد على %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>إرسال</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>متصل غير معروف</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>المكالمة جارية على %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>هاتفك</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>صورة</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ملف</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>رسالة جديدة</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>رمز تسجيل الدخول مخفي</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>فتح</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>إظهار</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>نسخ الرمز</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>وضع علامة كمقروء</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>رد</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>الرد على %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>إرسال</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>الرسائل</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>الهاتف</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>لم يتم إرسال رسالتك إلى %1</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>حاول مرة أخرى</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>سيتم إرسالها عند عودة هاتفك</translation>
         </message>
     </context>
 </TS>

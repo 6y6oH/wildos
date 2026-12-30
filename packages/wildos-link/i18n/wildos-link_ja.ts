@@ -315,38 +315,6 @@
             <translation>スマートフォン</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>%1 からのメッセージ</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>確認コード</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>ここでは非表示になっています。コピーすると、このコンピューターに 30 秒間保持されます。</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>コードをコピー</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>表示</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>返信</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1 に返信</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>送信</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>不明な発信者</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>%1 で通話中</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>お使いのスマートフォン</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>画像</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ファイル</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>新しいメッセージ</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>サインイン コードは非表示になっています</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開く</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>表示</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>コードをコピー</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>既読にする</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>返信</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1 に返信</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>送信</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>メッセージ</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>スマートフォン</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1 へのメッセージは送信されませんでした</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試行</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>スマートフォンが戻ったら送信されます</translation>
         </message>
     </context>
 </TS>

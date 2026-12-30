@@ -315,38 +315,6 @@
             <translation>ஃபோன்</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>உரைச் செய்திகள், %1 இலிருந்து</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>சரிபார்ப்புக் குறியீடு</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>இங்கே மறைக்கப்பட்டுள்ளது. நகலெடுத்தால் இந்தக் கணினியில் 30 வினாடிகள் இருக்கும்.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>குறியீட்டை நகலெடு</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>காட்டு</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>பதிலளி</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1 க்குப் பதிலளி</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>அனுப்பு</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>தெரியாத அழைப்பாளர்</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>அழைப்பில், %1 இல்</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>உங்கள் ஃபோன்</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>படம்</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>கோப்பு</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>புதிய செய்தி</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>உங்கள் உள்நுழைவுக் குறியீடு மறைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>திற</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>காட்டு</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>குறியீட்டை நகலெடு</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>படித்ததாகக் குறி</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>பதிலளி</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1 க்குப் பதிலளி</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>செய்திகள்</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>ஃபோன்</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1 க்கு உங்கள் செய்தி அனுப்பப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>மீண்டும் முயல்</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>உங்கள் ஃபோன் மீண்டும் தொடர்புக்கு வந்ததும் அனுப்பப்படும்</translation>
         </message>
     </context>
 </TS>

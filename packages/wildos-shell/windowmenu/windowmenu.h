@@ -9,7 +9,9 @@
 #include <input.h>
 #include <plugin.h>
 
+#include <QDBusMessage>
 #include <QElapsedTimer>
+#include <QHash>
 #include <QPointer>
 #include <QVariantMap>
 
@@ -54,12 +56,22 @@ public Q_SLOTS:
     // its width, a corner fills the screen. For apps that draw their own
     // frame with WildOS.UI (ResizeHandles); edges is Qt::Edges.
     Q_SCRIPTABLE void MaximizeEdgeAtPointer(int edges);
+    // Messages turns from a panel at the side into a window and back without
+    // a jump, for which Wayland gives an app no way of its own. The next
+    // window the caller opens takes a place it has drawn already: it comes
+    // up there, with no opening of its own. Giving a place says where the
+    // caller's window is, and that it will go without a closing. All within
+    // the work area of the window's screen: x, y, width, height, then the
+    // work area's own width and height, which are 0 without a window.
+    Q_SCRIPTABLE void TakePlace(double x, double y, const QDBusMessage &message);
+    Q_SCRIPTABLE QList<double> GivePlace(const QDBusMessage &message);
 
 private:
     void takeOverShortcut();
     void showForActive();
     void show(KWin::Window *window, const QPointF &position);
     QVariantMap describe(KWin::Window *window) const;
+    void windowAdded(KWin::Window *window);
     bool ensureView();
     bool edgeDoubleClick(KWin::PointerButtonEvent *event);
     void maximizeForEdges(KWin::Window *window, Qt::Edges edges);
@@ -69,6 +81,8 @@ private:
     // The last press in the resize margin of a window that draws its own
     // frame, to tell a double click there.
     QElapsedTimer m_edgeClick;
+    // Where the next window of these programs goes, by process.
+    QHash<uint, QPointF> m_places;
     QPointer<KWin::Window> m_edgeWindow;
     Qt::Edges m_edgeEdges;
     QPointF m_edgePosition;

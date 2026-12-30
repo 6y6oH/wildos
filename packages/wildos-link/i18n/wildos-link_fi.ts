@@ -315,38 +315,6 @@
             <translation>Puhelin</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Tekstiviestit, lähettäjä %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Vahvistuskoodi</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Piilotettu täällä. Jos kopioit sen, se säilyy tässä tietokoneessa 30 sekuntia.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopioi koodi</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Näytä</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Vastaa</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Vastaa: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Lähetä</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Tuntematon soittaja</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Puhelu käynnissä, laite: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>puhelimesi</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kuva</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Tiedosto</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Uusi viesti</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Kirjautumiskoodisi on piilotettu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Avaa</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Näytä</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopioi koodi</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Merkitse luetuksi</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Vastaa</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Vastaa: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Lähetä</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Viestit</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Puhelin</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Viestiäsi vastaanottajalle %1 ei lähetetty</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yritä uudelleen</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Se lähetetään, kun puhelimesi on taas tavoitettavissa</translation>
         </message>
     </context>
 </TS>

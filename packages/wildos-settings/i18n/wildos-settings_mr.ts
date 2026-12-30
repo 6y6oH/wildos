@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>शोधा</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>संदेश</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Fotoattēli un video.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Ziņojumi</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Jūsu tālruņa īsziņas šajā datorā.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

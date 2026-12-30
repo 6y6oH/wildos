@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Midagi muud</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Sõnumid</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Ảnh và video.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Tin nhắn</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Tin nhắn SMS của điện thoại ngay trên PC này.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

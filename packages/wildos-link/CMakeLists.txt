@@ -36,6 +36,7 @@ add_library(linkcore STATIC
     src/store.cpp src/store.h
     src/syncthing.cpp src/syncthing.h
     src/telephony.cpp src/telephony.h
+    src/texts.cpp src/texts.h
 )
 target_link_libraries(linkcore PUBLIC Qt6::Core Qt6::DBus Qt6::Network qt6keychain OpenSSL::Crypto OpenSSL::SSL PkgConfig::OPUS)
 
@@ -78,7 +79,7 @@ install(TARGETS wildos-link-approve DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wild
 install(PROGRAMS $<TARGET_FILE:wildos-link-approvers> DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos RENAME wildos-link-approvers-add)
 install(PROGRAMS $<TARGET_FILE:wildos-link-approvers> DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos RENAME wildos-link-approvers-remove)
 install(FILES data/org.wildos.link.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
-install(FILES data/org.wildos.Link.xml data/org.wildos.Link.Mirror.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/interfaces)
+install(FILES data/org.wildos.Link.xml data/org.wildos.Link.Mirror.xml data/org.wildos.Link.Messages.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/interfaces)
 install(FILES data/wildos-link.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 install(FILES data/org.wildos.Link.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 # NetworkManager ignores a profile anyone but root can read.

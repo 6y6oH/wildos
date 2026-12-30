@@ -315,38 +315,6 @@
             <translation>फ़ोन</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>टेक्स्ट संदेश, %1 से</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>सत्यापन कोड</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>यहाँ छिपा हुआ है। कॉपी करने पर यह इस कंप्यूटर पर 30 सेकंड तक रहता है।</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>कोड कॉपी करें</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>दिखाएँ</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>उत्तर दें</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1 को जवाब दें</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>भेजें</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>अज्ञात कॉलर</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>कॉल जारी है, %1 पर</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>आपका फ़ोन</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>चित्र</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>फ़ाइल</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>नया संदेश</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>आपका साइन-इन कोड छिपा हुआ है</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>खोलें</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>कोड कॉपी करें</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>पढ़ा हुआ चिह्नित करें</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>जवाब दें</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1 को जवाब दें</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>भेजें</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>संदेश</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>फ़ोन</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1 को आपका संदेश नहीं भेजा गया</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>दोबारा कोशिश करें</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>आपका फ़ोन वापस पहुँच में आने पर भेज दिया जाएगा</translation>
         </message>
     </context>
 </TS>

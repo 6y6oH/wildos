@@ -315,38 +315,6 @@
             <translation>Ponsel</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Pesan teks, dari %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Kode verifikasi</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Disembunyikan di sini. Jika disalin, kode ini tersimpan di komputer ini selama 30 detik.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Salin kode</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Tampilkan</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Balas</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Balas %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Kirim</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Penelepon tidak dikenal</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Sedang menelepon di %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>ponsel Anda</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Berkas</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Pesan baru</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Kode masuk Anda disembunyikan</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Tampilkan</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Salin kode</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Tandai sudah dibaca</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Balas</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Balas %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Kirim</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Pesan</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Ponsel</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Pesan Anda ke %1 tidak terkirim</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Coba lagi</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Akan dikirim saat ponsel Anda kembali terjangkau</translation>
         </message>
     </context>
 </TS>

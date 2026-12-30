@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>其他</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>信息</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

@@ -60,6 +60,52 @@ QByteArray randomBytes(int length)
     return out;
 }
 
+namespace
+{
+constexpr int NonceSize = 12;
+constexpr int TagSize = 16;
+}
+
+QByteArray seal(const QByteArray &key, const QByteArray &plain)
+{
+    const QByteArray nonce = randomBytes(NonceSize);
+    EVP_CIPHER_CTX *ctx = EVP_CIPHER_CTX_new();
+    QByteArray out(plain.size(), '\0');
+    QByteArray tag(TagSize, '\0');
+    int length = 0;
+    const bool ok = key.size() == 32 && nonce.size() == NonceSize && ctx
+        && EVP_EncryptInit_ex(ctx, EVP_aes_256_gcm(), nullptr, reinterpret_cast<const unsigned char *>(key.constData()),
+                              reinterpret_cast<const unsigned char *>(nonce.constData())) == 1
+        && EVP_EncryptUpdate(ctx, reinterpret_cast<unsigned char *>(out.data()), &length,
+                             reinterpret_cast<const unsigned char *>(plain.constData()), int(plain.size())) == 1
+        && EVP_EncryptFinal_ex(ctx, reinterpret_cast<unsigned char *>(out.data()) + length, &length) == 1
+        && EVP_CIPHER_CTX_ctrl(ctx, EVP_CTRL_GCM_GET_TAG, TagSize, tag.data()) == 1;
+    EVP_CIPHER_CTX_free(ctx);
+    return ok ? nonce + out + tag : QByteArray();
+}
+
+QByteArray unseal(const QByteArray &key, const QByteArray &sealed)
+{
+    if (key.size() != 32 || sealed.size() < NonceSize + TagSize) {
+        return {};
+    }
+    const QByteArray nonce = sealed.first(NonceSize);
+    QByteArray tag = sealed.last(TagSize);
+    const QByteArray body = sealed.mid(NonceSize, sealed.size() - NonceSize - TagSize);
+    EVP_CIPHER_CTX *ctx = EVP_CIPHER_CTX_new();
+    QByteArray out(body.size(), '\0');
+    int length = 0;
+    const bool ok = ctx
+        && EVP_DecryptInit_ex(ctx, EVP_aes_256_gcm(), nullptr, reinterpret_cast<const unsigned char *>(key.constData()),
+                              reinterpret_cast<const unsigned char *>(nonce.constData())) == 1
+        && EVP_DecryptUpdate(ctx, reinterpret_cast<unsigned char *>(out.data()), &length,
+                             reinterpret_cast<const unsigned char *>(body.constData()), int(body.size())) == 1
+        && EVP_CIPHER_CTX_ctrl(ctx, EVP_CTRL_GCM_SET_TAG, TagSize, tag.data()) == 1
+        && EVP_DecryptFinal_ex(ctx, reinterpret_cast<unsigned char *>(out.data()) + length, &length) == 1;
+    EVP_CIPHER_CTX_free(ctx);
+    return ok ? out : QByteArray();
+}
+
 static Key generate(int type)
 {
     EVP_PKEY *key = nullptr;

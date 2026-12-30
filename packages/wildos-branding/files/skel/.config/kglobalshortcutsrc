@@ -110,6 +110,9 @@ Record=Meta+Shift+R
 [services][org.wildos.notes.desktop]
 QuickNote=Meta+Alt+N
 
+[services][org.wildos.messages.desktop]
+_launch=Meta+Shift+T
+
 [services][org.kde.spectacle.desktop]
 _launch=none
 RectangularRegionScreenShot=none

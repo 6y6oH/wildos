@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Başka bir şey</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesajlar</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

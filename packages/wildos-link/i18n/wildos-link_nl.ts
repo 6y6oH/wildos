@@ -315,38 +315,6 @@
             <translation>Telefoon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Sms'jes van %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Verificatiecode</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Hier verborgen. Als je dit kopieert, blijft het 30 seconden op deze computer staan.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Code kopiëren</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Weergeven</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Beantwoorden</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>%1 beantwoorden</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Versturen</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Onbekende beller</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>In gesprek, op %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>je telefoon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Afbeelding</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Bestand</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nieuw bericht</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Je aanmeldcode is verborgen</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Openen</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Weergeven</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Code kopiëren</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Markeren als gelezen</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Beantwoorden</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1 beantwoorden</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Versturen</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Berichten</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefoon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Je bericht aan %1 is niet verzonden</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Opnieuw proberen</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Het wordt verzonden als je telefoon terug is</translation>
         </message>
     </context>
 </TS>

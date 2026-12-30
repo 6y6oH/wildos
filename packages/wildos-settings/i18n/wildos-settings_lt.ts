@@ -20857,6 +20857,10 @@
             <source>Search</source>
             <translation>Ieškoti</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Žinutės</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

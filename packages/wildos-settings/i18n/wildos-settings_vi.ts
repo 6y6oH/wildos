@@ -20827,6 +20827,10 @@
             <source>Search</source>
             <translation>Tìm kiếm</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Tin nhắn</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

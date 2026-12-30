@@ -10,6 +10,7 @@
 #include "service.h"
 #include "share.h"
 #include "telephony.h"
+#include "texts.h"
 #include "store.h"
 
 #include <QCommandLineParser>
@@ -59,8 +60,13 @@ int main(int argc, char *argv[])
         new FindMe(&service);
         new Hotspot(&service);
         new Notifications(&service, clipboard);
-        new Telephony(&service, clipboard);
+        new Telephony(&service);
+        new Texts(&service, clipboard, directory + QStringLiteral("/messages"),
+                  QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/wildos/messages.conf"));
         new Mirror(&service, Mirror::defaultPaths());
+    }
+    if (!service.announce()) {
+        return 1;
     }
     return app.exec();
 }

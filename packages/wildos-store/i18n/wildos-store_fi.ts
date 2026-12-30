@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Valokuvat ja videot.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Viestit</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>Puhelimesi tekstiviestit tällä tietokoneella.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

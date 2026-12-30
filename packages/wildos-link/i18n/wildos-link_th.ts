@@ -315,38 +315,6 @@
             <translation>โทรศัพท์</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>ข้อความ จาก %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>รหัสยืนยัน</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>ซ่อนไว้ที่นี่ เมื่อคัดลอก ข้อมูลจะอยู่ในคอมพิวเตอร์เครื่องนี้ 30 วินาที</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>คัดลอกรหัส</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>แสดง</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>ตอบกลับ</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>ตอบกลับ %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>ส่ง</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>ผู้โทรที่ไม่รู้จัก</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>กำลังคุยสายบน %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>โทรศัพท์ของคุณ</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ไฟล์</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>ข้อความใหม่</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>ซ่อนรหัสลงชื่อเข้าใช้ของคุณไว้</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>แสดง</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>คัดลอกรหัส</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>ทำเครื่องหมายว่าอ่านแล้ว</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>ตอบกลับ</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>ตอบกลับ %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>ส่ง</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>ข้อความ</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>โทรศัพท์</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>ไม่ได้ส่งข้อความของคุณถึง %1</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>จะส่งเมื่อโทรศัพท์ของคุณกลับมาอยู่ในระยะ</translation>
         </message>
     </context>
 </TS>

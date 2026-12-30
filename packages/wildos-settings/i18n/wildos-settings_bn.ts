@@ -20842,6 +20842,10 @@
             <source>Search</source>
             <translation>অনুসন্ধান</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>বার্তা</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Sõnumid, saatja %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Kinnituskood</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Siin peidetud. Kopeerimisel jääb see sellesse arvutisse 30 sekundiks.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopeeri kood</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Näita</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Vasta</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Vasta: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Saada</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Tundmatu helistaja</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Kõne käib, seade: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>sinu telefon</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Pilt</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fail</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Uus sõnum</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Sinu sisselogimiskood on peidetud</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ava</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Näita</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopeeri kood</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Märgi loetuks</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Vasta</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Vasta: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Saada</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Sõnumid</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Sinu sõnumit saajale %1 ei saadetud</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Proovi uuesti</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>See saadetakse, kui telefon on jälle levialas</translation>
         </message>
     </context>
 </TS>

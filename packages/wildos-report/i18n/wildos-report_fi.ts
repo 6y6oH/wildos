@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Jokin muu</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Viestit</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

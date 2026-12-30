@@ -55,6 +55,8 @@ public:
 
     // onBus false runs without D-Bus, for wildos-link-peer.
     bool start(bool onBus = true);
+    // Takes the name on the bus, once everything that answers there is up.
+    bool announce();
     // The port paired devices are dialled on (the same 1716 on both OSes;
     // wildos-link-peer listens elsewhere when it shares a machine).
     void setPeerPort(quint16 port) { m_peerPort = port; }

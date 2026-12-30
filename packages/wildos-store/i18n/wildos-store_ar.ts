@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>صور ومقاطع فيديو.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>الرسائل</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>رسائل هاتفك النصية على هذا الكمبيوتر.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

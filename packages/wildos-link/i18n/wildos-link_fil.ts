@@ -315,38 +315,6 @@
             <translation>Telepono</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Mga text, mula sa %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Verification code</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Nakatago dito. Kapag kinopya, mananatili ito sa computer na ito nang 30 segundo.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopyahin ang code</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Ipakita</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Sumagot</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Sumagot kay %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Ipadala</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Hindi kilalang tumatawag</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Nasa tawag, sa %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>telepono mo</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Larawan</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>File</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Bagong mensahe</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Nakatago ang sign-in code mo</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buksan</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Ipakita</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopyahin ang code</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Markahan bilang nabasa</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Sumagot</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Sumagot kay %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Ipadala</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mga Mensahe</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telepono</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Hindi naipadala ang mensahe mo kay %1</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Subukan ulit</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Ipapadala ito kapag naaabot na ulit ang telepono mo</translation>
         </message>
     </context>
 </TS>

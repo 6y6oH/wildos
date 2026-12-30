@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>Fotografii și videoclipuri.</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesaje</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>SMS-urile telefonului pe acest PC.</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

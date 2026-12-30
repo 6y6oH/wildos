@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Lain-lain</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesej</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

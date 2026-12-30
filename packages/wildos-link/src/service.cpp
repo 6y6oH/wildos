@@ -9,6 +9,7 @@
 #include "payload.h"
 
 #include <QDBusConnection>
+#include <QDBusConnectionInterface>
 #include <QDBusMessage>
 #include <QDBusMetaType>
 #include <QDateTime>
@@ -157,8 +158,18 @@ bool Service::start(bool onBus)
     QDBusConnection bus = m_deviceType == QLatin1String("phone") ? QDBusConnection::systemBus() : QDBusConnection::sessionBus();
     if (!bus.registerObject(QStringLiteral("/org/wildos/Link"), this,
                             QDBusConnection::ExportAllSlots | QDBusConnection::ExportAllSignals | QDBusConnection::ExportAllProperties)
-        || !bus.registerService(QStringLiteral("org.wildos.Link"))) {
+        || !bus.interface() || bus.interface()->isServiceRegistered(QStringLiteral("org.wildos.Link"))) {
         qWarning("wildos-link: org.wildos.Link is taken or the bus is not there");
+        return false;
+    }
+    return true;
+}
+
+bool Service::announce()
+{
+    QDBusConnection bus = m_deviceType == QLatin1String("phone") ? QDBusConnection::systemBus() : QDBusConnection::sessionBus();
+    if (!bus.registerService(QStringLiteral("org.wildos.Link"))) {
+        qWarning("wildos-link: org.wildos.Link is taken");
         return false;
     }
     return true;
@@ -169,6 +180,7 @@ QString Service::featureOf(const QString &type)
     static const QList<QPair<QString, QString>> prefixes = {
         {QStringLiteral("kdeconnect.notification"), QStringLiteral("notifications")},
         {QStringLiteral("kdeconnect.sms"), QStringLiteral("sms")},
+        {QStringLiteral("wildos.sms."), QStringLiteral("sms")},
         {QStringLiteral("kdeconnect.telephony"), QStringLiteral("telephony")},
         {QStringLiteral("wildos.call."), QStringLiteral("telephony")},
         {QStringLiteral("kdeconnect.clipboard"), QStringLiteral("clipboard")},

@@ -26,6 +26,8 @@ const QList<Part> &all()
         {QStringLiteral("remote"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Remote")), {QStringLiteral("wildos-remote")}, QStringLiteral("wildos-remote")},
         {QStringLiteral("pdf"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "PDF")), {QStringLiteral("wildos-pdf")}, QStringLiteral("wildos-pdf")},
         {QStringLiteral("notes"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Notes")), {QStringLiteral("wildos-notes")}, QStringLiteral("wildos-notes")},
+        {QStringLiteral("messages"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Messages")), {QStringLiteral("wildos-messages"), QStringLiteral("wildos-link")},
+         QStringLiteral("wildos-messages")},
         {QStringLiteral("capture"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Capture")), {QStringLiteral("wildos-capture"), QStringLiteral("wildos-screenshot")},
          QStringLiteral("wildos-capture")},
         {QStringLiteral("music"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Music")), {QStringLiteral("wildos-music")}, QStringLiteral("wildos-music")},

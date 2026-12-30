@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Κάτι άλλο</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Μηνύματα</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

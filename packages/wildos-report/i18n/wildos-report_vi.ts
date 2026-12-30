@@ -569,6 +569,10 @@
             <source>Something else</source>
             <translation>Việc khác</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>Tin nhắn</translation>
+        </message>
     </context>
     <context>
         <name>Redactor</name>

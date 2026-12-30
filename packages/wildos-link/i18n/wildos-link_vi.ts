@@ -315,38 +315,6 @@
             <translation>Điện thoại</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Tin nhắn, từ %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Mã xác minh</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Đã ẩn ở đây. Khi sao chép, nội dung sẽ được giữ trên máy tính này trong 30 giây.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Sao chép mã</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Hiện</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Trả lời</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Trả lời %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Gửi</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Người gọi không xác định</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Đang gọi trên %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>điện thoại của bạn</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Ảnh</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Tệp</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Tin nhắn mới</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Mã đăng nhập đã được ẩn</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Mở</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Hiện</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Sao chép mã</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Đánh dấu là đã đọc</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Trả lời</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Trả lời %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Gửi</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Tin nhắn</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Điện thoại</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Tin nhắn gửi %1 chưa được gửi đi</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Thử lại</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Sẽ gửi khi điện thoại kết nối lại</translation>
         </message>
     </context>
 </TS>

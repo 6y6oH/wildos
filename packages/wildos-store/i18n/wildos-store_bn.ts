@@ -1339,6 +1339,14 @@
             <source>Photos and videos.</source>
             <translation>ছবি ও ভিডিও।</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>বার্তা</translation>
+        </message>
+        <message>
+            <source>Your phone's texts on this PC.</source>
+            <translation>আপনার ফোনের টেক্সট বার্তা এই পিসিতে।</translation>
+        </message>
     </context>
     <context>
         <name>DiscoverPage</name>

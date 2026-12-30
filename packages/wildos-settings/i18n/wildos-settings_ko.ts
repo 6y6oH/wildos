@@ -20827,6 +20827,10 @@
             <source>Search</source>
             <translation>검색</translation>
         </message>
+        <message>
+            <source>Messages</source>
+            <translation>메시지</translation>
+        </message>
     </context>
     <context>
         <name>ShortcutsPage</name>

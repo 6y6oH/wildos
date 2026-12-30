@@ -315,38 +315,6 @@
             <translation>Telefon</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Mesajlar, gönderen: %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Doğrulama kodu</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Burada gizli. Kopyalarsanız bu bilgisayarda 30 saniye kalır.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kodu kopyala</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Göster</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Yanıtla</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Yanıtla: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Gönder</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Bilinmeyen arayan</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Görüşmede, cihaz: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>telefonunuz</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Resim</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Dosya</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Yeni ileti</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Oturum açma kodunuz gizlendi</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Göster</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kodu kopyala</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Okundu olarak işaretle</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Yanıtla</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Yanıtla: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Gönder</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesajlar</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>%1 kişisine iletiniz gönderilmedi</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yeniden dene</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Telefonunuz geri gelince gönderilecek</translation>
         </message>
     </context>
 </TS>

@@ -315,38 +315,6 @@
             <translation>Telefón</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Textové správy, odosielateľ: %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Overovací kód</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Tu je skryté. Po skopírovaní zostane v tomto počítači 30 sekúnd.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopírovať kód</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Zobraziť</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Odpovedať</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Odpovedať: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Odoslať</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Neznámy volajúci</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Prebieha hovor na zariadení %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>váš telefón</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obrázok</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Súbor</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nová správa</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Váš prihlasovací kód je skrytý</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Zobraziť</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopírovať kód</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Označiť ako prečítané</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Odpovedať</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Odpovedať: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Odoslať</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Správy</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefón</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Správa pre %1 nebola odoslaná</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Skúsiť znova</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Odošle sa, keď bude telefón znova v dosahu</translation>
         </message>
     </context>
 </TS>

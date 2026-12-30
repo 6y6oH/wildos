@@ -315,38 +315,6 @@
             <translation>手机</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>短信，来自 %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>验证码</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>已在此处隐藏。复制后会在这台电脑上保留 30 秒。</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>复制验证码</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>显示</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>答复</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>回复 %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>发送</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>未知来电者</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>正在 %1 上通话</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>你的手机</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>图片</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>文件</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1：%2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>新信息</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>登录验证码已隐藏</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>打开</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>显示</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>复制验证码</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>标记为已读</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>回复</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>回复 %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>发送</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>信息</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>手机</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>发给 %1 的信息未发送</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>重试</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>手机重新连上后会发送</translation>
         </message>
     </context>
 </TS>

@@ -315,38 +315,6 @@
             <translation>Tālrunis</translation>
         </message>
         <message>
-            <source>Texts, from %1</source>
-            <translation>Īsziņas no %1</translation>
-        </message>
-        <message>
-            <source>Verification code</source>
-            <translation>Verifikācijas kods</translation>
-        </message>
-        <message>
-            <source>Hidden here. Copying it keeps it on this computer for 30 seconds.</source>
-            <translation>Šeit paslēpts. Nokopējot tas paliek šajā datorā 30 sekundes.</translation>
-        </message>
-        <message>
-            <source>Copy code</source>
-            <translation>Kopēt kodu</translation>
-        </message>
-        <message>
-            <source>Show</source>
-            <translation>Rādīt</translation>
-        </message>
-        <message>
-            <source>Reply</source>
-            <translation>Atbildēt</translation>
-        </message>
-        <message>
-            <source>Reply to %1</source>
-            <translation>Atbildēt: %1</translation>
-        </message>
-        <message>
-            <source>Send</source>
-            <translation>Sūtīt</translation>
-        </message>
-        <message>
             <source>Unknown caller</source>
             <translation>Nezināms zvanītājs</translation>
         </message>
@@ -377,6 +345,82 @@
         <message>
             <source>On the call, on %1</source>
             <translation>Notiek zvans ierīcē %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Texts</name>
+        <message>
+            <source>your phone</source>
+            <translation>jūsu tālrunis</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Attēls</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fails</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Jauns ziņojums</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Jūsu pierakstīšanās kods ir paslēpts</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atvērt</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Rādīt</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopēt kodu</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Atzīmēt kā lasītu</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Atbildēt</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Atbildēt: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Sūtīt</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Ziņojumi</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Tālrunis</translation>
+        </message>
+        <message>
+            <source>Your message to %1 was not sent</source>
+            <translation>Jūsu ziņa adresātam %1 netika nosūtīta</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Mēģināt vēlreiz</translation>
+        </message>
+        <message>
+            <source>It will send when your phone is back</source>
+            <translation>Tā tiks nosūtīta, kad tālrunis atkal būs sasniedzams</translation>
         </message>
     </context>
 </TS>
