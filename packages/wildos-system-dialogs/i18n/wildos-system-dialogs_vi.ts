@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Thay đổi ứng dụng nào trên PC này được kết nối mạng?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Thay đổi mức pin mà máy tính xách tay này ngừng sạc?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Tải xuống và cài đặt trình duyệt này từ nhà sản xuất?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

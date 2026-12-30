@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Bu bilgisayarda hangi uygulamaların çevrimiçi olabileceği değiştirilsin mi?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Bu dizüstü bilgisayarın pilinin şarjı durduracağı düzey değiştirilsin mi?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Bu tarayıcı, üreticisinden indirilip yüklensin mi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

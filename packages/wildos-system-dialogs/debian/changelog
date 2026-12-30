@@ -1,3 +1,10 @@
+wildos-system-dialogs (0.1.72) trixie; urgency=medium
+
+  * The questions before changing a charge limit and installing a browser, in
+    every language.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 12:00:00 +0000
+
 wildos-system-dialogs (0.1.71) trixie; urgency=medium
 
   * A phone set to open in Files by itself gets one window, once access has

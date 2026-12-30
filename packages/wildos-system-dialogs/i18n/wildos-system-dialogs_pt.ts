@@ -1138,6 +1138,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Alterar que aplicações deste PC podem ficar online?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Alterar o nível em que a bateria deste portátil para de carregar?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Transferir este browser do respetivo fabricante e instalá-lo?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

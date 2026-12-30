@@ -1139,6 +1139,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Vai mainīt, kuras šī datora lietotnes var iet tiešsaistē?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Vai mainīt līmeni, pie kura apstājas šī klēpjdatora akumulatora uzlāde?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Vai lejupielādēt šo pārlūkprogrammu no tās izstrādātāja un instalēt?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

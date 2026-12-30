@@ -1139,6 +1139,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Pakeisti, kurios šio kompiuterio programos gali jungtis prie interneto?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Pakeisti ribą, ties kuria šio nešiojamojo kompiuterio akumuliatorius nustoja krautis?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Atsisiųsti šią naršyklę iš jos kūrėjo ir įdiegti?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

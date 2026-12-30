@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>この PC でオンラインに接続できるアプリを変更しますか?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>このノート PC のバッテリーの充電を止める上限を変更しますか？</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>このブラウザーを開発元からダウンロードしてインストールしますか？</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

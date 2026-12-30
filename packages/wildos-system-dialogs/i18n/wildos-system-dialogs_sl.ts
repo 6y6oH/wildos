@@ -1140,6 +1140,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Želite spremeniti, kateri programi v tem računalniku lahko gredo v splet?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Želite spremeniti raven, pri kateri se baterija tega prenosnika neha polniti?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Želite ta brskalnik prenesti od njegovega izdelovalca in ga namestiti?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

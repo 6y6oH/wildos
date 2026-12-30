@@ -1138,6 +1138,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>இந்த PC-இல் எந்தச் செயலிகள் ஆன்லைன் செல்லலாம் என்பதை மாற்றவா?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>இந்த லேப்டாப்பின் பேட்டரி சார்ஜ் ஆவதை நிறுத்தும் அளவை மாற்றவா?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>இந்த உலாவியை அதன் தயாரிப்பாளரிடமிருந்து பதிவிறக்கி நிறுவவா?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

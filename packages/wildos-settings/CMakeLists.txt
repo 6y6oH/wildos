@@ -65,6 +65,7 @@ qt_add_qml_module(wildos-settings
         src/windowsmode.cpp src/windowsmode.h
         src/windowsusb.cpp src/windowsusb.h
         src/processor.cpp src/processor.h
+        src/chargelimit.cpp src/chargelimit.h
         src/compat32.cpp src/compat32.h
         src/windowsgames.cpp src/windowsgames.h
         src/graphics.cpp src/graphics.h
@@ -235,7 +236,7 @@ install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATAD
 # The helpers are looked up by these exact paths (polkit pins the update
 # helper to it), so they do not follow the distribution's libexec layout.
 install(DIRECTORY data/browser-keys DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos FILES_MATCHING PATTERN "*.asc")
-install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-apps-online data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-thunderbolt data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/driver-key data/settings-anticheat data/settings-game-ready data/settings-steam data/settings-browser data/anticheat-check data/settings-wifi-driver data/settings-xbox-adapter data/settings-facetime-camera data/settings-input-method data/graphics-driver-trial data/graphics-driver-fallback data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-fingerprint-key data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background data/settings-update-keep data/settings-update-parts data/settings-update-blockers data/settings-update-repair data/sign-in-notices data/video-background DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-apps-online data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-charge-limit data/settings-thunderbolt data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/driver-key data/settings-anticheat data/settings-game-ready data/settings-steam data/settings-browser data/anticheat-check data/settings-wifi-driver data/settings-xbox-adapter data/settings-facetime-camera data/settings-input-method data/graphics-driver-trial data/graphics-driver-fallback data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-fingerprint-key data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background data/settings-update-keep data/settings-update-parts data/settings-update-blockers data/settings-update-repair data/sign-in-notices data/video-background DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 # "Set as Wallpaper" on a video in Files.
 install(FILES data/org.wildos.video-background.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/kio/servicemenus)
 install(FILES data/fingerprint-key-readers DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-settings)
@@ -332,6 +333,8 @@ install(FILES data/wildos-firewall-modules.conf DESTINATION ${CMAKE_INSTALL_PREF
 # the page opens (settings-history).
 install(FILES data/wildos-history.socket data/wildos-history@.service data/wildos-history.service data/wildos-history.timer
     DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+# The battery charge limit, put back at start-up and after sleep.
+install(FILES data/wildos-charge-limit.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 # Free up space's Tidy up automatically, switched on per person from
 # Settings with systemctl --user.
 install(FILES data/wildos-free-space.service data/wildos-free-space.timer

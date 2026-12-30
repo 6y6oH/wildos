@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Tukar aplikasi pada PC ini yang boleh pergi ke dalam talian?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Ubah tahap bateri komputer riba ini berhenti mengecas?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Muat turun dan pasang pelayar ini daripada pembuatnya?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

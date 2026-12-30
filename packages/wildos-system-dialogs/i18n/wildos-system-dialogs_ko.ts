@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>이 PC에서 온라인에 접속할 수 있는 앱을 변경할까요?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>이 노트북의 배터리 충전이 멈추는 지점을 변경할까요?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>이 브라우저를 제조사에서 다운로드하여 설치할까요?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Módosítod, hogy ezen a gépen mely alkalmazások csatlakozhatnak az internetre?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Módosítja, hogy hol álljon le a laptop akkumulátorának töltése?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Letölti a böngészőt a gyártójától, és telepíti?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

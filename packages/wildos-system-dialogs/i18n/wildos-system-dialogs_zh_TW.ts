@@ -1137,6 +1137,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>要變更這台電腦上哪些應用程式可以上網嗎？</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>要變更這台筆記型電腦的電池停止充電的電量嗎？</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>要從開發商下載並安裝此瀏覽器嗎？</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

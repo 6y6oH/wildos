@@ -1139,6 +1139,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Změnit, které aplikace na tomto počítači mohou chodit online?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Změnit hranici, při které se baterie tohoto notebooku přestane nabíjet?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Stáhnout tento prohlížeč od jeho výrobce a nainstalovat ho?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1138,6 +1138,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Baguhin kung aling mga app sa PC na ito ang puwedeng mag-online?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Baguhin kung saan humihinto sa pag-charge ang baterya ng laptop na ito?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>I-download at i-install ang browser na ito mula sa gumawa nito?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

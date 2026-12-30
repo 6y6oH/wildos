@@ -1138,6 +1138,14 @@
             <source>Change which apps on this PC can go online?</source>
             <translation>Muutetaanko, mitkä tämän tietokoneen sovellukset voivat käydä verkossa?</translation>
         </message>
+        <message>
+            <source>Change where this laptop's battery stops charging?</source>
+            <translation>Muutetaanko kohtaa, jossa tämän kannettavan akku lopettaa latautumisen?</translation>
+        </message>
+        <message>
+            <source>Download and install this browser from its maker?</source>
+            <translation>Ladataanko tämä selain valmistajalta ja asennetaanko se?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

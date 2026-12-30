@@ -11,7 +11,10 @@ import WildOS.UI as UI
 PageScroll {
     id: page
 
-    Component.onCompleted: System.refreshPower()
+    Component.onCompleted: {
+        System.refreshPower();
+        ChargeLimit.refresh();
+    }
 
     BatteryControlModel {
         id: battery
@@ -161,6 +164,55 @@ PageScroll {
             }
             return battery.smoothedRemainingMsec > 0 ? qsTr("About %1 left").arg(page.duration(battery.smoothedRemainingMsec)) : qsTr("On battery");
         }
+    }
+
+    UI.Card {
+        Layout.fillWidth: true
+        visible: ChargeLimit.available
+
+        Column {
+            width: parent.width
+
+            UI.SettingRow {
+                iconName: "plug"
+                title: qsTr("Charge limit")
+                description: ChargeLimit.limit > 0
+                    ? qsTr("The battery stops charging at %1%. Turn this off before a day away from a socket.").arg(ChargeLimit.limit)
+                    : qsTr("A battery lasts more years when it isn't kept full. Useful for a laptop that is mostly plugged in.")
+
+                UI.ComboBox {
+                    id: limitBox
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Charge limit")
+                    enabled: !ChargeLimit.busy
+                    // One set in the laptop's own settings can be any number.
+                    model: [{ value: 0, text: qsTr("Off") }]
+                        .concat(ChargeLimit.choices.concat(ChargeLimit.limit > 0 && !ChargeLimit.choices.includes(ChargeLimit.limit) ? [ChargeLimit.limit] : [])
+                            .sort((a, b) => a - b).map(n => ({ value: n, text: qsTr("%1%").arg(n) })))
+                    readonly property int choice: ChargeLimit.limit
+                    currentIndex: model ? model.findIndex(o => o.value === choice) : -1
+                    onActivated: index => ChargeLimit.setLimit(model[index].value)
+                }
+            }
+        }
+
+        Connections {
+            target: ChargeLimit
+            // Cancelled or refused, the box goes back to what is really set.
+            function onFailed(message) {
+                limitError.text = message;
+                limitBox.currentIndex = Qt.binding(() => limitBox.model.findIndex(o => o.value === limitBox.choice));
+            }
+        }
+    }
+
+    UI.Label {
+        id: limitError
+        visible: text.length > 0 && ChargeLimit.available
+        Layout.fillWidth: true
+        wrapMode: Text.WordWrap
+        size: 13
+        color: UI.Style.warning
     }
 
     UI.Card {
