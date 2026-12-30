@@ -98,11 +98,14 @@ Item {
             // The design's two text shadows: a 10px glow at 0.35 and a 3px
             // shadow 1px down at 0.75, both under the white label. On a
             // pale wallpaper (Orchard's) white cannot be read, so the label
-            // is dark there and the shadows light.
+            // is dark there and the shadows light. Colouring keeps the
+            // source's lightness, so the dark label is made white first: a
+            // black one stays black whatever the colour.
             MultiEffect {
                 visible: !tile.renaming
                 anchors.fill: label
                 source: label
+                brightness: tile.onPale ? 1 : 0
                 colorization: 1
                 colorizationColor: tile.onPale ? "white" : "black"
                 blurEnabled: true
@@ -119,6 +122,7 @@ Item {
                 width: label.width
                 height: label.height
                 source: label
+                brightness: tile.onPale ? 1 : 0
                 colorization: 1
                 colorizationColor: tile.onPale ? "white" : "black"
                 blurEnabled: true
