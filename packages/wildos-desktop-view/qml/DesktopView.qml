@@ -56,7 +56,14 @@ FocusScope {
     readonly property real itemWidth: sizeChoice === 2 ? 120 : sizeChoice === 0 ? 76 : 92
     readonly property real lineHeight: UI.Style.px(12) * 1.3
     readonly property real itemHeight: 9 + iconSize + 6 + lineHeight + 7
-    readonly property real cellWidth: itemWidth + 8
+    // The columns share what is left over after the last one, so the icons
+    // reach as near the right edge as the left (#795). Rounded down a hair:
+    // all the columns must still fit.
+    readonly property real cellWidth: {
+        const least = itemWidth + 8;
+        const columns = Math.floor(icons.width / least);
+        return columns > 0 ? (Math.floor(icons.width / columns * 100) - 1) / 100 : least;
+    }
     readonly property real cellHeight: Math.max(Math.ceil(itemHeight + 14), iconSize + 52)
 
     property int renameRow: -1

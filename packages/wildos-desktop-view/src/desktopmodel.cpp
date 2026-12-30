@@ -620,7 +620,7 @@ QVariant DesktopModel::data(const QModelIndex &index, int role) const
     case StampRole:
         return e.modified.isValid() ? e.modified.toSecsSinceEpoch() : 0;
     case PosXRole:
-        return e.cell.x() * m_cellWidth + (m_cellWidth - m_itemWidth) / 2;
+        return std::round(e.cell.x() * m_cellWidth + (m_cellWidth - m_itemWidth) / 2);
     case PosYRole:
         return e.cell.y() * m_cellHeight;
     case TypeRole:
@@ -858,7 +858,7 @@ QRectF DesktopModel::itemRect(int row) const
         return {};
     }
     const Entry &e = m_entries.at(row);
-    return QRectF(e.cell.x() * m_cellWidth + (m_cellWidth - m_itemWidth) / 2, e.cell.y() * m_cellHeight, m_itemWidth, m_itemHeight);
+    return QRectF(std::round(e.cell.x() * m_cellWidth + (m_cellWidth - m_itemWidth) / 2), e.cell.y() * m_cellHeight, m_itemWidth, m_itemHeight);
 }
 
 QList<QUrl> DesktopModel::selectedUrls() const
