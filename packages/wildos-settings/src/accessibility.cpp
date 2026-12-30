@@ -86,6 +86,7 @@ void Accessibility::refresh()
     m_blurDesktop = AccessCore::blurDesktop();
     m_strongerText = AccessCore::strongerText();
     m_animations = AccessCore::animations();
+    m_animationSpeed = AccessCore::animationSpeed();
     Q_EMIT changed();
 }
 
@@ -360,6 +361,13 @@ void Accessibility::setAnimations(bool on)
 {
     AccessCore::setAnimations(on);
     m_animations = on;
+    Q_EMIT changed();
+}
+
+void Accessibility::setAnimationSpeed(double speed)
+{
+    AccessCore::setAnimationSpeed(speed);
+    m_animationSpeed = speed;
     Q_EMIT changed();
 }
 

@@ -6,6 +6,11 @@
 namespace
 {
 bool s_reduced = false;
+qreal s_pace = 1;
+
+// Springs this quick follow a finger or a press. Slowed down they would lag
+// behind the hand, so they only ever get quicker.
+constexpr qreal FollowsHand = 0.15;
 
 // A frame that took longer than this was the app being busy, and the spring
 // carries on from where it was seen last instead of leaping ahead.
@@ -45,6 +50,11 @@ Spring::~Spring() = default;
 void Spring::setReduced(bool reduced)
 {
     s_reduced = reduced;
+}
+
+void Spring::setPace(qreal pace)
+{
+    s_pace = pace;
 }
 
 bool Spring::reduced()
@@ -132,7 +142,8 @@ void Spring::tick(int time)
         return;
     }
 
-    const qreal w = 2 * M_PI / m_motion.response;
+    const qreal pace = m_motion.response <= FollowsHand ? qMin(1.0, s_pace) : s_pace;
+    const qreal w = 2 * M_PI / (m_motion.response * pace);
     const qreal z = qBound(0.05, m_motion.damping, 1.0);
     const qreal a = m_value - m_to;
     qreal distance;

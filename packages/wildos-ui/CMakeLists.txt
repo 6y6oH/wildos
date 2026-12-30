@@ -202,16 +202,22 @@ if(WILDOS_UI_TESTS)
     # The springs and the shared controls under a real pointer and keyboard,
     # with movement and with Reduce motion. Needs qml6-module-qttest.
     find_program(QMLTESTRUNNER qmltestrunner PATHS /usr/lib/qt6/bin NO_DEFAULT_PATH REQUIRED)
-    foreach(motion 1 0)
+    foreach(motion 0.75 0)
         file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/motion-${motion}/kdeglobals "[KDE]\nAnimationDurationFactor=${motion}\n")
         add_test(NAME controls-motion-${motion}
             COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/motion/tst_controls.qml)
         set_tests_properties(controls-motion-${motion} PROPERTIES ENVIRONMENT
             "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-${motion}")
     endforeach()
+    foreach(motion 0.375 1.5)
+        file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/motion-${motion}/kdeglobals "[KDE]\nAnimationDurationFactor=${motion}\n")
+        add_test(NAME pace-${motion} COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/motion/tst_pace.qml)
+        set_tests_properties(pace-${motion} PROPERTIES ENVIRONMENT
+            "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-${motion}")
+    endforeach()
     add_test(NAME spring COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/motion/tst_spring.qml)
     set_tests_properties(spring PROPERTIES ENVIRONMENT
-        "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-1")
+        "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-0.75")
 endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

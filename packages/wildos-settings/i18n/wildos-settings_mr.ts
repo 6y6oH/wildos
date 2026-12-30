@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>विंडो, मेनू आणि अ‍ॅप उघडताना आणि बंद होताना हलतात</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>अ‍ॅनिमेशनचा वेग</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

@@ -130,4 +130,9 @@ void setStrongerText(bool on);
 // Wild OS app follow the key.
 bool animations();
 void setAnimations(bool on);
+
+// How fast they go, 1 being the pace Wild OS ships and 2 twice as fast. Kept
+// while animations are off, for when they are back on.
+double animationSpeed();
+void setAnimationSpeed(double speed);
 }

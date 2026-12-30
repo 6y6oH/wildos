@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>উইন্ডো, মেনু ও অ্যাপ খোলা ও বন্ধ হওয়ার সময় নড়ে</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>অ্যানিমেশনের গতি</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

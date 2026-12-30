@@ -43,9 +43,11 @@ class Theme : public QObject
     // speed to instant (kdeglobals [KDE] AnimationDurationFactor=0).
     Q_PROPERTY(bool reducedMotion READ reducedMotion NOTIFY reducedMotionChanged)
     // KDE's animation speed (AnimationDurationFactor), which paces KWin's
-    // window effects; the apps' own Style durations keep Fluent's timings
-    // and only follow it to 0, reduced motion.
+    // window effects.
     Q_PROPERTY(qreal animationFactor READ animationFactor NOTIFY reducedMotionChanged)
+    // The same beside the 0.75 Wild OS ships: 1 until Animation speed is
+    // changed, 2 where everything takes twice as long. Never 0.
+    Q_PROPERTY(qreal motionPace READ motionPace NOTIFY reducedMotionChanged)
     // Settings > Accessibility > Stronger text on glass (wildosrc
     // [Accessibility] StrongerText): Style makes glass nearly solid and
     // muted text brighter.
@@ -99,6 +101,7 @@ public:
     QString fontFamily() const { return m_fontFamily; }
     bool reducedMotion() const { return m_reducedMotion; }
     qreal animationFactor() const { return m_animationFactor; }
+    qreal motionPace() const;
     bool strongerText() const { return m_strongerText; }
 
     QString themeId() const { return m_themeId; }
@@ -150,7 +153,7 @@ private:
     QString m_appScheme;
     QString m_shellMode;
     bool m_reducedMotion = false;
-    qreal m_animationFactor = 1.0;
+    qreal m_animationFactor = 0.75;
     bool m_strongerText = false;
     QString m_scheme;
     QString m_fontFamily;

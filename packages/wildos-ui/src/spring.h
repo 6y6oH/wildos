@@ -80,6 +80,9 @@ public:
     // Settings > Accessibility > Reduce motion, from Theme.
     static void setReduced(bool reduced);
     static bool reduced();
+    // How long movement takes beside Wild OS's own pace, from Settings >
+    // Accessibility > Animation speed: 2 is twice as long.
+    static void setPace(qreal pace);
 
 Q_SIGNALS:
     void toChanged();

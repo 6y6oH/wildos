@@ -899,16 +899,45 @@ bool animations()
     return fresh(QStringLiteral("kdeglobals"))->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 1.0) > 0.0;
 }
 
-void setAnimations(bool on)
+// KDE counts how long things take, so a higher speed is a lower factor. At
+// Wild OS's own pace, which is not KDE's 1.0, nothing is written down.
+static void writeAnimationFactor(bool on, double speed)
 {
     KSharedConfigPtr globals = fresh(QStringLiteral("kdeglobals"));
     KConfigGroup kde = globals->group(QStringLiteral("KDE"));
-    if (on) {
-        // Back to the pace Wild OS ships, which is not KDE's own 1.0.
+    if (!on) {
+        kde.writeEntry("AnimationDurationFactor", 0.0, KConfig::Notify);
+    } else if (qFuzzyCompare(speed, 1.0)) {
         kde.revertToDefault("AnimationDurationFactor", KConfig::Notify);
     } else {
-        kde.writeEntry("AnimationDurationFactor", 0.0, KConfig::Notify);
+        kde.writeEntry("AnimationDurationFactor", 0.75 / speed, KConfig::Notify);
     }
     globals->sync();
+}
+
+void setAnimations(bool on)
+{
+    writeAnimationFactor(on, animationSpeed());
+}
+
+double animationSpeed()
+{
+    // The factor itself while animations are on, as KDE's own page or a
+    // command may have set it.
+    const double factor = fresh(QStringLiteral("kdeglobals"))->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 0.75);
+    if (factor > 0.0) {
+        return 0.75 / factor;
+    }
+    const double kept = fresh(QStringLiteral("wildosrc"))->group(QStringLiteral("Accessibility")).readEntry("AnimationSpeed", 1.0);
+    return kept > 0.0 ? kept : 1.0;
+}
+
+void setAnimationSpeed(double speed)
+{
+    speed = qBound(0.25, speed, 4.0);
+    writeWildos("Accessibility", "AnimationSpeed", speed);
+    if (animations()) {
+        writeAnimationFactor(true, speed);
+    }
 }
 }

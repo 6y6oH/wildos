@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>சாளரங்கள், மெனுக்கள், பயன்பாடுகள் திறக்கும்போதும் மூடும்போதும் நகரும்</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>அனிமேஷன் வேகம்</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

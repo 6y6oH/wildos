@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>창, 메뉴, 앱이 열리고 닫힐 때 움직입니다</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>애니메이션 속도</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

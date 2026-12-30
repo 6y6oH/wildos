@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Ferestrele, meniurile și aplicațiile se mișcă la deschidere și închidere</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Viteza animațiilor</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

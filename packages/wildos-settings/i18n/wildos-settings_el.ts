@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Τα παράθυρα, τα μενού και οι εφαρμογές κινούνται καθώς ανοίγουν και κλείνουν</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Ταχύτητα κινήσεων</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

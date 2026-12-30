@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>విండోలు, మెనూలు, యాప్‌లు తెరుచుకునేటప్పుడు, మూసుకునేటప్పుడు కదులుతాయి</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>యానిమేషన్ వేగం</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

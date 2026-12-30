@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Logi, izvēlnes un lietotnes kustas, kad tās atveras un aizveras</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Animāciju ātrums</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

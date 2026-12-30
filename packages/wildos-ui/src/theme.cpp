@@ -201,14 +201,21 @@ void Theme::read()
         Q_EMIT fontFamilyChanged();
     }
 
-    const qreal factor = std::clamp(config->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 1.0), 0.0, 4.0);
+    const qreal factor = std::clamp(config->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 0.75), 0.0, 4.0);
     const bool reduced = factor <= 0.0;
     Spring::setReduced(reduced);
     if (reduced != m_reducedMotion || !qFuzzyCompare(1.0 + factor, 1.0 + m_animationFactor)) {
         m_reducedMotion = reduced;
         m_animationFactor = factor;
+        Spring::setPace(motionPace());
         Q_EMIT reducedMotionChanged();
     }
+}
+
+qreal Theme::motionPace() const
+{
+    constexpr qreal shipped = 0.75;
+    return m_animationFactor <= 0.0 ? 1.0 : m_animationFactor / shipped;
 }
 
 void Theme::readTheme()

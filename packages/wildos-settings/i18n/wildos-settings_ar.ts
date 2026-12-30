@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>تتحرك النوافذ والقوائم والتطبيقات عند فتحها وإغلاقها</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>سرعة الحركات</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

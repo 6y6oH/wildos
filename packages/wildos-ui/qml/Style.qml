@@ -492,9 +492,10 @@ QtObject {
     readonly property int windowRadius: 14
 
     // KDE's animation speed (0.75 on Wild OS) paces KWin's window effects.
-    // Apps keep Fluent's own timings whatever it is set to; only 0, which is
-    // Settings > Accessibility > Reduce motion, changes them.
+    // Apps take Fluent's own timings at that speed, and as much longer or
+    // shorter as Settings > Accessibility > Animation speed says.
     readonly property real animationFactor: Theme.animationFactor
+    readonly property real motionPace: Theme.motionPace
     // Colour changes (hover, pressed, focus): Fluent's 83ms, linear, both
     // ways. They stay with reduced motion, which only stops movement.
     readonly property int hoverDuration: 83
@@ -511,10 +512,10 @@ QtObject {
     // the standard one, and nothing travels far. With reduced motion every
     // duration is 0, every travel is 0 and nothing scales, so surfaces
     // simply appear in their final place.
-    readonly property int motionFaster: reducedMotion ? 0 : 83
-    readonly property int motionFast: reducedMotion ? 0 : 167
-    readonly property int motionNormal: reducedMotion ? 0 : 250
-    readonly property int motionSlow: reducedMotion ? 0 : 333
+    readonly property int motionFaster: reducedMotion ? 0 : Math.round(83 * motionPace)
+    readonly property int motionFast: reducedMotion ? 0 : Math.round(167 * motionPace)
+    readonly property int motionNormal: reducedMotion ? 0 : Math.round(250 * motionPace)
+    readonly property int motionSlow: reducedMotion ? 0 : Math.round(333 * motionPace)
 
     // How things move: springs, set by how long they take to answer in
     // seconds and how much they settle without swinging (1 is no bounce).
@@ -579,7 +580,7 @@ QtObject {
     // it is going, in milliseconds: what a closing pop-up has to stay for,
     // as Qt Quick only knows how to wait by the clock.
     function settleTime(motion): int {
-        return reducedMotion ? 0 : Math.round(motion.response * 930);
+        return reducedMotion ? 0 : Math.round(motion.response * 930 * motionPace);
     }
     function clamp01(x: real): real {
         return Math.max(0, Math.min(1, x));

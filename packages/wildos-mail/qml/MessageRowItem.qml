@@ -75,7 +75,7 @@ Item {
     readonly property real swipeOut: -width
     // since: how many seconds of it have been seen already.
     function comeBack(since) {
-        const w = 2 * Math.PI / UI.Style.springReturn.response;
+        const w = 2 * Math.PI / (UI.Style.springReturn.response * UI.Style.motionPace);
         const left = Math.exp(-w * since);
         swipe.jump(swipeOut * left * (1 + w * since));
         swipe.motion = Qt.binding(() => UI.Style.springReturn);

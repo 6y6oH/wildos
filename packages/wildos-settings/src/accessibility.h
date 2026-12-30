@@ -59,6 +59,7 @@ class Accessibility : public QObject
     Q_PROPERTY(bool blurDesktop READ blurDesktop NOTIFY changed)
     Q_PROPERTY(bool strongerText READ strongerText NOTIFY changed)
     Q_PROPERTY(bool animations READ animations NOTIFY changed)
+    Q_PROPERTY(double animationSpeed READ animationSpeed NOTIFY changed)
 
 public:
     explicit Accessibility(QObject *parent = nullptr);
@@ -99,6 +100,7 @@ public:
     bool blurDesktop() const { return m_blurDesktop; }
     bool strongerText() const { return m_strongerText; }
     bool animations() const { return m_animations; }
+    double animationSpeed() const { return m_animationSpeed; }
 
     Q_INVOKABLE void setPointerColour(const QString &id);
     Q_INVOKABLE void setPointerSize(int size);
@@ -131,6 +133,7 @@ public:
     Q_INVOKABLE void setBlurDesktop(bool on);
     Q_INVOKABLE void setStrongerText(bool on);
     Q_INVOKABLE void setAnimations(bool on);
+    Q_INVOKABLE void setAnimationSpeed(double speed);
 
 public Q_SLOTS:
     // Rereads everything. KWin has no signal for zoom, so the page also
@@ -185,6 +188,7 @@ private:
     bool m_blurDesktop = true;
     bool m_strongerText = false;
     bool m_animations = true;
+    double m_animationSpeed = 1.0;
 
     QList<KConfigWatcher::Ptr> m_watchers;
 };

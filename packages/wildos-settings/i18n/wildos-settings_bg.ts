@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Прозорците, менютата и приложенията се движат при отваряне и затваряне</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Скорост на анимациите</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

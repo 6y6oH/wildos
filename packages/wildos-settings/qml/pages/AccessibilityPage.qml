@@ -343,6 +343,37 @@ PageScroll {
                     }
 
                     UI.SettingRow {
+                        id: speedRow
+                        visible: Accessibility.animations
+                        title: qsTr("Animation speed")
+
+                        // Wider steps at the fast end, where a small change
+                        // can't be seen.
+                        readonly property var speeds: [0.5, 0.75, 1, 1.25, 1.5, 2, 3]
+                        function nearest(speed: real): int {
+                            let best = 0;
+                            for (let i = 1; i < speeds.length; ++i) {
+                                if (Math.abs(speeds[i] - speed) < Math.abs(speeds[best] - speed)) {
+                                    best = i;
+                                }
+                            }
+                            return best;
+                        }
+
+                        UI.Slider {
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: 170
+                            accessibleName: qsTr("Animation speed")
+                            valueText: Number(speedRow.speeds[value]).toLocaleString(Qt.locale(), "g", 3) + "\u00d7"
+                            from: 0
+                            to: speedRow.speeds.length - 1
+                            stepSize: 1
+                            value: speedRow.nearest(Accessibility.animationSpeed)
+                            onMoved: Accessibility.setAnimationSpeed(speedRow.speeds[value])
+                        }
+                    }
+
+                    UI.SettingRow {
                         title: qsTr("Blur windows in the background")
                         description: qsTr("Every window but the one you're using goes soft and a little darker")
                         status: page.onOff(Accessibility.blurBackground)

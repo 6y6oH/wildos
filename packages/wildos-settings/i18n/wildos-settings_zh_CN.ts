@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>窗口、菜单和应用在打开和关闭时会有动态效果</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>动画速度</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

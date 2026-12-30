@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Prozori, izbornici i aplikacije pomiču se pri otvaranju i zatvaranju</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Brzina animacija</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

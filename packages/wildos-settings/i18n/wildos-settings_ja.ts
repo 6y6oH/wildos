@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>ウィンドウ、メニュー、アプリが開閉するときに動きます</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>アニメーションの速度</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

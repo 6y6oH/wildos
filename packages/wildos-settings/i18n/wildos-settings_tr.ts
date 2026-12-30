@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Pencereler, menüler ve uygulamalar açılırken ve kapanırken hareket eder</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Animasyon hızı</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>

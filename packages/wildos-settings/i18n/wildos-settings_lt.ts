@@ -631,6 +631,10 @@
             <source>Windows, menus and apps move as they open and close</source>
             <translation>Langai, meniu ir programos juda atsidarydami ir užsidarydami</translation>
         </message>
+        <message>
+            <source>Animation speed</source>
+            <translation>Animacijų greitis</translation>
+        </message>
     </context>
     <context>
         <name>AccountsPage</name>
