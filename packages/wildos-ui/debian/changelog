@@ -1,3 +1,10 @@
+wildos-ui (0.1.123) trixie; urgency=medium
+
+  * Numbers that change on screen can keep one width per digit, which the
+    system font has no digits for.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 09:00:00 +0000
+
 wildos-ui (0.1.122) trixie; urgency=medium
 
   * The opening screen is for Mail, Write, Tables and Slides.

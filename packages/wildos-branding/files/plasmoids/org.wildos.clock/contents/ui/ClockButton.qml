@@ -240,13 +240,14 @@ MouseArea {
             Layout.alignment: button.vertical ? Qt.AlignHCenter : Qt.AlignVCenter
             spacing: 1
 
-            UI.Label {
+            // Right aligned, so with digits of their own widths the whole time
+            // stepped sideways as the seconds went by (#770).
+            UI.SteadyDigits {
                 id: time
                 Layout.alignment: button.vertical ? Qt.AlignHCenter : Qt.AlignRight
                 text: Formats.time(button.clock.now, WildOS.TaskbarStyle.clockSeconds)
                 size: button.vertical ? button.railTimeSize : 13 * button.textScale
-                font.weight: UI.Style.weightMedium
-                font.features: { "tnum": 1 }
+                weight: UI.Style.weightMedium
             }
 
             UI.Label {

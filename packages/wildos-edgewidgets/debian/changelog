@@ -1,3 +1,10 @@
+wildos-edgewidgets (0.1.34) trixie; urgency=medium
+
+  * The large clock shows its seconds in full instead of running off the card
+    (#769), and seconds stay in place as they change.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 09:00:00 +0000
+
 wildos-edgewidgets (0.1.33) trixie; urgency=medium
 
   * The cover of what plays in a browser from the Store shows (D722).

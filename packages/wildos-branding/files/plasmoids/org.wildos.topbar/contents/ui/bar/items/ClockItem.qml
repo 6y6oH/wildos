@@ -95,14 +95,13 @@ Item {
             color: button.inkMuted
         }
 
-        UI.Label {
+        UI.SteadyDigits {
             anchors.verticalCenter: parent.verticalCenter
             visible: !item.vertical
             text: item.time
             size: button.textSize
             color: button.ink
-            font.weight: UI.Style.weightSemiBold
-            font.features: { "tnum": 1 }
+            weight: UI.Style.weightSemiBold
         }
 
         Column {

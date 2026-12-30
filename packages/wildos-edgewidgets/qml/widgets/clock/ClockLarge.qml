@@ -30,18 +30,43 @@ Column {
             spacing: 2
 
             Row {
+                id: reading
+
+                // The largest size at which the time and its seconds both fit
+                // beside the dial: at full size the seconds ran off the edge
+                // of the card (#769). Whole pixels per digit can make the
+                // smaller time up to 4 px wider than its share.
+                readonly property real fullSize: face.owner.twelveHour ? 25 : 30
+                readonly property real wanted: fullTime.implicitWidth + spacing + seconds.implicitWidth
+                readonly property real fit: wanted > parent.width ? (parent.width - 4) / wanted : 1
+
                 spacing: 4
 
-                Figure {
+                // Never seen: how wide the time is at full size.
+                Item {
+                    opacity: 0
+
+                    UI.SteadyDigits {
+                        id: fullTime
+                        size: reading.fullSize
+                        weight: UI.Style.weightLight
+                        text: time.text
+                        Accessible.ignored: true
+                    }
+                }
+
+                UI.SteadyDigits {
                     id: time
-                    size: face.owner.twelveHour ? 25 : 30
+                    size: reading.fullSize * reading.fit
+                    weight: UI.Style.weightLight
+                    color: EdgeInk.ink
                     text: UI.TimeFormat.withoutMarker(face.owner.now)
                 }
-                UI.Label {
+                UI.SteadyDigits {
+                    id: seconds
                     opacity: face.owner.seconds ? 1 : 0
                     anchors.baseline: time.baseline
                     size: 13
-                    font.features: { "tnum": 1 }
                     color: EdgeInk.faint
                     text: String(face.owner.second).padStart(2, "0")
                 }

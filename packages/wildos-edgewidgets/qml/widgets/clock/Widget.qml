@@ -122,12 +122,11 @@ EdgeWidget {
             }
 
             // Hidden, with their line below, while nothing moves them on.
-            UI.Label {
+            UI.SteadyDigits {
                 visible: !widget.strip
                 opacity: widget.seconds ? 1 : 0
                 anchors.baseline: timeLabel.baseline
                 size: 15
-                font.features: { "tnum": 1 }
                 color: EdgeInk.faint
                 text: String(widget.second).padStart(2, "0")
             }
