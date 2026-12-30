@@ -454,6 +454,16 @@ PageScroll {
                         }
                     ]
                 }
+
+                // The kernel's own limits (the fault_restart hook). Wild OS
+                // never restarts by itself unless somebody asks for it here.
+                OptionRow {
+                    glyph: "shield-round"
+                    title: qsTr("Restart at the first fault in the system")
+                    description: qsTr("Makes some attacks harder. Unsaved work is lost, and a faulty driver can set it off.")
+                    on: page.values.fault_restart === "on"
+                    onSwitched: on => Advanced.set("fault_restart", on)
+                }
             }
         }
 
