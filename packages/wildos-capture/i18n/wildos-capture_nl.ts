@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Annuleren</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Zwart</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Zwart maken</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Dikke pen</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Vastleggen</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 openen</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Vastleggen</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Schermafbeeldingen en schermopnamen</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Slaat op in Afbeeldingen</translation>
         </message>
     </context>
     <context>

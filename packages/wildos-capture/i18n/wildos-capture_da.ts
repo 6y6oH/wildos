@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Annuller</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Sort</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Dæk med sort</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Tyk pen</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Optag</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Åbner %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Skærmbilleder og skærmoptagelser</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Gemmer i Billeder</translation>
         </message>
     </context>
     <context>

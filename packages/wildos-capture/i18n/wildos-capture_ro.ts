@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Anulare</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Negru</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Acoperire cu negru</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Stilou gros</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Capturează</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Se deschide %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Captură</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Capturi și înregistrări de ecran</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Salvează în Imagini</translation>
         </message>
     </context>
     <context>

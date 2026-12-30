@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Atcelt</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Melna</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Aizkrāsot melnu</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Bieza pildspalva</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Tvert</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Notiek %1 atvēršana</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Ekrānuzņēmumi un ekrāna ieraksti</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Saglabā mapē Attēli</translation>
         </message>
     </context>
     <context>

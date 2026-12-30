@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>रद्द करा</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>काळा</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>काळ्या रंगाने झाका</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>जाड पेन</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>कॅप्चर</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 उघडत आहे</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>कॅप्चर</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>स्क्रीनशॉट आणि स्क्रीन रेकॉर्डिंग</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>चित्रे मध्ये जतन करते</translation>
         </message>
     </context>
     <context>

@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Cancel·la</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Negre</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Tapa en negre</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Llapis gruixut</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Captura</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>S'està obrint %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Captura</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Captures i enregistraments de pantalla</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Desa a Imatges</translation>
         </message>
     </context>
     <context>

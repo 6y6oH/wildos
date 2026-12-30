@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Скасувати</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Чорний</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Зафарбувати чорним</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Товсте перо</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Знімок</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Відкриття %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Знімки й записи екрана</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Зберігає в Зображення</translation>
         </message>
     </context>
     <context>

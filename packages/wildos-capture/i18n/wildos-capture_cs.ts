@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Zrušit</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Černá</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Začernit</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Silné pero</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Zachytit</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otevírání %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Snímky a záznamy obrazovky</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Ukládá do složky Obrázky</translation>
         </message>
     </context>
     <context>

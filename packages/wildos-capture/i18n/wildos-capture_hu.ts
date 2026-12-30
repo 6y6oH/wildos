@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Mégse</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Fekete</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Kitakarás feketével</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Vastag toll</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Rögzítés</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 megnyitása</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Rögzítés</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Képernyőképek és képernyőfelvételek</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>A Képek mappába ment</translation>
         </message>
     </context>
     <context>

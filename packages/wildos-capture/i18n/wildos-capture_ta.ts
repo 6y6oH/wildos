@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>கருப்பு</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>கருப்பால் மறை</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>தடித்த பேனா</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>பிடி</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 ஐத் திறக்கிறது</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>திரைப்பிடிப்புகள் மற்றும் திரைப் பதிவுகள்</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>படங்கள் இல் சேமிக்கும்</translation>
         </message>
     </context>
     <context>

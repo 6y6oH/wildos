@@ -9,7 +9,7 @@ import WildOS.UI as UI
 
 // The Capture editor (AppCaptureEdit.dc), opened after every screenshot:
 // the file's name in the title bar; select, pen, highlighter, arrow, box,
-// text, blur and crop, five colours, undo and redo, then Copy, Share and
+// text, blur, black out and crop, six colours, a thick pen, undo and redo, then Copy, Share and
 // Save; the shot centred on a darker ground; its size and what just
 // happened along the foot.
 //
@@ -51,10 +51,12 @@ UI.AppWindow {
 
     property string tool: "arrow"
     property int inkIndex: 0
+    // The pen as thick as a marker.
+    property bool thickPen: false
     readonly property color ink: inks[inkIndex].colour
     // The marks: { kind, colour, width, points } for the pen and
     // highlighter, { from, to } for an arrow, { x, y, w, h } for a box, a
-    // blur and a piece of text (with its `text`), all in picture pixels.
+    // blur, a blacked out part and a piece of text (with its `text`), all in picture pixels.
     property var items: []
     // The part of the picture kept, or null for all of it.
     property var cropRect: null
@@ -81,7 +83,8 @@ UI.AppWindow {
         { name: qsTr("Amber"), colour: "#ffc46a" },
         { name: qsTr("Green"), colour: "#5fd38d" },
         { name: qsTr("Blue"), colour: UI.Style.dark ? "#8fb4ff" : "#3563d8" },
-        { name: qsTr("White"), colour: "#ffffff" }
+        { name: qsTr("White"), colour: "#ffffff" },
+        { name: qsTr("Black"), colour: "#000000" }
     ]
     readonly property var tools: [
         { id: "select", name: qsTr("Select") },
@@ -91,6 +94,7 @@ UI.AppWindow {
         { id: "box", name: qsTr("Box") },
         { id: "text", name: qsTr("Text") },
         { id: "blur", name: qsTr("Blur") },
+        { id: "blackout", name: qsTr("Black out") },
         { id: "crop", name: qsTr("Crop") }
     ]
 
@@ -457,118 +461,170 @@ UI.AppWindow {
                 color: UI.Style.divider
             }
 
+            TextMetrics {
+                id: copyWord
+                font.family: UI.Style.fontFamily
+                font.pixelSize: 13
+                text: qsTr("Copy")
+            }
+            TextMetrics {
+                id: shareWord
+                font: copyWord.font
+                text: qsTr("Share")
+            }
+            TextMetrics {
+                id: saveWord
+                font.family: UI.Style.fontFamily
+                font.pixelSize: 13
+                font.weight: UI.Style.weightSemiBold
+                text: qsTr("Save")
+            }
+
             RowLayout {
+                id: bar
                 anchors.fill: parent
                 anchors.leftMargin: 12
                 anchors.rightMargin: 12
                 spacing: 4
 
-                Repeater {
-                    model: win.tools
-                    delegate: ToolButton {
-                        required property var modelData
-                        tool: true
-                        iconName: modelData.id
-                        tip: modelData.name
-                        active: win.tool === modelData.id
-                        onClicked: win.setTool(modelData.id)
-                    }
-                }
+                // In a narrow window or a wordy language, first Copy and
+                // Share and then Save show their icon alone, so nothing runs
+                // off the end.
+                readonly property real saveWidth: saveWord.advanceWidth + 55
+                readonly property bool narrow: width < tools.implicitWidth + copyWord.advanceWidth + shareWord.advanceWidth + 86 + saveWidth + 24
+                readonly property bool tight: width < tools.implicitWidth + 68 + saveWidth + 24
 
-                Divider {}
-
-                Row {
-                    Layout.leftMargin: 8
-                    Layout.rightMargin: 8
-                    spacing: 10
+                RowLayout {
+                    id: tools
+                    spacing: 4
 
                     Repeater {
-                        model: win.inks
-                        delegate: T.Button {
-                            id: swatch
+                        model: win.tools
+                        delegate: ToolButton {
                             required property var modelData
-                            required property int index
-                            readonly property bool current: win.inkIndex === index
-                            width: 18
-                            height: 18
-                            hoverEnabled: true
-                            focusPolicy: Qt.StrongFocus
-                            Accessible.name: modelData.name
-                            Accessible.role: Accessible.RadioButton
-                            onClicked: {
-                                win.inkIndex = index;
-                                if (win.tool === "select" && win.selectedIndex >= 0) {
-                                    const list = win.items.slice();
-                                    const changed = Object.assign({}, list[win.selectedIndex]);
-                                    changed.colour = modelData.colour;
-                                    list[win.selectedIndex] = changed;
-                                    win.commit(list, win.cropRect);
-                                }
-                            }
+                            tool: true
+                            iconName: modelData.id
+                            tip: modelData.name
+                            active: win.tool === modelData.id
+                            onClicked: win.setTool(modelData.id)
+                        }
+                    }
 
-                            background: Item {
-                                // The ring round the colour in use, 2px off it.
-                                Rectangle {
-                                    anchors.centerIn: parent
-                                    width: 26
-                                    height: 26
-                                    radius: 13
-                                    visible: swatch.current || swatch.visualFocus
-                                    color: "transparent"
-                                    border.width: 2
-                                    border.color: swatch.visualFocus && !swatch.current ? UI.Style.accent : swatch.modelData.colour
-                                }
-                                Rectangle {
-                                    anchors.fill: parent
-                                    radius: 9
-                                    color: swatch.modelData.colour
-                                    border.width: swatch.index === 4 || swatch.hovered ? 1 : 0
-                                    border.color: UI.Style.borderControl
-                                }
-                            }
-                            contentItem: Item {}
+                    Divider {}
 
-                            UI.Tooltip {
-                                text: swatch.modelData.name
-                                visible: swatch.hovered
+                    Row {
+                        Layout.leftMargin: 8
+                        Layout.rightMargin: 8
+                        spacing: 10
+
+                        Repeater {
+                            model: win.inks
+                            delegate: T.Button {
+                                id: swatch
+                                required property var modelData
+                                required property int index
+                                readonly property bool current: win.inkIndex === index
+                                width: 18
+                                height: 18
+                                hoverEnabled: true
+                                focusPolicy: Qt.StrongFocus
+                                Accessible.name: modelData.name
+                                Accessible.role: Accessible.RadioButton
+                                onClicked: {
+                                    win.inkIndex = index;
+                                    // Blur and black out have no colour to change.
+                                    if (win.tool === "select" && win.selectedIndex >= 0 && win.items[win.selectedIndex].colour !== undefined) {
+                                        const list = win.items.slice();
+                                        const changed = Object.assign({}, list[win.selectedIndex]);
+                                        changed.colour = modelData.colour;
+                                        list[win.selectedIndex] = changed;
+                                        win.commit(list, win.cropRect);
+                                    }
+                                }
+
+                                background: Item {
+                                    // The ring round the colour in use, 2px off it.
+                                    Rectangle {
+                                        anchors.centerIn: parent
+                                        width: 26
+                                        height: 26
+                                        radius: 13
+                                        visible: swatch.current || swatch.visualFocus
+                                        color: "transparent"
+                                        border.width: 2
+                                        border.color: swatch.visualFocus && !swatch.current ? UI.Style.accent
+                                            : swatch.index >= 4 ? UI.Style.inkMuted : swatch.modelData.colour
+                                    }
+                                    Rectangle {
+                                        anchors.fill: parent
+                                        radius: 9
+                                        color: swatch.modelData.colour
+                                        border.width: swatch.index >= 4 || swatch.hovered ? 1 : 0
+                                        border.color: UI.Style.borderControl
+                                    }
+                                }
+                                contentItem: Item {}
+
+                                UI.Tooltip {
+                                    text: swatch.modelData.name
+                                    visible: swatch.hovered
+                                }
                             }
                         }
                     }
-                }
 
-                Divider {}
+                    ToolButton {
+                        tool: true
+                        iconName: "thickness"
+                        tip: qsTr("Thick pen")
+                        active: win.thickPen
+                        Accessible.checkable: true
+                        Accessible.checked: win.thickPen
+                        onClicked: {
+                            win.thickPen = !win.thickPen;
+                            // Asking for the thick pen is asking for the pen.
+                            if (win.thickPen) {
+                                win.setTool("pen");
+                            }
+                        }
+                    }
 
-                ToolButton {
-                    iconName: "undo"
-                    tip: qsTr("Undo (Ctrl+Z)")
-                    enabled: win.past.length > 0 || win.typing
-                    onClicked: win.undo()
-                }
-                ToolButton {
-                    iconName: "redo"
-                    tip: qsTr("Redo (Ctrl+Y)")
-                    enabled: win.future.length > 0
-                    onClicked: win.redo()
+                    Divider {}
+
+                    ToolButton {
+                        iconName: "undo"
+                        tip: qsTr("Undo (Ctrl+Z)")
+                        enabled: win.past.length > 0 || win.typing
+                        onClicked: win.undo()
+                    }
+                    ToolButton {
+                        iconName: "redo"
+                        tip: qsTr("Redo (Ctrl+Y)")
+                        enabled: win.future.length > 0
+                        onClicked: win.redo()
+                    }
                 }
 
                 Item { Layout.fillWidth: true }
 
                 ToolButton {
                     iconName: "copy"
-                    text: qsTr("Copy")
+                    text: bar.narrow ? "" : copyWord.text
+                    tip: bar.narrow ? copyWord.text : ""
                     onClicked: win.copy()
                 }
                 ToolButton {
                     iconName: "share"
-                    text: qsTr("Share")
+                    text: bar.narrow ? "" : shareWord.text
+                    tip: bar.narrow ? shareWord.text : ""
                     onClicked: win.share()
                 }
                 ToolButton {
                     Layout.leftMargin: 6
                     primary: true
                     iconName: "save"
-                    text: qsTr("Save")
-                    tip: win.scanPage ? "" : qsTr("Save") + " (Ctrl+S)"
+                    text: bar.tight ? "" : saveWord.text
+                    tip: !win.scanPage ? saveWord.text + " (Ctrl+S)" : bar.tight ? saveWord.text : ""
                     onClicked: win.scanPage ? win.save(null) : win.saveAs()
                 }
             }
@@ -670,6 +726,8 @@ UI.AppWindow {
                     Item {
                         id: paper
                         anchors.fill: parent
+                        readonly property var shown: win.drawing ? win.items.concat([win.drawing]) : win.items
+                        readonly property int lastBlur: shown.reduce((last, item, i) => item.kind === "blur" ? i : last, -1)
 
                         Image {
                             id: base
@@ -679,11 +737,17 @@ UI.AppWindow {
                         }
 
                         Repeater {
-                            model: win.drawing ? win.items.concat([win.drawing]) : win.items
+                            model: paper.shown
 
                             delegate: Item {
                                 id: mark
                                 required property var modelData
+                                required property int index
+                                // Blur redraws the picture itself in blocks, so a
+                                // blur drawn over a blacked out part would bring
+                                // what is under it back. Black always goes above
+                                // every blur.
+                                z: modelData.kind === "blackout" ? Math.max(index, paper.lastBlur + 0.5) : index
                                 width: paper.width
                                 height: paper.height
 
@@ -693,7 +757,8 @@ UI.AppWindow {
                                         : mark.modelData.kind === "arrow" ? arrowShape
                                         : mark.modelData.kind === "box" ? boxShape
                                         : mark.modelData.kind === "text" ? textShape
-                                        : mark.modelData.kind === "blur" ? blurShape : null
+                                        : mark.modelData.kind === "blur" ? blurShape
+                                        : mark.modelData.kind === "blackout" ? blackoutShape : null
                                 }
 
                                 Component {
@@ -777,6 +842,21 @@ UI.AppWindow {
                                                 font.pixelSize: mark.modelData.size
                                                 font.weight: UI.Style.weightBold
                                             }
+                                        }
+                                    }
+                                }
+
+                                // Out to whole pixels, so none along the edge
+                                // keeps part of what was there.
+                                Component {
+                                    id: blackoutShape
+                                    Item {
+                                        Rectangle {
+                                            x: Math.floor(mark.modelData.x)
+                                            y: Math.floor(mark.modelData.y)
+                                            width: Math.ceil(mark.modelData.x + mark.modelData.w) - x
+                                            height: Math.ceil(mark.modelData.y + mark.modelData.h) - y
+                                            color: "#000000"
                                         }
                                     }
                                 }
@@ -882,7 +962,7 @@ UI.AppWindow {
                                 }
                                 case "pen":
                                 case "highlighter":
-                                    win.drawing = { kind: win.tool, colour: win.ink, width: (win.tool === "highlighter" ? 16 : 4) * win.unit, points: [p] };
+                                    win.drawing = { kind: win.tool, colour: win.ink, width: (win.tool === "highlighter" ? 16 : win.thickPen ? 20 : 4) * win.unit, points: [p] };
                                     break;
                                 case "arrow":
                                     win.drawing = { kind: "arrow", colour: win.ink, width: 5 * win.unit, from: p, to: p };
@@ -891,7 +971,8 @@ UI.AppWindow {
                                     win.drawing = { kind: "box", colour: win.ink, width: 4 * win.unit, x: p.x, y: p.y, w: 0, h: 0 };
                                     break;
                                 case "blur":
-                                    win.drawing = { kind: "blur", x: p.x, y: p.y, w: 0, h: 0 };
+                                case "blackout":
+                                    win.drawing = { kind: win.tool, x: p.x, y: p.y, w: 0, h: 0 };
                                     break;
                                 case "text":
                                     win.startText(p);

@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>취소</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>검정</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>검게 가리기</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>굵은 펜</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>캡처</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 여는 중</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>스크린샷 및 화면 녹화</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>사진에 저장</translation>
         </message>
     </context>
     <context>

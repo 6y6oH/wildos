@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>أسود</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>تغطية بالأسود</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>قلم سميك</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>التقاط</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>جارٍ فتح %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>لقطات الشاشة وتسجيلات الشاشة</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>يحفظ في الصور</translation>
         </message>
     </context>
     <context>

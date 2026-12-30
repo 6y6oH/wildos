@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Annulla</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Nero</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Copri di nero</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Penna spessa</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Cattura</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Apertura di %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Acquisisci</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Screenshot e registrazioni dello schermo</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Salva in Immagini</translation>
         </message>
     </context>
     <context>

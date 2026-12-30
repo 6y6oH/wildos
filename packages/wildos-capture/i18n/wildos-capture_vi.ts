@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Hủy</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Đen</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Bôi đen</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Bút dày</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Chụp</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Đang mở %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Ảnh chụp màn hình và bản ghi màn hình</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Lưu vào Ảnh</translation>
         </message>
     </context>
     <context>

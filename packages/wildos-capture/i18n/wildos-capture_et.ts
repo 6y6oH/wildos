@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Loobu</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Must</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Kata mustaga</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Jäme pliiats</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Jäädvusta</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 avamine</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Ekraanipildid ja ekraanisalvestised</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Salvestab kausta Pildid</translation>
         </message>
     </context>
     <context>

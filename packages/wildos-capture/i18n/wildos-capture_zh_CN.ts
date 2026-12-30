@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>取消</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>黑色</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>涂黑</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>粗笔</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>捕获</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>正在打开 %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>截图和屏幕录制</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>保存到“图片”</translation>
         </message>
     </context>
     <context>

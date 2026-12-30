@@ -249,31 +249,24 @@
             <source>Zoom, %1</source>
             <translation>Zoom, %1</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Noir</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Masquer en noir</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Stylo épais</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Capturer</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Ouverture de %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Captures et enregistrements d'écran</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Enregistre dans Images</translation>
         </message>
     </context>
     <context>

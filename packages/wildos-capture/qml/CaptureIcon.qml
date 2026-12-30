@@ -29,7 +29,7 @@ Item {
         ShapePath {
             strokeColor: icon.color
             strokeWidth: icon.strokeWidth
-            fillColor: "transparent"
+            fillColor: CaptureIcons.solid.includes(icon.name) ? icon.color : "transparent"
             capStyle: ShapePath.RoundCap
             joinStyle: ShapePath.RoundJoin
             PathSvg {

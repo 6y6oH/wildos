@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Άκυρο</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Μαύρο</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Κάλυψη με μαύρο</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Χοντρή πένα</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Λήψη</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Άνοιγμα του %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Στιγμιότυπα και εγγραφές οθόνης</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Αποθηκεύει στο Εικόνες</translation>
         </message>
     </context>
     <context>

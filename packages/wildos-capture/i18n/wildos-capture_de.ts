@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Abbrechen</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Schwarz</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Schwärzen</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Dicker Stift</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Aufnehmen</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 wird geöffnet</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Aufnehmen</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Screenshots und Bildschirmaufnahmen</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Speichert in Bilder</translation>
         </message>
     </context>
     <context>

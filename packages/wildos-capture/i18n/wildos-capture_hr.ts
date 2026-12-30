@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Odustani</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Crna</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Zacrni</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Debela olovka</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Snimi</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Otvaranje %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Snimke zaslona i videozapisi zaslona</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Sprema u Slike</translation>
         </message>
     </context>
     <context>

@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Peruuta</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Musta</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Peitä mustalla</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Paksu kynä</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Kaappaa</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Avataan %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Kuvakaappaukset ja näyttötallenteet</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Tallentaa kansioon Kuvat</translation>
         </message>
     </context>
     <context>

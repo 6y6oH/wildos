@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>నలుపు</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>నలుపుతో కప్పు</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>మందమైన పెన్</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>క్యాప్చర్</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 తెరవబడుతోంది</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>క్యాప్చర్</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>స్క్రీన్‌షాట్‌లు మరియు స్క్రీన్ రికార్డింగ్‌లు</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>చిత్రాలులో సేవ్ చేస్తుంది</translation>
         </message>
     </context>
     <context>

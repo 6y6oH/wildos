@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Prekliči</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Črna</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Počrni</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Debelo pisalo</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Zajemi</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Odpiranje %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Posnetki zaslona in videoposnetki zaslona</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Shrani v Slike</translation>
         </message>
     </context>
     <context>

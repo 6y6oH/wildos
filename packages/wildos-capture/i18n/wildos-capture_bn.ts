@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>বাতিল</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>কালো</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>কালো করে ঢাকুন</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>মোটা কলম</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>ক্যাপচার</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 খোলা হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>স্ক্রিনশট ও স্ক্রিন রেকর্ডিং</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>ছবি-তে সংরক্ষণ করে</translation>
         </message>
     </context>
     <context>

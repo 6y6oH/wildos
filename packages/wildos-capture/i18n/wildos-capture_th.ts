@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>สีดำ</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>ปิดทับด้วยสีดำ</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>ปากกาหนา</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>จับภาพ</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>กำลังเปิด %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>ภาพหน้าจอและการบันทึกหน้าจอ</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>บันทึกไปที่ รูปภาพ</translation>
         </message>
     </context>
     <context>

@@ -6,6 +6,8 @@ import QtQuick
 // boards (AppCapture.dc, AppCaptureEdit.dc, CaptureScan.dc). Anything not here comes from
 // WildOS.UI Icons.
 QtObject {
+    // Drawn solid; every other icon is lines only.
+    readonly property var solid: ["blackout"]
     readonly property var paths: ({
         "area": "M5 3a2 2 0 0 0 -2 2M19 3a2 2 0 0 1 2 2M21 19a2 2 0 0 1 -2 2M5 21a2 2 0 0 1 -2 -2M9 3h1M9 21h1M14 3h1M14 21h1M3 9v1M21 9v1M3 14v1M21 14v1",
         "window": "M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2V6a2 2 0 0 1 2 -2zM10 4v4M2 8h20M6 4v4",
@@ -28,6 +30,8 @@ QtObject {
         "box": "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2z",
         "text": "M4 7V4h16v3M9 20h6M12 4v16",
         "blur": "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2zM3 9h18M3 15h18M9 3v18M15 3v18",
+        "blackout": "M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1V7a1 1 0 0 1 1 -1z",
+        "thickness": "M4 5h16M4 11h16M4 12h16M4 18h16M4 19h16M4 20h16",
         "crop": "M6 2v14a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0 -2 -2H2",
         "undo": "M9 14L4 9l5 -5M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1 -5.5 5.5H11",
         "redo": "M15 14l5 -5l-5 -5M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13",

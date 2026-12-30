@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Отмена</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Чёрный</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Закрасить чёрным</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Толстое перо</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Снимок</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Открытие %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Снимки и записи экрана</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Сохраняет в «Изображения»</translation>
         </message>
     </context>
     <context>

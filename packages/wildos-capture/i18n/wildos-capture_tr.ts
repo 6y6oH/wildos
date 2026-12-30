@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>İptal</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Siyah</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Karart</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Kalın kalem</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Yakala</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 açılıyor</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Ekran görüntüleri ve ekran kayıtları</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Resimler'e kaydeder</translation>
         </message>
     </context>
     <context>

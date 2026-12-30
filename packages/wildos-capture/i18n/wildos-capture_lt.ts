@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Atšaukti</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Juoda</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Užtušuoti</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Storas rašiklis</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Užfiksuoti</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Atidaroma %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Ekrano kopijos ir ekrano įrašai</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Įrašo į Paveikslėliai</translation>
         </message>
     </context>
     <context>

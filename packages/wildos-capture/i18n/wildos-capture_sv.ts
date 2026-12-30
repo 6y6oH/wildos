@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Avbryt</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Svart</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Svärta över</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Tjock penna</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Fånga</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Öppnar %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Skärmbilder och skärminspelningar</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Sparar i Bilder</translation>
         </message>
     </context>
     <context>

@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>Kanselahin</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>Itim</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>Takpan ng itim</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>Makapal na pen</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>Kunan</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>Binubuksan ang %1</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>Mga screenshot at screen recording</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>Nagse-save sa Mga Larawan</translation>
         </message>
     </context>
     <context>

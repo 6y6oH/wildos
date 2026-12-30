@@ -249,31 +249,24 @@
             <source>Cancel</source>
             <translation>キャンセル</translation>
         </message>
+        <message>
+            <source>Black</source>
+            <translation>黒</translation>
+        </message>
+        <message>
+            <source>Black out</source>
+            <translation>黒塗り</translation>
+        </message>
+        <message>
+            <source>Thick pen</source>
+            <translation>太いペン</translation>
+        </message>
     </context>
     <context>
         <name>Flash</name>
         <message>
             <source>Capture</source>
             <translation>キャプチャ</translation>
-        </message>
-    </context>
-    <context>
-        <name>Main</name>
-        <message>
-            <source>Opening %1</source>
-            <translation>%1 を開いています</translation>
-        </message>
-        <message>
-            <source>Capture</source>
-            <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Screenshots and screen recordings</source>
-            <translation>スクリーンショットと画面録画</translation>
-        </message>
-        <message>
-            <source>Saves to Pictures</source>
-            <translation>ピクチャに保存</translation>
         </message>
     </context>
     <context>
