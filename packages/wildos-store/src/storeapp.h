@@ -216,6 +216,10 @@ public:
     Q_INVOKABLE bool open();
     // Only for an app Start lists (inStart).
     Q_INVOKABLE bool pinnedToStart() const;
+    // Only for an app Start lists that has no shortcut on the desktop yet,
+    // from here, from Start or put there by hand.
+    Q_INVOKABLE bool canAddToDesktop() const;
+    Q_INVOKABLE QString desktopId() const;
     Q_INVOKABLE bool pinToStart(bool pinned);
     Q_INVOKABLE void useSource(const QString &source);
     Q_INVOKABLE void useRemote(const QString &remote);
@@ -228,7 +232,6 @@ Q_SIGNALS:
     void stateChanged();
 
 private:
-    QString desktopId() const;
     QString serviceName() const;
     QString flatpakOverridePath() const;
 

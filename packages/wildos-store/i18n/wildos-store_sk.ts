@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Nainštalovaná verzia %1, v obchode Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Pridať na pracovnú plochu</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Zachovajte všetko, čo robíte.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Ponuka Štart nebola dostupná, takže sa nič nepripnulo. Skúste to znova o chvíľu.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 je na pracovnej ploche</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Odkaz sa nepodarilo umiestniť na pracovnú plochu. Skúste to znova o chvíľu.</translation>
         </message>
     </context>
     <context>

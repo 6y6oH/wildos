@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Установлена версия %1, в Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Добавить на рабочий стол</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Не удалось связаться с меню «Пуск», поэтому ничего не закреплено. Повторите попытку через мгновение.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 на рабочем столе</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Не удалось поместить ярлык на рабочий стол. Повторите попытку чуть позже.</translation>
         </message>
     </context>
     <context>

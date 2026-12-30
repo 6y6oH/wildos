@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Paigaldatud versioon %1, Store'is %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Lisa töölauale</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Säilita kõik, mida teed.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Startiga ei saanud ühendust, seega midagi ei kinnitatud. Proovi hetke pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 on töölaual</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Otseteed ei saanud töölauale panna. Proovi hetke pärast uuesti.</translation>
         </message>
     </context>
     <context>

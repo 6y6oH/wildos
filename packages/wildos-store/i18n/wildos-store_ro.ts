@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versiunea %1 instalată, %2 în Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Adăugare pe desktop</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Start nu a putut fi accesat, deci nu s-a fixat nimic. Încercați din nou peste puțin timp.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 este pe desktop</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Comanda rapidă nu a putut fi pusă pe desktop. Încercați din nou peste câteva momente.</translation>
         </message>
     </context>
     <context>

@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Naka-install ang bersyon %1, %2 sa Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Idagdag sa desktop</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Hindi maabot ang Start, kaya walang na-pin. Subukan ulit sandali.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>Nasa desktop na ang %1</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Hindi mailagay ang shortcut sa desktop. Subukan ulit maya-maya.</translation>
         </message>
     </context>
     <context>

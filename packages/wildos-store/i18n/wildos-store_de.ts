@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Version %1 installiert, %2 im Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Zum Desktop hinzufügen</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Behalten Sie alles, was Sie tun.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Start war nicht erreichbar, daher wurde nichts angeheftet. Versuchen Sie es gleich noch einmal.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 ist auf dem Desktop</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Die Verknüpfung konnte nicht auf dem Desktop abgelegt werden. Versuchen Sie es gleich noch einmal.</translation>
         </message>
     </context>
     <context>

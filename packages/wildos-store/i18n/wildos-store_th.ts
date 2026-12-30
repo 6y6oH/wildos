@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>ติดตั้งเวอร์ชัน %1 อยู่ ใน Store มี %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>เพิ่มไปยังเดสก์ท็อป</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>ไม่สามารถเข้าถึง เริ่ม ได้ จึงไม่ได้ปักหมุดอะไร ลองอีกครั้งในอีกสักครู่</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 อยู่บนเดสก์ท็อปแล้ว</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>วางทางลัดบนเดสก์ท็อปไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
     </context>
     <context>

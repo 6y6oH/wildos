@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Εγκατεστημένη έκδοση %1, στο Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Προσθήκη στην επιφάνεια εργασίας</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Δεν ήταν δυνατή η πρόσβαση στην Έναρξη, επομένως δεν καρφιτσώθηκε τίποτα. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>Το %1 βρίσκεται στην επιφάνεια εργασίας</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η τοποθέτηση της συντόμευσης στην επιφάνεια εργασίας. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
     </context>
     <context>

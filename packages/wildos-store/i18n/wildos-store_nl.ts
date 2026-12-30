@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versie %1 geïnstalleerd, %2 in de Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Toevoegen aan bureaublad</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Houd alles wat je doet.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Start was niet bereikbaar, dus er is niets vastgemaakt. Probeer het zo meteen opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 staat op het bureaublad</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>De snelkoppeling kon niet op het bureaublad worden gezet. Probeer het zo opnieuw.</translation>
         </message>
     </context>
     <context>

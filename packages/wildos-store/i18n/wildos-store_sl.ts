@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Nameščena različica %1, v trgovini Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Dodaj na namizje</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Obdržite vse, kar počnete.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Začetka ni bilo mogoče doseči, zato nič ni bilo pripeto. Poskusite znova čez trenutek.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 je na namizju</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Bližnjice ni bilo mogoče postaviti na namizje. Čez trenutek poskusite znova.</translation>
         </message>
     </context>
     <context>

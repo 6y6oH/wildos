@@ -32,10 +32,30 @@ PageFlick {
         onTriggered: page.checkGaveUp = true
     }
 
-    Component.onCompleted: if (app) app.loadDetails()
+    // "Add to desktop" beside Open, until there is a shortcut. The desktop
+    // can change while the Store is in the background, so it is looked at
+    // again each time its window comes forward.
+    property bool offerDesktop: false
+    readonly property bool windowActive: Window.active
+    function checkDesktop() {
+        offerDesktop = !!app && app.installed && !working && app.canAddToDesktop();
+    }
+    onWindowActiveChanged: if (windowActive) checkDesktop()
+    onWorkingChanged: checkDesktop()
+    onAppChanged: checkDesktop()
+
+    Component.onCompleted: {
+        if (app) {
+            app.loadDetails();
+        }
+        checkDesktop();
+    }
 
     Connections {
         target: page.app
+        function onStateChanged() {
+            page.checkDesktop();
+        }
         function onDataChanged() {
             page.app.loadDetails();
         }
@@ -119,6 +139,23 @@ PageFlick {
                     big: true
                     app: page.app
                     onLanded: if (!UI.Style.reducedMotion) bounce.to = 1.07
+                }
+
+                PillButton {
+                    visible: page.offerDesktop
+                    Layout.alignment: Qt.AlignVCenter
+                    big: true
+                    text: qsTr("Add to desktop")
+                    onClicked: {
+                        const byKeyboard = visualFocus;
+                        if (page.store.addToDesktop(page.app)) {
+                            // It goes now, so the keyboard moves to Open.
+                            if (byKeyboard) {
+                                button.forceActiveFocus(Qt.TabFocusReason);
+                            }
+                            page.checkDesktop();
+                        }
+                    }
                 }
 
                 // Beside the ring while it works: what is happening, how far

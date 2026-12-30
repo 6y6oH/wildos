@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Instalēta versija %1, Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Pievienot darbvirsmai</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Paturiet visu, ko darāt.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Izvēlnei Sākums nevarēja piekļūt, tāpēc nekas netika piesprausts. Mēģiniet vēlreiz pēc brīža.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 ir uz darbvirsmas</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Saīsni nevarēja novietot uz darbvirsmas. Pēc brīža mēģiniet vēlreiz.</translation>
         </message>
     </context>
     <context>

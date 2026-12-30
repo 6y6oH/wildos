@@ -528,6 +528,26 @@ bool StoreApp::pinToStart(bool pinned)
     return startPins("UnlinkResourceFromActivity", pin).type() == QDBusMessage::ReplyMessage;
 }
 
+bool StoreApp::canAddToDesktop() const
+{
+    if (!canOpen() || !inStart()) {
+        return false;
+    }
+    const QString id = desktopId();
+    const QString entry = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, id);
+    const QString desktop = QStandardPaths::writableLocation(QStandardPaths::DesktopLocation);
+    if (entry.isEmpty() || desktop.isEmpty() || QDir::cleanPath(desktop) == QDir::homePath()) {
+        return false;
+    }
+    // Start's "Add to desktop" leaves a link to the app's entry, which may
+    // have been renamed since. A plain file by the entry's name is a copy
+    // somebody made.
+    const QFileInfoList shortcuts = QDir(desktop).entryInfoList({QStringLiteral("*.desktop")}, QDir::Files | QDir::Hidden);
+    return std::none_of(shortcuts.cbegin(), shortcuts.cend(), [&](const QFileInfo &file) {
+        return file.fileName() == id || (file.isSymLink() && file.canonicalFilePath() == QFileInfo(entry).canonicalFilePath());
+    });
+}
+
 bool StoreApp::unsandboxed() const
 {
     const Record *r = m_catalog->record(m_key);

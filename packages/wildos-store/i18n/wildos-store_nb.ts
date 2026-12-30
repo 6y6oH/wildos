@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versjon %1 er installert, %2 i Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Legg til på skrivebordet</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Behold alt du gjør.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Fikk ikke kontakt med Start, så ingenting ble festet. Prøv igjen om et øyeblikk.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 er på skrivebordet</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Snarveien kunne ikke legges på skrivebordet. Prøv igjen om et øyeblikk.</translation>
         </message>
     </context>
     <context>

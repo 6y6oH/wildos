@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Instalirana verzija %1, u Storeu %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Dodaj na radnu površinu</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Zadržite sve što radite.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Start nije bio dostupan, pa ništa nije prikvačeno. Pokušajte ponovno za trenutak.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 je na radnoj površini</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Prečac nije bilo moguće staviti na radnu površinu. Pokušajte ponovno za koji trenutak.</translation>
         </message>
     </context>
     <context>

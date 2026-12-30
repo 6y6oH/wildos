@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versió %1 instal·lada, %2 a Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Afegeix a l'escriptori</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Conserva tot el que fas.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>No s'ha pogut accedir a Inici, així que no s'ha fixat res. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 és a l'escriptori</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>No s'ha pogut posar la drecera a l'escriptori. Torna-ho a provar d'aquí a un moment.</translation>
         </message>
     </context>
     <context>

@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>已安装版本 %1，Store 中为 %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>添加到桌面</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>无法连接到“开始”，因此未固定任何内容。请稍后重试。</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 已在桌面上</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>无法将快捷方式放到桌面上。请稍后重试。</translation>
         </message>
     </context>
     <context>

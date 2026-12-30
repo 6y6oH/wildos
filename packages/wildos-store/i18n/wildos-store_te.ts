@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>వెర్షన్ %1 ఇన్‌స్టాల్ అయింది, Storeలో %2 ఉంది</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>డెస్క్‌టాప్‌కు జోడించు</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>ప్రారంభాన్ని చేరుకోవడం సాధ్యం కాలేదు, కాబట్టి ఏదీ పిన్ చేయబడలేదు. కొద్దిసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 డెస్క్‌టాప్‌పై ఉంది</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>షార్ట్‌కట్‌ను డెస్క్‌టాప్‌పై ఉంచలేకపోయాం. కాసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>

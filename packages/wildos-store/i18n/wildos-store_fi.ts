@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versio %1 asennettu, Storessa %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Lisää työpöydälle</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Käynnistä-valikkoon ei saatu yhteyttä, joten mitään ei kiinnitetty. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 on työpöydällä</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Pikakuvaketta ei voitu lisätä työpöydälle. Yritä hetken kuluttua uudelleen.</translation>
         </message>
     </context>
     <context>

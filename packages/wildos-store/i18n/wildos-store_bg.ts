@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Инсталирана версия %1, в Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Добавяне към работния плот</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>До Старт не можа да се стигне, затова нищо не беше закачено. Опитайте отново след малко.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 е на работния плот</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Прекият път не можа да бъде поставен на работния плот. Опитайте отново след малко.</translation>
         </message>
     </context>
     <context>

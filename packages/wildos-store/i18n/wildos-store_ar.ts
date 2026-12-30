@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>الإصدار المثبّت %1، وفي Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>إضافة إلى سطح المكتب</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>تعذر الوصول إلى ابدأ، لذلك لم يُثبَّت شيء. حاول مرة أخرى بعد قليل.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 الآن على سطح المكتب</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>تعذر وضع الاختصار على سطح المكتب. حاول مرة أخرى بعد قليل.</translation>
         </message>
     </context>
     <context>

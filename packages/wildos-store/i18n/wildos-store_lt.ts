@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Įdiegta versija %1, Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Pridėti prie darbalaukio</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Pradžios pasiekti nepavyko, todėl niekas neprisegta. Bandykite dar kartą po akimirkos.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 yra darbalaukyje</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Nuorodos nepavyko pridėti prie darbalaukio. Po akimirkos bandykite dar kartą.</translation>
         </message>
     </context>
     <context>

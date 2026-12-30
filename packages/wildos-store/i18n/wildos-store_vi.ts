@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Đã cài phiên bản %1, trong Store là %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Thêm vào màn hình nền</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Không kết nối được với Bắt đầu nên chưa ghim gì. Hãy thử lại sau giây lát.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 đã có trên màn hình nền</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Không thể đặt lối tắt trên màn hình nền. Hãy thử lại sau giây lát.</translation>
         </message>
     </context>
     <context>

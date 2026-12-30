@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Telepített verzió: %1, a Store-ban: %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Hozzáadás az asztalhoz</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Tartsa meg mindent, amit csinál.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>A Start menü nem érhető el, ezért semmi nem lett rögzítve. Próbálja újra egy pillanat múlva.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>A(z) %1 az asztalon van</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>A parancsikont nem sikerült az asztalra tenni. Próbálja újra egy kis idő múlva.</translation>
         </message>
     </context>
     <context>

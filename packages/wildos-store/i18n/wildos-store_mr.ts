@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>आवृत्ती %1 इंस्टॉल आहे, Store मध्ये %2 आहे</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>डेस्कटॉपवर जोडा</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>प्रारंभपर्यंत पोहोचता आले नाही, म्हणून काहीही पिन झाले नाही. थोड्या वेळाने पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 डेस्कटॉपवर आहे</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>शॉर्टकट डेस्कटॉपवर ठेवता आला नाही. थोड्या वेळाने पुन्हा प्रयत्न करा.</translation>
         </message>
     </context>
     <context>

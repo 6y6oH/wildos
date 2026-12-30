@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>সংস্করণ %1 ইনস্টল করা আছে, Store-এ আছে %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>ডেস্কটপে যোগ করুন</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>শুরুর নাগাল পাওয়া যায়নি, তাই কিছু পিন করা হয়নি। একটু পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 ডেস্কটপে আছে</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>শর্টকাটটি ডেস্কটপে রাখা যায়নি। একটু পরে আবার চেষ্টা করুন।</translation>
         </message>
     </context>
     <context>

@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>설치된 버전 %1, Store 버전 %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>바탕 화면에 추가</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>시작에 연결할 수 없어서 고정된 항목이 없습니다. 잠시 후에 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1이(가) 바탕 화면에 있습니다</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>바로 가기를 바탕 화면에 추가하지 못했습니다. 잠시 후 다시 시도하세요.</translation>
         </message>
     </context>
     <context>

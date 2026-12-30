@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versi %1 dipasang, %2 dalam Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Tambah pada desktop</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Kekalkan semua yang anda lakukan.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Mula tidak dapat dicapai, jadi tiada apa-apa yang disematkan. Cuba lagi sebentar lagi.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 ada pada desktop</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Pintasan tidak dapat diletakkan pada desktop. Cuba lagi sebentar nanti.</translation>
         </message>
     </context>
     <context>

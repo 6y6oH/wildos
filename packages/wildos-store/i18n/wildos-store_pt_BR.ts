@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Versão %1 instalada, %2 na Store</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Adicionar à área de trabalho</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Mantenha tudo o que você faz.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Não foi possível acessar o Iniciar, então nada foi fixado. Tente novamente em instantes.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 está na área de trabalho</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Não foi possível colocar o atalho na área de trabalho. Tente novamente daqui a pouco.</translation>
         </message>
     </context>
     <context>

@@ -212,6 +212,13 @@ UI.AppWindow {
         toast.note(qsTr("Link copied"));
     }
 
+    // The same shortcut Start's "Add to desktop" makes.
+    function addToDesktop(app) {
+        const added = UI.System.addToDesktop(app.desktopId());
+        toast.note(added ? qsTr("%1 is on the desktop").arg(app.name) : qsTr("The shortcut couldn't be put on the desktop. Try again in a moment."));
+        return added;
+    }
+
     property var removing: null
     function askRemove(app) {
         removing = app;

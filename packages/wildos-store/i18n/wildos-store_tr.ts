@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>%1 sürümü yüklü, Store'da %2 var</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Masaüstüne ekle</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Başlat'a ulaşılamadı, bu yüzden hiçbir şey sabitlenmedi. Biraz sonra yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 masaüstünde</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Kısayol masaüstüne eklenemedi. Biraz sonra yeniden deneyin.</translation>
         </message>
     </context>
     <context>

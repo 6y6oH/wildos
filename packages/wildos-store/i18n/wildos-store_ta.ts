@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>பதிப்பு %1 நிறுவப்பட்டுள்ளது, Store இல் %2 உள்ளது</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>டெஸ்க்டாப்பில் சேர்</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>தொடக்கத்தை அணுக முடியவில்லை, அதனால் எதுவும் பின் செய்யப்படவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 டெஸ்க்டாப்பில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>சுருக்குவழியை டெஸ்க்டாப்பில் வைக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>

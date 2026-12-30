@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>インストール済みはバージョン %1、Store は %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>デスクトップに追加</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Keep everything you do.</source>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>スタートに接続できなかったため、何もピン留めされませんでした。しばらくしてから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 をデスクトップに追加しました</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>ショートカットをデスクトップに追加できませんでした。しばらくしてからもう一度お試しください。</translation>
         </message>
     </context>
     <context>

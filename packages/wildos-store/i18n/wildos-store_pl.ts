@@ -333,6 +333,10 @@
             <source>Version %1 installed, %2 in the Store</source>
             <translation>Zainstalowana wersja %1, w Store %2</translation>
         </message>
+        <message>
+            <source>Add to desktop</source>
+            <translation>Dodaj do pulpitu</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -2062,6 +2066,14 @@ Zachowaj wszystko, co robisz.</translation>
         <message>
             <source>Start could not be reached, so nothing was pinned. Try again in a moment.</source>
             <translation>Nie można połączyć się z menu Start, więc nic nie zostało przypięte. Spróbuj ponownie za chwilę.</translation>
+        </message>
+        <message>
+            <source>%1 is on the desktop</source>
+            <translation>%1 jest na pulpicie</translation>
+        </message>
+        <message>
+            <source>The shortcut couldn't be put on the desktop. Try again in a moment.</source>
+            <translation>Nie można umieścić skrótu na pulpicie. Spróbuj ponownie za chwilę.</translation>
         </message>
     </context>
     <context>
