@@ -52,7 +52,17 @@ Item {
     // forward, as Windows' media flyout does.
     function activate(): void {
         if (!preview && current && current.canControl) {
-            current.container.PlayPause();
+            playPause();
+        }
+    }
+
+    // Not the player's PlayPause: KDE holds that back while a player says it
+    // cannot be paused, as Gelly does for as long as it is paused (#826).
+    function playPause(): void {
+        if (playing) {
+            current.container.Pause();
+        } else {
+            current.container.Play();
         }
     }
 
@@ -198,7 +208,7 @@ Item {
                 label: item.playing ? qsTr("Pause") : qsTr("Play")
                 available: item.preview || item.editing || (item.current !== null && item.current.canControl)
                 strong: true
-                onTriggered: item.current.container.PlayPause()
+                onTriggered: item.playPause()
             }
 
             Control {

@@ -33,7 +33,9 @@ Row {
         iconName: controls.owner.playing ? "media-pause" : "play"
         iconSize: controls.iconSize + controls.more
         tip: controls.owner.playing ? qsTr("Pause") : qsTr("Play")
-        onClicked: controls.owner.container.PlayPause()
+        // Not PlayPause: KDE holds that back while a player says it cannot be
+        // paused, as Gelly does for as long as it is paused (#826).
+        onClicked: controls.owner.playing ? controls.owner.container.Pause() : controls.owner.container.Play()
     }
     MediaButton {
         iconName: "media-next"

@@ -93,7 +93,7 @@ Item {
                     height: 32
                     glyph: player.playing ? Icons.pause : Icons.play
                     tip: player.playing ? qsTr("Pause") : qsTr("Play")
-                    onClicked: player.model.container.PlayPause()
+                    onClicked: player.playing ? player.model.container.Pause() : player.model.container.Play()
                 }
 
                 UI.IconButton {

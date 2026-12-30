@@ -95,7 +95,7 @@ Item {
                 MediaButton {
                     iconName: player.model.playbackStatus === Mpris.PlaybackStatus.Playing ? "media-playback-pause" : "media-playback-start"
                     label: player.model.playbackStatus === Mpris.PlaybackStatus.Playing ? qsTr("Pause") : qsTr("Play")
-                    onClicked: player.model.container.PlayPause()
+                    onClicked: player.model.playbackStatus === Mpris.PlaybackStatus.Playing ? player.model.container.Pause() : player.model.container.Play()
                 }
                 MediaButton {
                     visible: player.model.canGoPrevious || player.model.canGoNext

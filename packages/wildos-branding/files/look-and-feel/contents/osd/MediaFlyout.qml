@@ -253,7 +253,11 @@ Window {
                         glyph: player.playing ? "M9 6v12M15 6v12" : "M8 5.5v13l10.5-6.5z"
                         tip: player.playing ? qsTr("Pause") : qsTr("Play")
                         onClicked: {
-                            player.model.container.PlayPause();
+                            if (player.playing) {
+                                player.model.container.Pause();
+                            } else {
+                                player.model.container.Play();
+                            }
                             flyout.wake();
                         }
                     }
