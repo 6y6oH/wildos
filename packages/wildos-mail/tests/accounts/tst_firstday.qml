@@ -86,6 +86,22 @@ TestCase {
         wait(1500);
         MailEngine.selected = "";
         tryVerify(() => CalendarEngine.ready && CalendarEngine.calendars.length > 0, 20000);
+        // The same picture with mail in the list as without.
+        const pane = find(mail.contentItem, i => i.pictured !== undefined && i.idle !== undefined);
+        tryVerify(() => pane.settled > 0.99 && day.visible, 5000);
+        const corner = Qt.point(day.x, day.y + day.height);
+        // Gone at once behind a message, and never there between two.
+        const keys = [0, 1].map(row => MailEngine.messages.keyAt(row));
+        MailEngine.selected = keys[0];
+        compare(pane.settled, 0);
+        verify(!day.visible);
+        MailEngine.selected = "";
+        MailEngine.selected = keys[1];
+        wait(400);
+        compare(pane.settled, 0);
+        picture("20-message");
+        MailEngine.selected = "";
+        tryVerify(() => pane.settled > 0.99, 3000);
         // Nothing on: only the date.
         compare(day.lines.length, 0);
         picture("20-day-nothing");
@@ -110,6 +126,8 @@ TestCase {
         wait(2500);
         verify(words("Dentist"));
         verify(words("Pay the rent"));
+        compare(day.x, corner.x);
+        compare(day.y + day.height, corner.y);
         picture("21-day-empty");
     }
 }
