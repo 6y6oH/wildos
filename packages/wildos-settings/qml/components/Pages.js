@@ -122,7 +122,7 @@ const all = {
         keywords: "pointer cursor speed mouse speed sensitivity dpi buttons primary button left handed right handed acceleration enhance pointer precision scroll wheel scrolling lines reverse scrolling natural scrolling double click double-click speed single click single-click one click 1 click open with one click open with a single click click once click to open open files open folders click items as follows point to select hover to select underline icon titles folder options" },
     "touchpad": { title: QT_TR_NOOP("Touchpad"), parent: "devices", icon: "touchpad", component: "TouchpadPage", fallback: "kcm_touchpad",
         description: QT_TR_NOOP("Taps, scrolling and gestures"),
-        keywords: "trackpad touch pad tap tap to click gestures scrolling natural scrolling reverse scrolling two finger cursor speed while typing palm laptop" },
+        keywords: "trackpad touch pad tap tap to click gestures scrolling natural scrolling reverse scrolling two finger cursor speed while typing palm laptop right click right-click secondary click bottom right corner press with two fingers clickfinger mac" },
     "touchpadgestures": { title: QT_TR_NOOP("Gestures"), parent: "touchpad", icon: "touchpad", component: "TouchpadGesturesPage",
         description: QT_TR_NOOP("Swipes with two, three or four fingers"),
         keywords: "touchpad trackpad gestures swipe two fingers three fingers four fingers multi finger task view show desktop switch desktops app grid all apps notifications back forward pinch zoom rotate three finger drag mac" },

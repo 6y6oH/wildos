@@ -23764,8 +23764,8 @@
             <translation>键入时忽略触摸板</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>滚动跟随手指</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>反转滚动方向</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

@@ -23764,8 +23764,8 @@
             <translation>Bỏ qua bàn di chuột khi đang gõ</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Cuộn theo ngón tay của bạn</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Đảo hướng cuộn</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

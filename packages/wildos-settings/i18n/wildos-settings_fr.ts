@@ -23779,8 +23779,8 @@
             <translation>Ignorer le pavé tactile pendant la saisie</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Le défilement suit vos doigts</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Inverser le sens du défilement</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

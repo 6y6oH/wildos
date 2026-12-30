@@ -23794,8 +23794,8 @@
             <translation>Ignorovať touchpad počas písania</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Posúvanie sleduje vaše prsty</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Obrátiť smer posúvania</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

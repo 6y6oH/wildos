@@ -23764,8 +23764,8 @@
             <translation>入力中はタッチパッドを無視する</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>指の動きに合わせてスクロール</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>スクロールの方向を逆にする</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

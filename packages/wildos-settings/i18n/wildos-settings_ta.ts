@@ -23779,8 +23779,8 @@
             <translation>தட்டச்சு செய்யும்போது டச்பேடைப் புறக்கணி</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>உருட்டுதல் உங்கள் விரல்களைப் பின்தொடரும்</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>உருட்டும் திசையைத் தலைகீழாக்கு</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

@@ -23794,8 +23794,8 @@
             <translation>Ignorēt skārienpaliktni rakstīšanas laikā</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Ritināšana seko jūsu pirkstiem</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Apgriezt ritināšanas virzienu</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

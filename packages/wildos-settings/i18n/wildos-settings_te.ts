@@ -23779,8 +23779,8 @@
             <translation>టైప్ చేస్తున్నప్పుడు టచ్‌ప్యాడ్‌ను విస్మరించు</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>స్క్రోలింగ్ మీ వేళ్లను అనుసరిస్తుంది</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>స్క్రోలింగ్ దిశను రివర్స్ చేయి</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

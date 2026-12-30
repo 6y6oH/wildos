@@ -23779,8 +23779,8 @@
             <translation>Ignora el ratolí tàctil mentre escrius</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>El desplaçament segueix els dits</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Inverteix la direcció del desplaçament</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

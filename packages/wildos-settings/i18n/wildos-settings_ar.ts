@@ -23839,8 +23839,8 @@
             <translation>تجاهل لوحة اللمس أثناء الكتابة</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>يتبع التمرير أصابعك</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>عكس اتجاه التمرير</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

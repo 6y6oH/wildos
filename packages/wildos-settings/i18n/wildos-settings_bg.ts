@@ -23779,8 +23779,8 @@
             <translation>Игнориране на тъчпада при писане</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Превъртането следва пръстите ви</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Обръщане на посоката на превъртане</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

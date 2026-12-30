@@ -23779,8 +23779,8 @@
             <translation>Ignorar o touchpad ao escrever</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>O deslocamento acompanha os dedos</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Inverter a direção de deslocação</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

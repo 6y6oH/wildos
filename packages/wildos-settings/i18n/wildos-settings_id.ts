@@ -23764,8 +23764,8 @@
             <translation>Abaikan touchpad saat mengetik</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Pengguliran mengikuti jari Anda</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Balik arah pengguliran</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

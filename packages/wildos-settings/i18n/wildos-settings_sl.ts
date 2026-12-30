@@ -23809,8 +23809,8 @@
             <translation>Prezri sledilno ploščico med tipkanjem</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Pomikanje sledi vašim prstom</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Obrni smer pomikanja</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

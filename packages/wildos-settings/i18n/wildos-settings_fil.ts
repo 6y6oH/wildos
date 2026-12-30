@@ -23779,8 +23779,8 @@
             <translation>Huwag pansinin ang touchpad habang nagta-type</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Sumusunod ang pag-scroll sa mga daliri mo</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Baligtarin ang direksyon ng pag-scroll</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

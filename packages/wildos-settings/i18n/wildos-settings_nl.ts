@@ -23779,8 +23779,8 @@
             <translation>Touchpad negeren tijdens het typen</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Schuiven volgt je vingers</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Schuifrichting omkeren</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

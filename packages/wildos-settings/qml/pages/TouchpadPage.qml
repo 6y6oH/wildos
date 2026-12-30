@@ -105,6 +105,29 @@ PageScroll {
                     }
                 }
 
+                // libinput's click methods: a corner that is the right button
+                // ("areas"), or the number of fingers on the pad while it is
+                // pressed ("clickfinger"). A tap with two fingers is separate
+                // and right-clicks either way.
+                UI.SettingRow {
+                    id: rightClickRow
+                    visible: page.has("supportsClickMethodAreas") && page.has("supportsClickMethodClickfinger")
+                    title: qsTr("Press to right-click")
+                    readonly property bool fingers: page.has("clickMethodClickfinger")
+                    description: page.has("tapToClick") ? qsTr("Tapping with two fingers right-clicks with either choice") : ""
+
+                    UI.ComboBox {
+                        anchors.verticalCenter: parent.verticalCenter
+                        Accessible.name: qsTr("Press to right-click")
+                        model: [
+                            { value: "clickMethodAreas", text: qsTr("Bottom right corner") },
+                            { value: "clickMethodClickfinger", text: qsTr("Anywhere with two fingers") }
+                        ]
+                        currentIndex: rightClickRow.fingers ? 1 : 0
+                        onActivated: index => InputDevices.set("touchpad", model[index].value, true)
+                    }
+                }
+
                 UI.SettingRow {
                     visible: page.has("supportsDisableWhileTyping")
                     title: qsTr("Ignore the touchpad while typing")
@@ -139,14 +162,14 @@ PageScroll {
 
                 UI.SettingRow {
                     visible: page.has("supportsNaturalScroll")
-                    title: qsTr("Scrolling follows your fingers")
+                    title: qsTr("Reverse scrolling direction")
                     description: qsTr("Drag two fingers up to scroll down, as on a phone")
                     status: (page.pad !== null && page.pad.naturalScroll === true) ? qsTr("On") : qsTr("Off")
 
                     UI.Toggle {
                         anchors.verticalCenter: parent.verticalCenter
                         checked: page.pad !== null && page.pad.naturalScroll === true
-                        Accessible.name: qsTr("Scrolling follows your fingers")
+                        Accessible.name: qsTr("Reverse scrolling direction")
                         onToggled: InputDevices.set("touchpad", "naturalScroll", checked)
                     }
                 }

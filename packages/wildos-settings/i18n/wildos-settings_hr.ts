@@ -23794,8 +23794,8 @@
             <translation>Zanemari dodirnu podlogu tijekom tipkanja</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Pomicanje prati vaše prste</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Obrni smjer pomicanja</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

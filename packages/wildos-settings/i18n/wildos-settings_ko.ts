@@ -23764,8 +23764,8 @@
             <translation>입력하는 동안 터치패드 무시</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>손가락을 따라 스크롤</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>스크롤 방향 반전</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

@@ -23779,8 +23779,8 @@
             <translation>টাইপ করার সময় টাচপ্যাড উপেক্ষা করুন</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>স্ক্রলিং আপনার আঙুল অনুসরণ করে</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>স্ক্রোলের দিক উল্টে দিন</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

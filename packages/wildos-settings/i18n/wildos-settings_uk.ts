@@ -23794,8 +23794,8 @@
             <translation>Ігнорувати сенсорну панель під час введення тексту</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Прокручування слідує за пальцями</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Змінити напрямок прокручування</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

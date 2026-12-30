@@ -23779,8 +23779,8 @@
             <translation>Ignorer pekeplaten mens jeg skriver</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Rulling følger fingrene dine</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Snu rulleretningen</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

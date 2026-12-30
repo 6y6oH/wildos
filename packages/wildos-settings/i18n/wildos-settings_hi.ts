@@ -23779,8 +23779,8 @@
             <translation>टाइप करते समय टचपैड अनदेखा करें</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>स्क्रॉलिंग आपकी उँगलियों का अनुसरण करती है</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>स्क्रॉलिंग की दिशा उलटें</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>

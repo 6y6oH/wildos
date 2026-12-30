@@ -23779,8 +23779,8 @@
             <translation>Ignoreeri puuteplaati tippimise ajal</translation>
         </message>
         <message>
-            <source>Scrolling follows your fingers</source>
-            <translation>Kerimine järgib sinu sõrmi</translation>
+            <source>Reverse scrolling direction</source>
+            <translation>Pööra kerimissuund ümber</translation>
         </message>
         <message>
             <source>Drag two fingers up to scroll down, as on a phone</source>
