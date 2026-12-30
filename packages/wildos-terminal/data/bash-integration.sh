@@ -14,9 +14,10 @@ fi
 # tested with, and not beside ble.sh, which replaces that editor.
 if [[ $- == *i* && -n ${WILDOS_TERMINAL_PREDICT-} && -z ${BLE_VERSION-} && ${BASH_VERSINFO[0]}.${BASH_VERSINFO[1]} == 5.2 ]]; then
     enable -f "${WILDOS_TERMINAL_PREDICT_SO:-/usr/lib/wildos-terminal/predict.so}" predict 2>/dev/null &&
-        predict "${WILDOS_TERMINAL_PREDICT_LIST:-/usr/share/wildos-terminal/common-commands}" "$WILDOS_TERMINAL_PREDICT"
+        predict "${WILDOS_TERMINAL_PREDICT_LIST:-/usr/share/wildos-terminal/common-commands}" "$WILDOS_TERMINAL_PREDICT" \
+            "${WILDOS_TERMINAL_PREDICT_PACKAGES:-/usr/share/wildos-terminal/popular-packages}"
 fi
-unset WILDOS_TERMINAL_PREDICT WILDOS_TERMINAL_PREDICT_SO WILDOS_TERMINAL_PREDICT_LIST
+unset WILDOS_TERMINAL_PREDICT WILDOS_TERMINAL_PREDICT_SO WILDOS_TERMINAL_PREDICT_LIST WILDOS_TERMINAL_PREDICT_PACKAGES
 
 if [[ $- == *i* && -n ${WILDOS_TERMINAL_EDIT_FILE-} ]]; then
     # Prints how many columns a piece of the line takes on screen. Plain

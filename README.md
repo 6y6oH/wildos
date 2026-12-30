@@ -449,6 +449,8 @@ Thank you to them, and to [everyone else who reported a problem](https://github.
 
 Wild OS stands on the work of [Kicksecure](https://www.kicksecure.com) and the [Whonix](https://www.whonix.org) project, whose security packages it installs from their repository, with one fix to security-misc's emergency shutdown helper. Wild OS is an independent project and is not affiliated with or endorsed by them; Kicksecure is a trademark of its owners. It is built on [Debian](https://www.debian.org), [KDE](https://kde.org), [Calamares](https://calamares.io), [LibreOffice](https://www.libreoffice.org), [QEMU and KVM](https://www.qemu.org), [libvirt](https://libvirt.org), [FreeRDP](https://www.freerdp.com), [Evolution Data Server](https://gitlab.gnome.org/GNOME/evolution-data-server), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and [restic](https://restic.net). Thank you.
 
+Terminal's predictions look at your folder, packages, files and Git branches the way [AnduinOS](https://www.anduinos.com)'s [bash-guess-command](https://github.com/AiursoftWeb/AnduinOS-Packages/tree/master/anduinos-bash-guess-command) does, and use its list of popular packages, with the kind permission of Anduin, who makes it.
+
 The default wallpaper is a photograph by Quang Nguyen Vinh. Artwork credits and licences are in [branding/CREDITS.md](branding/CREDITS.md).
 
 ## Licence

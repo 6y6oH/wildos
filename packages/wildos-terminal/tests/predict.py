@@ -1,22 +1,34 @@
-"""predict.py PREDICT_SO COMMANDS INTEGRATION_SH SCRATCH_DIR
+"""predict.py PREDICT_SO COMMANDS PACKAGES INTEGRATION_SH SCRATCH_DIR
 Types into bash on an emulated screen and checks what predict.c shows.
 Needs pyte. Run it against each new Debian bash before allowing that version
 in bash-integration.sh."""
-import pty,os,time,select,sys,fcntl,termios,struct,signal,pyte,shutil
+import pty,os,subprocess,time,select,sys,fcntl,termios,struct,signal,pyte,shutil
 from concurrent.futures import ThreadPoolExecutor
-SO,LIST,HOOK,H=sys.argv[1:5]
+SO,LIST,PACKAGES,HOOK,H=sys.argv[1:6]
 os.makedirs(H,exist_ok=True)
 shutil.copy("/etc/skel/.bashrc",H+"/.bashrc")
 long="echo "+"abcdefghi "*14+"END"
-open(H+"/.bash_history","w").write("ls -la\ngit status\ndocker compose up -d\necho caf\u00e9 \u65e5\u672c\u8a9e done\n"+long+"\n")
+open(H+"/.bash_history","w").write("ls -la\ngit status\ndocker compose up -d\necho caf\u00e9 \u65e5\u672c\u8a9e done\n"+long+"\ngti stash\ncat gone.txt\n")
+os.makedirs(H+"/bin",exist_ok=True)
 for d in("zedone","zedtwo"):os.makedirs(H+"/w/"+d,exist_ok=True)
+for n in("docker","works","fails"):
+    open(H+"/bin/"+n,"w").write("#!/bin/sh\nexit %d\n"%(n=="fails"));os.chmod(H+"/bin/"+n,0o755)
+for f in("notes.txt","report-may.md","report-june.md","two words.txt",".hidden"):open(H+"/w/"+f,"w").close()
+for d in("here","there","repo"):os.makedirs(H+"/w/sub/"+d,exist_ok=True)
+G=dict(os.environ,HOME=H,GIT_CONFIG_GLOBAL="/dev/null",GIT_AUTHOR_NAME="t",GIT_COMMITTER_NAME="t",GIT_AUTHOR_EMAIL="t@t",GIT_COMMITTER_EMAIL="t@t")
+if not os.path.exists(H+"/w/sub/repo/.git"):
+    for c in("init -qb trunk","commit -q --allow-empty -m a","branch topic/packed","pack-refs --all","branch topic/older","branch topic/newer","worktree add -q ../tree topic/older"):subprocess.run(["git","-C",H+"/w/sub/repo"]+c.split(),env=G,check=True)
+    os.utime(H+"/w/sub/repo/.git/refs/heads/topic/older",(1,1))
+INFO="/var/lib/dpkg/info/"
+def there(p):return os.path.exists(INFO+p+".list") or os.path.exists(INFO+p+":amd64.list")
+names=open(PACKAGES).read().split("\n");names=[n for n in names[:names.index("#")] if n and n[0]!="#"]
 open(H+"/plain","w").write(f". {HOOK}\n")
-open(H+"/pred","w").write(f"export WILDOS_TERMINAL_PREDICT='38;2;10;20;30' WILDOS_TERMINAL_PREDICT_SO={SO} WILDOS_TERMINAL_PREDICT_LIST={LIST}\n. {HOOK}\n")
+open(H+"/pred","w").write(f"export WILDOS_TERMINAL_PREDICT='38;2;10;20;30' WILDOS_TERMINAL_PREDICT_SO={SO} WILDOS_TERMINAL_PREDICT_LIST={LIST} WILDOS_TERMINAL_PREDICT_PACKAGES={PACKAGES}\n. {HOOK}\n")
 class T:
     def __init__(s,rc="pred",cols=80,lang="C.UTF-8"):
         s.scr=pyte.Screen(cols,24);s.st=pyte.ByteStream(s.scr);s.edit=H+f"/edit{time.monotonic_ns()}"
         open(s.edit,"w").close()
-        env=dict(os.environ,HOME=H,TERM="xterm-256color",LANG=lang,LC_ALL=lang,HISTFILE=H+"/.bash_history",WILDOS_TERMINAL_EDIT_FILE=s.edit)
+        env=dict(os.environ,HOME=H,PATH=H+"/bin:"+os.environ["PATH"],TERM="xterm-256color",LANG=lang,LC_ALL=lang,HISTFILE=H+"/.bash_history",WILDOS_TERMINAL_EDIT_FILE=s.edit)
         t=time.time();s.pid,s.fd=pty.fork()
         if s.pid==0:
             os.chdir(H+"/w");os.execvpe("bash",["bash","--rcfile",H+"/"+rc,"-i"],env)
@@ -109,6 +121,67 @@ def plain_c_locale(_):
     try:
         t.send("PS1='\\[\\e]0;"+"t"*60+"\\a\\]\\[\\e[01;32m\\]me@pc\\[\\e[0m\\]:~$ '\r").send("echo ab");g=t.ghost();return len(g)==63,(len(g),t.lines()[-1])
     finally:t.close()
+@test
+def typo_in_history(t):t.send("gti");return t.ghost()=="",t.ghost()
+@test
+def gone_file(t):t.send("cat go");return t.ghost()=="",t.ghost()
+@test
+def failed_not_offered(t):t.send("fails once\r").send("fails o");return t.ghost()=="",t.ghost()
+@test
+def failed_habit_stays(t):t.send("fails often\r").send("echo x\r").send("fails often\r").send("fails o");return t.ghost()=="ften",t.ghost()
+@test
+def not_found_not_offered(t):t.send("wroks now\r").send("wro");return t.ghost()=="",t.ghost()
+@test
+def worked_then_failed(t):t.send("cat late.txt\r").send("echo hi > late2.txt\r").send("cat late2.txt\r").send("cat la");return t.ghost()=="te2.txt",t.ghost()
+@test
+def stopped_is_no_failure(t):t.send("sleep 97\r").send("\x03").send("sleep 9");return t.ghost()=="7",t.ghost()
+@test
+def same_folder_first(t):t.send("cd sub/here\r").send("works aaa\r").send("cd ../there\r").send("works abb\r").send("cd ../here\r").send("works a");return t.ghost()=="aa",t.ghost()
+@test
+def private_line(t):t.send("HISTCONTROL=ignorespace\r").send(" works secret\r").send("works s").send("\x15 works s");return t.ghost()=="",t.ghost()
+@test
+def cleared_history(t):t.send("works secret\r").send("history -c\r").send("works s");return t.ghost()=="",t.ghost()
+@test
+def file_name(t):t.send("nano no").send("\t");return t.lines()[-1]=="$ nano notes.txt",t.lines()[-1]
+@test
+def file_shared_part(t):t.send("nano re");return t.ghost()=="port-",t.ghost()
+@test
+def file_needs_quotes(t):t.send("nano tw");return t.ghost()=="",t.ghost()
+@test
+def file_hidden(t):t.send("nano ");a=t.ghost();t.send(".h");return not a and t.ghost()=="idden",(a,t.ghost())
+@test
+def folder_only(t):t.send("cd n");a=t.ghost();t.send("\x15cd su");return not a and t.ghost()=="b/",(a,t.ghost())
+@test
+def folder_deep(t):t.send("cd sub/th");return t.ghost()=="ere/",t.ghost()
+@test
+def file_home(t):t.send("cat ~/w/no");return t.ghost()=="tes.txt",t.ghost()
+@test
+def rm_stays_quiet(t):t.send("rm no");return t.ghost()=="",t.ghost()
+@test
+def after_and(t):t.send("works && cat no");return t.ghost()=="tes.txt",t.ghost()
+@test
+def in_quotes_none(t):t.send("echo \"cat no");return t.ghost()=="",t.ghost()
+@test
+def package_install(t):
+    want=[n for n in names if n.startswith("a") and not there(n)][0];t.send("sudo apt install a");return t.ghost()==want[1:],(want,t.ghost())
+@test
+def package_twice(t):
+    want=[n for n in names if n.startswith("a") and not there(n)];t.send(f"apt install -y {want[0]} a");return t.ghost()==want[1][1:],(want[1],t.ghost())
+@test
+def package_remove(t):
+    want=[n for n in names if n.startswith("g") and there(n)];t.send("sudo apt remove g");return t.ghost()==(want[0][1:] if want else ""),(want[:1],t.ghost())
+@test
+def package_part_of_system(t):t.send("sudo apt remove das");return t.ghost()=="",t.ghost()
+@test
+def branch(t):t.send("cd sub/repo\r").send("git switch to");return t.ghost()=="pic/newer",t.ghost()
+@test
+def branch_packed(t):t.send("cd sub/repo\r").send("git merge topic/p");return t.ghost()=="acked",t.ghost()
+@test
+def branch_push(t):t.send("cd sub/repo\r").send("git push origin ");return t.ghost()=="trunk",t.ghost()
+@test
+def branch_worktree(t):t.send("cd sub/tree\r").send("git switch tr");return t.ghost()=="unk",t.ghost()
+@test
+def branch_new_none(t):t.send("cd sub/repo\r").send("git switch -c to");return t.ghost()=="",t.ghost()
 def go(f):
     t=T()
     try:ok,d=f(t);return f.__name__,ok,d

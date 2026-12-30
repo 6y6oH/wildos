@@ -1,3 +1,13 @@
+wildos-terminal (0.1.25) trixie; urgency=medium
+
+  * Predictions leave out commands that failed or are not on this PC, put
+    what worked in this folder first, and offer package names after apt
+    install, files, folders and Git branches. The idea and the list of
+    popular packages come from AnduinOS's anduinos-bash-guess-command, with
+    the kind permission of Anduin, who makes it.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 14:15:00 +0000
+
 wildos-terminal (0.1.24) trixie; urgency=medium
 
   * Open in Files in the right-click menu opens the folder you are in
