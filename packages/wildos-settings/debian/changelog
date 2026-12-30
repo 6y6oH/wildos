@@ -5,6 +5,8 @@ wildos-settings (0.1.384) trixie; urgency=medium
   * File sharing in Firewall turns on when Samba was already installed
     without wsdd2 (#813).
   * Every step of the trail at the top of a page can be clicked (#808).
+  * Checking for updates and installing Steam again work after Steam was
+    removed, which took the key of Valve's repository but not the repository.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 22:55:20 +0000
 

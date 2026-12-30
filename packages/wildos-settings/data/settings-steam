@@ -107,6 +107,13 @@ echo "progress 5"
 if ! dpkg --print-foreign-architectures | grep -qx i386; then
     dpkg --add-architecture i386 || fail install 6
 fi
+# Removing Steam leaves Valve's repository in apt's list but takes the key
+# it is checked with, and apt then refuses to refresh at all (D818). The key
+# comes back from the package just checked, which owns that file.
+key=/usr/share/keyrings/steam.gpg
+if [ ! -s "$key" ] && dpkg-deb --fsys-tarfile "$deb" | tar -xO ".$key" >"$work/steam.gpg" 2>/dev/null && [ -s "$work/steam.gpg" ]; then
+    install -m 0644 "$work/steam.gpg" "$key"
+fi
 # The 32-bit indexes are new, and the Store's own refresh may be old.
 apt_run 5 15 update || fail install 6
 # Replaces Debian's steam-devices (the same controller rules), which

@@ -27,6 +27,12 @@ if [ "$1" = "configure" ]; then
     if [ -d /run/systemd/system ] && [ -L /etc/systemd/system/multi-user.target.wants/wildos-apps-online.service ]; then
         /usr/libexec/wildos/settings-apps-online refresh || true
     fi
+    # Removing Steam leaves Valve's repository in apt's list but takes the
+    # key it is checked with, and from then on every check for updates failed
+    # (D818). Steam's own package puts its file over this one.
+    if grep -qs '^deb .*keyrings/steam.gpg' /etc/apt/sources.list.d/steam-stable.list && [ ! -e /usr/share/keyrings/steam.gpg ]; then
+        install -m 0644 /usr/share/wildos/settings/valve-steam.gpg /usr/share/keyrings/steam.gpg || true
+    fi
     # Steam's controller rules follow the 32-bit choice, including on PCs
     # that turned it on before the rules came with it.
     /usr/libexec/wildos/settings-32bit devices || true
