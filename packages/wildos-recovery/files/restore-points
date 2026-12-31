@@ -43,6 +43,7 @@ import re
 import selectors
 import shutil
 import signal
+import struct
 import subprocess
 import sys
 import tempfile
@@ -51,6 +52,7 @@ import time
 import _posixsubprocess  # noqa: F401  (subprocess loads it lazily)
 
 LOCK = "/run/lock/wildos-restore-points.lock"
+APT_LOCK = "/var/lib/dpkg/lock-frontend"
 RUN = "/run/wildos-restore-points"
 EXT4_STORE = "/var/lib/wildos/restore-points"
 BTRFS_STORE = "/.snapshots"
@@ -140,15 +142,47 @@ def out(cmd):
     return subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
 
 
+class AptBusy(Exception):
+    """Something started installing while the restore points were measured."""
+
+
+def apt_busy():
+    """Whether anything holds apt's lock. Asked, never taken, so no install
+    can find it held because of the question."""
+    try:
+        with open(APT_LOCK, "rb") as f:
+            asked = struct.pack("hhqqi0q", fcntl.F_WRLCK, os.SEEK_SET, 0, 0, 0)
+            return struct.unpack("hhqqi0q", fcntl.fcntl(f, fcntl.F_GETLK, asked))[0] != fcntl.F_UNLCK
+    except OSError:
+        return False
+
+
 def walk(cmd):
-    """Run a command that reads every file in the restore points (du) in a
-    scope held to 128 MB. Each file it reads leaves the kernel's record of it
-    behind, close to a gigabyte for a full restore point, which counts as used
-    memory until something needs the room; inside the scope the kernel throws
-    those records away as it goes."""
+    """The output of a command that reads every file in the restore points
+    (du), run in a scope held to 128 MB. Each file it reads leaves the
+    kernel's record of it behind, close to a gigabyte for a full restore
+    point, which counts as used memory until something needs the room; inside
+    the scope the kernel throws those records away as it goes.
+
+    It is stopped, with AptBusy, as soon as anything starts installing: the
+    two would fight over the disk, and the install waits for the lock held
+    while measuring."""
     if os.geteuid() == 0 and os.path.isdir("/run/systemd/system") and shutil.which("systemd-run"):
-        return ["systemd-run", "--scope", "--quiet", "--collect", "-p", "MemoryHigh=128M"] + cmd
-    return cmd
+        cmd = ["systemd-run", "--scope", "--quiet", "--collect", "--slice=upkeep.slice",
+               "-p", "MemoryHigh=128M", "-p", "CPUWeight=idle", "-p", "IOWeight=1"] + cmd
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+    while True:
+        try:
+            text = p.communicate(timeout=1)[0]
+            break
+        except subprocess.TimeoutExpired:
+            if apt_busy():
+                p.terminate()
+                p.communicate()
+                raise AptBusy from None
+    if p.returncode:
+        raise subprocess.CalledProcessError(p.returncode, cmd)
+    return text
 
 
 class Lock:
@@ -680,7 +714,7 @@ def du_bytes(paths):
     if not paths:
         return 0
     try:
-        o = out(walk(["du", "-s", "-B1", "-c", "-x"] + paths))
+        o = walk(["du", "-s", "-B1", "-c", "-x"] + paths)
         return int(o.strip().split("\n")[-1].split()[0])
     except (subprocess.CalledProcessError, ValueError, IndexError):
         return 0
@@ -693,7 +727,7 @@ def btrfs_exclusive(paths):
     if not paths:
         return res
     try:
-        o = out(walk(["btrfs", "filesystem", "du", "-s", "--raw"] + paths))
+        o = walk(["btrfs", "filesystem", "du", "-s", "--raw"] + paths)
     except subprocess.CalledProcessError:
         return res
     for line in o.split("\n")[1:]:
@@ -730,15 +764,16 @@ def forget_walked_files():
 def measure(store):
     """Record each point's cost, in bytes, and return the total."""
     try:
-        return measure_points(store)
+        total = measure_points(store)
     finally:
         forget_walked_files()
-        try:
-            os.makedirs(store.dir, exist_ok=True)
-            with open(os.path.join(store.dir, "measured"), "w"):
-                pass
-        except OSError:
+    try:
+        os.makedirs(store.dir, exist_ok=True)
+        with open(os.path.join(store.dir, "measured"), "w"):
             pass
+    except OSError:
+        pass
+    return total
 
 
 def measure_points(store):
@@ -1336,12 +1371,21 @@ def apt_post():
     spawn_prune()
 
 
+def prune_wanted():
+    return os.path.join(RUN, "prune-wanted")
+
+
 def spawn_prune():
-    """Prune in the background, at idle priority, measuring when due."""
+    """Prune in the background, at idle priority, measuring when due. One
+    update runs dpkg, and so this, many times: one unit does for them all,
+    and starting it again while it waits or works only leaves it a note."""
     if not os.path.isdir("/run/systemd/system"):
         return
-    subprocess.Popen(["systemd-run", "--no-block", "--collect", "--unit", f"wildos-restore-points-prune-{now()}",
-                      "-p", "Nice=19", "-p", "IOSchedulingClass=idle", os.path.abspath(sys.argv[0]), "prune", "--when-due"],
+    os.makedirs(RUN, exist_ok=True)
+    with open(prune_wanted(), "w"):
+        pass
+    subprocess.Popen(["systemd-run", "--no-block", "--collect", "--unit", "wildos-restore-points-prune",
+                      "--slice=upkeep.slice", "-p", "Nice=19", "-p", "IOSchedulingClass=idle", os.path.abspath(sys.argv[0]), "prune", "--when-due"],
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
@@ -1444,15 +1488,21 @@ def main(argv):
         return 0
 
     if cmd == "prune":
-        measure_and_prune(when_due=flag("--when-due"))
+        prune_between_installs(when_due=flag("--when-due"))
         return 0
 
     if cmd == "measure":
         store = Store()
-        with Lock():
-            print(measure(store))
-            store.write_index()
-        return 0
+        while True:
+            while apt_busy():
+                time.sleep(15)
+            try:
+                with Lock():
+                    print(measure(store))
+                    store.write_index()
+                return 0
+            except AptBusy:
+                continue
 
     if cmd == "limits":
         count, gb, state = int(args[0]), int(args[1]), args[2]
@@ -1464,7 +1514,13 @@ def main(argv):
         with Lock():
             store.write_json(os.path.join(store.dir, "config.json"),
                              {"keep": count, "max_gb": gb, "enabled": state == "on"}, 0o644)
-        measure_and_prune()
+        # Settings is waiting, so an install under way isn't waited for here.
+        try:
+            if apt_busy():
+                raise AptBusy
+            measure_and_prune()
+        except AptBusy:
+            spawn_prune()
         return 0
 
     if cmd == "boot":
@@ -1497,6 +1553,24 @@ def measure_and_prune(when_due=False):
     # The start-up menu lists each Btrfs restore point to start it from.
     if store.fs == "btrfs" and os.path.exists("/boot/grub/grub.cfg"):
         run(["update-grub"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def prune_between_installs(when_due=False, pause=15):
+    """Prune once nothing is being installed, and again for whatever asked
+    for it meanwhile. An install that starts halfway goes first."""
+    while True:
+        while apt_busy():
+            time.sleep(pause)
+        try:
+            os.unlink(prune_wanted())
+        except OSError:
+            pass
+        try:
+            measure_and_prune(when_due=when_due)
+        except AptBusy:
+            continue
+        if not os.path.exists(prune_wanted()):
+            return
 
 
 if __name__ == "__main__":

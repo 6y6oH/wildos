@@ -28,7 +28,7 @@ PowerProfile=balanced
 
 # The keyboard light keeps whatever level it was left at: every start-up
 # turns it on (kbd-backlight-default) at the step used at the last shut
-# down. A level per profile would undo that at every sign-in and every time
+# down, unless it was turned off by hand. A level per profile would undo that at every sign-in and every time
 # the charger went in or out. While the screen dims for being idle the
 # light goes off, and it comes back with the next key press or touch.
 [AC][Keyboard]

@@ -40,6 +40,7 @@ files/gtk/etc/* etc/
 files/glib/90_wildos-gtk-theme.gschema.override usr/share/glib-2.0/schemas/
 files/skel/.config etc/skel/
 files/polkit/* usr/share/polkit-1/actions/
+files/polkit-rules/* usr/share/polkit-1/rules.d/
 files/grub/45_wildos_theme.cfg etc/default/grub.d/
 files/grub/01_wildos_tpm_log etc/grub.d/
 files/grub/06_wildos_menu_look etc/grub.d/

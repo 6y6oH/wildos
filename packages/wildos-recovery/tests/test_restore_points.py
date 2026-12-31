@@ -6,9 +6,12 @@
 import importlib.machinery
 import importlib.util
 import os
+import subprocess
 import sys
 import tempfile
+import time
 import unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 loader = importlib.machinery.SourceFileLoader("restore_points", os.path.join(HERE, "..", "files", "restore-points"))
@@ -93,6 +96,85 @@ class Mounts(unittest.TestCase):
         self.assertEqual(rp.mount_fstype("/boot", path), "overlay")
         self.assertEqual(rp.mount_fstype("/boot/efi", path), "vfat")
         self.assertIsNone(rp.mount_fstype("/home", path))
+
+
+HOLD = """import fcntl, sys, time
+f = open(sys.argv[1], "w")
+fcntl.lockf(f, fcntl.LOCK_EX)
+print("held", flush=True)
+time.sleep(60)
+"""
+
+
+class BesideInstalls(unittest.TestCase):
+    def setUp(self):
+        self.tree = Tree()
+        self.lock = self.tree.write("lock-frontend", "")
+        for name, value in (("APT_LOCK", self.lock), ("RUN", os.path.join(self.tree.path, "run"))):
+            patcher = mock.patch.object(rp, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        os.makedirs(rp.RUN)
+
+    def install(self):
+        p = subprocess.Popen([sys.executable, "-c", HOLD, self.lock], stdout=subprocess.PIPE, text=True)
+        self.addCleanup(p.stdout.close)
+        self.addCleanup(p.wait)
+        self.addCleanup(p.kill)
+        p.stdout.readline()
+        return p
+
+    def test_an_install_is_seen_and_so_is_its_end(self):
+        self.assertFalse(rp.apt_busy())
+        p = self.install()
+        self.assertTrue(rp.apt_busy())
+        p.kill()
+        p.wait()
+        self.assertFalse(rp.apt_busy())
+
+    def test_no_lock_file_is_no_install(self):
+        with mock.patch.object(rp, "APT_LOCK", self.lock + "-none"):
+            self.assertFalse(rp.apt_busy())
+
+    def test_measuring_stops_for_an_install(self):
+        self.install()
+        began = time.monotonic()
+        with self.assertRaises(rp.AptBusy):
+            rp.walk(["sleep", "30"])
+        self.assertLess(time.monotonic() - began, 5)
+
+    def test_measuring_gives_its_output(self):
+        self.assertEqual(rp.walk(["echo", "12 x"]), "12 x\n")
+        with self.assertRaises(subprocess.CalledProcessError):
+            rp.walk(["false"])
+
+    def test_waits_starts_over_and_does_what_was_asked_meanwhile(self):
+        busy = iter([True, True, False, True, False, False])
+        runs = []
+
+        def work(when_due):
+            runs.append(when_due)
+            if len(runs) == 1:
+                raise rp.AptBusy
+            if len(runs) == 2:
+                open(rp.prune_wanted(), "w").close()
+
+        with mock.patch.object(rp, "apt_busy", lambda: next(busy)), mock.patch.object(rp, "measure_and_prune", work), \
+                mock.patch.object(rp.time, "sleep") as slept:
+            rp.prune_between_installs(when_due=True)
+        self.assertEqual(runs, [True] * 3)
+        self.assertEqual(slept.call_count, 3)
+        self.assertFalse(os.path.exists(rp.prune_wanted()))
+
+    def test_an_interrupted_measurement_is_not_noted_as_done(self):
+        store = mock.Mock(dir=self.tree.path)
+        with mock.patch.object(rp, "measure_points", side_effect=rp.AptBusy), mock.patch.object(rp, "forget_walked_files"):
+            with self.assertRaises(rp.AptBusy):
+                rp.measure(store)
+        self.assertFalse(rp.measured_recently(store))
+        with mock.patch.object(rp, "measure_points", return_value=5), mock.patch.object(rp, "forget_walked_files"):
+            self.assertEqual(rp.measure(store), 5)
+        self.assertTrue(rp.measured_recently(store))
 
 
 if __name__ == "__main__":

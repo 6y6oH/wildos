@@ -248,5 +248,23 @@ class ActiveHours(Base):
         self.assertEqual(self.chosen('nonsense'), list(range(8, 17)))
 
 
+class Turn(unittest.TestCase):
+    def test_waits_for_an_install_and_never_for_good(self):
+        answers = iter([True, True, False])
+        with mock.patch.object(ub, 'installing', lambda: next(answers)), mock.patch.object(ub.time, 'sleep') as slept:
+            self.assertEqual(ub.turn(), 0)
+        self.assertEqual(slept.call_count, 2)
+        clock = itertools.count(0, 600)
+        with mock.patch.object(ub, 'installing', lambda: True), mock.patch.object(ub.time, 'sleep'), \
+                mock.patch.object(ub.time, 'monotonic', lambda: next(clock)):
+            self.assertEqual(ub.turn(), 0)
+
+    def test_what_counts_as_installing(self):
+        with tempfile.NamedTemporaryFile() as lock, mock.patch.object(ub, 'APT_LOCK', lock.name):
+            for state, expected in (('activating', True), ('active', True), ('inactive', False), ('failed', False)):
+                with mock.patch.object(ub.subprocess, 'run', return_value=mock.Mock(stdout=state + '\n')):
+                    self.assertEqual(ub.installing(), expected, state)
+
+
 if __name__ == '__main__':
     unittest.main()

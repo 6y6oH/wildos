@@ -1,3 +1,11 @@
+wildos-desktop (0.1.92) trixie; urgency=medium
+
+  * The fingerprint reader works again after sleep: fprintd starts afresh
+    when it was left holding the reader, and looks again when a reader was
+    held back while the screen was locked (#849).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:16:18 +0000
+
 wildos-desktop (0.1.91) trixie; urgency=medium
 
   * Installs Messages.

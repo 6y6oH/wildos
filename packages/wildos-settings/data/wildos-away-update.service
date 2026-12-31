@@ -10,5 +10,6 @@ Type=oneshot
 ExecCondition=/usr/libexec/wildos/updates-background allowed
 ExecStart=/usr/libexec/wildos/updates-background away
 TimeoutStartSec=20min
+Slice=upkeep.slice
 Nice=10
 IOSchedulingClass=idle

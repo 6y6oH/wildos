@@ -17,6 +17,9 @@ systemd; changes only the files named below.
                                   locked, and leaves installing to the choice
                                   above. Started by the session
                                   (wildos-dialogs, wildos-away-update).
+  updates-background turn         waits while updates are being installed.
+                                  Runs before apt's daily jobs, which give up
+                                  and count as failed when apt is busy.
   updates-background learn        notes once an hour whether someone is
                                   using the PC, for automatic active hours.
   updates-background restart      restarts to finish updating when "When a
@@ -43,8 +46,10 @@ Detail), for Settings > Updates.
 """
 
 import configparser
+import fcntl
 import os
 import re
+import struct
 import subprocess
 import sys
 import time
@@ -83,6 +88,10 @@ AWAY_GAP = 60 * 60
 # started again after this long, this many times.
 LOCK_WAIT = 60
 LOCK_TRIES = 10
+# apt's daily jobs wait this long at most for an install to end, then go on.
+APT_LOCK = "/var/lib/dpkg/lock-frontend"
+TURN_WAIT = 2 * 60 * 60
+TURN_STEP = 20
 
 # What only takes effect after a restart, as Settings decides for the
 # updates it installs (updates.cpp needsRestart).
@@ -377,6 +386,28 @@ def upgrade(env):
     return code, said
 
 
+def installing():
+    """Something is installing: this script's own install, or anyone holding
+    apt's lock. The lock is asked about, never taken, so nothing else can
+    find it held because of the question."""
+    state = subprocess.run(["systemctl", "is-active", "wildos-auto-update.service"], capture_output=True, text=True).stdout.strip()
+    if state in ("active", "activating"):
+        return True
+    try:
+        with open(APT_LOCK, "rb") as f:
+            asked = struct.pack("hhqqi0q", fcntl.F_WRLCK, os.SEEK_SET, 0, 0, 0)
+            return struct.unpack("hhqqi0q", fcntl.fcntl(f, fcntl.F_GETLK, asked))[0] != fcntl.F_UNLCK
+    except OSError:
+        return False
+
+
+def turn():
+    until = time.monotonic() + TURN_WAIT
+    while installing() and time.monotonic() < until:
+        time.sleep(TURN_STEP)
+    return 0
+
+
 def blocked():
     try:
         done = subprocess.run([BLOCKERS], capture_output=True, text=True, timeout=120)
@@ -512,12 +543,14 @@ def main():
         return install()
     if command == "away":
         return away()
+    if command == "turn":
+        return turn()
     if command == "learn":
         learn()
         return 0
     if command == "restart":
         return restart()
-    print("usage: updates-background allowed | install | away | learn | restart", file=sys.stderr)
+    print("usage: updates-background allowed | install | away | turn | learn | restart", file=sys.stderr)
     return 2
 
 

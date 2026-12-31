@@ -2,10 +2,13 @@
 // PipeWire's filter chain, which has equalisers but nothing that holds loud
 // sound back.
 //
-// Quiet and normal sound gets more below 300 Hz, where such speakers fall
-// away. The louder that part gets the less is added, so the cones are never
-// pushed further than they were without it. What lies under their range is
-// taken out, as it only rattles, and a limiter keeps the sum from clipping.
+// Everything comes down a little except the low mids (warmth), so the sound
+// is fuller by balance, at every level, and not by being louder. Quiet and
+// normal sound also gets more below 300 Hz, where such speakers fall away.
+// The louder that part gets the less is added: the volume slider comes after
+// this filter, so to it most music is loud, and the balance has to be right
+// without that lift. What lies under the speakers' range is taken out, as it
+// only rattles, and a limiter keeps the sum from clipping.
 
 #include <algorithm>
 #include <cmath>
@@ -46,16 +49,18 @@ namespace
 constexpr int input = 1, output = 2, control = 4, audio = 8;
 constexpr int bounded = 1 | 2;
 
-enum Port { InL, InR, OutL, OutR, LowCut, Bass, Presence, Ceiling, Ports };
+enum Port { InL, InR, OutL, OutR, LowCut, Bass, Presence, Ceiling, Warmth, Level, Ports };
 const int kinds[Ports] = {input | audio, input | audio, output | audio, output | audio,
-                          input | control, input | control, input | control, input | control};
+                          input | control, input | control, input | control, input | control, input | control, input | control};
 const char *const names[Ports] = {"In L", "In R", "Out L", "Out R",
-                                  "Low cut (Hz)", "Bass (dB)", "Presence (dB)", "Ceiling (dB)"};
+                                  "Low cut (Hz)", "Bass (dB)", "Presence (dB)", "Ceiling (dB)", "Warmth (dB)", "Level (dB)"};
 const LADSPA_PortRangeHint hints[Ports] = {{0, 0, 0}, {0, 0, 0}, {0, 0, 0}, {0, 0, 0},
-                                           {bounded, 40, 300}, {bounded, 0, 12}, {bounded, -12, 12}, {bounded, -12, 0}};
+                                           {bounded, 40, 300}, {bounded, 0, 12}, {bounded, -12, 12}, {bounded, -12, 0},
+                                           {bounded, 0, 12}, {bounded, -12, 0}};
 
 constexpr double bassTop = 300;
-constexpr double presenceAt = 3200;
+constexpr double presenceAt = 3200, presenceQ = 0.8;
+constexpr double warmthAt = 210, warmthQ = 0.7;
 // How loud the bass part may get before its lift is taken back.
 constexpr double bassRoom = 0.32;
 
@@ -76,6 +81,12 @@ struct Biquad {
         a1 = na1 / a0;
         a2 = na2 / a0;
     }
+    // More or less around one frequency.
+    void bell(double rate, double at, double q, double db)
+    {
+        const double w = 2 * M_PI * at / rate, c = std::cos(w), al = std::sin(w) / (2 * q), a = std::pow(10, db / 40);
+        set(1 + al * a, -2 * c, 1 - al * a, 1 + al / a, -2 * c, 1 - al / a);
+    }
     double step(int side, double x)
     {
         const double y = b0 * x + z1[side];
@@ -89,8 +100,8 @@ struct Tune {
     double rate;
     float *ports[Ports] = {};
     float set[Ports] = {};
-    Biquad cut, low, presence;
-    double bassLevel = 0, lift = 0, gain = 1, ceiling = 1;
+    Biquad cut, warm, low, presence;
+    double bassLevel = 0, lift = 0, level = 1, gain = 1, ceiling = 1;
     double bassAttack, bassRelease, limitRelease;
     // The limiter hears the sound this many samples before it is played.
     std::vector<double> held[2], need;
@@ -116,25 +127,21 @@ struct Tune {
 
     void design()
     {
-        const double cutAt = value(LowCut, 95), bass = value(Bass, 6), pres = value(Presence, -2), top = value(Ceiling, -0.5);
-        if (set[LowCut] == float(cutAt) && set[Bass] == float(bass) && set[Presence] == float(pres) && set[Ceiling] == float(top))
+        const float now[Ports] = {0, 0, 0, 0, float(value(LowCut, 80)), float(value(Bass, 4)), float(value(Presence, -2)),
+                                  float(value(Ceiling, -0.5)), float(value(Warmth, 6)), float(value(Level, -4))};
+        if (std::equal(now, now + Ports, set))
             return;
-        set[LowCut] = float(cutAt);
-        set[Bass] = float(bass);
-        set[Presence] = float(pres);
-        set[Ceiling] = float(top);
-        lift = fromDb(bass) - 1;
-        ceiling = fromDb(top);
-        double w = 2 * M_PI * cutAt / rate, c = std::cos(w), al = std::sin(w) / std::sqrt(2);
+        std::copy(now, now + Ports, set);
+        lift = fromDb(set[Bass]) - 1;
+        level = fromDb(set[Level]);
+        ceiling = fromDb(set[Ceiling]);
+        const double w = 2 * M_PI * set[LowCut] / rate, c = std::cos(w), al = std::sin(w) / std::sqrt(2);
         cut.set((1 + c) / 2, -(1 + c), (1 + c) / 2, 1 + al, -2 * c, 1 - al);
         // One pole, so that adding it back never dips where the two meet.
         const double k = std::tan(M_PI * bassTop / rate);
         low.set(k, k, 0, 1 + k, k - 1, 0);
-        w = 2 * M_PI * presenceAt / rate;
-        c = std::cos(w);
-        al = std::sin(w) / (2 * 0.8);
-        const double a = std::pow(10, pres / 40);
-        presence.set(1 + al * a, -2 * c, 1 - al * a, 1 + al / a, -2 * c, 1 - al / a);
+        warm.bell(rate, warmthAt, warmthQ, set[Warmth]);
+        presence.bell(rate, presenceAt, presenceQ, set[Presence]);
     }
 
     void run(unsigned long n)
@@ -144,7 +151,7 @@ struct Tune {
             double x[2], bass[2];
             for (int s = 0; s < 2; ++s) {
                 const double in = ports[InL + s][i];
-                x[s] = cut.step(s, std::isfinite(in) ? in : 0);
+                x[s] = warm.step(s, cut.step(s, std::isfinite(in) ? in * level : 0));
                 bass[s] = low.step(s, x[s]);
             }
             const double now = std::max(std::abs(bass[0]), std::abs(bass[1]));

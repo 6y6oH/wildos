@@ -41,6 +41,12 @@ target_include_directories(numlockmemorytest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}
 target_link_libraries(numlockmemorytest PRIVATE Qt6::Core Qt6::Test)
 add_test(NAME numlockmemory COMMAND numlockmemorytest)
 
+add_executable(lightchoicetest lightchoicetest.cpp ../keyboardlight/lightchoice.h)
+set_target_properties(lightchoicetest PROPERTIES AUTOMOC ON)
+target_include_directories(lightchoicetest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../keyboardlight)
+target_link_libraries(lightchoicetest PRIVATE Qt6::Core Qt6::Test)
+add_test(NAME lightchoice COMMAND lightchoicetest)
+
 # Needs a session bus of its own, so it runs under dbus-run-session.
 find_package(Qt6 6.8 REQUIRED COMPONENTS DBus)
 find_program(DBUS_RUN_SESSION dbus-run-session)

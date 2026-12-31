@@ -1,3 +1,10 @@
+wildos-base (0.1.67) trixie; urgency=medium
+
+  * Checks for updates and the index of manual pages run in a group of their
+    own beside the desktop, so they get out of its way (#857).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:16:18 +0000
+
 wildos-base (0.1.66) trixie; urgency=medium
 
   * GRUB stops writing to the security chip before it opens the menu, so the

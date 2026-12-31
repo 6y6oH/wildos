@@ -1,3 +1,10 @@
+wildos-settings (0.1.387) trixie; urgency=medium
+
+  * Updates that install in the background take only what the desktop leaves
+    over, and Debian's own daily run waits for them (#857).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:16:18 +0000
+
 wildos-settings (0.1.386) trixie; urgency=medium
 
   * Updates counts the packages in a Wild OS build as well, so the rows add up
@@ -948,12 +955,14 @@ wildos-settings (0.1.279) trixie; urgency=medium
     later for these apps stays.
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:59:06 +0000
+
 wildos-settings (0.1.278) trixie; urgency=medium
 
   * Windows mode has a Start Windows choice (D341, #340): with your PC,
     or when you open a Windows app. Translated in all 43 languages.
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:36:24 +0000
+
 wildos-settings (0.1.277) trixie; urgency=medium
 
   * Settings > Sound highlights the default output and microphone, with a
@@ -962,6 +971,7 @@ wildos-settings (0.1.277) trixie; urgency=medium
     restarts (#355).
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:34:49 +0000
+
 wildos-settings (0.1.276) trixie; urgency=medium
 
   * When NVIDIA's own build of its driver can't be installed on a PC (its
@@ -970,6 +980,7 @@ wildos-settings (0.1.276) trixie; urgency=medium
     Debian's build supports (#368).
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:25:52 +0000
+
 wildos-settings (0.1.275) trixie; urgency=medium
 
   * Windows PCs and NAS boxes show up when Files and Dolphin look for them
@@ -977,6 +988,7 @@ wildos-settings (0.1.275) trixie; urgency=medium
     turned away their answers (#354).
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:27:02 +0000
+
 wildos-settings (0.1.274) trixie; urgency=medium
 
   * When an app update fails, Copy technical details on Updates gives
@@ -1741,6 +1753,7 @@ wildos-settings (0.1.190) trixie; urgency=medium
     32-bit games and anti-cheat support together.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
+
 wildos-settings (0.1.189) trixie; urgency=medium
 
   * Show the input indicator, in Personalisation > Taskbar.

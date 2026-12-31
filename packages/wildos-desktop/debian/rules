@@ -34,6 +34,7 @@ execute_after_dh_fixperms:
 		debian/wildos-desktop/usr/libexec/wildos/update-checks \
 		debian/wildos-desktop/usr/libexec/wildos/new-apps \
 		debian/wildos-desktop/usr/libexec/wildos/fingerprint-turn \
+		debian/wildos-desktop/usr/lib/systemd/system-sleep/wildos-fingerprint \
 		debian/wildos-desktop/usr/libexec/wildos/no-password \
 		debian/wildos-desktop/usr/libexec/wildos/sddm-display \
 		debian/wildos-desktop/usr/libexec/wildos/bt-battery \

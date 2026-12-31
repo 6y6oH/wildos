@@ -144,17 +144,35 @@ Item {
     // rounds of touches that don't match (nine touches) end it until the
     // password is typed, as Windows does, so the reader can't be tried
     // without limit.
+    //
+    // Going to sleep ends it too, at once when the PC locks and sleeps in one
+    // go, as closing the lid does. That is no miss, and the reader listens
+    // again after waking up. It can take a few seconds to be back, longest
+    // after hibernating, so stopping at once is not the last word just then.
     property double fingerprintSince: 0
+    property double fingerprintMissedAt: 0
     property int fingerprintMisses: 0
+    property bool sleeping: false
+    property int wakeTries: 0
 
     function fingerprintStopped() {
-        const lasted = fingerprintSince > 0 ? Date.now() - fingerprintSince : 0;
+        const now = Date.now();
+        const lasted = fingerprintSince > 0 ? now - fingerprintSince : 0;
         fingerprintSince = 0;
-        if (lasted < 1500) {
+        if (sleeping) {
             return;
         }
+        if (lasted < 1500) {
+            if (wakeTries > 0) {
+                wakeTries -= 1;
+                fingerprintWake.restart();
+            }
+            return;
+        }
+        wakeTries = 0;
         if (lasted < 25000) {
             fingerprintMisses += 1;
+            fingerprintMissedAt = now;
             if (fingerprintMisses >= 3) {
                 return;
             }
@@ -165,7 +183,21 @@ Item {
     Timer {
         id: fingerprintRestart
         interval: 400
-        onTriggered: authenticator.startAuthenticating()
+        onTriggered: {
+            if (!lockScreenUi.sleeping) {
+                authenticator.startAuthenticating();
+            }
+        }
+    }
+
+    Timer {
+        id: fingerprintWake
+        interval: 1500
+        onTriggered: {
+            if (!lockScreenUi.sleeping && !lockScreenUi.fingerprintOffered) {
+                authenticator.startAuthenticating();
+            }
+        }
     }
 
     // The reader listens from the moment the screen locks, as on Windows.
@@ -316,6 +348,18 @@ Item {
         target: sessionManagement
         function onAboutToSuspend() {
             lockRoot.clearPassword();
+            // The reader may have heard about the sleep first.
+            if (lockScreenUi.fingerprintMisses > 0 && Date.now() - lockScreenUi.fingerprintMissedAt < 1000) {
+                lockScreenUi.fingerprintMisses -= 1;
+            }
+            lockScreenUi.sleeping = true;
+        }
+        function onResumingFromSuspend() {
+            lockScreenUi.sleeping = false;
+            if (!lockScreenUi.unlockOffered && lockScreenUi.fingerprintMisses < 3) {
+                lockScreenUi.wakeTries = 4;
+                fingerprintRestart.restart();
+            }
         }
     }
 

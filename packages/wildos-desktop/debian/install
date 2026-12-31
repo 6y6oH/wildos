@@ -7,6 +7,8 @@ files/pam-configs/wildos-no-password usr/share/pam-configs/
 files/pam-configs/wildos-pin usr/share/pam-configs/
 files/pam-configs/wildos-security-key usr/share/pam-configs/
 files/fingerprint-turn usr/libexec/wildos/
+files/fingerprint/wildos-fingerprint usr/lib/systemd/system-sleep/
+files/fingerprint/71-wildos-fingerprint.rules usr/lib/udev/rules.d/
 files/no-password usr/libexec/wildos/
 files/security-key-turn usr/libexec/wildos/
 files/wildos-app-names usr/libexec/wildos/
