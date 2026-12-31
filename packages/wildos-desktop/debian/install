@@ -1,11 +1,13 @@
 files/10-wildos.conf etc/sddm.conf.d/
 files/pam-kde etc/pam.d/
 files/pam-kde-fingerprint etc/pam.d/
+files/pam-configs/wildos-empty-password usr/share/pam-configs/
 files/pam-configs/wildos-fingerprint usr/share/pam-configs/
 files/pam-configs/wildos-fingerprint-stamp usr/share/pam-configs/
 files/pam-configs/wildos-no-password usr/share/pam-configs/
 files/pam-configs/wildos-pin usr/share/pam-configs/
 files/pam-configs/wildos-security-key usr/share/pam-configs/
+files/empty-password usr/libexec/wildos/
 files/fingerprint-turn usr/libexec/wildos/
 files/fingerprint/wildos-fingerprint usr/lib/systemd/system-sleep/
 files/fingerprint/71-wildos-fingerprint.rules usr/lib/udev/rules.d/

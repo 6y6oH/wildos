@@ -40,6 +40,7 @@ execute_after_dh_fixperms:
 		debian/wildos-desktop/usr/libexec/wildos/new-apps \
 		debian/wildos-desktop/usr/libexec/wildos/fingerprint-turn \
 		debian/wildos-desktop/usr/lib/systemd/system-sleep/wildos-fingerprint \
+		debian/wildos-desktop/usr/libexec/wildos/empty-password \
 		debian/wildos-desktop/usr/libexec/wildos/no-password \
 		debian/wildos-desktop/usr/libexec/wildos/sddm-display \
 		debian/wildos-desktop/usr/libexec/wildos/bt-battery \
@@ -55,6 +56,7 @@ execute_after_dh_auto_test:
 ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
 	sh tests/app-names-test.sh
 	sh tests/brave-gpu-test.sh
+	sh tests/empty-password-test.sh
 	sh tests/no-password-test.sh
 	sh tests/new-apps-test.sh
 endif

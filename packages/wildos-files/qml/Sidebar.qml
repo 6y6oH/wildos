@@ -624,13 +624,13 @@ Item {
         }
         if (place.kind === "drive" && place.url.toString().length === 0) {
             if (inNewTab) {
-                view.newTab("wildos:computer");
+                view.newTab("wildos:computer", true, true);
             }
             view.folder.openDrive(place.udi);
             return;
         }
         if (inNewTab) {
-            view.newTab(place.url);
+            view.newTab(place.url, true, true);
         } else {
             folder.openUrl(place.url);
             view.focusContent();
