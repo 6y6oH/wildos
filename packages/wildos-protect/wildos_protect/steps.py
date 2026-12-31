@@ -39,6 +39,10 @@ LOCKDOWN_TOKEN = "wildos-lockdown"
 PASSWORD_TOKEN = "wildos-password"
 # The key that seals the disk's key to the next start after an update.
 RESEAL_TOKEN = "wildos-reseal"
+# The start-up PIN's key while the disk opens by itself. Under this type the
+# start-up doesn't ask for it, and it is there again when that is turned off.
+KEPT_PIN_TOKEN = "wildos-kept-pin"
+KEPT_PIN_STALE = os.path.join(STATE_DIR, "kept-pin-stale")
 RESEAL_KEY = os.path.join(STATE_DIR, "reseal.cred")
 OPEN_STATE = os.path.join(STATE_DIR, "tpm-open.json")
 SDDM_CONF = ("/usr/lib/sddm/sddm.conf.d/*.conf", "/etc/sddm.conf.d/*.conf", "/etc/sddm.conf")
@@ -181,9 +185,12 @@ def _tag_slot(device: str, token_type: str, slot: int):
     _run(["cryptsetup", "token", "import", device], secret=token)
 
 
-def _test(device: str, secret: str, slot: int | None = None, token_type: str | None = None) -> bool:
+def _test(device: str, secret: str, slot: int | None = None, token_type: str | None = None,
+          token_id: str | None = None) -> bool:
     cmd = ["cryptsetup", "open", "--test-passphrase", device]
-    if token_type:
+    if token_id is not None:
+        cmd += ["--token-only", "--token-id", token_id]
+    elif token_type:
         cmd += ["--token-only", "--token-type", token_type]
     else:
         cmd += ["--key-file", "-"]
@@ -328,7 +335,10 @@ def relock(keep_previous: bool) -> bool:
         has_tpm = any(t.get("type") == "systemd-tpm2" for t in _tokens(device).values())
     except StepError:
         return True
-    # One that needs no PIN is sealed again by itself (reseal).
+    # One that needs no PIN is sealed again by itself (reseal). A PIN kept
+    # meanwhile is not, which matters once it is wanted again.
+    if _open_state() and _token_slot(device, KEPT_PIN_TOKEN)[1] is not None:
+        _write_private(KEPT_PIN_STALE, "secureboot\n")
     if has_tpm and not _open_state():
         os.makedirs(STATE_DIR, mode=0o700, exist_ok=True)
         with open(RELOCK_WARNING, "w", encoding="ascii") as f:
@@ -372,7 +382,7 @@ def step_tpm_pin(args: dict, progress) -> dict:
     pin, unlock = args.get("pin", ""), args.get("unlock", "")
     if not 6 <= len(pin) <= 20:
         raise StepError("Use 6 to 20 characters.")
-    old_tpm = [int(s) for tok in _tokens(device).values() if tok.get("type") == "systemd-tpm2"
+    old_tpm = [int(s) for tok in _tokens(device).values() if tok.get("type") in ("systemd-tpm2", KEPT_PIN_TOKEN)
                for s in tok.get("keyslots", [])]
     before = _slots(device)
     _journal({"step": "tpm-pin", "device": device})
@@ -385,7 +395,10 @@ def step_tpm_pin(args: dict, progress) -> dict:
     added = sorted(_slots(device) - before)
     _journal({"step": "tpm-pin", "device": device, "added_slot": added[0] if added else None})
     progress("tpm-pin", 0.5, "Checking the PIN opens the disk")
-    if not _test(device, pin, token_type="systemd-tpm2"):
+    # By its own number: with a key there that needs no PIN, cryptsetup would
+    # try that one and stop.
+    token = next((tid for tid, tok in _tokens(device).items() if added and str(added[0]) in tok.get("keyslots", [])), None)
+    if token is None or not _test(device, pin, token_id=token):
         raise StepError("The TPM didn't open the disk with that PIN.")
     _journal({"step": "tpm-pin", "device": device, "added_slot": added[0] if added else None, "verified": True})
     # Only now that the new one is proven: a TPM key enrolled before is
@@ -396,10 +409,9 @@ def step_tpm_pin(args: dict, progress) -> dict:
     _drop_orphan_tokens(device)
     # Sealed again to Secure Boot as it is now: any warning about a change
     # to its databases is dealt with.
-    try:
-        os.unlink(RELOCK_WARNING)
-    except FileNotFoundError:
-        pass
+    for path in (RELOCK_WARNING, KEPT_PIN_STALE):
+        with contextlib.suppress(FileNotFoundError):
+            os.unlink(path)
     # tries=0: start-up keeps asking, as a Mac does, instead of giving up
     # after three wrong answers and powering off (rd.emergency=halt). Each
     # answer still costs the disk's argon2id work to check.
@@ -489,6 +501,37 @@ def _seal_for_next_start(device: str, key: str, values: dict[str, str]):
     _drop_orphan_tokens(device)
 
 
+def _keep_pin(device: str):
+    """Sets the start-up PIN's key aside, where sealing without a PIN
+    doesn't replace it."""
+    pins = [(tid, tok) for tid, tok in _tokens(device).items()
+            if tok.get("type") == "systemd-tpm2" and tok.get("tpm2-pin")]
+    if not pins:
+        return
+    _, old = _token_slot(device, KEPT_PIN_TOKEN)
+    if old is not None:
+        _run(["cryptsetup", "luksKillSlot", "-q", device, str(old)])
+        _drop_orphan_tokens(device)
+    for tid, tok in pins:
+        _retype_token(device, tid, tok, KEPT_PIN_TOKEN)
+
+
+def _pin_back(device: str) -> bool:
+    """Start-up asks for the PIN again, if there was one."""
+    back = False
+    for tid, tok in _tokens(device).items():
+        if tok.get("type") == KEPT_PIN_TOKEN:
+            _retype_token(device, tid, tok, "systemd-tpm2")
+            back = True
+    # Secure Boot's databases changed in the meantime, so the chip won't
+    # take the PIN until it is set again. Settings says so.
+    if os.path.exists(KEPT_PIN_STALE):
+        os.unlink(KEPT_PIN_STALE)
+        if back:
+            _write_private(RELOCK_WARNING, "secureboot\n")
+    return back
+
+
 def step_tpm_open(args: dict, progress) -> dict:
     """The TPM opens the disk with nothing typed. Off unless asked for."""
     state = check.check()
@@ -537,6 +580,7 @@ def step_tpm_open(args: dict, progress) -> dict:
         if not _shuts_the_chip():
             raise StepError("Something went wrong, so nothing was changed.")
         values = startup.predict(recipe)
+        _keep_pin(device)
         _seal_for_next_start(device, key, values)
         _write_private(OPEN_STATE, json.dumps({"recipe": recipe, "sealed": values, "secure_boot": startup.current(7)}))
     except (StepError, startup.Unknown, OSError, subprocess.SubprocessError) as e:
@@ -556,7 +600,8 @@ def _shuts_the_chip() -> bool:
 
 
 def step_tpm_open_off(args: dict, progress) -> dict:
-    """Back to typing the disk password at start-up."""
+    """Back to typing the disk password at start-up, or the PIN if there
+    was one."""
     device = _device()
     for path in (OPEN_STATE, RESEAL_KEY):
         with contextlib.suppress(FileNotFoundError):
@@ -566,7 +611,7 @@ def step_tpm_open_off(args: dict, progress) -> dict:
             for slot in token.get("keyslots", []):
                 _run(["cryptsetup", "luksKillSlot", "-q", device, str(slot)])
     _drop_orphan_tokens(device)
-    return {"ok": True}
+    return {"ok": True, "pin": _pin_back(device)}
 
 
 def reseal(started: bool = False) -> bool:

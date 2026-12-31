@@ -1251,8 +1251,24 @@
             <translation>Прво поставите лозинку за сваки налог на овом рачунару.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Ваш PIN за покретање престаје да ради, јер чипу неће бити потребан. Испод унесите лозинку диска, а не PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Ваш PIN за покретање остаје сачуван и поново ради ако ово искључите. Испод унесите лозинку диска, а не PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Следеће покретање ће тражити ваш PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Лозинка диска такође отвара диск, ако икада заборавите PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Следеће покретање ће тражити лозинку диска</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Ако уместо тога желите да користите PIN, изаберите „Подеси“ на врху ове странице.</translation>
         </message>
     </context>
     <context>

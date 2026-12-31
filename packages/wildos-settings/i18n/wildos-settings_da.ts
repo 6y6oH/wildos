@@ -1251,8 +1251,24 @@
             <translation>Giv først alle konti på denne pc en adgangskode.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Din PIN-kode til opstart holder op med at virke, fordi chippen ikke får brug for den. Skriv din diskadgangskode nedenfor, ikke PIN-koden.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Din PIN-kode til opstart beholdes og virker igen, hvis du slår dette fra. Skriv din diskadgangskode nedenfor, ikke PIN-koden.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Næste opstart beder om din PIN-kode</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Din diskadgangskode åbner også disken, hvis du en dag glemmer PIN-koden.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Næste opstart beder om din diskadgangskode</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Hvis du hellere vil bruge en PIN-kode, skal du vælge "Sæt op" øverst på denne side.</translation>
         </message>
     </context>
     <context>

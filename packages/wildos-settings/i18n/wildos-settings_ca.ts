@@ -1251,8 +1251,24 @@
             <translation>Primer poseu una contrasenya a tots els comptes d'aquest PC.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>El PIN d'inici deixa de funcionar, perquè el xip no el necessitarà. Escriviu a sota la contrasenya del disc, no el PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>El PIN d'inici es conserva i torna a funcionar si desactiveu aquesta opció. Escriviu a sota la contrasenya del disc, no el PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>El pròxim inici demanarà el PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>La contrasenya del disc també obre el disc, si mai oblideu el PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>El pròxim inici demanarà la contrasenya del disc</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Per fer servir un PIN, trieu «Configura» a la part superior d'aquesta pàgina.</translation>
         </message>
     </context>
     <context>

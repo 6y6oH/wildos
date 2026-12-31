@@ -1251,8 +1251,24 @@
             <translation>Pirmiausia nustatykite slaptažodį kiekvienai šio kompiuterio paskyrai.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Jūsų paleidimo PIN kodas nustos veikti, nes lustui jo nereikės. Žemiau įveskite disko slaptažodį, o ne PIN kodą.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Jūsų paleidimo PIN kodas išsaugomas ir vėl veiks, jei tai išjungsite. Žemiau įveskite disko slaptažodį, o ne PIN kodą.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Kitą kartą paleidžiant bus prašoma PIN kodo</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Disko slaptažodis taip pat atidaro diską, jei kada pamirštumėte PIN kodą.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Kitą kartą paleidžiant bus prašoma disko slaptažodžio</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Jei vietoj to norite naudoti PIN kodą, šio puslapio viršuje pasirinkite „Nustatyti“.</translation>
         </message>
     </context>
     <context>

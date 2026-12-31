@@ -1251,8 +1251,24 @@
             <translation>Vispirms iestatiet paroli katram šī datora kontam.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Jūsu startēšanas PIN vairs nedarbosies, jo mikroshēmai tas nebūs vajadzīgs. Zemāk ierakstiet diska paroli, nevis PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Jūsu startēšanas PIN tiek saglabāts un atkal darbosies, ja šo izslēgsiet. Zemāk ierakstiet diska paroli, nevis PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Nākamajā startēšanas reizē tiks prasīts PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Ja kādreiz aizmirstat PIN, disku atver arī diska parole.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Nākamajā startēšanas reizē tiks prasīta diska parole</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Lai tā vietā izmantotu PIN, šīs lapas augšdaļā izvēlieties “Iestatīt”.</translation>
         </message>
     </context>
     <context>

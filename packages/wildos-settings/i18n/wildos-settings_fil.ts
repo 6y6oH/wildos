@@ -1251,8 +1251,24 @@
             <translation>Lagyan muna ng password ang bawat account sa PC na ito.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Hindi na gagana ang PIN mo sa start-up, dahil hindi na ito kakailanganin ng chip. I-type sa ibaba ang password ng disk mo, hindi ang PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Mananatili ang PIN mo sa start-up, at gagana ulit ito kapag in-off mo ito. I-type sa ibaba ang password ng disk mo, hindi ang PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Hihingin ng susunod na start-up ang PIN mo</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Nabubuksan din ng password ng disk mo ang disk, kung sakaling makalimutan mo ang PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Hihingin ng susunod na start-up ang password ng disk mo</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Para gumamit na lang ng PIN, piliin ang "I-set up" sa itaas ng page na ito.</translation>
         </message>
     </context>
     <context>

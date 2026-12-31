@@ -1251,8 +1251,24 @@
             <translation>Trước tiên hãy đặt mật khẩu cho mọi tài khoản trên PC này.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Mã PIN khởi động của bạn sẽ không còn tác dụng, vì chip không cần đến nó. Hãy nhập mật khẩu ổ đĩa của bạn vào bên dưới, không phải mã PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Mã PIN khởi động của bạn được giữ lại và sẽ có tác dụng trở lại nếu bạn tắt tùy chọn này. Hãy nhập mật khẩu ổ đĩa của bạn vào bên dưới, không phải mã PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Lần khởi động tới sẽ hỏi mã PIN của bạn</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Mật khẩu ổ đĩa của bạn cũng mở được ổ đĩa, nếu có lúc bạn quên mã PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Lần khởi động tới sẽ hỏi mật khẩu ổ đĩa của bạn</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Để dùng mã PIN thay thế, hãy chọn "Thiết lập" ở đầu trang này.</translation>
         </message>
     </context>
     <context>

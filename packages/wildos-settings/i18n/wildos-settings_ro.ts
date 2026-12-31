@@ -1251,8 +1251,24 @@
             <translation>Setați mai întâi o parolă pentru fiecare cont de pe acest PC.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>PIN-ul de pornire nu va mai funcționa, deoarece cipul nu va avea nevoie de el. Introduceți mai jos parola discului, nu PIN-ul.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>PIN-ul de pornire se păstrează și va funcționa din nou dacă dezactivați această opțiune. Introduceți mai jos parola discului, nu PIN-ul.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>La următoarea pornire se va cere PIN-ul</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Parola discului deschide și ea discul, dacă uitați vreodată PIN-ul.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>La următoarea pornire se va cere parola discului</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Pentru a folosi în schimb un PIN, alegeți „Configurare” în partea de sus a acestei pagini.</translation>
         </message>
     </context>
     <context>

@@ -1251,8 +1251,24 @@
             <translation>आधी या PC वरील प्रत्येक खात्याला पासवर्ड द्या.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>तुमचा स्टार्टअप पिन काम करणे बंद होईल, कारण चिपला त्याची गरज लागणार नाही. खाली तुमचा डिस्क पासवर्ड टाइप करा, पिन नाही.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>तुमचा स्टार्टअप पिन जपून ठेवला जातो, आणि हे बंद केल्यास तो पुन्हा काम करेल. खाली तुमचा डिस्क पासवर्ड टाइप करा, पिन नाही.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>पुढच्या स्टार्टअपला तुमचा पिन विचारला जाईल</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>तुम्ही कधी पिन विसरलात, तर तुमच्या डिस्क पासवर्डनेही डिस्क उघडते.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>पुढच्या स्टार्टअपला तुमचा डिस्क पासवर्ड विचारला जाईल</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>त्याऐवजी पिन वापरण्यासाठी, या पानाच्या वरच्या बाजूला “सेट करा” निवडा.</translation>
         </message>
     </context>
     <context>

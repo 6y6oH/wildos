@@ -1251,8 +1251,24 @@
             <translation>Najprije postavite zaporku za svaki račun na ovom računalu.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Vaš PIN za pokretanje prestaje raditi jer ga čip neće trebati. U nastavku upišite zaporku diska, a ne PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Vaš PIN za pokretanje ostaje sačuvan i ponovno radi ako ovo isključite. U nastavku upišite zaporku diska, a ne PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Sljedeće pokretanje tražit će vaš PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Zaporka diska također otvara disk, ako ikada zaboravite PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Sljedeće pokretanje tražit će zaporku diska</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Ako umjesto toga želite koristiti PIN, odaberite „Postavi” na vrhu ove stranice.</translation>
         </message>
     </context>
     <context>

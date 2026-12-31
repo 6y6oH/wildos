@@ -1251,8 +1251,24 @@
             <translation>முதலில் இந்தக் கணினியில் உள்ள ஒவ்வொரு கணக்கிற்கும் கடவுச்சொல் அமைக்கவும்.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>சிப்புக்கு அது தேவைப்படாததால், உங்கள் தொடக்க PIN இனி செயல்படாது. கீழே உங்கள் வட்டுக் கடவுச்சொல்லை உள்ளிடவும், PIN ஐ அல்ல.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>உங்கள் தொடக்க PIN அப்படியே வைக்கப்படும், இதை முடக்கினால் மீண்டும் செயல்படும். கீழே உங்கள் வட்டுக் கடவுச்சொல்லை உள்ளிடவும், PIN ஐ அல்ல.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>அடுத்த தொடக்கத்தில் உங்கள் PIN கேட்கப்படும்</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>நீங்கள் எப்போதாவது PIN ஐ மறந்துவிட்டால், உங்கள் வட்டுக் கடவுச்சொல்லும் வட்டைத் திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>அடுத்த தொடக்கத்தில் உங்கள் வட்டுக் கடவுச்சொல் கேட்கப்படும்</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>அதற்குப் பதிலாக PIN ஐப் பயன்படுத்த, இந்தப் பக்கத்தின் மேலே “அமை” என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
     </context>
     <context>

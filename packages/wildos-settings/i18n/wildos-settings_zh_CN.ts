@@ -1251,8 +1251,24 @@
             <translation>请先为这台电脑上的每个账户设置密码。</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>你的启动 PIN 将失效，因为芯片不再需要它。请在下方输入磁盘密码，而不是 PIN。</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>你的启动 PIN 会保留，关闭此选项后即可再次使用。请在下方输入磁盘密码，而不是 PIN。</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>下次启动时会要求输入 PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>如果忘记了 PIN，也可以用磁盘密码打开磁盘。</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>下次启动时会要求输入磁盘密码</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>如果想改用 PIN，请选择本页顶部的“设置”。</translation>
         </message>
     </context>
     <context>

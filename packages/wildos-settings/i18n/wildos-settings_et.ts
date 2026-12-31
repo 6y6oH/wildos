@@ -1251,8 +1251,24 @@
             <translation>Määra esmalt igale selle arvuti kontole parool.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Sinu käivitus-PIN lakkab töötamast, sest kiip ei vaja seda. Sisesta allpool oma kettaparool, mitte PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Sinu käivitus-PIN jääb alles ja töötab taas, kui selle välja lülitad. Sisesta allpool oma kettaparool, mitte PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Järgmine käivitus küsib sinu PIN-i</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Kui PIN peaks kunagi ununema, avab ketta ka sinu kettaparool.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Järgmine käivitus küsib sinu kettaparooli</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Kui soovid selle asemel kasutada PIN-i, vali selle lehe ülaosas „Seadista“.</translation>
         </message>
     </context>
     <context>

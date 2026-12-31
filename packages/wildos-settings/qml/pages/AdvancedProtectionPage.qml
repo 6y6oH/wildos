@@ -423,7 +423,7 @@ PageScroll {
             title: qsTr("Open the disk without a password?")
             text: [qsTr("This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that."),
                 qsTr("If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.")]
-                .concat(hasPin ? [qsTr("Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.")] : []).join("\n\n")
+                .concat(hasPin ? [qsTr("Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.")] : []).join("\n\n")
             closePolicy: working ? T.Popup.NoAutoClose : T.Popup.CloseOnEscape
 
             function start() {
@@ -451,6 +451,11 @@ PageScroll {
                         notice.show(qsTr("The disk opens by itself from the next start"), qsTr("If the chip ever refuses, start-up asks for your disk password as before."), false);
                     } else if (step === "tpm-open-off") {
                         openRow.settle();
+                        if (result.pin) {
+                            notice.show(qsTr("The next start asks for your PIN"), qsTr("Your disk password opens the disk too, if you ever forget the PIN."), false);
+                        } else {
+                            notice.show(qsTr("The next start asks for your disk password"), qsTr("To use a PIN instead, choose Set up at the top of this page."), false);
+                        }
                     }
                 }
                 function onStepFailed(step, message) {

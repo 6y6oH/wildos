@@ -1251,8 +1251,24 @@
             <translation>Berikan kata laluan kepada setiap akaun pada PC ini dahulu.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>PIN permulaan anda berhenti berfungsi, kerana cip tidak memerlukannya. Taip kata laluan cakera anda di bawah, bukan PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>PIN permulaan anda disimpan, dan berfungsi semula jika anda mematikan pilihan ini. Taip kata laluan cakera anda di bawah, bukan PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Permulaan seterusnya akan meminta PIN anda</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Kata laluan cakera anda juga boleh membuka cakera, jika anda terlupa PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Permulaan seterusnya akan meminta kata laluan cakera anda</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Untuk menggunakan PIN sebagai ganti, pilih "Sediakan" di bahagian atas halaman ini.</translation>
         </message>
     </context>
     <context>

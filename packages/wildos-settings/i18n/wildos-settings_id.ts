@@ -1251,8 +1251,24 @@
             <translation>Beri kata sandi pada setiap akun di PC ini dahulu.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>PIN startup Anda tidak berfungsi lagi, karena chip tidak akan memerlukannya. Ketik kata sandi disk Anda di bawah, bukan PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>PIN startup Anda tetap disimpan, dan berfungsi lagi jika Anda menonaktifkan ini. Ketik kata sandi disk Anda di bawah, bukan PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Startup berikutnya akan meminta PIN Anda</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Kata sandi disk Anda juga dapat membuka disk, jika suatu saat Anda lupa PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Startup berikutnya akan meminta kata sandi disk Anda</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Untuk menggunakan PIN sebagai gantinya, pilih "Siapkan" di bagian atas halaman ini.</translation>
         </message>
     </context>
     <context>

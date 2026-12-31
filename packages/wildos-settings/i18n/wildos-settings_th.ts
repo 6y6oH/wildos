@@ -1251,8 +1251,24 @@
             <translation>ตั้งรหัสผ่านให้ทุกบัญชีบนพีซีนี้ก่อน</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>PIN เริ่มเครื่องของคุณจะใช้ไม่ได้อีก เพราะชิปไม่จำเป็นต้องใช้ พิมพ์รหัสผ่านดิสก์ของคุณด้านล่าง ไม่ใช่ PIN</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>PIN เริ่มเครื่องของคุณจะยังถูกเก็บไว้ และใช้ได้อีกครั้งหากคุณปิดตัวเลือกนี้ พิมพ์รหัสผ่านดิสก์ของคุณด้านล่าง ไม่ใช่ PIN</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>การเริ่มเครื่องครั้งถัดไปจะถาม PIN ของคุณ</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>รหัสผ่านดิสก์ของคุณก็เปิดดิสก์ได้เช่นกัน หากคุณลืม PIN</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>การเริ่มเครื่องครั้งถัดไปจะถามรหัสผ่านดิสก์ของคุณ</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>หากต้องการใช้ PIN แทน ให้เลือก "ตั้งค่า" ที่ด้านบนของหน้านี้</translation>
         </message>
     </context>
     <context>

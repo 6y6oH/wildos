@@ -1251,8 +1251,24 @@
             <translation>Előbb adjon jelszót a számítógép minden fiókjának.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Az indítási PIN-kódja nem fog többé működni, mert a chipnek nem lesz rá szüksége. Alább a lemezjelszavát írja be, ne a PIN-kódot.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Az indítási PIN-kódja megmarad, és újra működik, ha ezt kikapcsolja. Alább a lemezjelszavát írja be, ne a PIN-kódot.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>A következő indítás a PIN-kódját kéri</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>A lemezjelszava is megnyitja a lemezt, ha egyszer elfelejtené a PIN-kódot.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>A következő indítás a lemezjelszavát kéri</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Ha inkább PIN-kódot használna, válassza a „Beállítás” gombot az oldal tetején.</translation>
         </message>
     </context>
     <context>

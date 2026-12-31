@@ -1251,8 +1251,24 @@
             <translation>請先為這部電腦上的每個帳戶設定密碼。</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>您的開機 PIN 將失效，因為晶片不再需要它。請在下方輸入磁碟密碼，而不是 PIN。</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>您的開機 PIN 會保留，關閉此選項後即可再次使用。請在下方輸入磁碟密碼，而不是 PIN。</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>下次開機時會要求輸入 PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>如果忘記 PIN，也可以用磁碟密碼解鎖磁碟。</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>下次開機時會要求輸入磁碟密碼</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>如果想改用 PIN，請選擇本頁頂端的「設定」。</translation>
         </message>
     </context>
     <context>

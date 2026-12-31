@@ -1251,8 +1251,24 @@
             <translation>Ge först varje konto på den här datorn ett lösenord.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Din PIN-kod vid start slutar att fungera, eftersom chippet inte behöver den. Skriv ditt disklösenord nedan, inte PIN-koden.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Din PIN-kod vid start behålls och fungerar igen om du stänger av detta. Skriv ditt disklösenord nedan, inte PIN-koden.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Nästa start frågar efter din PIN-kod</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Ditt disklösenord öppnar också disken, om du någon gång glömmer PIN-koden.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Nästa start frågar efter ditt disklösenord</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Om du hellre vill använda en PIN-kod väljer du ”Konfigurera” högst upp på den här sidan.</translation>
         </message>
     </context>
     <context>

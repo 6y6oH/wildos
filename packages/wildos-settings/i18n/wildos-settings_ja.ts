@@ -1251,8 +1251,24 @@
             <translation>先に、この PC のすべてのアカウントにパスワードを設定してください。</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>チップが必要としないため、起動 PIN は使えなくなります。下には PIN ではなく、ディスクのパスワードを入力してください。</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>起動 PIN は保持され、これをオフにするとまた使えるようになります。下には PIN ではなく、ディスクのパスワードを入力してください。</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>次回の起動時に PIN の入力が必要です</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>PIN を忘れた場合は、ディスクのパスワードでもディスクを開けます。</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>次回の起動時にディスクのパスワードの入力が必要です</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>代わりに PIN を使うには、このページの上部にある「セットアップ」を選んでください。</translation>
         </message>
     </context>
     <context>

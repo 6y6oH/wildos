@@ -1251,8 +1251,24 @@
             <translation>عيّن كلمة مرور لكل حساب على هذا الكمبيوتر أولًا.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>يتوقف رمز PIN لبدء التشغيل عن العمل، لأن الشريحة لن تحتاج إليه. اكتب كلمة مرور القرص أدناه، وليس رمز PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>يُحتفظ برمز PIN لبدء التشغيل، ويعمل مجددًا إذا أوقفت هذا الخيار. اكتب كلمة مرور القرص أدناه، وليس رمز PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>سيطلب بدء التشغيل التالي رمز PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>كلمة مرور القرص تفتح القرص أيضًا، إذا نسيت رمز PIN يومًا ما.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>سيطلب بدء التشغيل التالي كلمة مرور القرص</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>لاستخدام رمز PIN بدلاً من ذلك، اختر «إعداد» في أعلى هذه الصفحة.</translation>
         </message>
     </context>
     <context>

@@ -1251,8 +1251,24 @@
             <translation>আগে এই পিসির প্রতিটি অ্যাকাউন্টে একটি পাসওয়ার্ড দিন।</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>আপনার স্টার্ট-আপ পিন আর কাজ করবে না, কারণ চিপের আর এটি লাগবে না। নিচে আপনার ডিস্ক পাসওয়ার্ড লিখুন, পিন নয়।</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>আপনার স্টার্ট-আপ পিন রাখা থাকবে, আর এটি বন্ধ করলে আবার কাজ করবে। নিচে আপনার ডিস্ক পাসওয়ার্ড লিখুন, পিন নয়।</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>পরের বার চালু হলে আপনার পিন চাওয়া হবে</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>কখনও পিন ভুলে গেলে আপনার ডিস্ক পাসওয়ার্ড দিয়েও ডিস্ক খোলা যাবে।</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>পরের বার চালু হলে আপনার ডিস্ক পাসওয়ার্ড চাওয়া হবে</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>এর বদলে পিন ব্যবহার করতে এই পৃষ্ঠার উপরে “সেট আপ করুন” বেছে নিন।</translation>
         </message>
     </context>
     <context>

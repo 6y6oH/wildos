@@ -1251,8 +1251,24 @@
             <translation>먼저 이 PC의 모든 계정에 암호를 설정하세요.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>칩에 필요하지 않으므로 시작 PIN은 더 이상 작동하지 않습니다. 아래에 PIN이 아닌 디스크 암호를 입력하세요.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>시작 PIN은 그대로 유지되며, 이 기능을 끄면 다시 작동합니다. 아래에 PIN이 아닌 디스크 암호를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>다음에 시작할 때 PIN을 요구합니다</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>PIN을 잊어버린 경우 디스크 암호로도 디스크를 열 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>다음에 시작할 때 디스크 암호를 요구합니다</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>대신 PIN을 사용하려면 이 페이지 위쪽에서 "설정"을 선택하세요.</translation>
         </message>
     </context>
     <context>

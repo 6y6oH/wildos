@@ -1251,8 +1251,24 @@
             <translation>Najprej nastavite geslo za vsak račun v tem računalniku.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Vaš PIN za zagon bo prenehal delovati, ker ga čip ne bo potreboval. Spodaj vnesite geslo diska, ne kode PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Vaš PIN za zagon se ohrani in bo znova deloval, če to izklopite. Spodaj vnesite geslo diska, ne kode PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Ob naslednjem zagonu bo zahtevana koda PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Tudi geslo diska odpre disk, če kdaj pozabite kodo PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Ob naslednjem zagonu bo zahtevano geslo diska</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Če želite namesto tega uporabljati kodo PIN, izberite »Nastavi« na vrhu te strani.</translation>
         </message>
     </context>
     <context>

@@ -1251,8 +1251,24 @@
             <translation>Gi først alle kontoer på denne PC-en et passord.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>PIN-koden for oppstart slutter å virke, fordi brikken ikke trenger den. Skriv inn diskpassordet ditt nedenfor, ikke PIN-koden.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>PIN-koden for oppstart beholdes og virker igjen hvis du slår av dette. Skriv inn diskpassordet ditt nedenfor, ikke PIN-koden.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Neste oppstart ber om PIN-koden din</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Diskpassordet ditt åpner også disken, hvis du noen gang glemmer PIN-koden.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Neste oppstart ber om diskpassordet ditt</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Hvis du heller vil bruke en PIN-kode, velger du «Sett opp» øverst på denne siden.</translation>
         </message>
     </context>
     <context>

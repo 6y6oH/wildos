@@ -1251,8 +1251,24 @@
             <translation>Geef eerst elk account op deze pc een wachtwoord.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Je opstartpincode werkt niet meer, omdat de chip die niet nodig heeft. Typ hieronder je schijfwachtwoord, niet de pincode.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Je opstartpincode blijft bewaard en werkt weer als je dit uitschakelt. Typ hieronder je schijfwachtwoord, niet de pincode.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>De volgende keer opstarten wordt om je pincode gevraagd</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Je schijfwachtwoord opent de schijf ook, als je de pincode ooit vergeet.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>De volgende keer opstarten wordt om je schijfwachtwoord gevraagd</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Wil je liever een pincode gebruiken, kies dan 'Instellen' boven aan deze pagina.</translation>
         </message>
     </context>
     <context>

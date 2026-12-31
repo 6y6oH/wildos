@@ -1251,8 +1251,24 @@
             <translation>Primero pon una contraseña a todas las cuentas de este PC.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Tu PIN de arranque deja de funcionar, porque el chip no lo necesitará. Escribe abajo la contraseña de tu disco, no el PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Tu PIN de arranque se conserva y vuelve a funcionar si desactivas esta opción. Escribe abajo la contraseña de tu disco, no el PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>El próximo arranque pedirá tu PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>La contraseña de tu disco también lo abre, si alguna vez olvidas el PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>El próximo arranque pedirá la contraseña de tu disco</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Para usar un PIN en su lugar, elige «Configurar» en la parte superior de esta página.</translation>
         </message>
     </context>
     <context>

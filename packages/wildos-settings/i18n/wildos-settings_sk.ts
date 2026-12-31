@@ -1251,8 +1251,24 @@
             <translation>Najprv nastavte heslo každému účtu v tomto počítači.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Váš PIN pri spustení prestane fungovať, pretože čip ho nebude potrebovať. Nižšie zadajte heslo disku, nie PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Váš PIN pri spustení zostane zachovaný a bude znova fungovať, ak túto voľbu vypnete. Nižšie zadajte heslo disku, nie PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Pri ďalšom spustení sa vyžiada váš PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Ak niekedy zabudnete PIN, disk otvorí aj heslo disku.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Pri ďalšom spustení sa vyžiada heslo disku</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Ak chcete namiesto toho používať PIN, vyberte „Nastaviť“ v hornej časti tejto stránky.</translation>
         </message>
     </context>
     <context>

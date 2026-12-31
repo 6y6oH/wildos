@@ -1251,8 +1251,24 @@
             <translation>Aseta ensin salasana jokaiselle tämän tietokoneen tilille.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Käynnistyksen PIN-koodisi lakkaa toimimasta, koska siru ei tarvitse sitä. Kirjoita alle levysi salasana, ei PIN-koodia.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Käynnistyksen PIN-koodisi säilyy ja toimii taas, jos poistat tämän käytöstä. Kirjoita alle levysi salasana, ei PIN-koodia.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Seuraava käynnistys kysyy PIN-koodiasi</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Myös levysi salasana avaa levyn, jos joskus unohdat PIN-koodin.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Seuraava käynnistys kysyy levysi salasanaa</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Jos haluat käyttää sen sijaan PIN-koodia, valitse ”Määritä” tämän sivun yläosasta.</translation>
         </message>
     </context>
     <context>

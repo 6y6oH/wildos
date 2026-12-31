@@ -1251,8 +1251,24 @@
             <translation>Najpierw ustaw hasło dla każdego konta na tym komputerze.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Twój PIN przy uruchamianiu przestanie działać, bo układ nie będzie go potrzebował. Wpisz poniżej hasło do dysku, a nie PIN.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Twój PIN przy uruchamianiu zostaje zachowany i znów będzie działać, jeśli wyłączysz tę opcję. Wpisz poniżej hasło do dysku, a nie PIN.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Następne uruchomienie poprosi o PIN</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Hasło do dysku też otwiera dysk, jeśli kiedyś zapomnisz PIN-u.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Następne uruchomienie poprosi o hasło do dysku</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Aby zamiast tego używać PIN-u, wybierz „Skonfiguruj” u góry tej strony.</translation>
         </message>
     </context>
     <context>

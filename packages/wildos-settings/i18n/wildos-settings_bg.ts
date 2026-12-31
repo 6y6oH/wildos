@@ -1251,8 +1251,24 @@
             <translation>Първо задайте парола за всеки акаунт на този компютър.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>ПИН кодът ви за стартиране спира да работи, защото чипът няма да се нуждае от него. Въведете по-долу паролата за диска, а не ПИН кода.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>ПИН кодът ви за стартиране се запазва и ще работи отново, ако изключите това. Въведете по-долу паролата за диска, а не ПИН кода.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Следващото стартиране ще поиска ПИН кода ви</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Паролата за диска също го отключва, ако някога забравите ПИН кода.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Следващото стартиране ще поиска паролата за диска</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>За да използвате ПИН код вместо това, изберете „Настройване“ в горната част на тази страница.</translation>
         </message>
     </context>
     <context>

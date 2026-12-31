@@ -1251,8 +1251,24 @@
             <translation>Спочатку задайте пароль для кожного облікового запису на цьому ПК.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
-            <translation>Ваш PIN-код запуску перестане діяти, бо мікросхемі він не потрібен. Введіть нижче пароль диска, а не PIN-код.</translation>
+            <source>Your start-up PIN is kept, and works again if you turn this off. Type your disk password below, not the PIN.</source>
+            <translation>Ваш PIN-код запуску зберігається і знову діятиме, якщо ви це вимкнете. Введіть нижче пароль диска, а не PIN-код.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your PIN</source>
+            <translation>Під час наступного запуску буде запитано PIN-код</translation>
+        </message>
+        <message>
+            <source>Your disk password opens the disk too, if you ever forget the PIN.</source>
+            <translation>Пароль диска теж відкриває диск, якщо ви колись забудете PIN-код.</translation>
+        </message>
+        <message>
+            <source>The next start asks for your disk password</source>
+            <translation>Під час наступного запуску буде запитано пароль диска</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Щоб натомість використовувати PIN-код, виберіть «Налаштувати» угорі цієї сторінки.</translation>
         </message>
     </context>
     <context>
