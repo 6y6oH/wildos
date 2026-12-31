@@ -39,8 +39,10 @@ Item {
         if (!tile.parent || !view.tone.wallpaper) {
             return false;
         }
-        const at = tile.parent.mapToItem(view.tone.wallpaper, posX, posY + 15 + view.iconSize);
-        return view.tone.pale(Qt.rect(at.x, at.y, width, view.lineHeight * 2));
+        // Only what the name covers.
+        const wide = Math.min(label.width, label.contentWidth);
+        const at = tile.parent.mapToItem(view.tone.wallpaper, posX + (width - wide) / 2, posY + 15 + view.iconSize);
+        return view.tone.pale(Qt.rect(at.x, at.y, wide, label.height));
     }
 
     x: posX
