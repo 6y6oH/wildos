@@ -5257,6 +5257,14 @@
             <translation>مع أكثر من شاشة</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>تثبيت المؤشر بين الشاشات</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>يمنع انزلاقه إلى الشاشة المجاورة دون قصد</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>شاشات متعددة</translation>
         </message>

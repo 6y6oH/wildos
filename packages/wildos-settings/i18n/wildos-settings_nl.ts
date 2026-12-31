@@ -5245,6 +5245,14 @@
             <translation>Met meer dan één beeldscherm</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Aanwijzer tussen beeldschermen tegenhouden</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Voorkomt dat hij per ongeluk naar het volgende beeldscherm schiet</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Meerdere beeldschermen</translation>
         </message>

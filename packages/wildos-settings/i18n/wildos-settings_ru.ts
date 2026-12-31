@@ -5248,6 +5248,14 @@
             <translation>При нескольких дисплеях</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Удерживать указатель между дисплеями</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Не даёт ему случайно перескочить на соседний дисплей</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Несколько дисплеев</translation>
         </message>

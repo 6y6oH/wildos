@@ -5245,6 +5245,14 @@
             <translation>Kapag mahigit isa ang display</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Pigilan ang pointer sa pagitan ng mga display</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Pinipigilan itong lumipat sa katabing display nang hindi sinasadya</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Maraming display</translation>
         </message>

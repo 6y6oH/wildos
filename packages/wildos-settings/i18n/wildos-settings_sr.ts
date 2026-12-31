@@ -5248,6 +5248,14 @@
             <translation>Са више екрана</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Задржи показивач између екрана</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Спречава да случајно пређе на суседни екран</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Више екрана</translation>
         </message>

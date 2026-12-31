@@ -5245,6 +5245,14 @@
             <translation>Bei mehreren Bildschirmen</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Mauszeiger zwischen Bildschirmen festhalten</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Verhindert, dass er versehentlich auf den nächsten Bildschirm rutscht</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Mehrere Bildschirme</translation>
         </message>

@@ -5245,6 +5245,14 @@
             <translation>Com mais de uma tela</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Segurar o ponteiro entre telas</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Evita que ele passe para a tela ao lado sem querer</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Várias telas</translation>
         </message>

@@ -5248,6 +5248,14 @@
             <translation>Przy więcej niż jednym ekranie</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Przytrzymuj wskaźnik myszy między ekranami</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Zapobiega przypadkowemu przejściu na sąsiedni ekran</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Wiele ekranów</translation>
         </message>

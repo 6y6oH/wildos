@@ -133,6 +133,7 @@ class System : public QObject
     Q_PROPERTY(QStringList powerProfiles READ powerProfiles NOTIFY powerChanged)
 
     Q_PROPERTY(bool snapEdges READ snapEdges WRITE setSnapEdges NOTIFY kwinChanged)
+    Q_PROPERTY(bool edgeHold READ edgeHold WRITE setEdgeHold NOTIFY kwinChanged)
     Q_PROPERTY(bool snapLayouts READ snapLayouts WRITE setSnapLayouts NOTIFY kwinChanged)
     Q_PROPERTY(bool snapAssist READ snapAssist WRITE setSnapAssist NOTIFY kwinChanged)
     Q_PROPERTY(bool altTabAllDesktops READ altTabAllDesktops WRITE setAltTabAllDesktops NOTIFY kwinChanged)
@@ -236,6 +237,8 @@ public:
 
     bool snapEdges() const;
     void setSnapEdges(bool on);
+    bool edgeHold() const;
+    void setEdgeHold(bool on);
     bool snapLayouts() const;
     void setSnapLayouts(bool on);
     bool dockedWindows() const;

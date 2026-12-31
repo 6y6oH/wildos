@@ -5245,6 +5245,14 @@
             <translation>Με περισσότερες από μία οθόνες</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Συγκράτηση του δείκτη ανάμεσα στις οθόνες</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Δεν τον αφήνει να περάσει κατά λάθος στη διπλανή οθόνη</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Πολλαπλές οθόνες</translation>
         </message>

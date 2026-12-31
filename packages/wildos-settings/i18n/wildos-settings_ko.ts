@@ -5242,6 +5242,14 @@
             <translation>디스플레이가 둘 이상인 경우</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>디스플레이 사이에서 포인터 붙잡기</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>실수로 옆 디스플레이로 넘어가지 않게 합니다</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>다중 디스플레이</translation>
         </message>

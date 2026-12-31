@@ -1,3 +1,10 @@
+wildos-settings (0.1.402) trixie; urgency=medium
+
+  * System, Display: with more than one display, choose whether the pointer is
+    held for a moment at the edge between them.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 00:30:00 +0000
+
 wildos-settings (0.1.400) trixie; urgency=medium
 
   * Personalisation, Taskbar: Taskbar background can be turned off, and the

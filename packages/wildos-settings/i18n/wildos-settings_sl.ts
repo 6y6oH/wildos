@@ -5251,6 +5251,14 @@
             <translation>Z več zasloni</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Zadrži kazalec med zasloni</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Prepreči, da bi pomotoma zdrsnil na sosednji zaslon</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Več zaslonov</translation>
         </message>

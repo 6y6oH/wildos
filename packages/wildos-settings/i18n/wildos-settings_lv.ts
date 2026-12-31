@@ -5248,6 +5248,14 @@
             <translation>Ar vairāk nekā vienu displeju</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Aizturēt rādītāju starp displejiem</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Neļauj tam nejauši pārslīdēt uz blakus displeju</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Vairāki displeji</translation>
         </message>

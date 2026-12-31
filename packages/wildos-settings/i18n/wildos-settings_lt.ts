@@ -5248,6 +5248,14 @@
             <translation>Naudojant daugiau nei vieną ekraną</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Sulaikyti žymiklį tarp ekranų</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Neleidžia jam netyčia nuslysti į gretimą ekraną</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Keli ekranai</translation>
         </message>

@@ -1331,6 +1331,29 @@ void System::setSnapEdges(bool on)
     reconfigureKWin();
 }
 
+// KWin holds the pointer for a moment where two displays meet, and for much
+// longer in their corners.
+bool System::edgeHold() const
+{
+    KConfigGroup barrier = KSharedConfig::openConfig(QStringLiteral("kwinrc"))->group(QStringLiteral("EdgeBarrier"));
+    return barrier.readEntry("EdgeBarrier", 100) > 0 || barrier.readEntry("CornerBarrier", true);
+}
+
+void System::setEdgeHold(bool on)
+{
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kwinrc"));
+    KConfigGroup barrier = config->group(QStringLiteral("EdgeBarrier"));
+    if (on) {
+        barrier.deleteEntry("EdgeBarrier");
+        barrier.deleteEntry("CornerBarrier");
+    } else {
+        barrier.writeEntry("EdgeBarrier", 0);
+        barrier.writeEntry("CornerBarrier", false);
+    }
+    config->sync();
+    reconfigureKWin();
+}
+
 // Snap layouts and snap assist are one KWin effect, org.wildos.snap, which
 // reads its two switches from its own kwinrc group. A switch only counts as
 // on while the effect is enabled, so turning both off unloads it, and

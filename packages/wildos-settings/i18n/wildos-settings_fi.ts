@@ -5245,6 +5245,14 @@
             <translation>Kun näyttöjä on useita</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Pidätä osoitinta näyttöjen välissä</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Estää sitä lipsahtamasta vahingossa viereiselle näytölle</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Useita näyttöjä</translation>
         </message>

@@ -5245,6 +5245,14 @@
             <translation>एकापेक्षा जास्त डिस्प्लेसह</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>डिस्प्लेंच्या मध्ये पॉइंटर रोखून ठेवा</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>तो चुकून शेजारच्या डिस्प्लेवर जाण्यापासून थांबवते</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>एकाधिक डिस्प्ले</translation>
         </message>

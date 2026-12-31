@@ -5248,6 +5248,14 @@
             <translation>Pri viacerých obrazovkách</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Podržať ukazovateľ medzi obrazovkami</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Zabráni tomu, aby omylom prešiel na vedľajšiu obrazovku</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Viacero obrazoviek</translation>
         </message>

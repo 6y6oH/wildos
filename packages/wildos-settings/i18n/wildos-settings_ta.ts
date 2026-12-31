@@ -5245,6 +5245,14 @@
             <translation>ஒன்றுக்கு மேற்பட்ட காட்சிகளுடன்</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>காட்சிகளுக்கு இடையே சுட்டியை நிறுத்திப் பிடி</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>தவறுதலாக அடுத்த காட்சிக்கு நழுவுவதைத் தடுக்கும்</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>பல காட்சிகள்</translation>
         </message>

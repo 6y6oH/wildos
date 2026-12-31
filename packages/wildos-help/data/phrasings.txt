@@ -4203,6 +4203,9 @@ video output settings
 everything to do with monitors
 
 [using/displays#arranging-your-screens]
+mouse gets stuck between monitors
+remove the cursor lock going from monitor to monitor
+pointer sticks at the edge of the screen
 plugged in a monitor and nothing happens
 mouse goes the wrong way between screens
 duplicate my screen

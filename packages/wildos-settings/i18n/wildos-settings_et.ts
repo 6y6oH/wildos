@@ -5245,6 +5245,14 @@
             <translation>Mitme ekraani korral</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Hoia kursorit ekraanide vahel kinni</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Ei lase sel kogemata kõrvalekraanile libiseda</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Mitu ekraani</translation>
         </message>

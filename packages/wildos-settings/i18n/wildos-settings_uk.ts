@@ -5248,6 +5248,14 @@
             <translation>Якщо дисплеїв кілька</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Утримувати вказівник між дисплеями</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Не дає йому випадково перейти на сусідній дисплей</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Кілька дисплеїв</translation>
         </message>

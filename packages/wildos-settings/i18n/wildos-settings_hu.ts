@@ -5242,6 +5242,14 @@
             <translation>Egynél több kijelző esetén</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Egérmutató visszatartása a kijelzők között</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Nem engedi, hogy véletlenül átcsússzon a szomszédos kijelzőre</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Több kijelző</translation>
         </message>

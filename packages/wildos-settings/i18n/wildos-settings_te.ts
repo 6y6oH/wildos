@@ -5245,6 +5245,14 @@
             <translation>ఒకటి కంటే ఎక్కువ డిస్‌ప్లేలు ఉన్నప్పుడు</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>డిస్‌ప్లేల మధ్య పాయింటర్‌ను ఆపి ఉంచండి</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>పొరపాటున పక్క డిస్‌ప్లేకు జారిపోకుండా ఆపుతుంది</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>బహుళ డిస్‌ప్లేలు</translation>
         </message>

@@ -5248,6 +5248,14 @@
             <translation>Cu mai multe ecrane</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Reține indicatorul între ecrane</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Îl împiedică să treacă din greșeală pe ecranul alăturat</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Mai multe ecrane</translation>
         </message>

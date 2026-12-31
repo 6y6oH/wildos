@@ -5245,6 +5245,14 @@
             <translation>Med mere end én skærm</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Hold markøren tilbage mellem skærme</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Forhindrer, at den glider over på den næste skærm ved et uheld</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Flere skærme</translation>
         </message>

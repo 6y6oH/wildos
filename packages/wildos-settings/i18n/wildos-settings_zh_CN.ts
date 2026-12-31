@@ -5242,6 +5242,14 @@
             <translation>有多台显示器时</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>在显示器之间拦住鼠标指针</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>防止指针不小心滑到旁边的显示器</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>多显示器</translation>
         </message>

@@ -5242,6 +5242,14 @@
             <translation>เมื่อมีจอแสดงผลมากกว่าหนึ่งจอ</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>หน่วงตัวชี้ไว้ระหว่างจอแสดงผล</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>ป้องกันไม่ให้เลื่อนไปจอข้างๆ โดยไม่ตั้งใจ</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>จอแสดงผลหลายจอ</translation>
         </message>

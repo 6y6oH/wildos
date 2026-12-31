@@ -5242,6 +5242,14 @@
             <translation>Khi có nhiều hơn một màn hình</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Giữ con trỏ lại giữa các màn hình</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Ngăn con trỏ vô tình trượt sang màn hình bên cạnh</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Nhiều màn hình</translation>
         </message>

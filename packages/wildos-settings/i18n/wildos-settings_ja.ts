@@ -5242,6 +5242,14 @@
             <translation>複数のディスプレイがある場合</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>ディスプレイの境目でポインターを止める</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>誤って隣のディスプレイに移動するのを防ぎます</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>マルチ ディスプレイ</translation>
         </message>

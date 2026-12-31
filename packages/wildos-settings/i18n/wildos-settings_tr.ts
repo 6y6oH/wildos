@@ -5242,6 +5242,14 @@
             <translation>Birden fazla ekranla</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>İşaretçiyi ekranlar arasında tut</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Yanlışlıkla yandaki ekrana kaymasını önler</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Birden fazla ekran</translation>
         </message>

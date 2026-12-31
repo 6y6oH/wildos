@@ -28,7 +28,7 @@ const all = {
         keywords: "system computer pc" },
     "display": { title: QT_TR_NOOP("Display"), parent: "system", icon: "display", component: "DisplayPage", fallback: "kcm_kscreen",
         description: QT_TR_NOOP("Monitors, brightness, resolution and scale"),
-        keywords: "screen screens monitor monitors resolution scale scaling zoom dpi hidpi 4k brightness dim refresh rate hz 60hz 144hz orientation rotate portrait landscape hdr second screen external monitor multiple monitors dual monitors projector tv arrange identify detect extend duplicate mirror main display primary variable refresh vrr freesync gsync" },
+        keywords: "screen screens monitor monitors resolution scale scaling zoom dpi hidpi 4k brightness dim refresh rate hz 60hz 144hz orientation rotate portrait landscape hdr second screen external monitor multiple monitors dual monitors projector tv arrange identify detect extend duplicate mirror main display primary variable refresh vrr freesync gsync pointer cursor mouse stuck sticks edge barrier between monitors" },
     "graphicsdriver": { title: QT_TR_NOOP("Graphics driver"), parent: "display", icon: "chip", component: "GraphicsDriverPage",
         description: QT_TR_NOOP("Open driver or NVIDIA's own"),
         keywords: "graphics card video card gpu driver drivers nvidia geforce rtx proprietary open source nouveau nvk mesa cuda gaming" },

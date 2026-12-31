@@ -5242,6 +5242,14 @@
             <translation>Dengan lebih dari satu layar</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Tahan penunjuk di antara layar</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Mencegahnya bergeser ke layar sebelah tanpa sengaja</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Beberapa layar</translation>
         </message>

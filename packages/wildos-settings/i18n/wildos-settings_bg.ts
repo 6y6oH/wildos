@@ -5245,6 +5245,14 @@
             <translation>С повече от един дисплей</translation>
         </message>
         <message>
+            <source>Hold the pointer between displays</source>
+            <translation>Задържане на показалеца между дисплеите</translation>
+        </message>
+        <message>
+            <source>Stops it slipping onto the next display by accident</source>
+            <translation>Не му позволява да се плъзне случайно към съседния дисплей</translation>
+        </message>
+        <message>
             <source>Multiple displays</source>
             <translation>Няколко дисплея</translation>
         </message>
