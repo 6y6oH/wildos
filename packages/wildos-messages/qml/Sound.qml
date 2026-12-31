@@ -12,6 +12,11 @@ Item {
         if (playing) {
             player.pause();
         } else {
+            // Qt's audio clock falls behind while paused and plays silence
+            // to catch up, unless told where it is.
+            if (player.playbackState === MediaPlayer.PausedState) {
+                player.position = player.position;
+            }
             player.play();
         }
     }

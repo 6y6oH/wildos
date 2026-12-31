@@ -22,6 +22,10 @@ Item {
         if (playing) {
             player.pause();
         } else {
+            // As in Sound.qml: no silence after a pause.
+            if (player.playbackState === MediaPlayer.PausedState) {
+                player.position = player.position;
+            }
             player.play();
         }
     }

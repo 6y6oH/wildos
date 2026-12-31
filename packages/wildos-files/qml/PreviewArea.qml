@@ -34,6 +34,15 @@ Item {
         return peek.showsAsPicture(mimeType);
     }
 
+    // Qt's audio clock falls behind while paused and plays silence to catch
+    // up, unless told where it is.
+    function resume(player) {
+        if (player.playbackState === MediaPlayer.PausedState) {
+            player.position = player.position;
+        }
+        player.play();
+    }
+
     function clock(ms) {
         const total = Math.max(0, Math.floor(ms / 1000));
         const h = Math.floor(total / 3600);
@@ -219,7 +228,7 @@ Item {
             tip: bar.player.playbackState === MediaPlayer.PlayingState ? qsTr("Pause") : qsTr("Play")
             iconName: "play"
             glyph: bar.player.playbackState === MediaPlayer.PlayingState ? "M9 5v14M15 5v14" : ""
-            onClicked: bar.player.playbackState === MediaPlayer.PlayingState ? bar.player.pause() : bar.player.play()
+            onClicked: bar.player.playbackState === MediaPlayer.PlayingState ? bar.player.pause() : area.resume(bar.player)
         }
         UI.Label {
             text: area.clock(bar.player.position)
@@ -277,7 +286,7 @@ Item {
             }
             MouseArea {
                 anchors.fill: videoOut
-                onClicked: movie.playbackState === MediaPlayer.PlayingState ? movie.pause() : movie.play()
+                onClicked: movie.playbackState === MediaPlayer.PlayingState ? movie.pause() : area.resume(movie)
             }
             MediaBar {
                 id: controls

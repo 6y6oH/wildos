@@ -352,6 +352,12 @@ void Player::play()
         load(m_index, true);
         return;
     }
+    // After a pause Qt's audio clock is behind by about a fifth of it, and the
+    // song would go on in silence until it has caught up. Going to the place
+    // it is at already sets the clock right.
+    if (m_player.playbackState() == QMediaPlayer::PausedState) {
+        m_player.setPosition(m_player.position());
+    }
     m_player.play();
 }
 

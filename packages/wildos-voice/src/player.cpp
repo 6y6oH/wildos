@@ -78,9 +78,15 @@ void Player::load(const QString &path)
 
 void Player::play()
 {
-    if (!m_path.isEmpty()) {
-        m_player.play();
+    if (m_path.isEmpty()) {
+        return;
     }
+    // Qt's audio clock falls behind while paused and plays silence to catch
+    // up, unless told where it is.
+    if (m_player.playbackState() == QMediaPlayer::PausedState) {
+        m_player.setPosition(m_player.position());
+    }
+    m_player.play();
 }
 
 void Player::playPause()
@@ -91,7 +97,7 @@ void Player::playPause()
     if (playing()) {
         m_player.pause();
     } else {
-        m_player.play();
+        play();
     }
 }
 
