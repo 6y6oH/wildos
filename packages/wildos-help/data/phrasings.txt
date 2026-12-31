@@ -8452,6 +8452,9 @@ windows media player for songs
 favourite tracks
 
 [apps/notes-music-videos-and-archive#videos]
+go one frame at a time in a video
+step through a video frame by frame
+next frame key
 play a film
 video player
 open an mkv file
@@ -8496,6 +8499,7 @@ gz file
 extract all
 
 [apps/notes-music-videos-and-archive#trim-and-crop-a-video]
+trim to the exact frame
 trim a video
 cut a video shorter
 crop a video

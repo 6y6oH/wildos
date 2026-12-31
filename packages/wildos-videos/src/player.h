@@ -120,6 +120,8 @@ public:
     Q_INVOKABLE void close();
     Q_INVOKABLE void seek(double seconds);
     Q_INVOKABLE void skip(double seconds);
+    // Pauses, and shows the picture before (-1) or after (1) this one.
+    Q_INVOKABLE void stepFrame(int direction);
     Q_INVOKABLE void next();
     Q_INVOKABLE void previous();
     Q_INVOKABLE void setAudioTrack(int id);

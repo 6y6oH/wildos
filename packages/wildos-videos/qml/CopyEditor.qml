@@ -88,6 +88,10 @@ FocusScope {
             Player.skip(event.modifiers & Qt.ShiftModifier ? -0.1 : -1);
         } else if (event.key === Qt.Key_Right) {
             Player.skip(event.modifiers & Qt.ShiftModifier ? 0.1 : 1);
+        } else if (event.key === Qt.Key_Comma) {
+            Player.stepFrame(-1);
+        } else if (event.key === Qt.Key_Period) {
+            Player.stepFrame(1);
         } else {
             return;
         }

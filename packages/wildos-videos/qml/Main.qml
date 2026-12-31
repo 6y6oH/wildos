@@ -208,6 +208,23 @@ UI.AppWindow {
             stage.wake();
         }
     }
+    // One frame at a time, the keys mpv and YouTube use.
+    Shortcut {
+        sequence: ","
+        enabled: window.watching && !Player.editing
+        onActivated: {
+            Player.stepFrame(-1);
+            stage.wake();
+        }
+    }
+    Shortcut {
+        sequence: "."
+        enabled: window.watching && !Player.editing
+        onActivated: {
+            Player.stepFrame(1);
+            stage.wake();
+        }
+    }
     Shortcut {
         sequence: "Up"
         enabled: window.watching && !Player.editing

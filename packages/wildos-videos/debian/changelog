@@ -1,3 +1,10 @@
+wildos-videos (0.1.25) trixie; urgency=medium
+
+  * The , and . keys go back and forward one frame, while watching and while
+    trimming.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 00:10:00 +0000
+
 wildos-videos (0.1.24) trixie; urgency=medium
 
   * Trim and crop, from the scissors under the picture: choose the start and

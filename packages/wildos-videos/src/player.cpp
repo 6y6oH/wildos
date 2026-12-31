@@ -285,7 +285,8 @@ void Player::handleEvent(const mpv_event *event)
             break;
         }
         case TimeProperty:
-            setPositionValue(has ? *static_cast<double *>(property->data) : 0, false);
+            // While paused every one counts: steps of a frame come close together.
+            setPositionValue(has ? *static_cast<double *>(property->data) : 0, m_paused);
             break;
         case DurationProperty: {
             const double duration = has ? *static_cast<double *>(property->data) : 0;
@@ -712,6 +713,15 @@ void Player::seek(double seconds)
 void Player::skip(double seconds)
 {
     seek(m_position + seconds);
+}
+
+void Player::stepFrame(int direction)
+{
+    if (!m_loaded || (direction > 0 && m_ended)) {
+        return;
+    }
+    pause();
+    command({direction < 0 ? QStringLiteral("frame-back-step") : QStringLiteral("frame-step")});
 }
 
 void Player::next()
