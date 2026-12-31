@@ -1302,6 +1302,10 @@
             <source>Type it again</source>
             <translation>Sisesta see uuesti</translation>
         </message>
+        <message>
+            <source>Disk encryption</source>
+            <translation>Ketta krüptimine</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -5552,6 +5556,161 @@
         <message>
             <source>Theme colour only</source>
             <translation>Ainult teema värv</translation>
+        </message>
+    </context>
+    <context>
+        <name>EncryptDiskCard</name>
+        <message>
+            <source>Wild OS is spread over more than one disk here, and that can only be encrypted by installing again.</source>
+            <translation>Wild OS on siin jaotatud mitmele kettale ja seda saab krüptida ainult uuesti paigaldades.</translation>
+        </message>
+        <message>
+            <source>The start-up partition is too full. Remove an old version under System, Start-up disk, and look here again.</source>
+            <translation>Käivitussektsioon on liiga täis. Eemalda mõni vana versioon jaotises „Süsteem“, „Käivitusketas“ ja vaata siia uuesti.</translation>
+        </message>
+        <message>
+            <source>The disk is almost full. Free some space and look here again.</source>
+            <translation>Ketas on peaaegu täis. Vabasta ruumi ja vaata siia uuesti.</translation>
+        </message>
+        <message>
+            <source>The way this disk is laid out can only be encrypted by installing Wild OS again.</source>
+            <translation>See ketas on jaotatud nii, et seda saab krüptida ainult Wild OS-i uuesti paigaldades.</translation>
+        </message>
+        <message>
+            <source>Encrypting this disk, %1% done</source>
+            <translation>Selle ketta krüptimine, %1% valmis</translation>
+        </message>
+        <message>
+            <source>Ready to start encrypting</source>
+            <translation>Valmis krüptimist alustama</translation>
+        </message>
+        <message>
+            <source>Encrypt this disk</source>
+            <translation>Krüpti see ketas</translation>
+        </message>
+        <message>
+            <source>Carry on using the PC, and restart or shut down whenever you like. It continues where it stopped.</source>
+            <translation>Kasuta arvutit edasi ning taaskäivita see või lülita välja, millal soovid. Krüptimine jätkub sealt, kus see pooleli jäi.</translation>
+        </message>
+        <message>
+            <source>It begins at the next start, once you've typed your new disk password.</source>
+            <translation>See algab järgmisel käivitusel, kui oled sisestanud uue kettaparooli.</translation>
+        </message>
+        <message>
+            <source>Without it, anyone who takes this PC or its drive can read your files. You can keep using the PC while it's done.</source>
+            <translation>Ilma krüptimiseta saab igaüks, kes selle arvuti või selle draivi ära võtab, sinu faile lugeda. Krüptimise ajal saad arvutit edasi kasutada.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Lülita sisse</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>Encrypt this disk?</source>
+            <translation>Kas krüptida see ketas?</translation>
+        </message>
+        <message>
+            <source>Choose a disk password</source>
+            <translation>Vali kettaparool</translation>
+        </message>
+        <message>
+            <source>Save your recovery key</source>
+            <translation>Salvesta oma taastevõti</translation>
+        </message>
+        <message>
+            <source>Back up your files first. This rewrites everything on the disk, and a drive that fails while it's being done could lose what's on it.</source>
+            <translation>Varunda kõigepealt oma failid. Krüptimine kirjutab kogu ketta sisu uuesti ja kui draiv peaks selle ajal rikki minema, võivad sellel olevad andmed kaotsi minna.</translation>
+        </message>
+        <message>
+            <source>You'll type a password every time the PC starts. If you lose both the password and the recovery key, nobody can get your files back, us included.</source>
+            <translation>Sisestad parooli iga kord, kui arvuti käivitub. Kui kaotad nii parooli kui ka taastevõtme, ei saa keegi sinu faile tagasi, ka meie mitte.</translation>
+        </message>
+        <message>
+            <source>You'll type it when the PC starts, before you sign in. Use at least 8 characters.</source>
+            <translation>Sisestad selle arvuti käivitumisel, enne sisselogimist. Kasuta vähemalt 8 märki.</translation>
+        </message>
+        <message>
+            <source>It opens the disk if you forget the password. It's shown only now, so write it down or print it, and keep it away from the PC.</source>
+            <translation>See avab ketta, kui unustad parooli. Seda näidatakse ainult praegu, seega kirjuta see üles või prindi välja ja hoia arvutist eemal.</translation>
+        </message>
+        <message>
+            <source>Restart when it suits you. The next start asks for your new disk password.</source>
+            <translation>Taaskäivita, kui see sulle sobib. Järgmine käivitus küsib sinu uut kettaparooli.</translation>
+        </message>
+        <message>
+            <source>Encryption is off</source>
+            <translation>Krüptimine on väljas</translation>
+        </message>
+        <message>
+            <source>Nothing on the disk was changed.</source>
+            <translation>Kettal ei muudetud midagi.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Midagi ei muudetud</translation>
+        </message>
+        <message>
+            <source>My files are backed up</source>
+            <translation>Minu failid on varundatud</translation>
+        </message>
+        <message>
+            <source>Plug the charger in first.</source>
+            <translation>Ühenda kõigepealt laadija.</translation>
+        </message>
+        <message>
+            <source>New disk password</source>
+            <translation>Uus kettaparool</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Sisesta see uuesti</translation>
+        </message>
+        <message>
+            <source>Type groups 3 and 6 from your copy, not from the screen.</source>
+            <translation>Sisesta rühmad 3 ja 6 oma koopiast, mitte ekraanilt.</translation>
+        </message>
+        <message>
+            <source>Group 3</source>
+            <translation>Rühm 3</translation>
+        </message>
+        <message>
+            <source>Group 6</source>
+            <translation>Rühm 6</translation>
+        </message>
+        <message>
+            <source>Print</source>
+            <translation>Prindi</translation>
+        </message>
+        <message>
+            <source>Wild OS recovery key</source>
+            <translation>Wild OS-i taastevõti</translation>
+        </message>
+        <message>
+            <source>Made on %1.</source>
+            <translation>Loodud %1.</translation>
+        </message>
+        <message>
+            <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
+            <translation>See võti avab krüpteeritud ketta üksi. Hoia seda arvutist eemal, ideaalis kahes kohas, ja ära pildista seda.</translation>
+        </message>
+        <message>
+            <source>Getting ready. This takes about a minute.</source>
+            <translation>Ettevalmistamine. See võtab umbes minuti.</translation>
+        </message>
+        <message>
+            <source>Finish</source>
+            <translation>Lõpeta</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Järgmine</translation>
         </message>
     </context>
     <context>
@@ -17856,14 +18015,6 @@
             <translation>Siin pole midagi teha</translation>
         </message>
         <message>
-            <source>Encrypting a disk in place isn't available yet</source>
-            <translation>Ketta kohapeal krüpteerimine pole veel saadaval</translation>
-        </message>
-        <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Igaüks, kes selle arvuti võtab, saab lugeda, mis sellel on. Järgmised sammud aitavad ikkagi, kui see on sees, ja Wild OS-i uuesti installimine sisselülitatud krüpteerimisega kaitseb seda täielikult.</translation>
-        </message>
-        <message>
             <source>Status</source>
             <translation>Olek</translation>
         </message>
@@ -17918,6 +18069,14 @@
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
             <translation>Krüpteerimine kaitseb arvutit, mis on jahe. Magades või lukustatuna on võti ikka mälus ning seda parandavad hiljem täislukustus ja jahe uni.</translation>
+        </message>
+        <message>
+            <source>You can turn it on under Advanced protection</source>
+            <translation>Saad selle sisse lülitada jaotises „Täiustatud kaitse“</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on. To protect it fully, close this and choose Encrypt this disk.</source>
+            <translation>Igaüks, kes selle arvuti ära võtab, saab lugeda, mis selles on. Järgmistest sammudest on siiski abi, kui arvuti on sees. Täielikuks kaitseks sulge see aken ja vali „Krüpti see ketas“.</translation>
         </message>
     </context>
     <context>
@@ -19493,10 +19652,6 @@
             <translation>Käitad Wild OS-i installikandjalt, seega pole selles arvutis veel midagi salvestatud. Krüptimist pakutakse installimisel.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Sinu failid pole krüptitud, seega saaks neid lugeda igaüks, kellel on selle arvuti ketas. Krüptimist saab seadistada ainult Wild OS-i installimisel: selle sisselülitamiseks varunda oma failid ja installi Wild OS uuesti, märkides valiku „Krüpti Wild OS“.</translation>
-        </message>
-        <message>
             <source>Every security update available for this computer is installed.</source>
             <translation>Kõik selle arvuti jaoks saadaolevad turvavärskendused on installitud.</translation>
         </message>
@@ -19631,6 +19786,10 @@
         <message>
             <source>Everything Wild OS checks is in order.</source>
             <translation>Kõik, mida Wild OS kontrollib, on korras.</translation>
+        </message>
+        <message>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. You can turn it on under Privacy and security, Advanced protection, and keep using the PC while it's done.</source>
+            <translation>Sinu failid pole krüptitud, seega võib neid lugeda igaüks, kelle käes on selle arvuti draiv. Saad krüptimise sisse lülitada jaotises „Privaatsus ja turvalisus“, „Täiustatud kaitse“ ja arvutit samal ajal edasi kasutada.</translation>
         </message>
     </context>
     <context>

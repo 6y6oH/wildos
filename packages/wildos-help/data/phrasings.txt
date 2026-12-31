@@ -15322,6 +15322,28 @@ remove the boot password option at setup
 encryption optional
 why is encryption recommended
 
+[install/encryption-and-recovery-key#turn-it-on-after-installing]
+encrypt my disk after installing
+turn on encryption later
+i forgot to turn on encryption when i installed
+add disk encryption to an existing install
+can i encrypt without reinstalling
+enable full disk encryption
+turn on bitlocker
+is there something like bitlocker here
+encrypt my laptop
+encrypt the whole drive now
+my disk isn't encrypted how do i fix that
+how long does encrypting the disk take
+can i use the pc while it's encrypting
+what happens if the power goes while encrypting
+cancel encrypting my disk
+encryption stuck at a percentage
+it says the start-up partition is too full to encrypt
+why can't i turn on encryption
+protect my files if the laptop is stolen
+set a password for the disk
+
 [install/first-start]
 first time setup after installing
 set up wild os screen

@@ -1302,6 +1302,10 @@
             <source>Type it again</source>
             <translation>Skriv det igen</translation>
         </message>
+        <message>
+            <source>Disk encryption</source>
+            <translation>Diskkryptering</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -5552,6 +5556,161 @@
         <message>
             <source>Theme colour only</source>
             <translation>Bara temafärgen</translation>
+        </message>
+    </context>
+    <context>
+        <name>EncryptDiskCard</name>
+        <message>
+            <source>Wild OS is spread over more than one disk here, and that can only be encrypted by installing again.</source>
+            <translation>Wild OS är utspritt på mer än en disk på den här datorn, och det kan bara krypteras genom en ny installation.</translation>
+        </message>
+        <message>
+            <source>The start-up partition is too full. Remove an old version under System, Start-up disk, and look here again.</source>
+            <translation>Startpartitionen är för full. Ta bort en gammal version under System, Startdisk, och titta här igen.</translation>
+        </message>
+        <message>
+            <source>The disk is almost full. Free some space and look here again.</source>
+            <translation>Disken är nästan full. Frigör lite utrymme och titta här igen.</translation>
+        </message>
+        <message>
+            <source>The way this disk is laid out can only be encrypted by installing Wild OS again.</source>
+            <translation>Så som den här disken är indelad kan den bara krypteras genom att Wild OS installeras på nytt.</translation>
+        </message>
+        <message>
+            <source>Encrypting this disk, %1% done</source>
+            <translation>Krypterar den här disken, %1 % klart</translation>
+        </message>
+        <message>
+            <source>Ready to start encrypting</source>
+            <translation>Redo att börja kryptera</translation>
+        </message>
+        <message>
+            <source>Encrypt this disk</source>
+            <translation>Kryptera den här disken</translation>
+        </message>
+        <message>
+            <source>Carry on using the PC, and restart or shut down whenever you like. It continues where it stopped.</source>
+            <translation>Fortsätt använda datorn, och starta om eller stäng av när du vill. Krypteringen fortsätter där den slutade.</translation>
+        </message>
+        <message>
+            <source>It begins at the next start, once you've typed your new disk password.</source>
+            <translation>Krypteringen börjar vid nästa start, när du har skrivit ditt nya disklösenord.</translation>
+        </message>
+        <message>
+            <source>Without it, anyone who takes this PC or its drive can read your files. You can keep using the PC while it's done.</source>
+            <translation>Utan kryptering kan vem som helst som tar den här datorn eller dess disk läsa dina filer. Du kan fortsätta använda datorn medan krypteringen pågår.</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Aktivera</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Starta om nu</translation>
+        </message>
+        <message>
+            <source>Encrypt this disk?</source>
+            <translation>Vill du kryptera den här disken?</translation>
+        </message>
+        <message>
+            <source>Choose a disk password</source>
+            <translation>Välj ett disklösenord</translation>
+        </message>
+        <message>
+            <source>Save your recovery key</source>
+            <translation>Spara din återställningsnyckel</translation>
+        </message>
+        <message>
+            <source>Back up your files first. This rewrites everything on the disk, and a drive that fails while it's being done could lose what's on it.</source>
+            <translation>Säkerhetskopiera dina filer först. Allt på disken skrivs om, och om disken går sönder under tiden kan det som finns på den gå förlorat.</translation>
+        </message>
+        <message>
+            <source>You'll type a password every time the PC starts. If you lose both the password and the recovery key, nobody can get your files back, us included.</source>
+            <translation>Du skriver ett lösenord varje gång datorn startar. Om du förlorar både lösenordet och återställningsnyckeln kan ingen få tillbaka dina filer, inte heller vi.</translation>
+        </message>
+        <message>
+            <source>You'll type it when the PC starts, before you sign in. Use at least 8 characters.</source>
+            <translation>Du skriver det när datorn startar, innan du loggar in. Använd minst 8 tecken.</translation>
+        </message>
+        <message>
+            <source>It opens the disk if you forget the password. It's shown only now, so write it down or print it, and keep it away from the PC.</source>
+            <translation>Den öppnar disken om du glömmer lösenordet. Den visas bara nu, så skriv ner den eller skriv ut den, och förvara den inte tillsammans med datorn.</translation>
+        </message>
+        <message>
+            <source>Restart when it suits you. The next start asks for your new disk password.</source>
+            <translation>Starta om när det passar dig. Nästa start frågar efter ditt nya disklösenord.</translation>
+        </message>
+        <message>
+            <source>Encryption is off</source>
+            <translation>Kryptering är av</translation>
+        </message>
+        <message>
+            <source>Nothing on the disk was changed.</source>
+            <translation>Inget på disken har ändrats.</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Inget har ändrats</translation>
+        </message>
+        <message>
+            <source>My files are backed up</source>
+            <translation>Mina filer är säkerhetskopierade</translation>
+        </message>
+        <message>
+            <source>Plug the charger in first.</source>
+            <translation>Anslut laddaren först.</translation>
+        </message>
+        <message>
+            <source>New disk password</source>
+            <translation>Nytt disklösenord</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Skriv det igen</translation>
+        </message>
+        <message>
+            <source>Type groups 3 and 6 from your copy, not from the screen.</source>
+            <translation>Skriv grupp 3 och 6 från din kopia, inte från skärmen.</translation>
+        </message>
+        <message>
+            <source>Group 3</source>
+            <translation>Grupp 3</translation>
+        </message>
+        <message>
+            <source>Group 6</source>
+            <translation>Grupp 6</translation>
+        </message>
+        <message>
+            <source>Print</source>
+            <translation>Skriv ut</translation>
+        </message>
+        <message>
+            <source>Wild OS recovery key</source>
+            <translation>Återställningsnyckel för Wild OS</translation>
+        </message>
+        <message>
+            <source>Made on %1.</source>
+            <translation>Skapad %1.</translation>
+        </message>
+        <message>
+            <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
+            <translation>Den här nyckeln öppnar den krypterade disken på egen hand. Förvara den borta från datorn, helst på två ställen, och fotografera den inte.</translation>
+        </message>
+        <message>
+            <source>Getting ready. This takes about a minute.</source>
+            <translation>Förbereder. Det tar ungefär en minut.</translation>
+        </message>
+        <message>
+            <source>Finish</source>
+            <translation>Slutför</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Nästa</translation>
         </message>
     </context>
     <context>
@@ -17856,14 +18015,6 @@
             <translation>Inget att göra här</translation>
         </message>
         <message>
-            <source>Encrypting a disk in place isn't available yet</source>
-            <translation>Att kryptera en disk på plats är inte tillgängligt än</translation>
-        </message>
-        <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Den som tar den här datorn kan läsa vad som finns på den. Stegen som följer hjälper ändå medan den är på, och att installera om Wild OS med kryptering påslagen skyddar den helt.</translation>
-        </message>
-        <message>
             <source>Status</source>
             <translation>Status</translation>
         </message>
@@ -17918,6 +18069,14 @@
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
             <translation>Kryptering skyddar en dator som är kall. I viloläge eller låst finns nyckeln fortfarande i minnet, och det är vad Låsning och kallt viloläge åtgärdar senare.</translation>
+        </message>
+        <message>
+            <source>You can turn it on under Advanced protection</source>
+            <translation>Du kan aktivera den under Avancerat skydd</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on. To protect it fully, close this and choose Encrypt this disk.</source>
+            <translation>Vem som helst som tar den här datorn kan läsa det som finns på den. Stegen som följer hjälper ändå medan datorn är på. För att skydda den helt stänger du det här och väljer Kryptera den här disken.</translation>
         </message>
     </context>
     <context>
@@ -19493,10 +19652,6 @@
             <translation>Du kör Wild OS från installationsmediet, så ingenting lagras på den här datorn ännu. Kryptering erbjuds när du installerar.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Dina filer är inte krypterade, så den som har den här datorns enhet kan läsa dem. Kryptering kan bara ställas in medan Wild OS installeras: för att aktivera den, säkerhetskopiera dina filer och installera Wild OS igen med ”Kryptera Wild OS” ibockat.</translation>
-        </message>
-        <message>
             <source>Every security update available for this computer is installed.</source>
             <translation>Alla tillgängliga säkerhetsuppdateringar för den här datorn är installerade.</translation>
         </message>
@@ -19631,6 +19786,10 @@
         <message>
             <source>Everything Wild OS checks is in order.</source>
             <translation>Allt som Wild OS kontrollerar är i ordning.</translation>
+        </message>
+        <message>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. You can turn it on under Privacy and security, Advanced protection, and keep using the PC while it's done.</source>
+            <translation>Dina filer är inte krypterade, så vem som helst som har den här datorns disk kan läsa dem. Du kan aktivera kryptering under Sekretess och säkerhet, Avancerat skydd, och fortsätta använda datorn medan den pågår.</translation>
         </message>
     </context>
     <context>

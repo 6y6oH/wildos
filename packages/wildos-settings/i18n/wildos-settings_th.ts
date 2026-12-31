@@ -1302,6 +1302,10 @@
             <source>Type it again</source>
             <translation>พิมพ์อีกครั้ง</translation>
         </message>
+        <message>
+            <source>Disk encryption</source>
+            <translation>การเข้ารหัสดิสก์</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -5549,6 +5553,161 @@
         <message>
             <source>Theme colour only</source>
             <translation>เฉพาะสีของธีม</translation>
+        </message>
+    </context>
+    <context>
+        <name>EncryptDiskCard</name>
+        <message>
+            <source>Wild OS is spread over more than one disk here, and that can only be encrypted by installing again.</source>
+            <translation>Wild OS ในเครื่องนี้กระจายอยู่บนดิสก์มากกว่าหนึ่งลูก จะเข้ารหัสได้ก็ต่อเมื่อติดตั้งใหม่เท่านั้น</translation>
+        </message>
+        <message>
+            <source>The start-up partition is too full. Remove an old version under System, Start-up disk, and look here again.</source>
+            <translation>พาร์ติชันเริ่มต้นระบบเต็มเกินไป ลบเวอร์ชันเก่าออกที่ “ระบบ” “ดิสก์เริ่มต้นระบบ” แล้วกลับมาดูที่นี่อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The disk is almost full. Free some space and look here again.</source>
+            <translation>ดิสก์ใกล้เต็มแล้ว เพิ่มพื้นที่ว่าง แล้วกลับมาดูที่นี่อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The way this disk is laid out can only be encrypted by installing Wild OS again.</source>
+            <translation>ดิสก์นี้แบ่งพื้นที่ไว้ในแบบที่จะเข้ารหัสได้ก็ต่อเมื่อติดตั้ง Wild OS ใหม่เท่านั้น</translation>
+        </message>
+        <message>
+            <source>Encrypting this disk, %1% done</source>
+            <translation>กำลังเข้ารหัสดิสก์นี้ เสร็จแล้ว %1%</translation>
+        </message>
+        <message>
+            <source>Ready to start encrypting</source>
+            <translation>พร้อมเริ่มเข้ารหัส</translation>
+        </message>
+        <message>
+            <source>Encrypt this disk</source>
+            <translation>เข้ารหัสดิสก์นี้</translation>
+        </message>
+        <message>
+            <source>Carry on using the PC, and restart or shut down whenever you like. It continues where it stopped.</source>
+            <translation>ใช้พีซีต่อได้ตามปกติ และรีสตาร์ตหรือปิดเครื่องได้ทุกเมื่อ การเข้ารหัสจะทำต่อจากจุดที่หยุดไว้</translation>
+        </message>
+        <message>
+            <source>It begins at the next start, once you've typed your new disk password.</source>
+            <translation>การเข้ารหัสจะเริ่มเมื่อเปิดเครื่องครั้งถัดไป หลังจากที่คุณพิมพ์รหัสผ่านดิสก์ใหม่แล้ว</translation>
+        </message>
+        <message>
+            <source>Without it, anyone who takes this PC or its drive can read your files. You can keep using the PC while it's done.</source>
+            <translation>หากไม่เข้ารหัส ใครก็ตามที่เอาพีซีเครื่องนี้หรือไดรฟ์ของเครื่องไปจะอ่านไฟล์ของคุณได้ คุณใช้พีซีต่อได้ระหว่างที่เข้ารหัส</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>Encrypt this disk?</source>
+            <translation>เข้ารหัสดิสก์นี้หรือไม่</translation>
+        </message>
+        <message>
+            <source>Choose a disk password</source>
+            <translation>ตั้งรหัสผ่านดิสก์</translation>
+        </message>
+        <message>
+            <source>Save your recovery key</source>
+            <translation>เก็บคีย์การกู้คืนของคุณไว้</translation>
+        </message>
+        <message>
+            <source>Back up your files first. This rewrites everything on the disk, and a drive that fails while it's being done could lose what's on it.</source>
+            <translation>สำรองไฟล์ของคุณก่อน ขั้นตอนนี้จะเขียนทุกอย่างบนดิสก์ใหม่ หากไดรฟ์เสียระหว่างนั้น ข้อมูลในไดรฟ์อาจสูญหาย</translation>
+        </message>
+        <message>
+            <source>You'll type a password every time the PC starts. If you lose both the password and the recovery key, nobody can get your files back, us included.</source>
+            <translation>คุณจะต้องพิมพ์รหัสผ่านทุกครั้งที่พีซีเริ่มทำงาน หากทั้งรหัสผ่านและคีย์การกู้คืนหายไป จะไม่มีใครกู้ไฟล์ของคุณคืนมาได้ แม้แต่เราเอง</translation>
+        </message>
+        <message>
+            <source>You'll type it when the PC starts, before you sign in. Use at least 8 characters.</source>
+            <translation>คุณจะต้องพิมพ์รหัสผ่านนี้เมื่อพีซีเริ่มทำงาน ก่อนลงชื่อเข้าใช้ ใช้อย่างน้อย 8 อักขระ</translation>
+        </message>
+        <message>
+            <source>It opens the disk if you forget the password. It's shown only now, so write it down or print it, and keep it away from the PC.</source>
+            <translation>คีย์นี้ใช้เปิดดิสก์ได้หากคุณลืมรหัสผ่าน คีย์จะแสดงเฉพาะตอนนี้เท่านั้น จึงควรจดหรือพิมพ์ออกมา และเก็บไว้แยกจากพีซี</translation>
+        </message>
+        <message>
+            <source>Restart when it suits you. The next start asks for your new disk password.</source>
+            <translation>รีสตาร์ตเมื่อคุณสะดวก การเริ่มเครื่องครั้งถัดไปจะถามรหัสผ่านดิสก์ใหม่ของคุณ</translation>
+        </message>
+        <message>
+            <source>Encryption is off</source>
+            <translation>การเข้ารหัสปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Nothing on the disk was changed.</source>
+            <translation>ไม่มีสิ่งใดบนดิสก์ถูกเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ไม่มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>My files are backed up</source>
+            <translation>สำรองไฟล์ของฉันแล้ว</translation>
+        </message>
+        <message>
+            <source>Plug the charger in first.</source>
+            <translation>เสียบที่ชาร์จก่อน</translation>
+        </message>
+        <message>
+            <source>New disk password</source>
+            <translation>รหัสผ่านดิสก์ใหม่</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>พิมพ์อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Type groups 3 and 6 from your copy, not from the screen.</source>
+            <translation>พิมพ์กลุ่มที่ 3 และ 6 จากสำเนาของคุณ ไม่ใช่จากหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Group 3</source>
+            <translation>กลุ่มที่ 3</translation>
+        </message>
+        <message>
+            <source>Group 6</source>
+            <translation>กลุ่มที่ 6</translation>
+        </message>
+        <message>
+            <source>Print</source>
+            <translation>พิมพ์</translation>
+        </message>
+        <message>
+            <source>Wild OS recovery key</source>
+            <translation>คีย์การกู้คืน Wild OS</translation>
+        </message>
+        <message>
+            <source>Made on %1.</source>
+            <translation>สร้างเมื่อ %1</translation>
+        </message>
+        <message>
+            <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
+            <translation>คีย์นี้เปิดดิสก์ที่เข้ารหัสได้ด้วยตัวเอง เก็บให้ห่างจากพีซี ควรเก็บไว้สองที่ และอย่าถ่ายรูป</translation>
+        </message>
+        <message>
+            <source>Getting ready. This takes about a minute.</source>
+            <translation>กำลังเตรียมพร้อม ใช้เวลาประมาณหนึ่งนาที</translation>
+        </message>
+        <message>
+            <source>Finish</source>
+            <translation>เสร็จสิ้น</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>ถัดไป</translation>
         </message>
     </context>
     <context>
@@ -17841,14 +18000,6 @@
             <translation>ไม่ต้องทำอะไรตรงนี้</translation>
         </message>
         <message>
-            <source>Encrypting a disk in place isn't available yet</source>
-            <translation>ยังเข้ารหัสดิสก์ในที่เดิมไม่ได้</translation>
-        </message>
-        <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านข้อมูลในนั้นได้ ขั้นตอนถัดไปยังช่วยได้ขณะที่เครื่องเปิดอยู่ และการติดตั้ง Wild OS ใหม่โดยเปิดการเข้ารหัสจะป้องกันได้เต็มที่</translation>
-        </message>
-        <message>
             <source>Status</source>
             <translation>สถานะ</translation>
         </message>
@@ -17903,6 +18054,14 @@
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
             <translation>การเข้ารหัสป้องกันพีซีที่อยู่ในสถานะเย็น ขณะสลีปหรือล็อก คีย์ยังอยู่ในหน่วยความจำ ซึ่งล็อกดาวน์และสลีปแบบเย็นจะแก้ไขในภายหลัง</translation>
+        </message>
+        <message>
+            <source>You can turn it on under Advanced protection</source>
+            <translation>คุณเปิดได้ที่ “การป้องกันขั้นสูง”</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on. To protect it fully, close this and choose Encrypt this disk.</source>
+            <translation>ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านข้อมูลในเครื่องได้ ขั้นตอนต่อจากนี้ยังช่วยได้ขณะที่เครื่องเปิดอยู่ หากต้องการปกป้องเครื่องอย่างเต็มที่ ให้ปิดหน้านี้แล้วเลือก “เข้ารหัสดิสก์นี้”</translation>
         </message>
     </context>
     <context>
@@ -19478,10 +19637,6 @@
             <translation>คุณกำลังใช้ Wild OS จากสื่อติดตั้ง จึงยังไม่มีสิ่งใดถูกเก็บไว้บนคอมพิวเตอร์เครื่องนี้ ระบบจะมีตัวเลือกการเข้ารหัสให้เมื่อติดตั้ง</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>ไฟล์ของคุณไม่ได้ถูกเข้ารหัส ทุกคนที่มีไดรฟ์ของคอมพิวเตอร์เครื่องนี้จึงอ่านไฟล์ได้ ตั้งค่าการเข้ารหัสได้เฉพาะขณะติดตั้ง Wild OS เท่านั้น หากต้องการเปิด ให้สำรองไฟล์ของคุณ แล้วติดตั้ง Wild OS ใหม่โดยเลือก “Encrypt Wild OS”</translation>
-        </message>
-        <message>
             <source>Every security update available for this computer is installed.</source>
             <translation>ติดตั้งการอัปเดตความปลอดภัยทั้งหมดที่มีสำหรับคอมพิวเตอร์เครื่องนี้แล้ว</translation>
         </message>
@@ -19616,6 +19771,10 @@
         <message>
             <source>Everything Wild OS checks is in order.</source>
             <translation>ทุกอย่างที่ Wild OS ตรวจสอบเป็นปกติ</translation>
+        </message>
+        <message>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. You can turn it on under Privacy and security, Advanced protection, and keep using the PC while it's done.</source>
+            <translation>ไฟล์ของคุณไม่ได้เข้ารหัส ใครก็ตามที่มีไดรฟ์ของคอมพิวเตอร์เครื่องนี้จึงอ่านไฟล์ได้ คุณเปิดการเข้ารหัสได้ที่ “ความเป็นส่วนตัวและความปลอดภัย” “การป้องกันขั้นสูง” และใช้พีซีต่อได้ระหว่างที่เข้ารหัส</translation>
         </message>
     </context>
     <context>
