@@ -707,11 +707,18 @@ bool Updates::lockHeld(Transaction::Error error)
         return false;
     }
     // Waiting is no use when it isn't another install: one that was cut off
-    // looks the same from here, even after a restart (discussion 619).
+    // looks the same from here, even after a restart (discussion 619). An
+    // install in the background lets go of the lock between packages, and
+    // one look can land there, so it takes two in a row, a retry apart
+    // (#863).
     QFile locks(QStringLiteral("/proc/locks"));
     if (locks.open(QIODevice::ReadOnly) && PcState::cutOff(QStringLiteral("/var/lib/dpkg"), QString::fromLatin1(locks.readAll()))) {
-        m_cutOff = true;
-        return false;
+        if (++m_cutOffLooks > 1) {
+            m_cutOff = true;
+            return false;
+        }
+    } else {
+        m_cutOffLooks = 0;
     }
     if (!m_lockWait.isValid()) {
         m_lockWait.start();

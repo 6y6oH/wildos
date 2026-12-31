@@ -253,6 +253,7 @@ private:
     qint64 m_clockBehind = 0;
     bool m_clockProblem = false;
     bool m_cutOff = false;
+    int m_cutOffLooks = 0;
     bool m_partsMissing = false;
     // The check result Settings shares with the taskbar's Updates icon
     // (update-status), so both always show the same state: this app is
