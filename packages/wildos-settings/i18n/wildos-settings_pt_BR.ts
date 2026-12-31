@@ -1267,8 +1267,40 @@
             <translation>A próxima inicialização vai pedir a senha do seu disco</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Para usar um PIN em vez disso, escolha "Configurar" na parte superior desta página.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN de inicialização</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Digite um PIN curto quando este PC iniciar, em vez da senha do disco. Ele só funciona neste PC.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Alterar PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Definir PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Para usar um PIN, escolha "Definir PIN" em "PIN de inicialização".</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>De 6 a 20 dígitos. Letras também são permitidas. Ele é diferente do PIN que você usa para entrar.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>O disco deixa de abrir sem senha.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Novo PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Digite de novo</translation>
         </message>
     </context>
     <context>

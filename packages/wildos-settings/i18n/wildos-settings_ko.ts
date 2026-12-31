@@ -1267,8 +1267,40 @@
             <translation>다음에 시작할 때 디스크 암호를 요구합니다</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>대신 PIN을 사용하려면 이 페이지 위쪽에서 "설정"을 선택하세요.</translation>
+            <source>Start-up PIN</source>
+            <translation>시작 PIN</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>이 PC를 시작할 때 디스크 암호 대신 짧은 PIN을 입력합니다. 이 PC에서만 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>PIN 변경</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>PIN 설정</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>대신 PIN을 사용하려면 “시작 PIN”에서 “PIN 설정”을(를) 선택하세요.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>숫자 6~20자리입니다. 문자도 사용할 수 있습니다. 로그인할 때 쓰는 PIN과는 별개입니다.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>디스크가 더 이상 암호 없이 열리지 않습니다.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>새 PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>다시 입력</translation>
         </message>
     </context>
     <context>

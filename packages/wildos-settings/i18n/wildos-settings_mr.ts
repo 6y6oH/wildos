@@ -1267,8 +1267,40 @@
             <translation>पुढच्या स्टार्टअपला तुमचा डिस्क पासवर्ड विचारला जाईल</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>त्याऐवजी पिन वापरण्यासाठी, या पानाच्या वरच्या बाजूला “सेट करा” निवडा.</translation>
+            <source>Start-up PIN</source>
+            <translation>स्टार्टअप पिन</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>हा पीसी सुरू होताना डिस्कच्या पासवर्डऐवजी एक छोटा पिन टाइप करा. तो फक्त याच पीसीवर चालतो.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>पिन बदला</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>पिन सेट करा</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>त्याऐवजी पिन वापरण्यासाठी “स्टार्टअप पिन” खाली “पिन सेट करा” निवडा.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 ते 20 अंक. अक्षरेही चालतील. तुम्ही साइन इन करता त्या पिनपेक्षा हा वेगळा आहे.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>डिस्क आता पासवर्डशिवाय उघडणार नाही.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>नवीन पिन</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>तो पुन्हा टाइप करा</translation>
         </message>
     </context>
     <context>

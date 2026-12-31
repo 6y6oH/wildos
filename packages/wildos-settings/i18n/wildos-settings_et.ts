@@ -1267,8 +1267,40 @@
             <translation>Järgmine käivitus küsib sinu kettaparooli</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Kui soovid selle asemel kasutada PIN-i, vali selle lehe ülaosas „Seadista“.</translation>
+            <source>Start-up PIN</source>
+            <translation>Käivitus-PIN</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Sisesta selle arvuti käivitumisel kettaparooli asemel lühike PIN. See töötab ainult selles arvutis.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Muuda PIN-koodi</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Määra PIN-kood</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>PIN-i kasutamiseks vali jaotises „Käivitus-PIN“ „Määra PIN-kood“.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 kuni 20 numbrit. Lubatud on ka tähed. See on eraldi PIN-ist, millega sisse logid.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Ketas ei avane enam ilma paroolita.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Uus PIN-kood</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Sisesta see uuesti</translation>
         </message>
     </context>
     <context>

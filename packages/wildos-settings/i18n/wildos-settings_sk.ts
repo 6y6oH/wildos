@@ -1267,8 +1267,40 @@
             <translation>Pri ďalšom spustení sa vyžiada heslo disku</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Ak chcete namiesto toho používať PIN, vyberte „Nastaviť“ v hornej časti tejto stránky.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN pri spustení</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Pri spustení tohto počítača zadáte krátky PIN namiesto hesla disku. Funguje iba na tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Zmeniť PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Nastaviť PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Ak chcete namiesto toho PIN, vyberte Nastaviť PIN v časti PIN pri spustení.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 až 20 číslic. Povolené sú aj písmená. Je oddelený od PINu, ktorým sa prihlasujete.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Disk sa prestane otvárať bez hesla.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Nový PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Zadajte ho znova</translation>
         </message>
     </context>
     <context>

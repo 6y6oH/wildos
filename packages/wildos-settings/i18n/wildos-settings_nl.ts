@@ -1267,8 +1267,40 @@
             <translation>De volgende keer opstarten wordt om je schijfwachtwoord gevraagd</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Wil je liever een pincode gebruiken, kies dan 'Instellen' boven aan deze pagina.</translation>
+            <source>Start-up PIN</source>
+            <translation>Opstartpincode</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Typ een korte pincode als deze pc start, in plaats van je schijfwachtwoord. Die werkt alleen op deze pc.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Pincode wijzigen</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Pincode instellen</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Wil je liever een pincode gebruiken, kies dan Pincode instellen onder Opstartpincode.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 tot 20 cijfers. Letters mogen ook. Deze staat los van de pincode waarmee je je aanmeldt.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>De schijf gaat niet meer open zonder wachtwoord.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Nieuwe pincode</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Typ het opnieuw</translation>
         </message>
     </context>
     <context>
