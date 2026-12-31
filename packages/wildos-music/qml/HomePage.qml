@@ -76,7 +76,7 @@ Flickable {
         PageHeading {
             width: parent.width
             title: qsTr("Home")
-            subtitle: page.empty || !Library.ready ? "" : qsTr("%1 in your Music folder").arg(MusicStyle.songs(Library.songCount))
+            subtitle: !Library.ready || emptyNote.visible ? "" : page.empty ? qsTr("Your Music folder is empty") : qsTr("%1 in your Music folder").arg(MusicStyle.songs(Library.songCount))
         }
 
         Section {
@@ -143,10 +143,12 @@ Flickable {
     }
 
     // In the page itself rather than its column, so it stays centred in
-    // what you can see.
+    // what you can see. Songs played from other folders still have their
+    // covers here, and then the line under the heading says it instead.
     ColumnLayout {
+        id: emptyNote
         parent: page
-        visible: page.empty
+        visible: page.empty && page.recent.length === 0
         anchors.centerIn: parent
         width: Math.min(460, parent.width - 56)
         spacing: 8
