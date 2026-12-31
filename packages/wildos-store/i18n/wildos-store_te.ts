@@ -1156,14 +1156,6 @@
             <translation>మెయిల్, క్యాలెండర్ మరియు వ్యక్తులు.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>చదవండి, పూరించండి, సంతకం చేయండి.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>క్యాప్చర్</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>మీ ఫోన్ టెక్స్ట్ సందేశాలు ఈ PCలో.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>రీడర్</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>పుస్తకాలు, కామిక్‌లు, PDFలు.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>చిత్రాలు</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>మీ ఫోటోలు, సవరణ, దిగుమతితో.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>డిస్క్‌లు</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>మీ డ్రైవ్‌లలో ఏముందో, దాన్ని మార్చే వీలు.</translation>
         </message>
     </context>
     <context>

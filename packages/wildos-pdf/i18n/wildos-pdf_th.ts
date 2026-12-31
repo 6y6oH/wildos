@@ -2,6 +2,294 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="th">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>สารบัญ</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>บุ๊กมาร์ก</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>บุ๊กมาร์ก</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>เอาบุ๊กมาร์กออก</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>ขนาดข้อความ</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>ข้อความเล็กลง</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>ข้อความใหญ่ขึ้น</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>แบบอักษร</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>หนังสือ</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>เรียบง่าย</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>อ่านชัด</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>ระยะห่างบรรทัด</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>ชิด</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>ปกติ</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>กว้าง</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>หน้า</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>หนึ่ง</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>สอง</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>กระดาษ</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>ขาว</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>สีอุ่น</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>มืด</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>ข้อความใหญ่ขึ้น</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>ข้อความเล็กลง</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>คัดลอก</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>ไม่มีข้อความให้อ่านออกเสียงต่อจากตรงนี้แล้ว</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>ไม่สามารถเริ่มเสียงพูดสำหรับการอ่านออกเสียงบนพีซีนี้ได้</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>กลับไปที่ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>ซ่อนสารบัญ</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>สารบัญ</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>ค้นหา</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>หยุดอ่าน</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>อ่านออกเสียง</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>ข้อความและหน้า</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>เอาบุ๊กมาร์กออก</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>บุ๊กมาร์กหน้านี้</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>เพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>อ่านส่วนนี้ออกเสียง</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>อ่านออกเสียงจากตรงนี้</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>หน้าถัดไป</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>หน้าก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>ตำแหน่งในหนังสือ</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>จบ</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>เหลือ 1 นาทีในบทนี้</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>เหลือ %n นาทีในบทนี้</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>กลับไปที่เดิม</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>ค้นหาในหนังสือเล่มนี้</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>ไม่พบไฟล์</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>การ์ตูนเล่มนี้มีรหัสผ่าน ให้แตกไฟล์ด้วยแอปจัดการไฟล์บีบอัดก่อน</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>การ์ตูนเล่มนี้เสียหายหรือไม่มีหน้า</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>หน้าเดียว</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>สองหน้า</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>ซ้ายไปขวา</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>ขวาไปซ้าย</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>ทุกหน้า</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>ออกจากโหมดเต็มหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>เต็มหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>พอดีหน้า</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>กลับไปที่ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>เพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>หน้า %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>หน้านี้เสียหาย</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>หน้าถัดไป</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>หน้าก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>หน้า %1 และ %2 จาก %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>หน้า %1 จาก %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>ตำแหน่งในการ์ตูน</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +321,138 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>ไฟล์ของคุณ</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>ค้นหา</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>ชื่อเรื่อง ผู้เขียน หรือชื่อไฟล์</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>เปิดไฟล์</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>อ่าน %1 ต่อ</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>อ่านต่อ</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>หน้า %1 จาก %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1 %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>ทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>หนังสือ</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>การ์ตูน</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>เอกสาร</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>ไม่มีอะไรตรงกับคำค้น</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>ยังไม่มีหนังสือ เปิดสักเล่ม หรือใส่ไว้ในเอกสารหรือดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>ยังไม่มีการ์ตูน เปิดสักเล่ม หรือใส่ไว้ในเอกสารหรือดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>ยังไม่มีเอกสาร เอกสารที่คุณเปิดจะเก็บไว้ที่นี่</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>เปิดไฟล์นั้นไม่ได้</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>เปิด PDF หนังสือ หรือการ์ตูน</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>หรือลากไฟล์มาวางที่นี่</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>หนังสือ, อ่านจบแล้ว</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>หนังสือ, อ่านแล้ว %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>หนังสือ</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>การ์ตูน, อ่านจบแล้ว</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>การ์ตูน, หน้า %1 จาก %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>การ์ตูน</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>การ์ตูน, 1 หน้า</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>การ์ตูน, %n หน้า</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 หน้า</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n หน้า</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>PDF นี้ไม่มีแบบฟอร์มให้กรอก ใช้ข้อความเพื่อพิมพ์ลงบน PDF แทน</translation>
@@ -203,32 +618,12 @@
             <translation>PDF นี้มีรหัสผ่าน</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>เปิด PDF นั้นไม่ได้</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>เปิด PDF เพื่ออ่าน กรอก หรือเซ็นชื่อ</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>พิมพ์เพื่อดูหน้า</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>หรือวางไฟล์ไว้ที่นี่</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>พิมพ์รหัสผ่าน</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>เปิด PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>ล่าสุด</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +717,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>ไม่สามารถเริ่มเสียงพูดสำหรับการอ่านออกเสียงบนพีซีนี้ได้</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>กลับไปที่ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>เปิดในหน้าต่างใหม่</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>เอาออกจากรายการ</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>กำลังเปิด</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>เปิดไฟล์</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>ไม่พบไฟล์</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>ไฟล์ DVI ต้องใช้แบบอักษรของ TeX เองจึงจะแสดงได้ ติดตั้ง TeX Live แล้วเปิดอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>ไฟล์นี้เสียหายหรือเป็นชนิดที่ตัวอ่านไม่รู้จัก</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +791,6 @@
             <translation>ไม่พบไฟล์</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF เขียนลงในโฟลเดอร์นั้นไม่ได้ ลองบันทึกไว้ที่อื่น เช่น เอกสาร</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>เขียน PDF ไม่ได้</translation>
         </message>
@@ -387,6 +817,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>ไม่สามารถเชื่อมต่อกับเครื่องพิมพ์ได้</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>ไฟล์นี้เสียหายหรือเป็นชนิดที่ตัวอ่านไม่รู้จัก</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>ตัวอ่านเขียนลงในโฟลเดอร์นั้นไม่ได้ ลองบันทึกไว้ที่อื่น เช่น เอกสาร</translation>
         </message>
     </context>
     <context>
@@ -583,10 +1021,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>เอาออกจากรายการ</translation>
+            <source>Everything Reader opens</source>
+            <translation>ทุกอย่างที่ตัวอ่านเปิดได้</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>ไฟล์ PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>หนังสือ</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>การ์ตูน</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>ไฟล์ทั้งหมด (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>ไฟล์นี้เสียหายหรือเป็นชนิดที่ตัวอ่านไม่รู้จัก</translation>
         </message>
     </context>
     <context>

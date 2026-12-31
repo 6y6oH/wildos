@@ -1145,6 +1145,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>이 브라우저를 제조사에서 다운로드하여 설치할까요?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>디스크에서 드라이브의 내용을 읽도록 허용하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>디스크에서 동의한 변경을 적용하시겠습니까?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

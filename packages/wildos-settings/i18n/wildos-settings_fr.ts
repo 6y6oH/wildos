@@ -24125,10 +24125,6 @@
             <translation>Tourner pour faire pivoter</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Les pages dans les PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Appuyer pour cliquer avec le bouton droit</translation>
         </message>
@@ -24211,6 +24207,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Appui à quatre doigts</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Pages dans Lecteur</translation>
         </message>
     </context>
     <context>

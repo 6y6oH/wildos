@@ -1156,14 +1156,6 @@
             <translation>E-mail, calendar și persoane.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Citiți, completați și semnați.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Captură</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>SMS-urile telefonului pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Cititor</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Cărți, benzi desenate și PDF-uri.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imagini</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Fotografiile dvs., cu editare și import.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Discuri</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Ce aveți pe unități și loc pentru modificări.</translation>
         </message>
     </context>
     <context>

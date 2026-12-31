@@ -1,5 +1,5 @@
-# Brave is the default browser. PDFs open in Wild OS PDF even though Brave
-# also claims them.
+# Brave is the default browser. PDFs open in Wild OS Reader even though
+# Brave also claims them.
 [Default Applications]
 x-scheme-handler/http=brave-browser.desktop
 x-scheme-handler/https=brave-browser.desktop
@@ -8,6 +8,94 @@ application/xhtml+xml=brave-browser.desktop
 x-scheme-handler/about=brave-browser.desktop
 x-scheme-handler/unknown=brave-browser.desktop
 application/pdf=org.wildos.pdf.desktop
+
+# Books, comics and documents open in Wild OS Reader.
+application/x-gzpdf=org.wildos.pdf.desktop
+application/x-bzpdf=org.wildos.pdf.desktop
+application/epub+zip=org.wildos.pdf.desktop
+application/x-fictionbook+xml=org.wildos.pdf.desktop
+application/x-zip-compressed-fb2=org.wildos.pdf.desktop
+application/x-mobipocket-ebook=org.wildos.pdf.desktop
+application/vnd.amazon.mobi8-ebook=org.wildos.pdf.desktop
+application/x-cbz=org.wildos.pdf.desktop
+application/x-cbr=org.wildos.pdf.desktop
+application/x-cb7=org.wildos.pdf.desktop
+application/x-cbt=org.wildos.pdf.desktop
+application/vnd.comicbook+zip=org.wildos.pdf.desktop
+application/vnd.comicbook-rar=org.wildos.pdf.desktop
+image/vnd.djvu=org.wildos.pdf.desktop
+image/vnd.djvu+multipage=org.wildos.pdf.desktop
+application/oxps=org.wildos.pdf.desktop
+application/vnd.ms-xpsdocument=org.wildos.pdf.desktop
+application/postscript=org.wildos.pdf.desktop
+application/x-gzpostscript=org.wildos.pdf.desktop
+application/x-bzpostscript=org.wildos.pdf.desktop
+application/x-dvi=org.wildos.pdf.desktop
+application/x-gzdvi=org.wildos.pdf.desktop
+application/x-bzdvi=org.wildos.pdf.desktop
+
+# Photos and other images open in Wild OS Pictures.
+image/avif=org.wildos.pictures.desktop
+image/bmp=org.wildos.pictures.desktop
+image/gif=org.wildos.pictures.desktop
+image/heic=org.wildos.pictures.desktop
+image/heif=org.wildos.pictures.desktop
+image/jp2=org.wildos.pictures.desktop
+image/jpeg=org.wildos.pictures.desktop
+image/jxl=org.wildos.pictures.desktop
+image/png=org.wildos.pictures.desktop
+image/apng=org.wildos.pictures.desktop
+image/svg+xml=org.wildos.pictures.desktop
+image/svg+xml-compressed=org.wildos.pictures.desktop
+image/tiff=org.wildos.pictures.desktop
+image/webp=org.wildos.pictures.desktop
+image/qoi=org.wildos.pictures.desktop
+image/openraster=org.wildos.pictures.desktop
+image/vnd.microsoft.icon=org.wildos.pictures.desktop
+image/x-icns=org.wildos.pictures.desktop
+image/x-ico=org.wildos.pictures.desktop
+image/x-portable-anymap=org.wildos.pictures.desktop
+image/x-portable-bitmap=org.wildos.pictures.desktop
+image/x-portable-graymap=org.wildos.pictures.desktop
+image/x-portable-pixmap=org.wildos.pictures.desktop
+image/x-xbitmap=org.wildos.pictures.desktop
+image/x-xpixmap=org.wildos.pictures.desktop
+image/x-psd=org.wildos.pictures.desktop
+image/vnd.adobe.photoshop=org.wildos.pictures.desktop
+image/x-tga=org.wildos.pictures.desktop
+image/x-xcf=org.wildos.pictures.desktop
+image/x-eps=org.wildos.pictures.desktop
+image/x-exr=org.wildos.pictures.desktop
+image/vnd.radiance=org.wildos.pictures.desktop
+image/x-hdr=org.wildos.pictures.desktop
+image/vnd.ms-dds=org.wildos.pictures.desktop
+image/x-dds=org.wildos.pictures.desktop
+image/vnd.zbrush.pcx=org.wildos.pictures.desktop
+image/x-pcx=org.wildos.pictures.desktop
+image/x-rgb=org.wildos.pictures.desktop
+image/x-sun-raster=org.wildos.pictures.desktop
+application/x-krita=org.wildos.pictures.desktop
+image/x-adobe-dng=org.wildos.pictures.desktop
+image/x-canon-cr2=org.wildos.pictures.desktop
+image/x-canon-cr3=org.wildos.pictures.desktop
+image/x-canon-crw=org.wildos.pictures.desktop
+image/x-epson-erf=org.wildos.pictures.desktop
+image/x-fuji-raf=org.wildos.pictures.desktop
+image/x-kodak-dcr=org.wildos.pictures.desktop
+image/x-kodak-k25=org.wildos.pictures.desktop
+image/x-kodak-kdc=org.wildos.pictures.desktop
+image/x-minolta-mrw=org.wildos.pictures.desktop
+image/x-nikon-nef=org.wildos.pictures.desktop
+image/x-nikon-nrw=org.wildos.pictures.desktop
+image/x-olympus-orf=org.wildos.pictures.desktop
+image/x-panasonic-rw=org.wildos.pictures.desktop
+image/x-panasonic-rw2=org.wildos.pictures.desktop
+image/x-pentax-pef=org.wildos.pictures.desktop
+image/x-samsung-srw=org.wildos.pictures.desktop
+image/x-sigma-x3f=org.wildos.pictures.desktop
+image/x-sony-arw=org.wildos.pictures.desktop
+image/x-sony-sr2=org.wildos.pictures.desktop
+image/x-sony-srf=org.wildos.pictures.desktop
 
 # Songs and playlists open in Wild OS Music.
 audio/mpeg=org.wildos.music.desktop

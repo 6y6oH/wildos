@@ -1147,6 +1147,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Preuzeti ovaj preglednik od proizvođača i instalirati ga?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Dopustiti aplikaciji Diskovi da pročita što je na vašim pogonima?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Napraviti promjene na koje ste pristali u aplikaciji Diskovi?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -189,12 +189,12 @@ PageScroll {
                 }
 
                 UI.SettingRow {
-                    visible: System.hasProgram("partitionmanager")
+                    visible: System.hasProgram("wildos-disks")
                     iconName: "storage"
                     title: qsTr("Disks and volumes")
                     description: qsTr("Format drives and change partitions")
                     external: true
-                    onClicked: System.launch("partitionmanager")
+                    onClicked: System.launch("wildos-disks")
                 }
             }
         }

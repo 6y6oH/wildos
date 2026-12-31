@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fr">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Sommaire</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Signets</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Signet</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Supprimer le signet</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Taille du texte</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Texte plus petit</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Texte plus grand</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Police</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Livre</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Simple</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Lisible</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Interligne</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Serré</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Large</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Pages</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Une</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Deux</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Papier</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Blanc</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Sépia</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Sombre</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Texte plus grand</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Texte plus petit</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Copier</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Il n'y a plus rien à lire à voix haute à partir d'ici.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>La lecture à voix haute n'a pas pu démarrer la voix sur ce PC.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Retour à Lecteur</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Masquer le sommaire</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Sommaire</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Chercher</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Arrêter la lecture</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lire à voix haute</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Texte et page</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Supprimer le signet</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Marquer cette page</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Plus</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Lire ceci à voix haute</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Lire à voix haute à partir d'ici</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Page suivante</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Page précédente</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Position dans le livre</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Fin</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>1 minute restante dans ce chapitre</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>%n minute restante dans ce chapitre</numerusform>
+                <numerusform>%n minutes restantes dans ce chapitre</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Revenir où vous étiez</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Chercher dans ce livre</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Le fichier est introuvable.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Cette BD est protégée par un mot de passe. Décompressez-la d'abord avec Archive.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Cette BD est abîmée ou ne contient aucune page.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Une page</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Deux pages</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>De gauche à droite</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>De droite à gauche</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Toutes les pages</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Quitter le plein écran</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Plein écran</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Page entière</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Retour à Lecteur</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Plus</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Page %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Cette page est abîmée.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Page suivante</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Page précédente</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Pages %1 et %2 sur %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Page %1 sur %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Position dans la BD</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Vos fichiers</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lecteur</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Rechercher</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Titre, auteur ou nom de fichier</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Ouvrir un fichier</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Reprendre la lecture de %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Reprendre la lecture</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Page %1 sur %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Tout</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Livres</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>BD</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Rien ici ne correspond.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Aucun livre pour l'instant. Ouvrez-en un, ou placez-le dans Documents ou Téléchargements.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Aucune BD pour l'instant. Ouvrez-en une, ou placez-la dans Documents ou Téléchargements.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Aucun document pour l'instant. Ceux que vous ouvrez sont conservés ici.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Impossible d'ouvrir ce fichier</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Ouvrez un PDF, un livre ou une BD</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Ou déposez-en un ici.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Livre, terminé</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Livre, lu à %1 %</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Livre</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>BD, terminée</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>BD, page %1 sur %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>BD</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>BD, 1 page</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>BD, %n page</numerusform>
+                <numerusform>BD, %n pages</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 page</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n page</numerusform>
+                <numerusform>%1, %n pages</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Ce PDF n'a pas de formulaire à remplir. Utilisez Texte pour écrire dessus.</translation>
@@ -187,28 +605,12 @@
             <translation>Ce PDF est protégé par un mot de passe</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Ce PDF n'a pas pu être ouvert</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Ouvrez un PDF pour le lire, le remplir ou le signer</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Entrez-le pour voir les pages.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Ou déposez-en un ici.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Entrez le mot de passe</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Ouvrir un PDF</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -303,10 +705,6 @@
             <translation>Faire pivoter à gauche</translation>
         </message>
         <message>
-            <source>Recent</source>
-            <translation>Récents</translation>
-        </message>
-        <message>
             <source>Stop reading</source>
             <translation>Arrêter la lecture</translation>
         </message>
@@ -321,6 +719,45 @@
         <message>
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>La lecture à voix haute n'a pas pu démarrer la voix sur ce PC.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lecteur</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Retour à Lecteur</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Ouvrir dans une nouvelle fenêtre</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Retirer de la liste</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Ouverture</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Ouvrir un fichier</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Le fichier est introuvable.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Un fichier DVI a besoin des polices de TeX pour s'afficher. Installez TeX Live, puis rouvrez-le.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Ce fichier est abîmé ou son type n'est pas connu de Lecteur.</translation>
         </message>
     </context>
     <context>
@@ -357,10 +794,6 @@
             <translation>Le fichier est introuvable.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF ne peut pas écrire dans ce dossier. Essayez de l'enregistrer ailleurs, par exemple dans Documents.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>Le PDF n'a pas pu être écrit.</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>L'imprimante est injoignable.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Ce fichier est abîmé ou son type n'est pas connu de Lecteur.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Lecteur ne peut pas écrire dans ce dossier. Essayez d'enregistrer ailleurs, par exemple dans Documents.</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Retirer de la liste</translation>
+            <source>Everything Reader opens</source>
+            <translation>Tout ce que Lecteur ouvre</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>Fichiers PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Livres</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>BD</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Tous les fichiers (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Ce fichier est abîmé ou son type n'est pas connu de Lecteur.</translation>
         </message>
     </context>
     <context>

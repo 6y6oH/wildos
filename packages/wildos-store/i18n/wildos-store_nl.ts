@@ -1156,14 +1156,6 @@
             <translation>E-mail, agenda en personen.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Lezen, invullen en ondertekenen.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Vastleggen</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>De sms'jes van je telefoon op deze pc.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lezer</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Boeken, strips en PDF's.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Afbeeldingen</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Je foto's, met bewerken en importeren.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Schijven</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Wat er op je schijven staat, en ruimte om het te veranderen.</translation>
         </message>
     </context>
     <context>

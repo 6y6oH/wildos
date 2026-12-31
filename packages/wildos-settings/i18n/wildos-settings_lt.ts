@@ -24140,10 +24140,6 @@
             <translation>Pasukti, kad pasuktumėte</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Puslapiai PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Bakstelėti, kad spustelėtumėte dešiniuoju mygtuku</translation>
         </message>
@@ -24226,6 +24222,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Bakstelėjimas keturiais pirštais</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Puslapiai Skaitytuvėje</translation>
         </message>
     </context>
     <context>

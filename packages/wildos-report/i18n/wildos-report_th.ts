@@ -498,10 +498,6 @@
             <translation>การเข้าถึงระยะไกล</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>หมายเหตุ</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>ข้อความ</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>ดิสก์</translation>
         </message>
     </context>
     <context>

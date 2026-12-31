@@ -1156,14 +1156,6 @@
             <translation>Correu, calendari i persones.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Llegeix, emplena i signa.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Captura</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Els SMS del telèfon en aquest PC.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lector</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Llibres, còmics i PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imatges</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Les teves fotos, amb edició i importació.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Discs</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Què hi ha a les teves unitats, i espai per canviar-ho.</translation>
         </message>
     </context>
     <context>

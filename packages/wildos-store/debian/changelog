@@ -1,3 +1,10 @@
+wildos-store (0.1.89) trixie; urgency=medium
+
+  * Pictures, Reader and Disks among the Wild OS apps. Gwenview, Okular and
+    KDE Partition Manager can still be installed.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
+
 wildos-store (0.1.88) trixie; urgency=medium
 
   * The words about a .deb file's origin in 43 languages.

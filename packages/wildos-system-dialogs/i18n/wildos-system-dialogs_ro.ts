@@ -1147,6 +1147,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Descărcați acest browser de la producătorul lui și îl instalați?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Permiteți ca Discuri să citească ce se află pe unitățile dvs.?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Faceți modificările pe care le-ați aprobat în Discuri?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1147,6 +1147,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Vai lejupielādēt šo pārlūkprogrammu no tās izstrādātāja un instalēt?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Vai atļaut lietotnei Diski nolasīt, kas ir jūsu diskos?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Vai veikt izmaiņas, kurām piekritāt lietotnē Diski?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -24140,10 +24140,6 @@
             <translation>Pagriezt pirkstus, lai pagrieztu</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF lapas</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Pieskāriens kā labais klikšķis</translation>
         </message>
@@ -24226,6 +24222,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Četru pirkstu pieskāriens</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Lapas Lasītājā</translation>
         </message>
     </context>
     <context>

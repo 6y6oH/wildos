@@ -24140,10 +24140,6 @@
             <translation>Обертання</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Сторінки в PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Дотик для виклику контекстного меню</translation>
         </message>
@@ -24226,6 +24222,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Дотик чотирма пальцями</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Сторінки в Читалці</translation>
         </message>
     </context>
     <context>

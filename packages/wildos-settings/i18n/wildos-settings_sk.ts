@@ -24140,10 +24140,6 @@
             <translation>Otočenie</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Strany vo formáte PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Klepnutie na pravé tlačidlo</translation>
         </message>
@@ -24226,6 +24222,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Klepnutie štyrmi prstami</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Strany v Čítačke</translation>
         </message>
     </context>
     <context>

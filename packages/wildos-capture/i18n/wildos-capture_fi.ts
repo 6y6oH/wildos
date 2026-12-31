@@ -564,10 +564,6 @@
             <translation>Tallenna kuvina</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Avaa PDF:ssä allekirjoittaaksesi</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Tallennetaan…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Älä tallenna</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Allekirjoita avaamalla Lukijassa</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF-tiedoston tallennus kohteeseen %1 ei onnistunut</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Tallennettu kohteeseen %1 ja avattu PDF:ssä</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Tallennettu kohteeseen %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Kuvien tallennus kohteeseen %1 ei onnistunut</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Tallennettu kohteeseen %1 ja avattu Lukijassa</translation>
         </message>
     </context>
     <context>

@@ -2,6 +2,296 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="lv">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Saturs</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Grāmatzīmes</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Grāmatzīme</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Noņemt grāmatzīmi</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Teksta izmērs</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Mazāks teksts</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Lielāks teksts</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Burtveidols</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Grāmatas</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Vienkāršs</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Skaidrs</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Rindstarpas</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Ciešs</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Parastas</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Platas</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Lapas</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Viena</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Divas</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Papīrs</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Balts</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Silts</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tumšs</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Lielāks teksts</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Mazāks teksts</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Kopēt</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>No šejienes vairs nav ko lasīt skaļi.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Lasīšana skaļi nevarēja palaist runu šajā datorā.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Atpakaļ uz Lasītāju</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Paslēpt saturu</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Saturs</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Atrast</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Pārtraukt lasīšanu</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lasīt skaļi</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Teksts un lapa</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Noņemt grāmatzīmi</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Ielikt grāmatzīmi</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Vairāk</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Lasīt šo skaļi</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Lasīt skaļi no šejienes</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Nākamā lapa</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Iepriekšējā lapa</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Vieta grāmatā</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Beigas</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Līdz nodaļas beigām 1 minūte</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Līdz nodaļas beigām %n minūte</numerusform>
+                <numerusform>Līdz nodaļas beigām %n minūtes</numerusform>
+                <numerusform>Līdz nodaļas beigām %n minūšu</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Atgriezties, kur bijāt</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Meklēt šajā grāmatā</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Failu nevarēja atrast.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Šim komiksam ir parole. Vispirms atarhivējiet to ar lietotni Arhīvs.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Šis komikss ir bojāts vai tajā nav lappušu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Viena lapa</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Divas lapas</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>No kreisās uz labo</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>No labās uz kreiso</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Visas lapas</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Iziet no pilnekrāna</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Pilnekrāna režīms</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Ietilpināt lapu</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Atpakaļ uz Lasītāju</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Vairāk</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1. lapa</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Šī lapa ir bojāta.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Nākamā lapa</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Iepriekšējā lapa</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>%1. un %2. lapa no %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%1. lapa no %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Vieta komiksā</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +323,142 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Jūsu faili</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lasītājs</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Meklēt</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Nosaukums, autors vai faila nosaukums</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Atvērt failu</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Turpināt lasīt: %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Turpināt lasīt</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%1. lapa no %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Visi</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Grāmatas</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Komiksi</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Šeit nekas tam neatbilst.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Grāmatu vēl nav. Atveriet kādu vai ielieciet to mapē Dokumenti vai Lejupielādes.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Komiksu vēl nav. Atveriet kādu vai ielieciet to mapē Dokumenti vai Lejupielādes.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Dokumentu vēl nav. Atvērtie dokumenti paliek šeit.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Šo failu neizdevās atvērt</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Atveriet PDF, grāmatu vai komiksu</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Vai ievelciet to šeit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Grāmata, izlasīta</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Grāmata, izlasīti %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Grāmatas</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Komikss, izlasīts</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Komikss, %1. lapa no %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Komikss</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Komikss, 1 lapa</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Komikss, %n lapa</numerusform>
+                <numerusform>Komikss, %n lapas</numerusform>
+                <numerusform>Komikss, %n lapu</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 lapa</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n lapa</numerusform>
+                <numerusform>%1, %n lapas</numerusform>
+                <numerusform>%1, %n lapu</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Šajā PDF nav aizpildāmas veidlapas. Izmantojiet Tekstu, lai rakstītu tajā.</translation>
@@ -203,32 +624,12 @@
             <translation>Šim PDF ir parole</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Šo PDF nevarēja atvērt</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Atveriet PDF, lai to lasītu, aizpildītu vai parakstītu</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Ierakstiet to, lai redzētu lapas.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Vai nometiet vienu šeit.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Ierakstiet paroli</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Atvērt PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Nesenie</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +723,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Lasīšana skaļi nevarēja palaist runu šajā datorā.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lasītājs</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Atpakaļ uz Lasītāju</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Atvērt jaunā logā</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Noņemt no saraksta</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Atver</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Atvērt failu</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Failu nevarēja atrast.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Lai parādītu DVI failu, vajag paša TeX burtveidolus. Instalējiet TeX Live un atveriet failu vēlreiz.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Šis fails ir bojāts, vai tā veidu Lasītājs nepazīst.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +797,6 @@
             <translation>Failu nevarēja atrast.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF nevar rakstīt šajā mapē. Mēģiniet saglabāt citur, piemēram, mapē Dokumenti.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF nevarēja ierakstīt.</translation>
         </message>
@@ -387,6 +823,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Printeri nevarēja sasniegt.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Šis fails ir bojāts, vai tā veidu Lasītājs nepazīst.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Lasītājs nevar rakstīt šajā mapē. Mēģiniet saglabāt citur, piemēram, mapē Dokumenti.</translation>
         </message>
     </context>
     <context>
@@ -587,10 +1031,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Noņemt no saraksta</translation>
+            <source>Everything Reader opens</source>
+            <translation>Viss, ko atver Lasītājs</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF faili</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Grāmatas</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Komiksi</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Visi faili (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Šis fails ir bojāts, vai tā veidu Lasītājs nepazīst.</translation>
         </message>
     </context>
     <context>

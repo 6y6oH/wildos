@@ -24125,10 +24125,6 @@
             <translation>Käännä pyörittääksesi</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF:n sivut</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Napauta hiiren kakkospainikkeeksi</translation>
         </message>
@@ -24211,6 +24207,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Neljän sormen napautus</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Sivut Lukijassa</translation>
         </message>
     </context>
     <context>

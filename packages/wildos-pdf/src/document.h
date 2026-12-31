@@ -9,6 +9,9 @@
 #include <QUrl>
 #include <QVariant>
 
+#include "pagesource.h"
+#include "readingsource.h"
+
 #include <memory>
 
 namespace Poppler
@@ -16,7 +19,8 @@ namespace Poppler
 class Document;
 }
 
-// The open PDF, on Poppler. One document per window and one window per
+// The open PDF, on Poppler, or another document of fixed pages (PageSource),
+// which can be read and printed but not written on. One document per window and one window per
 // process: opening a PDF from Files starts a PDF of its own, as Write does.
 //
 // Every coordinate handed to and from QML is normalised to the page, (0, 0)
@@ -26,7 +30,7 @@ class Document;
 // Pages are drawn on worker threads (PageProvider) while QML adds notes and
 // fills in fields on the main thread; Poppler's document is not safe to use
 // from two threads at once, so every use of it holds m_lock.
-class PdfDocument : public QObject
+class PdfDocument : public QObject, public ReadingSource
 {
     Q_OBJECT
     QML_ELEMENT
@@ -42,6 +46,8 @@ class PdfDocument : public QObject
     Q_PROPERTY(bool canAnnotate READ canAnnotate NOTIFY loadedChanged)
     Q_PROPERTY(bool canFill READ canFill NOTIFY loadedChanged)
     Q_PROPERTY(bool canPrint READ canPrint NOTIFY loadedChanged)
+    // It can be saved as a PDF: it is one, or was made into one to be shown.
+    Q_PROPERTY(bool canSave READ canSave NOTIFY loadedChanged)
     Q_PROPERTY(bool hasForm READ hasForm NOTIFY loadedChanged)
     Q_PROPERTY(bool modified READ modified NOTIFY modifiedChanged)
     Q_PROPERTY(bool canUndo READ canUndo NOTIFY modifiedChanged)
@@ -64,6 +70,7 @@ public:
     bool canAnnotate() const;
     bool canFill() const;
     bool canPrint() const;
+    bool canSave() const;
     bool hasForm() const;
     bool modified() const;
     bool canUndo() const;
@@ -82,6 +89,11 @@ public:
     // "" when it opened, "locked" when it needs a password, otherwise a
     // sentence saying why it could not be opened.
     Q_INVOKABLE QString open(const QUrl &url);
+    // A PDF made from another kind of file, shown as that file and never
+    // written over it.
+    QString openMade(const QString &pdf, const QString &from);
+    // Back to nothing open.
+    void close();
     Q_INVOKABLE bool unlock(const QString &password);
     Q_INVOKABLE void openInNewWindow(const QUrl &url);
 
@@ -94,7 +106,10 @@ public:
     // paragraph, rects }. A piece is a paragraph, or a few sentences of a
     // long one, so speech flows and a pause starts again close to where it
     // stopped. Empty when the page has no text, as a scanned page has not.
-    QVariantList readingPieces(int page, int first = 0, int last = -1);
+    QVariantList readingPieces(int page, int first = 0, int last = -1) override;
+    int readingParts() const override;
+    QString readingFile() const override;
+    QString readingLanguage() const override;
     // The word nearest a point on the page, or -1 if it has no words.
     int wordAt(int page, const QPointF &point);
     Q_INVOKABLE void copyText(const QString &text);
@@ -160,7 +175,10 @@ private:
         double pointSize = 0;
     };
 
-    QString load(const QString &path);
+    QString load(const QString &path, const QString &shownAs = {});
+    // Both called with m_lock held.
+    bool readable() const;
+    QList<PageWord> pageWords(int page) const;
     void afterLoad();
     void touch(int page);
     // Called with m_lock held.
@@ -173,6 +191,9 @@ private:
 
     mutable QMutex m_lock;
     std::unique_ptr<Poppler::Document> m_doc;
+    std::unique_ptr<PageSource> m_source;
+    // The PDF is a copy made from m_path, not m_path itself.
+    bool m_made = false;
     // Where each page's pictures are, found the first time it is drawn dark.
     QHash<int, QList<QRectF>> m_pictures;
     int m_picturesOf = -1;

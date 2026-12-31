@@ -564,10 +564,6 @@
             <translation>Desa com a imatges</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Obre a PDF per signar</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>S'està desant…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>No ho desis</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Obre a Lector per signar</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>No s'ha pogut desar el PDF a %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Desat a %1 i obert a PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Desat a %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>No s'han pogut desar les imatges a %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>S'ha desat a %1 i s'ha obert a Lector</translation>
         </message>
     </context>
     <context>

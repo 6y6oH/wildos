@@ -1145,6 +1145,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>ดาวน์โหลดและติดตั้งเบราว์เซอร์นี้จากผู้ผลิตหรือไม่</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>อนุญาตให้แอปดิสก์อ่านสิ่งที่อยู่ในไดรฟ์ของคุณหรือไม่</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>ทำการเปลี่ยนแปลงที่คุณยอมรับในแอปดิสก์หรือไม่</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

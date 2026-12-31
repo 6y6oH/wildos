@@ -1145,6 +1145,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Muat turun dan pasang pelayar ini daripada pembuatnya?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Benarkan Cakera membaca kandungan pemacu anda?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Buat perubahan yang anda persetujui dalam Cakera?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -24125,10 +24125,6 @@
             <translation>फिरवण्यासाठी वळवा</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF मधील पाने</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>राइट-क्लिकसाठी टॅप करा</translation>
         </message>
@@ -24211,6 +24207,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>चार बोटांनी टॅप</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>वाचकमधील पाने</translation>
         </message>
     </context>
     <context>

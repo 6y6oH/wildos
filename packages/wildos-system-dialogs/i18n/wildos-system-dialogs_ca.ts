@@ -1146,6 +1146,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Vols baixar aquest navegador del seu fabricant i instal·lar-lo?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Vols permetre que Discs llegeixi què hi ha a les teves unitats?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Vols fer els canvis que has acceptat a Discs?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -24125,10 +24125,6 @@
             <translation>Drej for at rotere</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Sider i PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Tryk for at højreklikke</translation>
         </message>
@@ -24211,6 +24207,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Tryk med fire fingre</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Sider i Læser</translation>
         </message>
     </context>
     <context>

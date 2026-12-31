@@ -564,10 +564,6 @@
             <translation>படங்களாகச் சேமி</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>கையொப்பமிட PDF இல் திற</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>சேமிக்கிறது…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>சேமிக்க வேண்டாம்</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>கையொப்பமிட வாசிப்பானில் திற</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF ஐ %1 இல் சேமிக்க முடியவில்லை</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>%1 இல் சேமிக்கப்பட்டு PDF இல் திறக்கப்பட்டது</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>%1 இல் சேமிக்கப்பட்டது</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>படங்களை %1 இல் சேமிக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>%1 இல் சேமித்து வாசிப்பானில் திறக்கப்பட்டது</translation>
         </message>
     </context>
     <context>

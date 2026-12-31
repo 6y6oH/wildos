@@ -555,8 +555,8 @@
    },
    "engine": "native",
    "alternative": {
-    "storeId": "org.kde.okular",
-    "text": "Wild OS opens PDFs already, with Okular. It can fill in and sign forms too."
+    "storeId": "org.wildos.pdf",
+    "text": "Wild OS opens PDFs already, with Reader. It can fill in and sign forms too."
    }
   },
   {
@@ -569,8 +569,8 @@
    },
    "engine": "native",
    "alternative": {
-    "storeId": "org.kde.okular",
-    "text": "Wild OS opens PDFs already, with Okular. It can fill in and sign forms too."
+    "storeId": "org.wildos.pdf",
+    "text": "Wild OS opens PDFs already, with Reader. It can fill in and sign forms too."
    }
   },
   {

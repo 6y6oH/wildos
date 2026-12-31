@@ -1147,6 +1147,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Atsisiųsti šią naršyklę iš jos kūrėjo ir įdiegti?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Leisti programai Diskai perskaityti, kas yra jūsų diskuose?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Atlikti pakeitimus, su kuriais sutikote programoje Diskai?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

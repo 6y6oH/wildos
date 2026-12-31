@@ -24125,10 +24125,6 @@
             <translation>Завъртане за ротация</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Страници в PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Докосване за десен бутон</translation>
         </message>
@@ -24211,6 +24207,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Докосване с четири пръста</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Страници в Четец</translation>
         </message>
     </context>
     <context>

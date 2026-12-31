@@ -564,10 +564,6 @@
             <translation>Lagre som bilder</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Åpne i PDF for å signere</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Lagrer …</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Ikke lagre</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Åpne i Leser for å signere</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>Kunne ikke lagre PDF-en i %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Lagret i %1 og åpnet i PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Lagret i %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Kunne ikke lagre bildene i %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Lagret i %1 og åpnet i Leser</translation>
         </message>
     </context>
     <context>

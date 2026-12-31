@@ -24110,10 +24110,6 @@
             <translation>Pusing untuk memutar</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Halaman dalam PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Ketik untuk klik kanan</translation>
         </message>
@@ -24196,6 +24192,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Ketik empat jari</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Halaman dalam Pembaca</translation>
         </message>
     </context>
     <context>

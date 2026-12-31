@@ -564,10 +564,6 @@
             <translation>Spremi kao slike</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Otvori u PDF-u radi potpisivanja</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Spremanje…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Ne spremaj</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Otvori u Čitaču za potpis</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF nije bilo moguće spremiti u %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Spremljeno u %1 i otvoreno u PDF-u</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Spremljeno u %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Slike nije bilo moguće spremiti u %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Spremljeno u %1 i otvoreno u Čitaču</translation>
         </message>
     </context>
     <context>

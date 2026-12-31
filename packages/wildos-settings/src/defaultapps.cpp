@@ -38,7 +38,8 @@ const QList<Category> &categoryList()
         {"email", QT_TRANSLATE_NOOP("DefaultApps", "Email"), QT_TRANSLATE_NOOP("DefaultApps", "Opens email addresses"), "mail", {QStringLiteral("x-scheme-handler/mailto")}, QString()},
         {"pictures", QT_TRANSLATE_NOOP("DefaultApps", "Pictures"), QT_TRANSLATE_NOOP("DefaultApps", "Photos and other images"), "image",
          {QStringLiteral("image/jpeg"), QStringLiteral("image/png"), QStringLiteral("image/gif"), QStringLiteral("image/webp"),
-          QStringLiteral("image/bmp"), QStringLiteral("image/tiff"), QStringLiteral("image/heif")},
+          QStringLiteral("image/bmp"), QStringLiteral("image/tiff"), QStringLiteral("image/heif"),
+          QStringLiteral("image/heic"), QStringLiteral("image/avif"), QStringLiteral("image/jxl"), QStringLiteral("image/svg+xml")},
          QString()},
         {"music", QT_TRANSLATE_NOOP("DefaultApps", "Music"), QT_TRANSLATE_NOOP("DefaultApps", "Songs and other audio"), "sound",
          {QStringLiteral("audio/mpeg"), QStringLiteral("audio/flac"), QStringLiteral("audio/x-vorbis+ogg"), QStringLiteral("audio/mp4"),
@@ -96,6 +97,17 @@ void writeDefault(const QStringList &types, const QString &storageId)
     config->sync();
 }
 
+// An app one of Wild OS's own has taken over from still answers for a choice
+// made before, but opens the new one.
+QString currentId(const KService::Ptr &service)
+{
+    if (!service) {
+        return {};
+    }
+    const QString by = service->property<QString>(QStringLiteral("X-WildOS-ReplacedBy"));
+    return by.isEmpty() ? service->storageId() : by;
+}
+
 const Category *findCategory(const QString &id)
 {
     for (const Category &c : categoryList()) {
@@ -125,7 +137,7 @@ void DefaultApps::reload()
             {QStringLiteral("title"), tr(c.title)},
             {QStringLiteral("description"), tr(c.description)},
             {QStringLiteral("icon"), QString::fromLatin1(c.icon)},
-            {QStringLiteral("current"), preferred ? preferred->storageId() : QString()},
+            {QStringLiteral("current"), currentId(preferred)},
             {QStringLiteral("apps"), apps},
         };
     }
@@ -236,7 +248,7 @@ QVariantList DefaultApps::fileTypes(const QString &search) const
             {QStringLiteral("description"), match.type.comment()},
             {QStringLiteral("extensions"), extensions.join(QStringLiteral(", "))},
             {QStringLiteral("icon"), match.type.iconName()},
-            {QStringLiteral("current"), preferred ? preferred->storageId() : QString()},
+            {QStringLiteral("current"), currentId(preferred)},
             {QStringLiteral("apps"), appsFor(match.type.name())},
         };
     }

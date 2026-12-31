@@ -24110,10 +24110,6 @@
             <translation>旋轉手勢</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF 中的頁面</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>輕點以按滑鼠右鍵</translation>
         </message>
@@ -24196,6 +24192,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>四指輕點</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>閱讀器中的頁面</translation>
         </message>
     </context>
     <context>

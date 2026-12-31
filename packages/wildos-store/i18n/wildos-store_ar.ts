@@ -1156,14 +1156,6 @@
             <translation>البريد والتقويم والأشخاص.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>القراءة والملء والتوقيع.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>التقاط</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>رسائل هاتفك النصية على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>القارئ</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>الكتب والقصص المصورة وملفات PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>الصور</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>صورك، مع التحرير والاستيراد.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>الأقراص</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>ما على محركات الأقراص، ومساحة لتغييره.</translation>
         </message>
     </context>
     <context>

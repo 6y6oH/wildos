@@ -24110,10 +24110,6 @@
             <translation>Csavarás a forgatáshoz</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Oldalak PDF-ben</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Koppintás jobb gombbal való kattintáshoz</translation>
         </message>
@@ -24196,6 +24192,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Négyujjas koppintás</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Oldalak az Olvasóban</translation>
         </message>
     </context>
     <context>

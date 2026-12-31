@@ -498,10 +498,6 @@
             <translation>遠端存取</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>備註</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>訊息</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>閱讀器</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>圖片</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>磁碟</translation>
         </message>
     </context>
     <context>

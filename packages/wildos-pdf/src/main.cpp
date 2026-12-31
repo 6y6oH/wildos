@@ -1,15 +1,19 @@
-// wildos-pdf: PDF, Wild OS's app for PDF files. Pages are drawn by Poppler;
-// notes, form filling and signatures are written back with Poppler too.
-// Nothing goes online.
+// wildos-pdf: Reader, Wild OS's app for PDFs, books, comics and other things
+// with pages. It was called PDF and keeps that name inside, so pins and default
+// apps still find it. PDFs are drawn by Poppler, and notes, form filling and
+// signatures are written back with Poppler too. Nothing goes online.
 //
-//   wildos-pdf [file.pdf]
+//   wildos-pdf [file]
 //   wildos-pdf --sign file.pdf   opens with Sign chosen, for Capture's
 //                                Open in PDF to sign
 //
-// Each file opens in a PDF of its own.
+// Each file opens in a window of its own.
 
+#include "comic.h"
 #include "document.h"
+#include "library.h"
 #include "pageprovider.h"
+#include "reader.h"
 #include "signatures.h"
 
 #include <QApplication>
@@ -17,6 +21,7 @@
 #include <QDebug>
 #include <QDir>
 #include <QFileInfo>
+#include <QFontDatabase>
 #include <QIcon>
 #include <QPointer>
 #include <QQmlApplicationEngine>
@@ -64,7 +69,7 @@ private:
 int main(int argc, char *argv[])
 {
     // Read aloud writes to Speech Dispatcher's socket; if Speech Dispatcher
-    // goes away mid-reading the write should fail, not end PDF.
+    // goes away mid-reading the write should fail, not end Reader.
     std::signal(SIGPIPE, SIG_IGN);
 
     // A QApplication, not a QGuiApplication: only then does the KDE
@@ -73,16 +78,16 @@ int main(int argc, char *argv[])
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-pdf"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
-    app.setApplicationDisplayName(QStringLiteral("PDF"));
+    app.setApplicationDisplayName(QStringLiteral("Reader"));
     app.setApplicationVersion(QStringLiteral(WILDOS_PDF_VERSION));
     app.setDesktopFileName(QStringLiteral("org.wildos.pdf"));
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-pdf")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS PDF"));
+    parser.setApplicationDescription(QStringLiteral("Wild OS Reader"));
     parser.addHelpOption();
     parser.addVersionOption();
-    parser.addPositionalArgument(QStringLiteral("file"), QStringLiteral("A PDF to open."));
+    parser.addPositionalArgument(QStringLiteral("file"), QStringLiteral("A file to open."));
     const QCommandLineOption sign(QStringLiteral("sign"), QStringLiteral("Open with Sign chosen."));
     parser.addOption(sign);
     parser.process(app);
@@ -98,18 +103,27 @@ int main(int argc, char *argv[])
     engine.setIncubationController(&incubation);
     engine.addImageProvider(QStringLiteral("page"), new PageProvider);
     engine.addImageProvider(QStringLiteral("signature"), new SignatureProvider);
+    engine.addImageProvider(QStringLiteral("comic"), new ComicProvider);
+    engine.addImageProvider(QStringLiteral("cover"), new CoverProvider);
 
     // Opened before the window is built, so its first frame already has the
-    // pages laid out. Main.qml says why if it failed.
-    QString openError;
+    // pages laid out. Books and comics are read beside it.
     if (url.isValid() && !url.isEmpty()) {
-        openError = PdfDocument::instance()->open(url);
+        Reader::instance()->open(url);
     }
     Signatures::instance()->load();
 
-    QVariantMap initial{{QStringLiteral("openError"), openError}};
-    if (parser.isSet(sign) && openError.isEmpty() && url.isValid() && !url.isEmpty()) {
+    QVariantMap initial;
+    if (parser.isSet(sign) && Reader::instance()->kind() == QLatin1String("pages")) {
         initial.insert(QStringLiteral("startTool"), QStringLiteral("sign"));
+    }
+
+    // The lettering books are set in. It comes with Reader rather than with
+    // the PC, so it isn't in every app's list of fonts.
+    const QDir fonts(QStringLiteral(WILDOS_PDF_FONTS));
+    const QStringList faces = fonts.entryList({QStringLiteral("*.ttf")}, QDir::Files);
+    for (const QString &face : faces) {
+        QFontDatabase::addApplicationFont(fonts.filePath(face));
     }
 
     QQmlComponent home(&engine);

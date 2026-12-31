@@ -564,10 +564,6 @@
             <translation>儲存為圖片</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>在 PDF 中開啟以簽署</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>正在儲存…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>不儲存</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>在閱讀器中開啟並簽署</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>無法將 PDF 儲存到 %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>已儲存到 %1 並在 PDF 中開啟</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>已儲存到 %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>無法將圖片儲存到 %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>已儲存到 %1 並在閱讀器中開啟</translation>
         </message>
     </context>
     <context>

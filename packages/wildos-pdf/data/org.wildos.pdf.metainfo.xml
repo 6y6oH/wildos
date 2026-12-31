@@ -3,12 +3,19 @@
   <id>org.wildos.pdf</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <name>PDF</name>
-  <summary>Read, fill in and sign PDF files</summary>
+  <name>Reader</name>
+  <summary>Read books, comics and documents, and sign PDFs</summary>
   <description>
     <p>
-      PDF opens PDF files and lets you highlight text, draw and type on pages,
-      fill in forms and sign them. Pages are drawn by Poppler.
+      Reader keeps your books, comics and documents on one shelf and takes
+      you back to where you left off. Books flow to fit the window, with the
+      text size, lettering and paper you like, bookmarks and read aloud.
+      Comics show one page or two, from the left or the right.
+    </p>
+    <p>
+      In a PDF you can highlight text, draw and type on pages, fill in forms
+      and sign them. It also opens EPUB, FB2, Kindle books without copy
+      protection, CBZ, CBR, DjVu, XPS, TIFF and PostScript files.
     </p>
     <p>
       Signatures are drawn, typed or made from a picture, and kept in your
@@ -25,6 +32,33 @@
   <provides>
     <binary>wildos-pdf</binary>
     <mediatype>application/pdf</mediatype>
+    <mediatype>application/x-gzpdf</mediatype>
+    <mediatype>application/x-bzpdf</mediatype>
+    <mediatype>application/epub+zip</mediatype>
+    <mediatype>application/x-fictionbook+xml</mediatype>
+    <mediatype>application/x-zip-compressed-fb2</mediatype>
+    <mediatype>application/x-mobipocket-ebook</mediatype>
+    <mediatype>application/vnd.amazon.mobi8-ebook</mediatype>
+    <mediatype>application/x-cbz</mediatype>
+    <mediatype>application/x-cbr</mediatype>
+    <mediatype>application/x-cb7</mediatype>
+    <mediatype>application/x-cbt</mediatype>
+    <mediatype>application/vnd.comicbook+zip</mediatype>
+    <mediatype>application/vnd.comicbook-rar</mediatype>
+    <mediatype>image/vnd.djvu</mediatype>
+    <mediatype>image/vnd.djvu+multipage</mediatype>
+    <mediatype>application/oxps</mediatype>
+    <mediatype>application/vnd.ms-xpsdocument</mediatype>
+    <mediatype>application/postscript</mediatype>
+    <mediatype>application/x-gzpostscript</mediatype>
+    <mediatype>application/x-bzpostscript</mediatype>
+    <mediatype>image/x-eps</mediatype>
+    <mediatype>image/x-gzeps</mediatype>
+    <mediatype>image/x-bzeps</mediatype>
+    <mediatype>image/tiff</mediatype>
+    <mediatype>application/x-dvi</mediatype>
+    <mediatype>application/x-gzdvi</mediatype>
+    <mediatype>application/x-bzdvi</mediatype>
   </provides>
   <pkgname>wildos-pdf</pkgname>
   <url type="homepage">https://wildos.io</url>
@@ -43,6 +77,7 @@
   </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.2.0" date="2026-12-31"/>
     <release version="0.1.0" date="2026-11-11"/>
   </releases>
 </component>

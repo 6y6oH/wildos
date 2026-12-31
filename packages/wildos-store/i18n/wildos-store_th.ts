@@ -1156,14 +1156,6 @@
             <translation>จดหมาย ปฏิทิน และผู้คน</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>อ่าน กรอก และเซ็น</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>จับภาพ</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>SMS จากโทรศัพท์ของคุณบนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>ตัวอ่าน</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>หนังสือ การ์ตูน และ PDF</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>รูปถ่ายของคุณ พร้อมการแก้ไขและนำเข้า</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>ดิสก์</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>สิ่งที่อยู่ในไดรฟ์ และพื้นที่สำหรับเปลี่ยนแปลง</translation>
         </message>
     </context>
     <context>

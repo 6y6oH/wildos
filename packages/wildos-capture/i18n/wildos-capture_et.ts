@@ -564,10 +564,6 @@
             <translation>Salvesta piltidena</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Ava allkirjastamiseks rakenduses PDF</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Salvestamine?</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Ära salvesta</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Allkirjastamiseks ava Lugejas</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF-i ei saanud kausta %1 salvestada</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Salvestatud: %1, avatud rakenduses PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Salvestatud: %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Pilte ei saanud kausta %1 salvestada</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Salvestati asukohta %1 ja avati Lugejas</translation>
         </message>
     </context>
     <context>

@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="et">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Sisukord</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Järjehoidjad</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Järjehoidja</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Eemalda järjehoidja</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Teksti suurus</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Väiksem tekst</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Suurem tekst</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Kirjastiil</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Raamat</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Lihtne</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Selge</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Reavahe</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Tihe</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Tavaline</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Lai</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Leheküljed</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Üks</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Kaks</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Paber</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Valge</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Soe</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tume</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Suurem tekst</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Väiksem tekst</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Kopeeri</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Siit edasi pole enam midagi valjusti lugeda.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Valjusti lugemine ei saanud selles arvutis kõnet käivitada.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Tagasi Lugejasse</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Peida sisukord</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Sisukord</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Otsi</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Lõpeta lugemine</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Loe valjusti</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Tekst ja lehekülg</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Eemalda järjehoidja</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Lisa lehele järjehoidja</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Veel</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Loe see valjusti</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Loe valjusti siit alates</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Järgmine lehekülg</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Eelmine lehekülg</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Koht raamatus</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Lõpp</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Selle peatüki lõpuni 1 minut</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Selle peatüki lõpuni %n minut</numerusform>
+                <numerusform>Selle peatüki lõpuni %n minutit</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Tagasi eelmisse kohta</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Otsi sellest raamatust</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Faili ei leitud.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Sellel koomiksil on parool. Paki see esmalt rakendusega Arhiiv lahti.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>See koomiks on rikutud või selles pole lehekülgi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Üks lehekülg</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Kaks lehekülge</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>Vasakult paremale</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>Paremalt vasakule</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Kõik leheküljed</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Välju täisekraanist</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Täisekraan</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Sobita leht</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Tagasi Lugejasse</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Veel</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Leht %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>See lehekülg on rikutud.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Järgmine lehekülg</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Eelmine lehekülg</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Leheküljed %1 ja %2 / %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Leht %1 / %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Koht koomiksis</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Sinu failid</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lugeja</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Otsing</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Pealkiri, autor või failinimi</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Ava fail</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Jätka lugemist: %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Jätka lugemist</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Leht %1 / %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Kõik</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Raamatud</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Koomiksid</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumendid</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Siin pole sellele vastet.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Raamatuid veel pole. Ava mõni või pane see kausta Dokumendid või Allalaadimised.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Koomikseid veel pole. Ava mõni või pane see kausta Dokumendid või Allalaadimised.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Dokumente veel pole. Avatud dokumendid jäävad siia alles.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Seda faili ei saanud avada</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Ava PDF, raamat või koomiks</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Või lohista see siia.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Raamat, loetud</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Raamat, %1% loetud</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Raamat</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Koomiks, loetud</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Koomiks, lehekülg %1 / %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Koomiks</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Koomiks, 1 lehekülg</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Koomiks, %n lehekülg</numerusform>
+                <numerusform>Koomiks, %n lehekülge</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 lehekülg</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n lehekülg</numerusform>
+                <numerusform>%1, %n lehekülge</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Selles PDF-is pole täidetavat vormi. Kasuta selle asemel tekstitööriista.</translation>
@@ -203,32 +621,12 @@
             <translation>Sellel PDF-il on parool</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Seda PDF-i ei saanud avada</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Ava PDF, et seda lugeda, täita või allkirjastada</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Tipi see, et lehti näha.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Või lohista üks siia.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Tipi parool</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Ava PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Hiljutised</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +720,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Valjusti lugemine ei saanud selles arvutis kõnet käivitada.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lugeja</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Tagasi Lugejasse</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Ava uues aknas</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Eemalda loendist</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Avamine</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Ava fail</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Faili ei leitud.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>DVI-faili näitamiseks on vaja TeXi enda kirjatüüpe. Paigalda TeX Live ja ava fail uuesti.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>See fail on rikutud või pole seda tüüpi, mida Lugeja tunneb.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +794,6 @@
             <translation>Faili ei leitud.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF ei saa sellesse kausta kirjutada. Proovi salvestada mujale, näiteks kausta Dokumendid.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF-i ei saanud kirjutada.</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Printeriga ei saanud ühendust.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>See fail on rikutud või pole seda tüüpi, mida Lugeja tunneb.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Lugeja ei saa sellesse kausta kirjutada. Proovi salvestada mujale, näiteks kausta Dokumendid.</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Eemalda loendist</translation>
+            <source>Everything Reader opens</source>
+            <translation>Kõik, mida Lugeja avab</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF-failid</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Raamatud</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Koomiksid</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Kõik failid (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>See fail on rikutud või pole seda tüüpi, mida Lugeja tunneb.</translation>
         </message>
     </context>
     <context>

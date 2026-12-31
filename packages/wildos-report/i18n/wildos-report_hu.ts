@@ -498,10 +498,6 @@
             <translation>Távoli elérés</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>Jegyzetek</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>Üzenetek</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Olvasó</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Képek</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Lemezek</translation>
         </message>
     </context>
     <context>

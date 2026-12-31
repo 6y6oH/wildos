@@ -24125,10 +24125,6 @@
             <translation>घुमाने के लिए मोड़ें</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF में पेज</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>राइट-क्लिक के लिए टैप करें</translation>
         </message>
@@ -24211,6 +24207,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>चार-उँगली टैप</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>रीडर में पेज</translation>
         </message>
     </context>
     <context>

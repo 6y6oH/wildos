@@ -1146,6 +1146,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>இந்த உலாவியை அதன் தயாரிப்பாளரிடமிருந்து பதிவிறக்கி நிறுவவா?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>உங்கள் டிரைவ்களில் உள்ளதை வட்டுகள் படிக்க அனுமதிக்கவா?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>வட்டுகளில் நீங்கள் ஒப்புக்கொண்ட மாற்றங்களைச் செய்யவா?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

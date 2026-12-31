@@ -9,6 +9,7 @@ Rectangle {
     id: bar
 
     required property var app
+    property string placeholder: qsTr("Find in this PDF")
 
     function start() {
         visible = true;
@@ -39,7 +40,7 @@ Rectangle {
             id: field
             width: 240
             height: 32
-            placeholderText: qsTr("Find in this PDF")
+            placeholderText: bar.placeholder
             onTextChanged: findTimer.restart()
             onEscapePressed: bar.stop()
             Keys.onReturnPressed: event => {

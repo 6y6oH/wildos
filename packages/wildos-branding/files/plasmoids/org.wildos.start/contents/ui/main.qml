@@ -94,6 +94,7 @@ PlasmoidItem {
             // The default pins are copied once. After that the activity
             // manager owns them, so unpinning a default sticks.
             const defaults = Array.from(Plasmoid.configuration.favorites);
+            const notYet = [];
             if (!Plasmoid.configuration.favoritesPortedToKAstats) {
                 if (kickerRoot.favoritesModel.count < 1) {
                     kickerRoot.favoritesModel.portOldFavorites(defaults);
@@ -108,6 +109,23 @@ PlasmoidItem {
                     offered = Helpers.pinsBeforeOffice;
                 }
                 for (const id of defaults) {
+                    const before = Helpers.takesOverPin[id];
+                    if (before && !offered.includes(id)) {
+                        if (UI.System.taskbarLauncher("applications:" + before) !== "applications:" + id) {
+                            notYet.push(id);
+                            continue;
+                        }
+                        start.replaceInFolders(before, id);
+                        const pins = start.pinIds();
+                        const place = Math.max(pins.indexOf(before), pins.indexOf("applications:" + before));
+                        if (place >= 0) {
+                            kickerRoot.favoritesModel.removeFavorite(pins[place]);
+                            if (!kickerRoot.favoritesModel.isFavorite(id)) {
+                                kickerRoot.favoritesModel.addFavorite(id, place);
+                            }
+                        }
+                        continue;
+                    }
                     if (!offered.includes(id) && !Helpers.newAccountPins.includes(id) && !kickerRoot.favoritesModel.isFavorite(id)) {
                         const old = Helpers.replacesPin[id];
                         const pins = start.pinIds();
@@ -124,7 +142,7 @@ PlasmoidItem {
                     }
                 }
             }
-            Plasmoid.configuration.pinsOffered = defaults;
+            Plasmoid.configuration.pinsOffered = defaults.filter(id => !notYet.includes(id));
             kickerRoot.refresh();
         }
     }
@@ -192,6 +210,12 @@ PlasmoidItem {
         if (text !== Plasmoid.configuration.pinFolders) {
             Plasmoid.configuration.pinFolders = text;
         }
+    }
+
+    // The app at `to` has taken over from the one at `from`.
+    function replaceInFolders(from: string, to: string): void {
+        const old = [from, "applications:" + from];
+        setPinFolders(pinFolders.map(f => Object.assign({}, f, { apps: f.apps.map(id => old.includes(id) ? to : id).filter((id, i, all) => all.indexOf(id) === i) })));
     }
 
     // Apps chosen with Hide from Start, by launcher name. All apps still has

@@ -2,6 +2,296 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="lt">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Turinys</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Žymės</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Žymė</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Pašalinti žymę</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Teksto dydis</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Mažesnis tekstas</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Didesnis tekstas</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Šriftas</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Knygos</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Paprastas</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Aiškus</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Eilučių tarpai</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Glaudus</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Įprasti</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Platūs</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Puslapiai</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Vienas</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Du</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Popierius</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Balta</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Šiltas</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Tamsi</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Didesnis tekstas</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Mažesnis tekstas</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Kopijuoti</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Nuo čia nebėra ką skaityti garsiai.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Nepavyko šiame kompiuteryje paleisti kalbos garsiam skaitymui.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Atgal į Skaitytuvę</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Slėpti turinį</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Turinys</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Rasti</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stabdyti skaitymą</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Skaityti garsiai</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Tekstas ir puslapis</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Pašalinti žymę</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Pažymėti šį puslapį</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Daugiau</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Skaityti tai garsiai</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Skaityti garsiai nuo čia</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Kitas puslapis</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Ankstesnis puslapis</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Vieta knygoje</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Pabaiga</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Iki skyriaus pabaigos liko 1 minutė</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Iki skyriaus pabaigos liko %n minutė</numerusform>
+                <numerusform>Iki skyriaus pabaigos liko %n minutės</numerusform>
+                <numerusform>Iki skyriaus pabaigos liko %n minučių</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Grįžti, kur buvote</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Ieškoti šioje knygoje</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Failo nepavyko rasti.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Šis komiksas apsaugotas slaptažodžiu. Pirmiausia išpakuokite jį programa „Archyvai“.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Šis komiksas sugadintas arba jame nėra puslapių.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Vienas puslapis</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Du puslapiai</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>Iš kairės į dešinę</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>Iš dešinės į kairę</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Visi puslapiai</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Išeiti iš viso ekrano</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Visas ekranas</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Talpinti puslapį</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Atgal į Skaitytuvę</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Daugiau</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1 puslapis</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Šis puslapis sugadintas.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Kitas puslapis</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Ankstesnis puslapis</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>%1 ir %2 puslapiai iš %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%1 puslapis iš %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Vieta komikse</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +323,142 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Jūsų failai</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Skaitytuvė</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Ieškoti</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Pavadinimas, autorius ar failo vardas</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Atidaryti failą</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Skaityti toliau: %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Skaityti toliau</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%1 puslapis iš %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Visi</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Knygos</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Komiksai</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentai</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Čia niekas to neatitinka.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Knygų dar nėra. Atidarykite kurią nors arba įdėkite į aplanką „Dokumentai“ ar „Atsiuntimai“.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Komiksų dar nėra. Atidarykite kurį nors arba įdėkite į aplanką „Dokumentai“ ar „Atsiuntimai“.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Dokumentų dar nėra. Tie, kuriuos atidarote, lieka čia.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>To failo atidaryti nepavyko</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Atidarykite PDF, knygą ar komiksą</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Arba nutempkite jį čia.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Knyga, perskaityta</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Knyga, perskaityta %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Knygos</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Komiksas, perskaitytas</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Komiksas, %1 puslapis iš %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Komiksas</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Komiksas, 1 puslapis</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Komiksas, %n puslapis</numerusform>
+                <numerusform>Komiksas, %n puslapiai</numerusform>
+                <numerusform>Komiksas, %n puslapių</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 puslapis</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n puslapis</numerusform>
+                <numerusform>%1, %n puslapiai</numerusform>
+                <numerusform>%1, %n puslapių</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Šiame PDF nėra užpildomos formos. Vietoj to naudokite Tekstą, kad įrašytumėte tekstą.</translation>
@@ -203,32 +624,12 @@
             <translation>Šis PDF apsaugotas slaptažodžiu</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Šio PDF nepavyko atidaryti</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Atidarykite PDF, kad jį skaitytumėte, užpildytumėte ar pasirašytumėte</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Įveskite, kad pamatytumėte puslapius.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Arba nuvilkite čia.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Įveskite slaptažodį</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Atidaryti PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Naujausi</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +723,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Nepavyko šiame kompiuteryje paleisti kalbos garsiam skaitymui.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Skaitytuvė</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Atgal į Skaitytuvę</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Atidaryti naujame lange</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Pašalinti iš sąrašo</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Atidaroma</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Atidaryti failą</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Failo nepavyko rasti.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>DVI failui parodyti reikia paties TeX šriftų. Įdiekite „TeX Live“ ir atidarykite jį dar kartą.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Šis failas sugadintas arba yra tokio tipo, kurio Skaitytuvė nepažįsta.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +797,6 @@
             <translation>Failo nepavyko rasti.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF negali rašyti į šį aplanką. Išbandykite įrašyti kitur, pvz., į Dokumentus.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF nepavyko įrašyti.</translation>
         </message>
@@ -387,6 +823,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Spausdintuvo pasiekti nepavyko.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Šis failas sugadintas arba yra tokio tipo, kurio Skaitytuvė nepažįsta.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Skaitytuvė negali įrašyti į tą aplanką. Pabandykite įrašyti kitur, pavyzdžiui, į „Dokumentai“.</translation>
         </message>
     </context>
     <context>
@@ -587,10 +1031,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Pašalinti iš sąrašo</translation>
+            <source>Everything Reader opens</source>
+            <translation>Viskas, ką atidaro Skaitytuvė</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF failai</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Knygos</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Komiksai</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Visi failai (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Šis failas sugadintas arba yra tokio tipo, kurio Skaitytuvė nepažįsta.</translation>
         </message>
     </context>
     <context>

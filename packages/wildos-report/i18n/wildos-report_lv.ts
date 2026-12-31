@@ -498,10 +498,6 @@
             <translation>Attālā piekļuve</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>Piezīmes</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>Ziņojumi</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lasītājs</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Attēli</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Diski</translation>
         </message>
     </context>
     <context>

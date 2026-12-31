@@ -498,10 +498,6 @@
             <translation>Acces la distanță</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>Note</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>Mesaje</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Cititor</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imagini</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Discuri</translation>
         </message>
     </context>
     <context>

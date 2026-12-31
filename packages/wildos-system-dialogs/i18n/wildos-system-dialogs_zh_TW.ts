@@ -1145,6 +1145,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>要從開發商下載並安裝此瀏覽器嗎？</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>要允許「磁碟」讀取磁碟機上的內容嗎？</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>要進行您在「磁碟」中同意的變更嗎？</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1156,14 +1156,6 @@
             <translation>Mail, kalendaryo at mga contact.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Magbasa, mag-fill in at pumirma.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Capture</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Ang mga text ng telepono mo sa PC na ito.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Reader</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Mga aklat, komiks at PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Mga Larawan</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Mga litrato mo, na may pag-edit at pag-import.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Mga disk</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Ang laman ng mga drive mo, at lugar para baguhin ito.</translation>
         </message>
     </context>
     <context>

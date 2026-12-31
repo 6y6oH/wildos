@@ -564,10 +564,6 @@
             <translation>บันทึกเป็นรูปภาพ</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>เปิดใน PDF เพื่อลงนาม</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>กำลังบันทึก…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>ไม่บันทึก</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>เปิดในตัวอ่านเพื่อเซ็น</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>ไม่สามารถบันทึก PDF ไปที่ %1 ได้</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>บันทึกไปที่ %1 และเปิดใน PDF แล้ว</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>บันทึกไปที่ %1 แล้ว</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>ไม่สามารถบันทึกรูปภาพไปที่ %1 ได้</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>บันทึกไปที่ %1 และเปิดในตัวอ่านแล้ว</translation>
         </message>
     </context>
     <context>

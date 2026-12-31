@@ -1156,14 +1156,6 @@
             <translation>邮件、日历和联系人。</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>阅读、填写和签名。</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>截图</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>在这台电脑上查看手机短信。</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>阅读器</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>图书、漫画和 PDF。</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>图片</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>你的照片，可编辑和导入。</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>磁盘</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>查看驱动器上的内容，调整空间。</translation>
         </message>
     </context>
     <context>

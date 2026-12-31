@@ -9,7 +9,9 @@ apps/notes-music-videos-and-archive#notes         org.wildos.notes
 apps/notes-music-videos-and-archive#music         org.wildos.music
 apps/notes-music-videos-and-archive#videos        org.wildos.videos
 apps/notes-music-videos-and-archive#archive       org.wildos.archive
+apps/disks                                        org.wildos.disks
 apps/pdf                                          org.wildos.pdf
+apps/pictures                                     org.wildos.pictures
 apps/remote                                       org.wildos.remote
 apps/task-manager                                 org.wildos.taskmanager
 apps/terminal                                     org.wildos.terminal
