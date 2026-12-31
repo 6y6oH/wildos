@@ -22,6 +22,11 @@ UI.AppWindow {
     minimumHeight: 600
     title: qsTr("Backup")
 
+    // From --show: a topic in Help's showme.json to point at.
+    function showTopic(topic) {
+        showMe.start(topic);
+    }
+
     function navigate(name) {
         page = name;
         navOpen = false;
@@ -246,6 +251,19 @@ UI.AppWindow {
                 onClicked: errorDialog.close()
             }
         ]
+    }
+
+    UI.ShowMe {
+        id: showMe
+        anchors.fill: parent
+        targets: ({
+            "set-up": () => {
+                if (window.page !== "overview") {
+                    window.navigate("overview");
+                }
+                return pageLoader.item ? pageLoader.item.setupCard : null;
+            }
+        })
     }
 
     UI.Toast {
