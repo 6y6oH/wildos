@@ -125,6 +125,33 @@ T.Menu {
         markColumn: control.markColumn
     }
 
+    // A submenu goes once the pointer has been off it and off the row it came
+    // from for a moment, long enough for a slip past the edge to be put right.
+    // One opened from the keyboard or by touch was never pointed at, so it
+    // stays until it is closed.
+    readonly property T.MenuItem opener: parent instanceof T.MenuItem && parent.subMenu === control ? parent : null
+    property bool submenuPointed: false
+    readonly property bool pointed: overRows.hovered || overPanel.hovered || submenuPointed || (opener?.hovered ?? false)
+    property bool wasPointed: false
+    onPointedChanged: {
+        wasPointed = wasPointed || pointed;
+        tellOpener();
+    }
+    onVisibleChanged: {
+        wasPointed = visible && pointed;
+        tellOpener();
+    }
+    function tellOpener(): void {
+        if (opener?.menu?.submenuPointed !== undefined) {
+            opener.menu.submenuPointed = visible && pointed;
+        }
+    }
+    readonly property Timer leaving: Timer {
+        interval: 400
+        running: control.visible && control.opener !== null && control.wasPointed && !control.pointed
+        onTriggered: control.close()
+    }
+
     // What a row does can change the rows, as archiving a message does. The row
     // clicked has to last until the menu has closed itself, so the new ones
     // wait for that.
@@ -332,8 +359,38 @@ T.Menu {
     function lineUp(): void {
         const holder = background ? background.parent : null;
         const at = holder && popupType !== T.Popup.Window ? holder.mapToItem(null, 0, 0) : Qt.point(0, 0);
-        drop.x = Math.round(at.x * pixelRatio) / pixelRatio - at.x;
-        drop.restY = Math.round(at.y * pixelRatio) / pixelRatio - at.y;
+        const rest = holder && popupType !== T.Popup.Window ? unpressed(at) : at;
+        drop.x = Math.round(rest.x * pixelRatio) / pixelRatio - at.x;
+        drop.restY = Math.round(rest.y * pixelRatio) / pixelRatio - at.y;
+    }
+    // A button gives a little under the pointer and is still springing back
+    // when its menu opens. Qt places the menu by the button as it is drawn
+    // at that moment, and moves it once the menu has opened; this is where
+    // it ends up, for the whole of the way (#851).
+    function unpressed(at: point): point {
+        const over = parent ? parent.parent : null;
+        if (!over) {
+            return at;
+        }
+        const own = over.mapToItem(null, parent.x + x, parent.y + y);
+        return Qt.point(Math.abs(own.x - at.x) < 4 ? own.x : at.x, Math.abs(own.y - at.y) < 4 ? own.y : at.y);
+    }
+
+    // Opening, the menu is put in its place after its own x and y are known,
+    // and those stay the same the second time it opens at one button. Lined
+    // up for where it was before, it moved by a pixel as it came to rest
+    // (#851).
+    Connections {
+        target: control.background ? control.background.parent : null
+        function onXChanged() {
+            control.lineUp();
+        }
+        function onYChanged() {
+            control.lineUp();
+        }
+        function onParentChanged() {
+            control.lineUp();
+        }
     }
 
     // Set where a menu is placed above its button while belonging to
@@ -353,6 +410,9 @@ T.Menu {
         T.ScrollBar.vertical: ScrollBar {}
         header: control.quickActions.length > 0 ? quickRow : null
         transform: drop
+        HoverHandler {
+            id: overRows
+        }
 
         // Moving, the rows are one picture. Drawn straight onto the window
         // their words jump from one pixel to the next while the panel
@@ -433,6 +493,10 @@ T.Menu {
     background: Item {
         implicitWidth: control.minimumWidth
         transform: drop
+
+        HoverHandler {
+            id: overPanel
+        }
 
         DeviceScale {
             onRatioChanged: {

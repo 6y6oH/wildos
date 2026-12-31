@@ -5509,6 +5509,10 @@
             <source>Ignored</source>
             <translation>Diabaikan</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Pelajari selengkapnya</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

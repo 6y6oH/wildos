@@ -5512,6 +5512,10 @@
             <source>Ignored</source>
             <translation>Αγνοήθηκε</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Μάθετε περισσότερα</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

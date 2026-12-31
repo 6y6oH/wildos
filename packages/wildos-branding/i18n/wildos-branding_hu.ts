@@ -5509,6 +5509,10 @@
             <source>Ignored</source>
             <translation>Figyelmen kívül hagyva</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>További információ</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

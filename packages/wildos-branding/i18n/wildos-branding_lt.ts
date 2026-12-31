@@ -5515,6 +5515,10 @@
             <source>Ignored</source>
             <translation>Nepaisoma</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Sužinoti daugiau</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

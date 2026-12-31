@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>封存</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>%1 則未讀</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1081,6 +1085,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>您的聊天已在這裡。檢視較早的圖片時，會從您的手機傳來。</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>WhatsApp 自己的網頁，已配合「訊息」調整。只需用手機登入一次。</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>讓 WhatsApp 保持執行</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>從電腦啟動時起，即使「訊息」已關閉，也會彈出新訊息。大約使用半 GB 記憶體。</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>這會從這台電腦刪除登入資訊。請在手機的「已連結裝置」中也將其移除。</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>「訊息」不是由 WhatsApp 開發的，WhatsApp 可能會限制在非其開發的應用程式中使用的帳號。</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1196,6 +1220,10 @@
             <source>Connect</source>
             <translation>連線</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>在獨立的分頁中</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1306,6 +1334,45 @@
         <message>
             <source>Play voice message</source>
             <translation>播放語音訊息</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp 聊天只會留在此分頁中。這是 WhatsApp 自己的網頁，「訊息」不會讀取其內容，因此這些聊天無法顯示在「全部」或搜尋中。</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>知道了</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp 想要使用麥克風。</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp 想要使用相機。</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>允許</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>不允許</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>無法開啟 WhatsApp。請檢查網際網路連線。</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試一次</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>新訊息</translation>
         </message>
     </context>
 </TS>

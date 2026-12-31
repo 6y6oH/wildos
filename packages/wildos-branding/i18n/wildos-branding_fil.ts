@@ -5512,6 +5512,10 @@
             <source>Ignored</source>
             <translation>Binalewala</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Matuto pa</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

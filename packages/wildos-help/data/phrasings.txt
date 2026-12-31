@@ -4488,6 +4488,23 @@ change what files opens on
 start in my own folder when i open files
 file manager opens in the wrong place
 
+[using/files#rename-a-file-or-folder]
+rename a file
+change a file's name
+click the name to rename
+f2 rename
+rename a folder
+clicking twice slowly to rename
+name box opened when i clicked a file
+how do i change what a folder is called
+cancel a rename
+edit a file name
+give a document a new name
+retitle a photo
+i keep renaming files by accident
+rename with the keyboard
+fix a typo in a file name
+
 [using/files#undo-and-tabs]
 ctrl z a file move
 undo a rename
@@ -8296,6 +8313,72 @@ which common apps are in the store
 essentials after installing
 get zoom for a meeting
 favourite apps people add
+
+[apps/messages]
+messages app
+chat app on this pc
+where do my texts show up
+one place for all my chats
+panel with my messages at the side
+the messages thing that slides out
+make messages a normal window
+keep the messages panel open
+messages closes when i click away
+text people from the computer
+read my chats on the pc
+is there a messenger built in
+open my messages
+stop messages disappearing when i click something else
+move messages back to the side
+
+[apps/messages#connect-telegram-signal-or-whatsapp]
+add telegram
+get signal on the pc
+connect my telegram account
+sign in to signal
+how do i add another messenger
+telegram chats next to my texts
+log out of telegram on this pc
+remove signal from messages
+which chat apps work here
+put all my messengers in one app
+scan the code to link signal
+use telegram without its own app
+disconnect a chat account
+messages only shows my texts not my chats
+
+[apps/messages#whatsapp-in-messages]
+whatsapp
+whatsapp on the pc
+whatsapp desktop
+use whatsapp without a browser
+where are my whatsapp chats
+whatsapp not showing under all
+cant find a whatsapp chat in search
+whatsapp messages don't pop up
+get told about new whatsapp messages
+keep whatsapp open in the background
+scan the whatsapp code
+whatsapp web in the messages panel
+sign out of whatsapp on this pc
+can whatsapp ban me for this
+whatsapp uses a lot of memory
+is there a whatsapp app for this
+reply to a whatsapp from the computer
+
+[apps/messages#choose-what-pop-ups-show]
+hide message text in pop ups
+people can see my texts when they pop up
+only show who texted me
+turn off message pop ups
+stop showing my codes on screen
+hide the login code from my bank
+copy the code from a text
+message previews are too private
+dont show what the message says
+no text notifications
+sharing my screen and my messages show up
+show the whole message in the pop up
 
 [apps/notes-music-videos-and-archive#notes]
 sticky notes

@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Arkistoi</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>%1 lukematta</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Keskustelusi ovat täällä. Vanhemmat kuvat tulevat puhelimestasi, kun katsot niitä.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>WhatsAppin oma sivu, sovitettuna Viestit-sovellukseen. Kirjaudut puhelimellasi vain kerran.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>Pidä WhatsApp käynnissä</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Uudet viestit ilmestyvät näkyviin tietokoneen käynnistyksestä alkaen, vaikka Viestit olisi suljettu. Käyttää noin puoli gigatavua muistia.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Tämä poistaa kirjautumisen tältä tietokoneelta. Poista se myös puhelimestasi kohdasta Yhdistetyt laitteet.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Viestit ei ole WhatsAppin tekemä. WhatsApp voi rajoittaa tilejä, joita käytetään muissa kuin sen omissa sovelluksissa.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>Yhdistä</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>Omassa välilehdessään</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Toista ääniviesti</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp-keskustelut pysyvät tässä välilehdessä. Tämä on WhatsAppin oma sivu eikä Viestit lue sitä, joten keskustelut eivät voi näkyä Kaikki-välilehdessä tai haussa.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Selvä</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp haluaa käyttää mikrofonia.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp haluaa käyttää kameraa.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Salli</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Älä salli</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsAppia ei voitu avata. Tarkista internetyhteys.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yritä uudelleen</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Uusi viesti</translation>
         </message>
     </context>
 </TS>

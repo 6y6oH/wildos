@@ -102,7 +102,7 @@ PlasmoidItem {
             row("encryption", "lock", qsTr("Disk encryption"), on, qsTr("Your files are encrypted"), "ok", "privacy");
         } else if (s.encryption === "off") {
             problem("encryption", "lock", qsTr("Disk encryption"), off, qsTr("This disk isn't encrypted"),
-                qsTr("Anyone who takes this PC could read your files."), qsTr("Learn how"), "help:encryption");
+                qsTr("Anyone who takes this PC could read your files."), qsTr("Learn more"), "help:encryption");
         } else {
             row("encryption", "lock", qsTr("Disk encryption"), qsTr("After installing"),
                 qsTr("You can turn this on when you install"), "quiet", "help:encryption");

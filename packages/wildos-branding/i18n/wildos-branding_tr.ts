@@ -5509,6 +5509,10 @@
             <source>Ignored</source>
             <translation>Yok sayıldı</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Daha fazla bilgi</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

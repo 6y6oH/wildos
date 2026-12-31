@@ -162,7 +162,7 @@ Item {
                     required property var modelData
                     service: modelData.id
                     title: modelData.title
-                    detail: !modelData.connected ? qsTr("Not connected") : modelData.state !== "ready" ? qsTr("Connecting")
+                    detail: !modelData.connected ? qsTr("Not connected") : modelData.web === true ? qsTr("In its own tab") : modelData.state !== "ready" ? qsTr("Connecting")
                         : modelData.online ? qsTr("Signed in") : qsTr("Waiting for the internet")
                     UI.Button {
                         size: "small"

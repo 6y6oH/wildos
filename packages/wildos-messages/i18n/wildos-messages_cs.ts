@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Archivovat</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>Nepřečtené: %1</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,6 +1093,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Vaše chaty jsou tady. Starší obrázky přicházejí z telefonu, když si je prohlížíte.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>Vlastní stránka WhatsAppu přizpůsobená aplikaci Zprávy. Přihlásíte se telefonem, jen jednou.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>Nechat WhatsApp spuštěný</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Nové zprávy se zobrazují už od spuštění počítače, i když je aplikace Zprávy zavřená. Využívá asi půl gigabajtu paměti.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Tím se přihlášení z tohoto počítače odstraní. Odeberte ho i v telefonu v části Propojená zařízení.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Zprávy nejsou od WhatsAppu, který může omezit účty používané v aplikacích, které nevytvořil.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1204,6 +1228,10 @@
             <source>Connect</source>
             <translation>Připojit</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>Na vlastní kartě</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1314,6 +1342,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Přehrát hlasovou zprávu</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>Chaty z WhatsAppu zůstávají na této kartě. Je to vlastní stránka WhatsAppu a aplikace Zprávy ji nečte, takže se chaty nemohou zobrazit ve Vše ani ve vyhledávání.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Rozumím</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp chce používat mikrofon.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp chce používat kameru.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Povolit</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Nepovolit</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsApp se nepodařilo otevřít. Zkontrolujte připojení k internetu.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Zkusit znovu</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nová zpráva</translation>
         </message>
     </context>
 </TS>

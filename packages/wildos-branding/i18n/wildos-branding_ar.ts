@@ -5524,6 +5524,10 @@
             <source>Ignored</source>
             <translation>تم التجاهل</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>مزيد من المعلومات</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

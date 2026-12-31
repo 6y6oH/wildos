@@ -77,12 +77,10 @@ Window {
                 radius: 5
                 color: UI.Style.danger
                 visible: !bar.recorder.finishing
-                SequentialAnimation on opacity {
-                    running: bar.visible && !UI.Style.reducedMotion && !bar.recorder.finishing
-                    loops: Animation.Infinite
-                    NumberAnimation { to: 0.35; duration: 700 }
-                    NumberAnimation { to: 1; duration: 700 }
-                }
+                // Changes with the clock and never fades. The bar is on the
+                // screen being recorded, where a fade makes 60 new frames a
+                // second to compress even when nothing else moves.
+                opacity: bar.recorder.seconds % 2 === 0 || UI.Style.reducedMotion ? 1 : 0.35
             }
 
             UI.Spinner {

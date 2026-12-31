@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Arhivēt</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>Nelasīti: %1</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,6 +1093,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Jūsu tērzēšanas ir šeit. Vecāki attēli pienāk no tālruņa, kad tos skatāt.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>Paša WhatsApp lapa, pielāgota lietotnei Ziņojumi. Pierakstāties ar tālruni, vienu reizi.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>Turēt WhatsApp palaistu</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Jauni ziņojumi parādās arī tad, kad lietotne Ziņojumi ir aizvērta, jau no datora ieslēgšanas. Izmanto apmēram pusgigabaitu atmiņas.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Pierakstīšanās tiks izdzēsta no šī datora. Tālrunī noņemiet to arī sadaļā Saistītās ierīces.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Lietotni Ziņojumi nav veidojis WhatsApp, un tas var ierobežot kontus, kurus izmanto ne tā veidotās lietotnēs.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1204,6 +1228,10 @@
             <source>Connect</source>
             <translation>Savienot</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>Savā cilnē</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1314,6 +1342,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Atskaņot balss ziņojumu</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp tērzēšanas paliek šajā cilnē. Šī ir paša WhatsApp lapa, un lietotne Ziņojumi to nelasa, tāpēc tērzēšanas nevar parādīt ne sadaļā Visas, ne meklēšanā.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Skaidrs</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp vēlas izmantot mikrofonu.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp vēlas izmantot kameru.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Atļaut</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Neatļaut</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>Neizdevās atvērt WhatsApp. Pārbaudiet interneta savienojumu.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Mēģināt vēlreiz</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Jauns ziņojums</translation>
         </message>
     </context>
 </TS>

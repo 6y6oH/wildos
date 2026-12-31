@@ -5509,6 +5509,10 @@
             <source>Ignored</source>
             <translation>ละเว้นแล้ว</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>เรียนรู้เพิ่มเติม</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

@@ -1,3 +1,27 @@
+wildos-help (0.1.6) trixie; urgency=medium
+
+  * Search knows the guides for Pictures, Reader and Disks.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
+
+wildos-help (0.1.5) trixie; urgency=medium
+
+  * The newest guides.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 14:33:23 +0000
+
+wildos-help (0.1.4) trixie; urgency=medium
+
+  * A guide for Messages.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 14:40:00 +0000
+
+wildos-help (0.1.3) trixie; urgency=medium
+
+  * The newest guides.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 13:27:04 +0000
+
 wildos-help (0.1.2) trixie; urgency=medium
 
   * The newest guides.
