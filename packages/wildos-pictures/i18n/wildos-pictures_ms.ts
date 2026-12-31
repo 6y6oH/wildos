@@ -5,624 +5,624 @@
         <name>CropBox</name>
         <message>
             <source>The part to keep. Arrow keys move it, with Shift they change its size.</source>
-            <translation type="unfinished" />
+            <translation>Bahagian yang dikekalkan. Kekunci anak panah menggerakkannya, dengan Shift mengubah saiznya.</translation>
         </message>
     </context>
     <context>
         <name>DetailsPanel</name>
         <message>
             <source>Details</source>
-            <translation type="unfinished" />
+            <translation>Butiran</translation>
         </message>
         <message>
             <source>When the file was last changed</source>
-            <translation type="unfinished" />
+            <translation>Bila fail kali terakhir diubah</translation>
         </message>
         <message>
             <source>Show in Files</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan dalam Fail</translation>
         </message>
         <message>
             <source>This picture says where it was taken</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini menyatakan tempat ia diambil</translation>
         </message>
         <message>
             <source>No location in this picture</source>
-            <translation type="unfinished" />
+            <translation>Tiada lokasi dalam gambar ini</translation>
         </message>
         <message>
             <source>Anyone you send it to can read that.</source>
-            <translation type="unfinished" />
+            <translation>Sesiapa yang anda hantar kepadanya boleh membacanya.</translation>
         </message>
         <message>
             <source>Remove the location</source>
-            <translation type="unfinished" />
+            <translation>Buang lokasi</translation>
         </message>
     </context>
     <context>
         <name>EditView</name>
         <message>
             <source>Free</source>
-            <translation type="unfinished" />
+            <translation>Bebas</translation>
         </message>
         <message>
             <source>Original</source>
-            <translation type="unfinished" />
+            <translation>Asal</translation>
         </message>
         <message>
             <source>Square</source>
-            <translation type="unfinished" />
+            <translation>Segi empat sama</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pen</translation>
         </message>
         <message>
             <source>Arrow</source>
-            <translation type="unfinished" />
+            <translation>Anak panah</translation>
         </message>
         <message>
             <source>Box</source>
-            <translation type="unfinished" />
+            <translation>Kotak</translation>
         </message>
         <message>
             <source>Text</source>
-            <translation type="unfinished" />
+            <translation>Teks</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished" />
+            <translation>Sorok</translation>
         </message>
         <message>
             <source>Red eye</source>
-            <translation type="unfinished" />
+            <translation>Mata merah</translation>
         </message>
         <message>
             <source>Red</source>
-            <translation type="unfinished" />
+            <translation>Merah</translation>
         </message>
         <message>
             <source>Yellow</source>
-            <translation type="unfinished" />
+            <translation>Kuning</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished" />
+            <translation>Hijau</translation>
         </message>
         <message>
             <source>Blue</source>
-            <translation type="unfinished" />
+            <translation>Biru</translation>
         </message>
         <message>
             <source>White</source>
-            <translation type="unfinished" />
+            <translation>Putih</translation>
         </message>
         <message>
             <source>Black</source>
-            <translation type="unfinished" />
+            <translation>Hitam</translation>
         </message>
         <message>
             <source>Back</source>
-            <translation type="unfinished" />
+            <translation>Kembali</translation>
         </message>
         <message>
             <source>Undo</source>
-            <translation type="unfinished" />
+            <translation>Buat asal</translation>
         </message>
         <message>
             <source>What to change</source>
-            <translation type="unfinished" />
+            <translation>Apa yang hendak diubah</translation>
         </message>
         <message>
             <source>Crop</source>
-            <translation type="unfinished" />
+            <translation>Pangkas</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Cahaya</translation>
         </message>
         <message>
             <source>Draw</source>
-            <translation type="unfinished" />
+            <translation>Lukis</translation>
         </message>
         <message>
             <source>Shape</source>
-            <translation type="unfinished" />
+            <translation>Bentuk</translation>
         </message>
         <message>
             <source>Straighten</source>
-            <translation type="unfinished" />
+            <translation>Luruskan</translation>
         </message>
         <message>
             <source>Angle</source>
-            <translation type="unfinished" />
+            <translation>Sudut</translation>
         </message>
         <message>
             <source>Turn</source>
-            <translation type="unfinished" />
+            <translation>Pusing</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Putar</translation>
         </message>
         <message>
             <source>Flip</source>
-            <translation type="unfinished" />
+            <translation>Balikkan</translation>
         </message>
         <message>
             <source>Brightness</source>
-            <translation type="unfinished" />
+            <translation>Kecerahan</translation>
         </message>
         <message>
             <source>Contrast</source>
-            <translation type="unfinished" />
+            <translation>Kontras</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished" />
+            <translation>Warna</translation>
         </message>
         <message>
             <source>Warmth</source>
-            <translation type="unfinished" />
+            <translation>Kehangatan</translation>
         </message>
         <message>
             <source>Reset all four</source>
-            <translation type="unfinished" />
+            <translation>Tetapkan semula keempat-empat</translation>
         </message>
         <message>
             <source>Drag over anything private. It is blocked out for good in the saved picture.</source>
-            <translation type="unfinished" />
+            <translation>Seret di atas apa-apa yang peribadi. Ia ditutup secara kekal dalam gambar yang disimpan.</translation>
         </message>
         <message>
             <source>Click on each red eye.</source>
-            <translation type="unfinished" />
+            <translation>Klik pada setiap mata merah.</translation>
         </message>
         <message>
             <source>This kind of file can't be written over. Your changes go in a copy.</source>
-            <translation type="unfinished" />
+            <translation>Fail jenis ini tidak boleh ditulis ganti. Perubahan anda dimasukkan ke dalam salinan.</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation type="unfinished" />
+            <translation>Simpan</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation type="unfinished" />
+            <translation>Simpan salinan</translation>
         </message>
         <message>
             <source>Save your changes?</source>
-            <translation type="unfinished" />
+            <translation>Simpan perubahan anda?</translation>
         </message>
         <message>
             <source>The picture has changes that aren't saved yet.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini ada perubahan yang belum disimpan.</translation>
         </message>
         <message>
             <source>Don't save</source>
-            <translation type="unfinished" />
+            <translation>Jangan simpan</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Batal</translation>
         </message>
     </context>
     <context>
         <name>ImageFile</name>
         <message>
             <source>This picture is damaged or isn't a kind Pictures can open.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini rosak atau bukan jenis yang boleh dibuka oleh Gambar.</translation>
         </message>
         <message>
             <source>This picture isn't there any more.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini sudah tiada.</translation>
         </message>
         <message>
             <source>Pictures can't write this kind of file.</source>
-            <translation type="unfinished" />
+            <translation>Gambar tidak boleh menulis fail jenis ini.</translation>
         </message>
         <message>
             <source>There is a file with that name already.</source>
-            <translation type="unfinished" />
+            <translation>Sudah ada fail dengan nama itu.</translation>
         </message>
         <message>
             <source>This picture can't be turned.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini tidak boleh dipusing.</translation>
         </message>
         <message>
             <source>This kind of picture can't be written over. Use Edit and Save a copy instead.</source>
-            <translation type="unfinished" />
+            <translation>Gambar jenis ini tidak boleh ditulis ganti. Gunakan Edit dan Simpan salinan.</translation>
         </message>
         <message>
             <source>The location can't be taken out of this kind of file. Save a copy as a JPEG without it from Edit.</source>
-            <translation type="unfinished" />
+            <translation>Lokasi tidak boleh dibuang daripada fail jenis ini. Daripada Edit, simpan salinan JPEG tanpa lokasi.</translation>
         </message>
     </context>
     <context>
         <name>ImportPage</name>
         <message>
             <source>1 picture or video you haven't imported yet.</source>
-            <translation type="unfinished" />
+            <translation>1 gambar atau video yang belum anda import.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures and videos you haven't imported yet.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n gambar dan video yang belum anda import.</numerusform>
             </translation>
         </message>
         <message>
             <source>1 picture you haven't imported yet.</source>
-            <translation type="unfinished" />
+            <translation>1 gambar yang belum anda import.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures you haven't imported yet.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n gambar yang belum anda import.</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 %2</source>
             <comment>two sentences</comment>
-            <translation type="unfinished" />
+            <translation>%1 %2</translation>
         </message>
         <message>
             <source>The other one is already on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Satu lagi sudah ada pada PC ini.</translation>
         </message>
         <message numerus="yes">
             <source>The other %n are already on this PC.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n yang lain sudah ada pada PC ini.</numerusform>
             </translation>
         </message>
         <message>
             <source>Select none</source>
-            <translation type="unfinished" />
+            <translation>Pilih tiada</translation>
         </message>
         <message>
             <source>Select all</source>
-            <translation type="unfinished" />
+            <translation>Pilih semua</translation>
         </message>
         <message>
             <source>Into %1</source>
-            <translation type="unfinished" />
+            <translation>Ke dalam %1</translation>
         </message>
         <message>
             <source>Delete them from the camera once they are safely copied</source>
-            <translation type="unfinished" />
+            <translation>Padam daripada kamera setelah disalin dengan selamat</translation>
         </message>
         <message>
             <source>Copied %1 of %2. Leave it plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Disalin %1 daripada %2. Biarkan ia dipalamkan.</translation>
         </message>
         <message>
             <source>Stop</source>
-            <translation type="unfinished" />
+            <translation>Henti</translation>
         </message>
         <message>
             <source>Import 1 item</source>
-            <translation type="unfinished" />
+            <translation>Import 1 item</translation>
         </message>
         <message numerus="yes">
             <source>Import %n items</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Import %n item</numerusform>
             </translation>
         </message>
         <message>
             <source>Import 1 picture</source>
-            <translation type="unfinished" />
+            <translation>Import 1 gambar</translation>
         </message>
         <message numerus="yes">
             <source>Import %n pictures</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Import %n gambar</numerusform>
             </translation>
         </message>
         <message>
             <source>Looking for new pictures</source>
-            <translation type="unfinished" />
+            <translation>Mencari gambar baharu</translation>
         </message>
         <message>
             <source>The pictures can't be read yet</source>
-            <translation type="unfinished" />
+            <translation>Gambar belum boleh dibaca</translation>
         </message>
         <message>
             <source>Everything is already on this PC</source>
-            <translation type="unfinished" />
+            <translation>Semuanya sudah ada pada PC ini</translation>
         </message>
         <message>
             <source>No pictures on this device</source>
-            <translation type="unfinished" />
+            <translation>Tiada gambar pada peranti ini</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Cuba lagi</translation>
         </message>
     </context>
     <context>
         <name>Importer</name>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Telefon atau kamera</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Gambar</translation>
         </message>
         <message>
             <source>Unlock the phone, choose to share files if it asks, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Buka kunci telefon, pilih untuk berkongsi fail jika diminta, kemudian cuba lagi.</translation>
         </message>
         <message>
             <source>You can't add files to that folder.</source>
-            <translation type="unfinished" />
+            <translation>Anda tidak boleh menambah fail ke folder itu.</translation>
         </message>
         <message>
             <source>There isn't enough room on the drive.</source>
-            <translation type="unfinished" />
+            <translation>Ruang pada pemacu tidak mencukupi.</translation>
         </message>
         <message>
             <source>%1 was unplugged.</source>
-            <translation type="unfinished" />
+            <translation>%1 telah dicabut.</translation>
         </message>
         <message>
             <source>Some pictures didn't arrive whole.</source>
-            <translation type="unfinished" />
+            <translation>Sesetengah gambar tidak sampai dengan lengkap.</translation>
         </message>
         <message>
             <source>Some copies didn't match and were left out.</source>
-            <translation type="unfinished" />
+            <translation>Sesetengah salinan tidak sepadan dan ditinggalkan.</translation>
         </message>
     </context>
     <context>
         <name>LibraryPage</name>
         <message>
             <source>Size of the pictures</source>
-            <translation type="unfinished" />
+            <translation>Saiz gambar</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Cari</translation>
         </message>
         <message>
             <source>Name, folder or month</source>
-            <translation type="unfinished" />
+            <translation>Nama, folder atau bulan</translation>
         </message>
         <message>
             <source>Slideshow</source>
-            <translation type="unfinished" />
+            <translation>Tayangan slaid</translation>
         </message>
         <message>
             <source>Nothing found for “%1”</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa ditemui untuk “%1”</translation>
         </message>
         <message>
             <source>Looking for your pictures</source>
-            <translation type="unfinished" />
+            <translation>Mencari gambar anda</translation>
         </message>
         <message>
             <source>No favourites yet</source>
-            <translation type="unfinished" />
+            <translation>Belum ada kegemaran</translation>
         </message>
         <message>
             <source>No pictures here yet</source>
-            <translation type="unfinished" />
+            <translation>Belum ada gambar di sini</translation>
         </message>
         <message>
             <source>Press the heart on a picture and it shows up here.</source>
-            <translation type="unfinished" />
+            <translation>Tekan hati pada gambar dan ia akan muncul di sini.</translation>
         </message>
         <message>
             <source>Pictures you save in your Pictures folder show up here. Plug in a phone, a camera or a card to bring some over.</source>
-            <translation type="unfinished" />
+            <translation>Gambar yang anda simpan dalam folder Gambar akan muncul di sini. Palamkan telefon, kamera atau kad untuk memindahkan gambar.</translation>
         </message>
         <message numerus="yes">
             <source>%n selected</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n dipilih</numerusform>
             </translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Kongsi</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Alih keluar daripada kegemaran</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Kegemaran</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Putar</translation>
         </message>
         <message>
             <source>Copy to</source>
-            <translation type="unfinished" />
+            <translation>Salin ke</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Alihkan ke Tong Kitar Semula</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation type="unfinished" />
+            <translation>Kosongkan pilihan</translation>
         </message>
     </context>
     <context>
         <name>Main</name>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Gambar</translation>
         </message>
         <message>
             <source>%1 - Pictures</source>
-            <translation type="unfinished" />
+            <translation>%1 - Gambar</translation>
         </message>
         <message>
             <source>Favourites</source>
-            <translation type="unfinished" />
+            <translation>Kegemaran</translation>
         </message>
         <message>
             <source>All pictures</source>
-            <translation type="unfinished" />
+            <translation>Semua gambar</translation>
         </message>
         <message>
             <source>Add an email account or turn on Bluetooth to share from here</source>
-            <translation type="unfinished" />
+            <translation>Tambah akaun e-mel atau hidupkan Bluetooth untuk berkongsi dari sini</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished" />
+            <translation>Buka</translation>
         </message>
         <message>
             <source>Unselect</source>
-            <translation type="unfinished" />
+            <translation>Nyahpilih</translation>
         </message>
         <message>
             <source>Select</source>
-            <translation type="unfinished" />
+            <translation>Pilih</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Alih keluar daripada kegemaran</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Kegemaran</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Putar</translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Kongsi</translation>
         </message>
         <message>
             <source>Leave full screen</source>
-            <translation type="unfinished" />
+            <translation>Keluar daripada skrin penuh</translation>
         </message>
         <message>
             <source>Full screen</source>
-            <translation type="unfinished" />
+            <translation>Skrin penuh</translation>
         </message>
         <message>
             <source>Slideshow</source>
-            <translation type="unfinished" />
+            <translation>Tayangan slaid</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Salin</translation>
         </message>
         <message>
             <source>Copy to a folder</source>
-            <translation type="unfinished" />
+            <translation>Salin ke folder</translation>
         </message>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>Ubah saiz</translation>
         </message>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>Cetak</translation>
         </message>
         <message>
             <source>Show in Files</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan dalam Fail</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Alihkan ke Tong Kitar Semula</translation>
         </message>
         <message>
             <source>Undo</source>
-            <translation type="unfinished" />
+            <translation>Buat asal</translation>
         </message>
         <message numerus="yes">
             <source>%n imported</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n diimport</numerusform>
             </translation>
         </message>
         <message>
             <source>Show</source>
-            <translation type="unfinished" />
+            <translation>Tunjuk</translation>
         </message>
         <message>
             <source>1 was copied and checked.</source>
-            <translation type="unfinished" />
+            <translation>1 telah disalin dan disemak.</translation>
         </message>
         <message numerus="yes">
             <source>%n were copied and checked.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n telah disalin dan disemak.</numerusform>
             </translation>
         </message>
         <message>
             <source>1 was not copied, and is still on the device.</source>
-            <translation type="unfinished" />
+            <translation>1 tidak disalin, dan masih ada pada peranti.</translation>
         </message>
         <message numerus="yes">
             <source>%n were not copied, and are still on the device.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n tidak disalin, dan masih ada pada peranti.</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>All of them were copied and checked. %n couldn't be deleted from the device.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Semuanya telah disalin dan disemak. %n tidak dapat dipadam daripada peranti.</numerusform>
             </translation>
         </message>
         <message>
             <source>Remove from Pictures</source>
-            <translation type="unfinished" />
+            <translation>Alih keluar daripada Gambar</translation>
         </message>
         <message>
             <source>Saved as a copy</source>
-            <translation type="unfinished" />
+            <translation>Disimpan sebagai salinan</translation>
         </message>
         <message>
             <source>Saved</source>
-            <translation type="unfinished" />
+            <translation>Disimpan</translation>
         </message>
         <message>
             <source>The import didn't finish</source>
-            <translation type="unfinished" />
+            <translation>Import tidak selesai</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>OK</translation>
         </message>
         <message>
             <source>Add a folder</source>
-            <translation type="unfinished" />
+            <translation>Tambah folder</translation>
         </message>
         <message>
             <source>Copy to</source>
-            <translation type="unfinished" />
+            <translation>Salin ke</translation>
         </message>
         <message>
             <source>Import into</source>
-            <translation type="unfinished" />
+            <translation>Import ke dalam</translation>
         </message>
     </context>
     <context>
         <name>PictureEditor</name>
         <message>
             <source>This picture has changed since you opened it. Use Save a copy to keep both.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini telah berubah sejak anda membukanya. Gunakan Simpan salinan untuk menyimpan kedua-duanya.</translation>
         </message>
         <message>
             <source>%1 (edited)</source>
-            <translation type="unfinished" />
+            <translation>%1 (diedit)</translation>
         </message>
         <message>
             <source>%1 (edited %2)</source>
-            <translation type="unfinished" />
+            <translation>%1 (diedit %2)</translation>
         </message>
     </context>
     <context>
@@ -630,450 +630,450 @@
         <message>
             <source>%1, %2</source>
             <comment>a date, then a time</comment>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
         <message>
             <source>%1 × %2</source>
             <comment>width and height of a picture</comment>
-            <translation type="unfinished" />
+            <translation>%1 × %2</translation>
         </message>
         <message>
             <source>%1 megapixels</source>
-            <translation type="unfinished" />
+            <translation>%1 megapiksel</translation>
         </message>
         <message>
             <source>1/%1 s</source>
             <comment>shutter speed</comment>
-            <translation type="unfinished" />
+            <translation>1/%1 s</translation>
         </message>
         <message>
             <source>%1 s</source>
             <comment>shutter speed</comment>
-            <translation type="unfinished" />
+            <translation>%1 s</translation>
         </message>
         <message>
             <source>%1 mm</source>
             <comment>focal length</comment>
-            <translation type="unfinished" />
+            <translation>%1 mm</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Gambar</translation>
         </message>
         <message>
             <source>1 picture couldn't be moved to the Recycle Bin.</source>
-            <translation type="unfinished" />
+            <translation>1 gambar tidak dapat dialihkan ke Tong Kitar Semula.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures couldn't be moved to the Recycle Bin.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n gambar tidak dapat dialihkan ke Tong Kitar Semula.</numerusform>
             </translation>
         </message>
         <message>
             <source>Moved to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Dialihkan ke Tong Kitar Semula</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures moved to the Recycle Bin</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n gambar dialihkan ke Tong Kitar Semula</numerusform>
             </translation>
         </message>
         <message>
             <source>Some pictures couldn't be put back. They are in the Recycle Bin.</source>
-            <translation type="unfinished" />
+            <translation>Sesetengah gambar tidak dapat dikembalikan. Gambar itu berada dalam Tong Kitar Semula.</translation>
         </message>
         <message>
             <source>Some pictures couldn't be copied there.</source>
-            <translation type="unfinished" />
+            <translation>Sesetengah gambar tidak dapat disalin ke situ.</translation>
         </message>
         <message>
             <source>Copied to %1</source>
-            <translation type="unfinished" />
+            <translation>Disalin ke %1</translation>
         </message>
         <message>
             <source>Copied</source>
-            <translation type="unfinished" />
+            <translation>Disalin</translation>
         </message>
         <message>
             <source>Saved as %1</source>
-            <translation type="unfinished" />
+            <translation>Disimpan sebagai %1</translation>
         </message>
         <message>
             <source>That way of sharing isn't available any more. Pick another.</source>
-            <translation type="unfinished" />
+            <translation>Cara perkongsian itu tidak lagi tersedia. Pilih yang lain.</translation>
         </message>
         <message>
             <source>Sharing didn't finish.</source>
-            <translation type="unfinished" />
+            <translation>Perkongsian tidak selesai.</translation>
         </message>
         <message>
             <source>Link copied. Paste it wherever you want to share it.</source>
-            <translation type="unfinished" />
+            <translation>Pautan disalin. Tampalkannya di mana sahaja anda mahu berkongsi.</translation>
         </message>
     </context>
     <context>
         <name>PluggedIn</name>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
         <message>
             <source>Camera</source>
-            <translation type="unfinished" />
+            <translation>Kamera</translation>
         </message>
         <message>
             <source>Memory card, %1</source>
-            <translation type="unfinished" />
+            <translation>Kad memori, %1</translation>
         </message>
         <message>
             <source>USB drive, %1</source>
-            <translation type="unfinished" />
+            <translation>Pemacu USB, %1</translation>
         </message>
         <message>
             <source>It isn't plugged in any more.</source>
-            <translation type="unfinished" />
+            <translation>Ia tidak lagi dipalamkan.</translation>
         </message>
         <message>
             <source>Pictures can't read this device.</source>
-            <translation type="unfinished" />
+            <translation>Gambar tidak dapat membaca peranti ini.</translation>
         </message>
         <message>
             <source>This drive couldn't be opened.</source>
-            <translation type="unfinished" />
+            <translation>Pemacu ini tidak dapat dibuka.</translation>
         </message>
     </context>
     <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>Cetak</translation>
         </message>
         <message>
             <source>Printer</source>
-            <translation type="unfinished" />
+            <translation>Pencetak</translation>
         </message>
         <message>
             <source>Copies</source>
-            <translation type="unfinished" />
+            <translation>Salinan</translation>
         </message>
         <message>
             <source>Portrait</source>
-            <translation type="unfinished" />
+            <translation>Potret</translation>
         </message>
         <message>
             <source>Landscape</source>
-            <translation type="unfinished" />
+            <translation>Landskap</translation>
         </message>
         <message>
             <source>Orientation</source>
-            <translation type="unfinished" />
+            <translation>Orientasi</translation>
         </message>
         <message>
             <source>All pages</source>
-            <translation type="unfinished" />
+            <translation>Semua halaman</translation>
         </message>
         <message>
             <source>Custom range</source>
-            <translation type="unfinished" />
+            <translation>Julat tersuai</translation>
         </message>
         <message>
             <source>Pages</source>
-            <translation type="unfinished" />
+            <translation>Halaman</translation>
         </message>
         <message>
             <source>For example 1-3, 5</source>
-            <translation type="unfinished" />
+            <translation>Contohnya 1-3, 5</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished" />
+            <translation>Warna</translation>
         </message>
         <message>
             <source>Black and white</source>
-            <translation type="unfinished" />
+            <translation>Hitam putih</translation>
         </message>
         <message>
             <source>Colour mode</source>
-            <translation type="unfinished" />
+            <translation>Mod warna</translation>
         </message>
         <message>
             <source>Paper size</source>
-            <translation type="unfinished" />
+            <translation>Saiz kertas</translation>
         </message>
         <message>
             <source>Print on one side</source>
-            <translation type="unfinished" />
+            <translation>Cetak pada satu sisi</translation>
         </message>
         <message>
             <source>Both sides, flip on long edge</source>
-            <translation type="unfinished" />
+            <translation>Kedua-dua sisi, balik pada sisi panjang</translation>
         </message>
         <message>
             <source>Both sides, flip on short edge</source>
-            <translation type="unfinished" />
+            <translation>Kedua-dua sisi, balik pada sisi pendek</translation>
         </message>
         <message>
             <source>Print on both sides</source>
-            <translation type="unfinished" />
+            <translation>Cetak pada kedua-dua sisi</translation>
         </message>
         <message>
             <source>More settings</source>
-            <translation type="unfinished" />
+            <translation>Lagi tetapan</translation>
         </message>
         <message>
             <source>Previous page</source>
-            <translation type="unfinished" />
+            <translation>Halaman sebelumnya</translation>
         </message>
         <message>
             <source>Next page</source>
-            <translation type="unfinished" />
+            <translation>Halaman seterusnya</translation>
         </message>
         <message>
             <source>Save as PDF</source>
-            <translation type="unfinished" />
+            <translation>Simpan sebagai PDF</translation>
         </message>
         <message>
             <source>More sizes</source>
-            <translation type="unfinished" />
+            <translation>Lagi saiz</translation>
         </message>
         <message>
             <source>This document has 1 page.</source>
-            <translation type="unfinished" />
+            <translation>Dokumen ini mempunyai 1 halaman.</translation>
         </message>
         <message>
             <source>Type page numbers from 1 to %1, like 1-3, 5</source>
-            <translation type="unfinished" />
+            <translation>Taip nombor halaman dari 1 hingga %1, contohnya 1-3, 5</translation>
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 daripada %2</translation>
         </message>
         <message>
             <source>1 page</source>
-            <translation type="unfinished" />
+            <translation>1 halaman</translation>
         </message>
         <message numerus="yes">
             <source>%n pages</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n halaman</numerusform>
             </translation>
         </message>
         <message>
             <source>1 sheet of paper</source>
-            <translation type="unfinished" />
+            <translation>1 helai kertas</translation>
         </message>
         <message numerus="yes">
             <source>%n sheets of paper</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n helai kertas</numerusform>
             </translation>
         </message>
         <message>
             <source>Document</source>
-            <translation type="unfinished" />
+            <translation>Dokumen</translation>
         </message>
         <message>
             <source>PDF document (*.pdf)</source>
-            <translation type="unfinished" />
+            <translation>Dokumen PDF (*.pdf)</translation>
         </message>
     </context>
     <context>
         <name>PrintPictures</name>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Gambar</translation>
         </message>
         <message>
             <source>Print %1</source>
-            <translation type="unfinished" />
+            <translation>Cetak %1</translation>
         </message>
         <message>
             <source>Print pictures</source>
-            <translation type="unfinished" />
+            <translation>Cetak gambar</translation>
         </message>
         <message>
             <source>Whole picture on the page</source>
-            <translation type="unfinished" />
+            <translation>Gambar penuh pada halaman</translation>
         </message>
         <message>
             <source>Fill the page</source>
-            <translation type="unfinished" />
+            <translation>Penuhkan halaman</translation>
         </message>
         <message>
             <source>%1 × %2 cm</source>
-            <translation type="unfinished" />
+            <translation>%1 × %2 cm</translation>
         </message>
         <message>
             <source>Picture size</source>
-            <translation type="unfinished" />
+            <translation>Saiz gambar</translation>
         </message>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>Cetak</translation>
         </message>
         <message>
             <source>The printer couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Pencetak tidak dapat dicapai.</translation>
         </message>
         <message>
             <source>%1 couldn't be read and came out blank.</source>
-            <translation type="unfinished" />
+            <translation>%1 tidak dapat dibaca dan keluar kosong.</translation>
         </message>
     </context>
     <context>
         <name>ResizeDialog</name>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>Ubah saiz</translation>
         </message>
         <message>
             <source>Saves a copy in the new size. The original stays as it is.</source>
-            <translation type="unfinished" />
+            <translation>Menyimpan salinan dalam saiz baharu. Yang asal kekal seperti sedia ada.</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Saiz</translation>
         </message>
         <message>
             <source>Width</source>
-            <translation type="unfinished" />
+            <translation>Lebar</translation>
         </message>
         <message>
             <source>Height</source>
-            <translation type="unfinished" />
+            <translation>Tinggi</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation type="unfinished" />
+            <translation>Simpan salinan</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Batal</translation>
         </message>
     </context>
     <context>
         <name>SideRow</name>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
         <message>
             <source>All pictures</source>
-            <translation type="unfinished" />
+            <translation>Semua gambar</translation>
         </message>
         <message>
             <source>Favourites</source>
-            <translation type="unfinished" />
+            <translation>Kegemaran</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation type="unfinished" />
+            <translation>Folder</translation>
         </message>
         <message>
             <source>Add a folder</source>
-            <translation type="unfinished" />
+            <translation>Tambah folder</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Dipalamkan</translation>
         </message>
         <message>
             <source>%1 new</source>
-            <translation type="unfinished" />
+            <translation>%1 baharu</translation>
         </message>
     </context>
     <context>
         <name>Slideshow</name>
         <message>
             <source>Previous</source>
-            <translation type="unfinished" />
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Pause</source>
-            <translation type="unfinished" />
+            <translation>Jeda</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation type="unfinished" />
+            <translation>Main</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Seterusnya</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Tutup</translation>
         </message>
     </context>
     <context>
         <name>Stage</name>
         <message>
             <source>This picture is damaged or isn't a kind Pictures can open.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini rosak atau bukan jenis yang boleh dibuka oleh Gambar.</translation>
         </message>
     </context>
     <context>
         <name>Viewer</name>
         <message>
             <source>Back to pictures</source>
-            <translation type="unfinished" />
+            <translation>Kembali ke gambar</translation>
         </message>
         <message>
             <source>Zoom out</source>
-            <translation type="unfinished" />
+            <translation>Zum keluar</translation>
         </message>
         <message>
             <source>Zoom in</source>
-            <translation type="unfinished" />
+            <translation>Zum masuk</translation>
         </message>
         <message>
             <source>Edit</source>
-            <translation type="unfinished" />
+            <translation>Edit</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Alih keluar daripada kegemaran</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Kegemaran</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Putar</translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Kongsi</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Alihkan ke Tong Kitar Semula</translation>
         </message>
         <message>
             <source>Details</source>
-            <translation type="unfinished" />
+            <translation>Butiran</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished" />
+            <translation>Lagi</translation>
         </message>
         <message>
             <source>This picture isn't there any more.</source>
-            <translation type="unfinished" />
+            <translation>Gambar ini sudah tiada.</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Seterusnya</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation type="unfinished" />
+            <translation>Sebelumnya</translation>
         </message>
     </context>
 </TS>

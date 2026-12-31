@@ -498,10 +498,6 @@
             <translation>தொலைநிலை அணுகல்</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>குறிப்புகள்</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>செய்திகள்</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>வாசிப்பான்</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>படங்கள்</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>வட்டுகள்</translation>
         </message>
     </context>
     <context>

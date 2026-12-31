@@ -5,989 +5,1001 @@
         <name>ApplyDialog</name>
         <message>
             <source>Make this change?</source>
-            <translation type="unfinished" />
+            <translation>Tehdäänkö tämä muutos?</translation>
         </message>
         <message numerus="yes">
             <source>Make these %n changes?</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Tehdäänkö tämä %n muutos?</numerusform>
+                <numerusform>Tehdäänkö nämä %n muutosta?</numerusform>
             </translation>
         </message>
         <message>
             <source>They run in this order. Resizing a full volume can take an hour, so keep your PC plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Ne tehdään tässä järjestyksessä. Täyden taltion koon muuttaminen voi kestää tunnin, joten pidä tietokone verkkovirrassa.</translation>
         </message>
         <message>
             <source>Resizing a full volume can take an hour, so keep your PC plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Täyden taltion koon muuttaminen voi kestää tunnin, joten pidä tietokone verkkovirrassa.</translation>
         </message>
         <message>
             <source>They run in this order. Keep your PC on until they are done.</source>
-            <translation type="unfinished" />
+            <translation>Ne tehdään tässä järjestyksessä. Pidä tietokone päällä, kunnes ne ovat valmiit.</translation>
         </message>
         <message>
             <source>Keep your PC on until it is done.</source>
-            <translation type="unfinished" />
+            <translation>Pidä tietokone päällä, kunnes se on valmis.</translation>
         </message>
         <message>
             <source>I have a copy of anything I want to keep</source>
-            <translation type="unfinished" />
+            <translation>Minulla on kopio kaikesta, minkä haluan säilyttää</translation>
         </message>
         <message>
             <source>Not yet</source>
-            <translation type="unfinished" />
+            <translation>Ei vielä</translation>
         </message>
         <message>
             <source>Apply</source>
-            <translation type="unfinished" />
+            <translation>Käytä</translation>
         </message>
         <message>
             <source>Erase and apply</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennä ja käytä</translation>
         </message>
     </context>
     <context>
         <name>DriveMap</name>
         <message>
             <source>What is on this drive</source>
-            <translation type="unfinished" />
+            <translation>Mitä tällä asemalla on</translation>
         </message>
     </context>
     <context>
         <name>DriveRow</name>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
     </context>
     <context>
         <name>FormatForm</name>
         <message>
             <source>Wild OS only</source>
-            <translation type="unfinished" />
+            <translation>Vain Wild OS</translation>
         </message>
         <message>
             <source>The fastest and safest choice here. Windows and Macs can't open it.</source>
-            <translation type="unfinished" />
+            <translation>Nopein ja turvallisin valinta tässä. Windows ja Macit eivät voi avata sitä.</translation>
         </message>
         <message>
             <source>Wild OS and Windows</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ja Windows</translation>
         </message>
         <message>
             <source>For a drive you share with a Windows PC.</source>
-            <translation type="unfinished" />
+            <translation>Asemalle, jota käytät myös Windows-tietokoneen kanssa.</translation>
         </message>
         <message>
             <source>Anything</source>
-            <translation type="unfinished" />
+            <translation>Mikä tahansa</translation>
         </message>
         <message>
             <source>Works with Windows, Macs, TVs, consoles and cameras.</source>
-            <translation type="unfinished" />
+            <translation>Toimii Windowsissa, Maceissa, televisioissa, pelikonsoleissa ja kameroissa.</translation>
         </message>
         <message>
             <source>New volume</source>
-            <translation type="unfinished" />
+            <translation>Uusi taltio</translation>
         </message>
         <message>
             <source>Erase and format %1</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennä ja alusta %1</translation>
         </message>
         <message>
             <source>Uses some or all of the %1 of free space.</source>
-            <translation type="unfinished" />
+            <translation>Käyttää osan tai kaiken vapaasta tilasta (%1).</translation>
         </message>
         <message>
             <source>Everything on it goes, all %1 of it. Copy anything you want to keep first.</source>
-            <translation type="unfinished" />
+            <translation>Kaikki sen sisältö häviää, yhteensä %1. Kopioi ensin kaikki, minkä haluat säilyttää.</translation>
         </message>
         <message>
             <source>Everything on it goes. Copy anything you want to keep first.</source>
-            <translation type="unfinished" />
+            <translation>Kaikki sen sisältö häviää. Kopioi ensin kaikki, minkä haluat säilyttää.</translation>
         </message>
         <message>
             <source>Name</source>
-            <translation type="unfinished" />
+            <translation>Nimi</translation>
         </message>
         <message>
             <source>For example, Projects</source>
-            <translation type="unfinished" />
+            <translation>Esimerkiksi Projektit</translation>
         </message>
         <message>
             <source>That name is too long, or has something in it that a volume can't be called.</source>
-            <translation type="unfinished" />
+            <translation>Nimi on liian pitkä, tai siinä on jotain, mitä taltion nimessä ei voi olla.</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Koko</translation>
         </message>
         <message>
             <source>What will open it?</source>
-            <translation type="unfinished" />
+            <translation>Millä se avataan?</translation>
         </message>
         <message>
             <source>Lock it with a password</source>
-            <translation type="unfinished" />
+            <translation>Lukitse salasanalla</translation>
         </message>
         <message>
             <source>You type it each time you open the drive.</source>
-            <translation type="unfinished" />
+            <translation>Kirjoitat sen aina, kun avaat aseman.</translation>
         </message>
         <message>
             <source>Only for Wild OS volumes.</source>
-            <translation type="unfinished" />
+            <translation>Vain Wild OS -taltioille.</translation>
         </message>
         <message>
             <source>Password</source>
-            <translation type="unfinished" />
+            <translation>Salasana</translation>
         </message>
         <message>
             <source>Password again</source>
-            <translation type="unfinished" />
+            <translation>Salasana uudelleen</translation>
         </message>
         <message>
             <source>The two passwords aren't the same.</source>
-            <translation type="unfinished" />
+            <translation>Salasanat eivät ole samat.</translation>
         </message>
         <message>
             <source>Keep it somewhere safe. Nobody can open the volume without it.</source>
-            <translation type="unfinished" />
+            <translation>Säilytä se turvallisessa paikassa. Kukaan ei voi avata taltiota ilman sitä.</translation>
         </message>
         <message>
             <source>Add to the list</source>
-            <translation type="unfinished" />
+            <translation>Lisää luetteloon</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Peruuta</translation>
         </message>
     </context>
     <context>
         <name>HealthDialog</name>
         <message>
             <source>Temperature</source>
-            <translation type="unfinished" />
+            <translation>Lämpötila</translation>
         </message>
         <message>
             <source>Worn</source>
-            <translation type="unfinished" />
+            <translation>Kulunut</translation>
         </message>
         <message>
             <source>Damaged places</source>
-            <translation type="unfinished" />
+            <translation>Vaurioituneet kohdat</translation>
         </message>
         <message>
             <source>Written so far</source>
-            <translation type="unfinished" />
+            <translation>Kirjoitettu tähän asti</translation>
         </message>
         <message>
             <source>Time switched on</source>
-            <translation type="unfinished" />
+            <translation>Aika päällä</translation>
         </message>
         <message>
             <source>1 hour</source>
-            <translation type="unfinished" />
+            <translation>1 tunti</translation>
         </message>
         <message numerus="yes">
             <source>%n hours</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n tunti</numerusform>
+                <numerusform>%n tuntia</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n days</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n päivä</numerusform>
+                <numerusform>%n päivää</numerusform>
             </translation>
         </message>
         <message>
             <source>Model</source>
-            <translation type="unfinished" />
+            <translation>Malli</translation>
         </message>
         <message>
             <source>Serial number</source>
-            <translation type="unfinished" />
+            <translation>Sarjanumero</translation>
         </message>
         <message>
             <source>Firmware</source>
-            <translation type="unfinished" />
+            <translation>Laiteohjelmisto</translation>
         </message>
         <message>
             <source>Drive health</source>
-            <translation type="unfinished" />
+            <translation>Aseman kunto</translation>
         </message>
         <message>
             <source>This drive says it is healthy.</source>
-            <translation type="unfinished" />
+            <translation>Asema ilmoittaa olevansa kunnossa.</translation>
         </message>
         <message>
             <source>This drive still works, but it is wearing out. Keep a copy of anything on it that matters.</source>
-            <translation type="unfinished" />
+            <translation>Asema toimii yhä, mutta se on kulumassa loppuun. Pidä kopio kaikesta tärkeästä, mitä sillä on.</translation>
         </message>
         <message>
             <source>This drive says it is failing. Copy your files off it now, and don't put anything new on it.</source>
-            <translation type="unfinished" />
+            <translation>Asema ilmoittaa olevansa hajoamassa. Kopioi tiedostot pois nyt äläkä tallenna sille mitään uutta.</translation>
         </message>
         <message>
             <source>This drive doesn't say how healthy it is. Many USB sticks and memory cards don't.</source>
-            <translation type="unfinished" />
+            <translation>Asema ei kerro kuntoaan. Monet USB-muistitikut ja muistikortit eivät kerro.</translation>
         </message>
         <message>
             <source>Asking the drive</source>
-            <translation type="unfinished" />
+            <translation>Kysytään asemalta</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Sulje</translation>
         </message>
     </context>
     <context>
         <name>Main</name>
         <message>
             <source>Disks</source>
-            <translation type="unfinished" />
+            <translation>Levyt</translation>
         </message>
         <message>
             <source>That can't be done to this volume</source>
-            <translation type="unfinished" />
+            <translation>Tälle taltiolle ei voi tehdä sitä</translation>
         </message>
         <message>
             <source>Changes are waiting for this drive. Apply or undo them first</source>
-            <translation type="unfinished" />
+            <translation>Tällä asemalla on odottavia muutoksia. Käytä tai kumoa ne ensin</translation>
         </message>
         <message>
             <source>Look again</source>
-            <translation type="unfinished" />
+            <translation>Katso uudelleen</translation>
         </message>
         <message>
             <source>Eject</source>
-            <translation type="unfinished" />
+            <translation>Poista</translation>
         </message>
         <message>
             <source>Erase this drive</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennä tämä asema</translation>
         </message>
         <message>
             <source>Done. The change was made</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Muutos tehtiin</translation>
         </message>
         <message numerus="yes">
             <source>Done. All %n changes were made</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Valmis. %n muutos tehtiin</numerusform>
+                <numerusform>Valmis. Kaikki %n muutosta tehtiin</numerusform>
             </translation>
         </message>
         <message>
             <source>A drive changed, so the waiting list was emptied. Nothing was written</source>
-            <translation type="unfinished" />
+            <translation>Asema muuttui, joten odottavien muutosten luettelo tyhjennettiin. Mitään ei kirjoitettu</translation>
         </message>
         <message>
             <source>Something on %1 is still open. Close it and try again</source>
-            <translation type="unfinished" />
+            <translation>Jotain on vielä auki asemalla %1. Sulje se ja yritä uudelleen</translation>
         </message>
         <message>
             <source>%1 is closed and safe to unplug</source>
-            <translation type="unfinished" />
+            <translation>%1 on suljettu, ja sen voi irrottaa turvallisesti</translation>
         </message>
         <message>
             <source>You can unplug %1 now</source>
-            <translation type="unfinished" />
+            <translation>Voit nyt irrottaa laitteen %1</translation>
         </message>
         <message>
             <source>Drive health</source>
-            <translation type="unfinished" />
+            <translation>Aseman kunto</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished" />
+            <translation>Lisää</translation>
         </message>
         <message>
             <source>No drives were found</source>
-            <translation type="unfinished" />
+            <translation>Asemia ei löytynyt</translation>
         </message>
         <message>
             <source>Disks can't read how this drive is laid out. If you don't need what is on it, More has Erase this drive.</source>
-            <translation type="unfinished" />
+            <translation>Levyt ei pysty lukemaan tämän aseman rakennetta. Jos et tarvitse sen sisältöä, Lisää-valikossa on Tyhjennä tämä asema.</translation>
         </message>
         <message>
             <source>Close without making the changes?</source>
-            <translation type="unfinished" />
+            <translation>Suljetaanko tekemättä muutoksia?</translation>
         </message>
         <message>
             <source>The list is forgotten. Nothing on your drives has changed.</source>
-            <translation type="unfinished" />
+            <translation>Luettelo unohdetaan. Mikään asemillasi ei ole muuttunut.</translation>
         </message>
         <message>
             <source>Close Disks</source>
-            <translation type="unfinished" />
+            <translation>Sulje Levyt</translation>
         </message>
         <message>
             <source>Go back</source>
-            <translation type="unfinished" />
+            <translation>Takaisin</translation>
         </message>
     </context>
     <context>
         <name>RenameForm</name>
         <message>
             <source>Rename %1</source>
-            <translation type="unfinished" />
+            <translation>Nimeä %1 uudelleen</translation>
         </message>
         <message>
             <source>Name</source>
-            <translation type="unfinished" />
+            <translation>Nimi</translation>
         </message>
         <message>
             <source>Your files stay where they are.</source>
-            <translation type="unfinished" />
+            <translation>Tiedostosi pysyvät paikoillaan.</translation>
         </message>
         <message>
             <source>That name is too long, or has something in it that a volume can't be called.</source>
-            <translation type="unfinished" />
+            <translation>Nimi on liian pitkä, tai siinä on jotain, mitä taltion nimessä ei voi olla.</translation>
         </message>
         <message>
             <source>Add to the list</source>
-            <translation type="unfinished" />
+            <translation>Lisää luetteloon</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Peruuta</translation>
         </message>
     </context>
     <context>
         <name>ResizeForm</name>
         <message>
             <source>This drive can't be written to. Look for a lock switch on its side.</source>
-            <translation type="unfinished" />
+            <translation>Tälle asemalle ei voi kirjoittaa. Katso, onko sen sivussa lukituskytkin.</translation>
         </message>
         <message>
             <source>This drive's volumes are laid out in an older way that Disks can't resize.</source>
-            <translation type="unfinished" />
+            <translation>Tämän aseman taltiot on järjestetty vanhemmalla tavalla, jolloin Levyt ei voi muuttaa niiden kokoa.</translation>
         </message>
         <message>
             <source>A volume in %1 can't change size. Copy your files off it, remove it, and make a new one the size you want.</source>
-            <translation type="unfinished" />
+            <translation>Muodossa %1 olevan taltion kokoa ei voi muuttaa. Kopioi tiedostot pois, poista taltio ja tee uusi halutun kokoinen.</translation>
         </message>
         <message>
             <source>There is %1 free beside it to grow into.</source>
-            <translation type="unfinished" />
+            <translation>Sen vieressä on %1 vapaata tilaa, johon se voi kasvaa.</translation>
         </message>
         <message>
             <source>There is no free space beside it to grow into.</source>
-            <translation type="unfinished" />
+            <translation>Sen vieressä ei ole vapaata tilaa, johon se voisi kasvaa.</translation>
         </message>
         <message>
             <source>A volume in %1 can grow but not shrink.</source>
-            <translation type="unfinished" />
+            <translation>Muodossa %1 olevaa taltiota voi suurentaa mutta ei pienentää.</translation>
         </message>
         <message>
             <source>It holds %1, and the smallest it can go is %2.</source>
-            <translation type="unfinished" />
+            <translation>Sillä on %1 tietoa, ja pienin mahdollinen koko on %2.</translation>
         </message>
         <message>
             <source>The smallest it can go is %1.</source>
-            <translation type="unfinished" />
+            <translation>Pienin mahdollinen koko on %1.</translation>
         </message>
         <message>
             <source>It is as small as its files let it go.</source>
-            <translation type="unfinished" />
+            <translation>Se on niin pieni kuin sen tiedostot sallivat.</translation>
         </message>
         <message>
             <source>It can't be made smaller until it has been checked for errors.</source>
-            <translation type="unfinished" />
+            <translation>Sitä ei voi pienentää ennen kuin se on tarkistettu virheiden varalta.</translation>
         </message>
         <message>
             <source>%1 %2</source>
-            <translation type="unfinished" />
+            <translation>%1 %2</translation>
         </message>
         <message>
             <source>Resize %1</source>
-            <translation type="unfinished" />
+            <translation>Muuta kokoa: %1</translation>
         </message>
         <message>
             <source>Seeing how much room its files need</source>
-            <translation type="unfinished" />
+            <translation>Katsotaan, paljonko tilaa sen tiedostot tarvitsevat</translation>
         </message>
         <message>
             <source>New size</source>
-            <translation type="unfinished" />
+            <translation>Uusi koko</translation>
         </message>
         <message>
             <source>No change yet.</source>
-            <translation type="unfinished" />
+            <translation>Ei vielä muutosta.</translation>
         </message>
         <message>
             <source>%1 bigger, leaving %2 free.</source>
-            <translation type="unfinished" />
+            <translation>%1 suurempi, vapaaksi jää %2.</translation>
         </message>
         <message>
             <source>%1 smaller, leaving %2 free.</source>
-            <translation type="unfinished" />
+            <translation>%1 pienempi, vapaaksi jää %2.</translation>
         </message>
         <message>
             <source>Your files stay where they are, but it has to close while it is resized.</source>
-            <translation type="unfinished" />
+            <translation>Tiedostosi pysyvät paikoillaan, mutta se täytyy sulkea koon muuttamisen ajaksi.</translation>
         </message>
         <message>
             <source>Your files stay where they are.</source>
-            <translation type="unfinished" />
+            <translation>Tiedostosi pysyvät paikoillaan.</translation>
         </message>
         <message>
             <source>The password that opens it</source>
-            <translation type="unfinished" />
+            <translation>Salasana, joka avaa sen</translation>
         </message>
         <message>
             <source>Add to the list</source>
-            <translation type="unfinished" />
+            <translation>Lisää luetteloon</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Sulje</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Peruuta</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
         <message>
             <source>In this PC</source>
-            <translation type="unfinished" />
+            <translation>Tässä tietokoneessa</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Liitetyt</translation>
         </message>
     </context>
     <context>
         <name>UnlockDialog</name>
         <message>
             <source>Unlock %1</source>
-            <translation type="unfinished" />
+            <translation>Avaa lukitus: %1</translation>
         </message>
         <message>
             <source>Type the password it was locked with.</source>
-            <translation type="unfinished" />
+            <translation>Kirjoita salasana, jolla se lukittiin.</translation>
         </message>
         <message>
             <source>Password</source>
-            <translation type="unfinished" />
+            <translation>Salasana</translation>
         </message>
         <message>
             <source>That password doesn't open it. Check Caps Lock and try again.</source>
-            <translation type="unfinished" />
+            <translation>Salasana ei avaa sitä. Tarkista Caps Lock ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Peruuta</translation>
         </message>
         <message>
             <source>Unlock</source>
-            <translation type="unfinished" />
+            <translation>Avaa lukitus</translation>
         </message>
     </context>
     <context>
         <name>VolumeFacts</name>
         <message>
             <source>%1 of free space</source>
-            <translation type="unfinished" />
+            <translation>%1 vapaata tilaa</translation>
         </message>
         <message>
             <source>Nothing uses this yet. Make a volume to keep files on it, or grow the one beside it.</source>
-            <translation type="unfinished" />
+            <translation>Mikään ei vielä käytä tätä. Tee taltio tiedostoja varten tai suurenna viereistä.</translation>
         </message>
         <message>
             <source>This drive can't be written to. Look for a lock switch on its side.</source>
-            <translation type="unfinished" />
+            <translation>Tälle asemalle ei voi kirjoittaa. Katso, onko sen sivussa lukituskytkin.</translation>
         </message>
         <message>
             <source>This drive's volumes are laid out in an older way, and Disks can't make another here.</source>
-            <translation type="unfinished" />
+            <translation>Tämän aseman taltiot on järjestetty vanhemmalla tavalla, eikä Levyt voi tehdä tähän uutta.</translation>
         </message>
         <message>
             <source>This drive can only hold four volumes. Remove one to make another.</source>
-            <translation type="unfinished" />
+            <translation>Tällä asemalla voi olla vain neljä taltiota. Poista yksi, jotta voit tehdä uuden.</translation>
         </message>
         <message>
             <source>Not made yet. It is waiting in the list.</source>
-            <translation type="unfinished" />
+            <translation>Ei vielä tehty. Se odottaa luettelossa.</translation>
         </message>
         <message>
             <source>This volume is locked. Unlock it to see how full it is or to change it.</source>
-            <translation type="unfinished" />
+            <translation>Tämä taltio on lukittu. Avaa lukitus, niin näet, miten täynnä se on, ja voit muuttaa sitä.</translation>
         </message>
         <message>
             <source>%1. Your PC opens it each time it starts, so it can't be erased or removed.</source>
-            <translation type="unfinished" />
+            <translation>%1. Tietokoneesi avaa sen joka käynnistyksessä, joten sitä ei voi tyhjentää eikä poistaa.</translation>
         </message>
         <message>
             <source>Used</source>
-            <translation type="unfinished" />
+            <translation>Käytetty</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Koko</translation>
         </message>
         <message>
             <source>Format</source>
-            <translation type="unfinished" />
+            <translation>Alusta</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>
-            <translation type="unfinished" />
+            <translation>%1, lukittu salasanalla</translation>
         </message>
         <message>
             <source>Opens at</source>
-            <translation type="unfinished" />
+            <translation>Avautuu kohteessa</translation>
         </message>
         <message>
             <source>New volume</source>
-            <translation type="unfinished" />
+            <translation>Uusi taltio</translation>
         </message>
         <message>
             <source>Unlock</source>
-            <translation type="unfinished" />
+            <translation>Avaa lukitus</translation>
         </message>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>Muuta kokoa</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation type="unfinished" />
+            <translation>Nimeä uudelleen</translation>
         </message>
         <message>
             <source>Check for errors</source>
-            <translation type="unfinished" />
+            <translation>Tarkista virheet</translation>
         </message>
         <message>
             <source>Erase and format</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennä ja alusta</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished" />
+            <translation>Poista</translation>
         </message>
         <message>
             <source>Eject</source>
-            <translation type="unfinished" />
+            <translation>Poista</translation>
         </message>
     </context>
     <context>
         <name>WaitingTray</name>
         <message>
             <source>1 change waiting</source>
-            <translation type="unfinished" />
+            <translation>1 muutos odottaa</translation>
         </message>
         <message numerus="yes">
             <source>%n changes waiting</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n muutos odottaa</numerusform>
+                <numerusform>%n muutosta odottaa</numerusform>
             </translation>
         </message>
         <message>
             <source>Nothing on your drives has changed yet.</source>
-            <translation type="unfinished" />
+            <translation>Mikään asemillasi ei ole vielä muuttunut.</translation>
         </message>
         <message>
             <source>Undo the last one</source>
-            <translation type="unfinished" />
+            <translation>Kumoa viimeisin</translation>
         </message>
         <message>
             <source>Look over and apply</source>
-            <translation type="unfinished" />
+            <translation>Tarkista ja käytä</translation>
         </message>
     </context>
     <context>
         <name>Words</name>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished" />
+            <translation>Muistikortti</translation>
         </message>
         <message>
             <source>USB stick</source>
-            <translation type="unfinished" />
+            <translation>USB-muistitikku</translation>
         </message>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>USB-asema</translation>
         </message>
         <message>
             <source>Internal drive</source>
-            <translation type="unfinished" />
+            <translation>Sisäinen asema</translation>
         </message>
         <message>
             <source>%1 SSD</source>
-            <translation type="unfinished" />
+            <translation>%1 SSD</translation>
         </message>
         <message>
             <source>%1 hard drive</source>
-            <translation type="unfinished" />
+            <translation>%1 kiintolevy</translation>
         </message>
         <message>
             <source>%1 memory card</source>
-            <translation type="unfinished" />
+            <translation>%1 muistikortti</translation>
         </message>
         <message>
             <source>%1 USB</source>
-            <translation type="unfinished" />
+            <translation>%1 USB</translation>
         </message>
         <message>
             <source>Healthy</source>
-            <translation type="unfinished" />
+            <translation>Kunnossa</translation>
         </message>
         <message>
             <source>Wearing out</source>
-            <translation type="unfinished" />
+            <translation>Kuluu loppuun</translation>
         </message>
         <message>
             <source>Failing. Copy your files off it now</source>
-            <translation type="unfinished" />
+            <translation>Hajoamassa. Kopioi tiedostot pois nyt</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Liitetyt</translation>
         </message>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
         <message>
             <source>%1. %2</source>
-            <translation type="unfinished" />
+            <translation>%1. %2</translation>
         </message>
         <message>
             <source>Free space</source>
-            <translation type="unfinished" />
+            <translation>Vapaa tila</translation>
         </message>
         <message>
             <source>Start-up</source>
-            <translation type="unfinished" />
+            <translation>Käynnistys</translation>
         </message>
         <message>
             <source>Kept by Windows</source>
-            <translation type="unfinished" />
+            <translation>Windowsin varaama</translation>
         </message>
         <message>
             <source>Windows recovery</source>
-            <translation type="unfinished" />
+            <translation>Windowsin palautus</translation>
         </message>
         <message>
             <source>No name</source>
-            <translation type="unfinished" />
+            <translation>Nimetön</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Sivutusosio</translation>
         </message>
         <message>
             <source>Not one Wild OS knows</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ei tunne</translation>
         </message>
         <message>
             <source>Locked</source>
-            <translation type="unfinished" />
+            <translation>Lukittu</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>
-            <translation type="unfinished" />
+            <translation>%1, lukittu salasanalla</translation>
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished" />
+            <translation>Uusi</translation>
         </message>
         <message>
             <source>Resized</source>
-            <translation type="unfinished" />
+            <translation>Koko muutettu</translation>
         </message>
         <message>
             <source>Erased</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennetty</translation>
         </message>
         <message>
             <source>Renamed</source>
-            <translation type="unfinished" />
+            <translation>Nimetty uudelleen</translation>
         </message>
         <message>
             <source>Your PC starts from here. It has to stay as it is.</source>
-            <translation type="unfinished" />
+            <translation>Tietokoneesi käynnistyy tästä. Sen on pysyttävä ennallaan.</translation>
         </message>
         <message>
             <source>Wild OS is running from here, so it can't be changed right now. To resize it, start your PC from a Wild OS USB stick.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS toimii tästä, joten sitä ei voi nyt muuttaa. Jos haluat muuttaa sen kokoa, käynnistä tietokone Wild OS -USB-tikulta.</translation>
         </message>
         <message>
             <source>Wild OS is using this, so it can't be changed right now.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS käyttää tätä, joten sitä ei voi nyt muuttaa.</translation>
         </message>
         <message>
             <source>Something else on this PC is using this, such as a virtual machine, so it has to stay as it is.</source>
-            <translation type="unfinished" />
+            <translation>Jokin muu tässä tietokoneessa, kuten virtuaalikone, käyttää tätä, joten sen on pysyttävä ennallaan.</translation>
         </message>
         <message>
             <source>This is one part of a volume spread over several drives, so it can't be changed on its own.</source>
-            <translation type="unfinished" />
+            <translation>Tämä on osa usealle asemalle jaettua taltiota, joten sitä ei voi muuttaa yksinään.</translation>
         </message>
         <message>
             <source>This drive is laid out in a way Disks doesn't know, so its volumes have to stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>Tämän aseman rakenne on Levyt-sovellukselle tuntematon, joten sen taltioiden on pysyttävä ennallaan.</translation>
         </message>
         <message>
             <source>%1 free of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 vapaana, yhteensä %2</translation>
         </message>
         <message>
             <source>Wild OS and Windows</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ja Windows</translation>
         </message>
         <message>
             <source>Anything</source>
-            <translation type="unfinished" />
+            <translation>Mikä tahansa</translation>
         </message>
         <message>
             <source>Wild OS only</source>
-            <translation type="unfinished" />
+            <translation>Vain Wild OS</translation>
         </message>
         <message>
             <source>Grow %1 from %2 to %3</source>
-            <translation type="unfinished" />
+            <translation>Suurenna %1: %2 → %3</translation>
         </message>
         <message>
             <source>Shrink %1 from %2 to %3</source>
-            <translation type="unfinished" />
+            <translation>Pienennä %1: %2 → %3</translation>
         </message>
         <message>
             <source>Rename %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Nimeä %1 uudelleen: %2</translation>
         </message>
         <message>
             <source>Take the name off %1</source>
-            <translation type="unfinished" />
+            <translation>Poista nimi: %1</translation>
         </message>
         <message>
             <source>Check %1 for errors</source>
-            <translation type="unfinished" />
+            <translation>Tarkista virheet: %1</translation>
         </message>
         <message>
             <source>Erase %1 on %2</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennä %1 (%2)</translation>
         </message>
         <message>
             <source>Remove %1 from %2</source>
-            <translation type="unfinished" />
+            <translation>Poista %1 (%2)</translation>
         </message>
         <message>
             <source>Erase all of %1</source>
-            <translation type="unfinished" />
+            <translation>Tyhjennä koko %1</translation>
         </message>
         <message>
             <source>Make %1, %2</source>
-            <translation type="unfinished" />
+            <translation>Luo %1, %2</translation>
         </message>
         <message>
             <source>Make a volume, %1</source>
-            <translation type="unfinished" />
+            <translation>Luo taltio, %1</translation>
         </message>
         <message>
             <source>Deletes everything on it, %1</source>
-            <translation type="unfinished" />
+            <translation>Poistaa kaiken sen sisällön, %1</translation>
         </message>
         <message>
             <source>Deletes everything on it</source>
-            <translation type="unfinished" />
+            <translation>Poistaa kaiken sen sisällön</translation>
         </message>
         <message>
             <source>Your files stay where they are. It closes while this runs</source>
-            <translation type="unfinished" />
+            <translation>Tiedostosi pysyvät paikoillaan. Se suljetaan toiminnon ajaksi</translation>
         </message>
         <message>
             <source>Your files stay where they are</source>
-            <translation type="unfinished" />
+            <translation>Tiedostosi pysyvät paikoillaan</translation>
         </message>
         <message>
             <source>Only looks. Nothing on it is changed</source>
-            <translation type="unfinished" />
+            <translation>Vain katsoo. Sillä ei muuteta mitään</translation>
         </message>
         <message>
             <source>It closes while this runs, and what can be put right is</source>
-            <translation type="unfinished" />
+            <translation>Se suljetaan toiminnon ajaksi, ja korjattavissa olevat korjataan</translation>
         </message>
         <message>
             <source>%1. Then named %2</source>
-            <translation type="unfinished" />
+            <translation>%1. Sitten nimeksi %2</translation>
         </message>
         <message>
             <source>Deletes every volume and everything on them</source>
-            <translation type="unfinished" />
+            <translation>Poistaa jokaisen taltion ja kaiken niiden sisällön</translation>
         </message>
         <message>
             <source>In the free space on %1. For %2, locked with a password</source>
-            <translation type="unfinished" />
+            <translation>Vapaaseen tilaan (%1). Muoto %2, lukittu salasanalla</translation>
         </message>
         <message>
             <source>In the free space on %1. Opens on anything</source>
-            <translation type="unfinished" />
+            <translation>Vapaaseen tilaan (%1). Avautuu kaikilla</translation>
         </message>
         <message>
             <source>In the free space on %1. For Wild OS and Windows</source>
-            <translation type="unfinished" />
+            <translation>Vapaaseen tilaan (%1). Wild OSille ja Windowsille</translation>
         </message>
         <message>
             <source>In the free space on %1. For Wild OS only</source>
-            <translation type="unfinished" />
+            <translation>Vapaaseen tilaan (%1). Vain Wild OSille</translation>
         </message>
         <message>
             <source>Working on it</source>
-            <translation type="unfinished" />
+            <translation>Työn alla</translation>
         </message>
         <message>
             <source>Done. No errors found</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Virheitä ei löytynyt</translation>
         </message>
         <message>
             <source>Done. Errors were found and put right</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Löytyneet virheet korjattiin</translation>
         </message>
         <message>
             <source>Errors were found. Open it on a Windows PC to put them right</source>
-            <translation type="unfinished" />
+            <translation>Virheitä löytyi. Korjaa ne avaamalla se Windows-tietokoneessa</translation>
         </message>
         <message>
             <source>Errors were found that Disks can't put right. Copy your files off it</source>
-            <translation type="unfinished" />
+            <translation>Löytyi virheitä, joita Levyt ei voi korjata. Kopioi tiedostot pois siltä</translation>
         </message>
         <message>
             <source>Done</source>
-            <translation type="unfinished" />
+            <translation>Valmis</translation>
         </message>
         <message>
             <source>Not started</source>
-            <translation type="unfinished" />
+            <translation>Ei aloitettu</translation>
         </message>
         <message>
             <source>Waiting</source>
-            <translation type="unfinished" />
+            <translation>Odottaa</translation>
         </message>
         <message>
             <source>The drive was unplugged. Check what is on it before you use it again</source>
-            <translation type="unfinished" />
+            <translation>Asema irrotettiin. Tarkista sen sisältö ennen kuin käytät sitä</translation>
         </message>
         <message>
             <source>It is still open in %1. Close that and try again</source>
-            <translation type="unfinished" />
+            <translation>Se on vielä auki sovelluksessa %1. Sulje se ja yritä uudelleen</translation>
         </message>
         <message>
             <source>Something still has it open. Close it and try again</source>
-            <translation type="unfinished" />
+            <translation>Jokin pitää sitä vielä auki. Sulje se ja yritä uudelleen</translation>
         </message>
         <message>
             <source>Something else is changing this drive. Try again in a moment</source>
-            <translation type="unfinished" />
+            <translation>Jokin muu muuttaa tätä asemaa. Yritä hetken kuluttua uudelleen</translation>
         </message>
         <message>
             <source>The drive isn't the way it was when you made the list</source>
-            <translation type="unfinished" />
+            <translation>Asema ei ole enää sellainen kuin luetteloa tehdessäsi</translation>
         </message>
         <message>
             <source>Its files need more room than that</source>
-            <translation type="unfinished" />
+            <translation>Sen tiedostot tarvitsevat enemmän tilaa</translation>
         </message>
         <message>
             <source>It has errors that have to be put right first</source>
-            <translation type="unfinished" />
+            <translation>Siinä on virheitä, jotka on korjattava ensin</translation>
         </message>
         <message>
             <source>Windows didn't close this volume properly. Start Windows, shut it down fully and try again</source>
-            <translation type="unfinished" />
+            <translation>Windows ei sulkenut tätä taltiota kunnolla. Käynnistä Windows, sammuta se kokonaan ja yritä uudelleen</translation>
         </message>
         <message>
             <source>The drive wouldn't take what was written to it. It may be failing</source>
-            <translation type="unfinished" />
+            <translation>Asema ei ottanut vastaan sille kirjoitettua. Se voi olla hajoamassa</translation>
         </message>
         <message>
             <source>The drive's list of volumes couldn't be written</source>
-            <translation type="unfinished" />
+            <translation>Aseman taltioluetteloa ei voitu kirjoittaa</translation>
         </message>
         <message>
             <source>That password doesn't open it</source>
-            <translation type="unfinished" />
+            <translation>Salasana ei avaa sitä</translation>
         </message>
         <message>
             <source>It can't be checked while it is in use</source>
-            <translation type="unfinished" />
+            <translation>Sitä ei voi tarkistaa, kun se on käytössä</translation>
         </message>
         <message>
             <source>Part of Disks is missing. Install any updates and try again</source>
-            <translation type="unfinished" />
+            <translation>Osa Levyt-sovelluksesta puuttuu. Asenna päivitykset ja yritä uudelleen</translation>
         </message>
         <message>
             <source>Your PC is running from it</source>
-            <translation type="unfinished" />
+            <translation>Tietokoneesi toimii siltä</translation>
         </message>
         <message>
             <source>Something else on this PC is using it</source>
-            <translation type="unfinished" />
+            <translation>Jokin muu tässä tietokoneessa käyttää sitä</translation>
         </message>
         <message>
             <source>Your PC opens it each time it starts</source>
-            <translation type="unfinished" />
+            <translation>Tietokoneesi avaa sen joka käynnistyksessä</translation>
         </message>
         <message>
             <source>The drive can't be written to. Look for a lock switch on its side</source>
-            <translation type="unfinished" />
+            <translation>Asemalle ei voi kirjoittaa. Katso, onko sen sivussa lukituskytkin</translation>
         </message>
         <message>
             <source>Something went wrong with it</source>
-            <translation type="unfinished" />
+            <translation>Jokin meni siinä vikaan</translation>
+        </message>
+        <message>
+            <source>What was on it has already been erased.</source>
+            <translation>Sen sisältö on jo poistettu.</translation>
+        </message>
+        <message>
+            <source>The new volume is there, but it isn't ready to use yet.</source>
+            <translation>Uusi taltio on olemassa, mutta se ei ole vielä käyttövalmis.</translation>
+        </message>
+        <message>
+            <source>It was only partly resized. Your files are still on it.</source>
+            <translation>Kokoa muutettiin vain osittain. Tiedostosi ovat yhä tallella.</translation>
         </message>
     </context>
     <context>
         <name>WorkingDialog</name>
         <message>
             <source>Making your changes</source>
-            <translation type="unfinished" />
+            <translation>Tehdään muutoksiasi</translation>
         </message>
         <message>
             <source>Nothing was changed</source>
-            <translation type="unfinished" />
+            <translation>Mitään ei muutettu</translation>
         </message>
         <message>
             <source>Not everything was changed</source>
-            <translation type="unfinished" />
+            <translation>Kaikkea ei muutettu</translation>
         </message>
         <message>
             <source>That didn't work</source>
-            <translation type="unfinished" />
+            <translation>Se ei onnistunut</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Kaikki valmista</translation>
         </message>
         <message>
             <source>Don't turn off your PC or unplug the drive.</source>
-            <translation type="unfinished" />
+            <translation>Älä sammuta tietokonetta äläkä irrota asemaa.</translation>
         </message>
         <message>
             <source>%1. Your drives are as they were.</source>
-            <translation type="unfinished" />
+            <translation>%1. Asemasi ovat ennallaan.</translation>
         </message>
         <message>
             <source>It stopped at the first thing that went wrong, and nothing after that was started.</source>
-            <translation type="unfinished" />
+            <translation>Työ pysähtyi ensimmäiseen ongelmaan, eikä mitään sen jälkeistä aloitettu.</translation>
         </message>
         <message>
             <source>Copy the details</source>
-            <translation type="unfinished" />
+            <translation>Kopioi tiedot</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Sulje</translation>
         </message>
     </context>
 </TS>

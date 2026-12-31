@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ca">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Índex</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Punts de llibre</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Punt de llibre</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Treu el punt de llibre</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Mida del text</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Text més petit</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Text més gran</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Tipus de lletra</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Llibre</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Senzilla</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Clara</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Interlineat</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Ample</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Pàgines</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Una</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Dues</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Paper</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Blanc</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Sèpia</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Fosc</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Text més gran</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Text més petit</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Copia</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Des d'aquí no queda res més per llegir en veu alta.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>La lectura en veu alta no ha pogut iniciar la veu en aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Torna a Lector</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Amaga l'índex</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Índex</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Cerca</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Atura la lectura</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Llegeix en veu alta</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Text i pàgina</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Treu el punt de llibre</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Marca aquesta pàgina</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Més</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Llegeix això en veu alta</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Llegeix en veu alta des d'aquí</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Pàgina següent</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Pàgina anterior</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Posició al llibre</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Fi</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Queda 1 minut d'aquest capítol</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Queda %n minut d'aquest capítol</numerusform>
+                <numerusform>Queden %n minuts d'aquest capítol</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Torna on eres</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Cerca en aquest llibre</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>No s'ha trobat el fitxer.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Aquest còmic té contrasenya. Descomprimeix-lo primer amb Archive.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Aquest còmic està danyat o no té pàgines.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Una pàgina</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Dues pàgines</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>D'esquerra a dreta</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>De dreta a esquerra</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Totes les pàgines</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Surt de la pantalla completa</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Pantalla completa</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Ajusta a la pàgina</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Torna a Lector</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Més</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Pàgina %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Aquesta pàgina està danyada.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Pàgina següent</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Pàgina anterior</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Pàgines %1 i %2 de %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Pàgina %1 de %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Posició al còmic</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Els teus fitxers</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lector</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Cerca</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Títol, autor o nom del fitxer</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Obre un fitxer</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Continua llegint %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Continua llegint</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Pàgina %1 de %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Tot</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Llibres</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Còmics</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Aquí no hi ha res que coincideixi.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Encara no hi ha llibres. Obre'n un o posa'l a Documents o Baixades.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Encara no hi ha còmics. Obre'n un o posa'l a Documents o Baixades.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Encara no hi ha documents. Els que obris es guarden aquí.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>No s'ha pogut obrir aquest fitxer</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Obre un PDF, un llibre o un còmic</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>O deixa'n anar un aquí.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Llibre, acabat</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Llibre, %1 % llegit</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Llibre</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Còmic, acabat</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Còmic, pàgina %1 de %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Còmic</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Còmic, 1 pàgina</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Còmic, %n pàgina</numerusform>
+                <numerusform>Còmic, %n pàgines</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 pàgina</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n pàgina</numerusform>
+                <numerusform>%1, %n pàgines</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Aquest PDF no té cap formulari per omplir. Utilitza Text per escriure-hi.</translation>
@@ -203,32 +621,12 @@
             <translation>Aquest PDF té una contrasenya</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>No s'ha pogut obrir aquest PDF</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Obre un PDF per llegir-lo, omplir-lo o signar-lo</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Escriu-ho per veure les pàgines.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>O deixa'n anar un aquí.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Escriu la contrasenya</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Obre un PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Recents</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +720,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>La lectura en veu alta no ha pogut iniciar la veu en aquest ordinador.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Lector</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Torna a Lector</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Obre en una finestra nova</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Elimina de la llista</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>S'està obrint</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Obre un fitxer</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>No s'ha trobat el fitxer.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Un fitxer DVI necessita les lletres pròpies del TeX per mostrar-se. Instal·la TeX Live i torna'l a obrir.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Aquest fitxer està danyat o no és d'un tipus que Lector conegui.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +794,6 @@
             <translation>No s'ha trobat el fitxer.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF no pot escriure en aquesta carpeta. Prova de desar-lo en un altre lloc, com Documents.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>No s'ha pogut escriure el PDF.</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>No s'ha pogut accedir a la impressora.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Aquest fitxer està danyat o no és d'un tipus que Lector conegui.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Lector no pot escriure en aquesta carpeta. Prova de desar-lo en un altre lloc, com ara Documents.</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Elimina de la llista</translation>
+            <source>Everything Reader opens</source>
+            <translation>Tot el que obre Lector</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>Fitxers PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Llibres</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Còmics</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Tots els fitxers (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Aquest fitxer està danyat o no és d'un tipus que Lector conegui.</translation>
         </message>
     </context>
     <context>

@@ -2,6 +2,297 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sl">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Kazalo</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Zaznamki</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Zaznamek</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Odstrani zaznamek</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Velikost besedila</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Manjše besedilo</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Večje besedilo</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Pisava</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Knjižna</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Preprosta</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Jasna</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Razmik vrstic</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Zapri</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Običajen</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Širok</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Strani</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Ena</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Dve</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Papir</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Bela</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Sepija</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Temna</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Večje besedilo</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Manjše besedilo</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Kopiraj</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Od tu ni več ničesar za branje na glas.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Branje na glas ni moglo zagnati govora v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Nazaj v Bralnik</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Skrij kazalo</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Kazalo</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Najdi</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Ustavi branje</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Beri na glas</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Besedilo in stran</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Odstrani zaznamek</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Zaznamuj to stran</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Več</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Preberi na glas</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Beri na glas od tu</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Naslednja stran</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Prejšnja stran</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Mesto v knjigi</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Konec</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Do konca poglavja 1 minuta</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Do konca poglavja %n minuta</numerusform>
+                <numerusform>Do konca poglavja %n minuti</numerusform>
+                <numerusform>Do konca poglavja %n minute</numerusform>
+                <numerusform>Do konca poglavja %n minut</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Nazaj, kjer ste bili</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Najdi v tej knjigi</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Datoteke ni bilo mogoče najti.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Ta strip ima geslo. Najprej ga razširite s programom Arhivi.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Ta strip je poškodovan ali v njem ni strani.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Ena stran</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Dve strani</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>Z leve proti desni</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>Z desne proti levi</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Vse strani</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Zapusti celozaslonski način</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Celoten zaslon</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Prilagodi stran</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Nazaj v Bralnik</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Več</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Stran %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Ta stran je poškodovana.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Naslednja stran</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Prejšnja stran</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Strani %1 in %2 od %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Stran %1 od %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Mesto v stripu</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +324,144 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Vaše datoteke</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Bralnik</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Iskanje</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Naslov, avtor ali ime datoteke</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Odpri datoteko</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Nadaljuj branje: %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Nadaljuj branje</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Stran %1 od %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Vse</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Knjige</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Stripi</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Tu se s tem nič ne ujema.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Knjig še ni. Odprite kakšno ali jo shranite med Dokumente ali Prenose.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Stripov še ni. Odprite kakšnega ali ga shranite med Dokumente ali Prenose.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Dokumentov še ni. Tisti, ki jih odprete, se hranijo tukaj.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Te datoteke ni bilo mogoče odpreti</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Odprite PDF, knjigo ali strip</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Ali spustite datoteko sem.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Knjiga, prebrana</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Knjiga, prebrano %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Knjižna</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Strip, prebran</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Strip, stran %1 od %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Strip</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Strip, 1 stran</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Strip, %n stran</numerusform>
+                <numerusform>Strip, %n strani</numerusform>
+                <numerusform>Strip, %n strani</numerusform>
+                <numerusform>Strip, %n strani</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 stran</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n stran</numerusform>
+                <numerusform>%1, %n strani</numerusform>
+                <numerusform>%1, %n strani</numerusform>
+                <numerusform>%1, %n strani</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Ta PDF nima obrazca za izpolnjevanje. Namesto tega uporabite Besedilo za tipkanje nanj.</translation>
@@ -203,32 +627,12 @@
             <translation>Ta PDF je zaščiten z geslom</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Tega PDF-ja ni bilo mogoče odpreti</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Odprite PDF za branje, izpolnjevanje ali podpisovanje</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Vnesite ga, da si ogledate strani.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Ali pa ga spustite sem.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Vnesite geslo</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Odpri PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Nedavno</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +726,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Branje na glas ni moglo zagnati govora v tem računalniku.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Bralnik</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Nazaj v Bralnik</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Odpri v novem oknu</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Odstrani s seznama</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Odpiranje</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Odpri datoteko</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Datoteke ni bilo mogoče najti.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Za prikaz datoteke DVI so potrebne pisave sistema TeX. Namestite TeX Live in jo znova odprite.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Datoteka je poškodovana ali pa je vrste, ki je Bralnik ne pozna.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +800,6 @@
             <translation>Datoteke ni bilo mogoče najti.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF ne more pisati v to mapo. Poskusite jo shraniti drugam, na primer v Dokumenti.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF-ja ni bilo mogoče zapisati.</translation>
         </message>
@@ -387,6 +826,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Tiskalnika ni bilo mogoče doseči.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Datoteka je poškodovana ali pa je vrste, ki je Bralnik ne pozna.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Bralnik ne more pisati v to mapo. Shranite drugam, na primer med Dokumente.</translation>
         </message>
     </context>
     <context>
@@ -589,10 +1036,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Odstrani s seznama</translation>
+            <source>Everything Reader opens</source>
+            <translation>Vse, kar odpre Bralnik</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>Datoteke PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Knjige</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Stripi</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Vse datoteke (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Datoteka je poškodovana ali pa je vrste, ki je Bralnik ne pozna.</translation>
         </message>
     </context>
     <context>

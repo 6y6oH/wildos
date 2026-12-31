@@ -24078,10 +24078,6 @@
             <translation>回転して向きを変える</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF のページ</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>タップして右クリック</translation>
         </message>
@@ -24164,6 +24160,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>4 本指でタップ</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>リーダーのページ操作</translation>
         </message>
     </context>
     <context>

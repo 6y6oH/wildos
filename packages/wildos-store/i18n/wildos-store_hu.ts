@@ -1156,14 +1156,6 @@
             <translation>Levelek, naptár és személyek.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Olvasás, kitöltés és aláírás.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Rögzítés</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>A telefonja SMS-ei ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Olvasó</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Könyvek, képregények és PDF-ek.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Képek</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Fényképei, szerkesztéssel és importálással.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Lemezek</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Mi van a meghajtóin, és hely a módosításhoz.</translation>
         </message>
     </context>
     <context>

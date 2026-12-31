@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="bn">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>সূচিপত্র</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>বুকমার্ক</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>বুকমার্ক করুন</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>বুকমার্ক সরান</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>লেখার আকার</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>ছোট লেখা</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>বড় লেখা</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>ফন্ট</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>বইয়ের</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>সাধারণ</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>স্পষ্ট</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>লাইনের ফাঁক</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>স্বাভাবিক</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>চওড়া</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>একটি</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>দুটি</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>কাগজ</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>সাদা</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>উষ্ণ</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>গাঢ়</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>বড় লেখা</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>ছোট লেখা</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>কপি করুন</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>এখান থেকে জোরে পড়ার আর কিছু নেই।</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>জোরে পড়ার জন্য এই পিসিতে কথা বলা শুরু করা যায়নি।</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>রিডারে ফিরুন</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>সূচিপত্র লুকান</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>সূচিপত্র</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>খুঁজুন</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>পড়া থামান</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>জোরে পড়ুন</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>লেখা ও পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>বুকমার্ক সরান</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>এই পৃষ্ঠা বুকমার্ক করুন</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>আরও</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>এটি জোরে পড়ুন</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>এখান থেকে জোরে পড়ুন</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>পরের পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>আগের পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>বইয়ে অবস্থান</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>সমাপ্ত</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>এই অধ্যায়ে 1 মিনিট বাকি</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>এই অধ্যায়ে %n মিনিট বাকি</numerusform>
+                <numerusform>এই অধ্যায়ে %n মিনিট বাকি</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>আগের জায়গায় ফিরুন</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>এই বইয়ে খুঁজুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>ফাইলটি খুঁজে পাওয়া যায়নি।</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>এই কমিকে পাসওয়ার্ড আছে। আগে আর্কাইভ দিয়ে খুলে বের করুন।</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>কমিকটি নষ্ট, অথবা এতে কোনো পৃষ্ঠা নেই।</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>এক পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>দুই পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>বাম থেকে ডানে</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>ডান থেকে বামে</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>সব পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>ফুল স্ক্রিন থেকে বেরিয়ে আসুন</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>পুরো স্ক্রিন</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>পুরো পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>রিডারে ফিরুন</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>আরও</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>পৃষ্ঠা %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>এই পৃষ্ঠাটি নষ্ট।</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>পরের পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>আগের পৃষ্ঠা</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>%3টির মধ্যে পৃষ্ঠা %1 ও %2</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%2টির মধ্যে পৃষ্ঠা %1</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>কমিকে অবস্থান</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>আপনার ফাইল</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>রিডার</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>অনুসন্ধান</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>শিরোনাম, লেখক বা ফাইলের নাম</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>ফাইল খুলুন</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>%1 পড়া চালিয়ে যান</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>পড়া চালিয়ে যান</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%2টির মধ্যে পৃষ্ঠা %1</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1। %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>সব</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>বই</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>কমিক</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ডকুমেন্ট</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>এখানে এর সাথে মিলে এমন কিছু নেই।</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>এখনও কোনো বই নেই। একটি খুলুন, বা ডকুমেন্ট বা ডাউনলোডে রাখুন।</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>এখনও কোনো কমিক নেই। একটি খুলুন, বা ডকুমেন্ট বা ডাউনলোডে রাখুন।</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>এখনও কোনো ডকুমেন্ট নেই। আপনি যেগুলো খোলেন সেগুলো এখানে থাকে।</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>ফাইলটি খোলা যায়নি</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>একটি PDF, বই বা কমিক খুলুন</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>অথবা এখানে টেনে ছাড়ুন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>বই, পড়া শেষ</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>বই, %1% পড়া</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>বইয়ের</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>কমিক, পড়া শেষ</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>কমিক, %2টির মধ্যে পৃষ্ঠা %1</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>কমিক</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>কমিক, 1টি পৃষ্ঠা</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>কমিক, %nটি পৃষ্ঠা</numerusform>
+                <numerusform>কমিক, %nটি পৃষ্ঠা</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1টি পৃষ্ঠা</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %nটি পৃষ্ঠা</numerusform>
+                <numerusform>%1, %nটি পৃষ্ঠা</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>এই PDF-এ পূরণ করার কোনো ফর্ম নেই। এর পরিবর্তে লিখতে টেক্সট ব্যবহার করুন।</translation>
@@ -203,32 +621,12 @@
             <translation>এই PDF-এ পাসওয়ার্ড আছে</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>ওই PDF খোলা যায়নি</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>পড়তে, পূরণ করতে বা স্বাক্ষর করতে একটি PDF খুলুন</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>পৃষ্ঠাগুলি দেখতে এটি টাইপ করুন।</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>অথবা একটি এখানে ছেড়ে দিন।</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>পাসওয়ার্ড টাইপ করুন</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>একটি PDF খুলুন</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>সাম্প্রতিক</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +720,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>জোরে পড়ার জন্য এই পিসিতে কথা বলা শুরু করা যায়নি।</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>রিডার</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>রিডারে ফিরুন</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>নতুন উইন্ডোতে খুলুন</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>তালিকা থেকে সরান</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>ফাইল খুলুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>ফাইলটি খুঁজে পাওয়া যায়নি।</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>DVI ফাইল দেখাতে TeX-এর নিজের ফন্ট লাগে। TeX Live ইনস্টল করে আবার খুলুন।</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>ফাইলটি নষ্ট, অথবা রিডার এই ধরনের ফাইল চেনে না।</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +794,6 @@
             <translation>ফাইলটি খুঁজে পাওয়া যায়নি।</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF ওই ফোল্ডারে লিখতে পারছে না। অন্য কোথাও, যেমন ডকুমেন্টে সংরক্ষণ করার চেষ্টা করুন।</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF লেখা যায়নি।</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>প্রিন্টারের নাগাল পাওয়া যায়নি।</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>ফাইলটি নষ্ট, অথবা রিডার এই ধরনের ফাইল চেনে না।</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>রিডার ওই ফোল্ডারে লিখতে পারে না। অন্য কোথাও, যেমন ডকুমেন্টে, সংরক্ষণ করে দেখুন।</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>তালিকা থেকে সরান</translation>
+            <source>Everything Reader opens</source>
+            <translation>রিডার যা যা খোলে</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF ফাইল</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>বই</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>কমিক</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>সব ফাইল (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>ফাইলটি নষ্ট, অথবা রিডার এই ধরনের ফাইল চেনে না।</translation>
         </message>
     </context>
     <context>

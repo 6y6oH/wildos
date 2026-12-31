@@ -1150,6 +1150,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>هل تريد تنزيل هذا المتصفح من الشركة المطوّرة له وتثبيته؟</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>هل تسمح لتطبيق الأقراص بقراءة ما على محركات الأقراص؟</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>هل تريد إجراء التغييرات التي وافقت عليها في تطبيق الأقراص؟</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

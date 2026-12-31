@@ -24093,10 +24093,6 @@
             <translation>ঘোরাতে মোচড় দিন</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF-এর পৃষ্ঠা</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>ডান ক্লিকের জন্য ট্যাপ করুন</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>চার আঙুলে ট্যাপ</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>রিডারে পৃষ্ঠা</translation>
         </message>
     </context>
     <context>

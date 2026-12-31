@@ -24093,10 +24093,6 @@
             <translation>Iikot para mag-rotate</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Mga pahina sa PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>I-tap para mag-right-click</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Four-finger tap</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Mga pahina sa Reader</translation>
         </message>
     </context>
     <context>

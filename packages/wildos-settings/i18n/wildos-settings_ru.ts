@@ -24108,10 +24108,6 @@
             <translation>Поворот для вращения</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Страницы в PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Касание для щелчка правой кнопкой</translation>
         </message>
@@ -24194,6 +24190,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Касание четырьмя пальцами</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Страницы в Читалке</translation>
         </message>
     </context>
     <context>

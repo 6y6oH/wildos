@@ -79,6 +79,10 @@ QtObject {
     function noteWord(note) {
         return note === "new" ? qsTr("New") : note === "resized" ? qsTr("Resized") : note === "erased" ? qsTr("Erased") : note === "renamed" ? qsTr("Renamed") : "";
     }
+    function leftAlone(why) {
+        return why === "set" ? qsTr("This is one part of a volume spread over several drives, so it can't be changed on its own.")
+            : qsTr("Something else on this PC is using this, such as a virtual machine, so it has to stay as it is.");
+    }
     // Why nothing can be done to a volume, or how full it is.
     function volumeLine(volume) {
         switch (volume.why) {
@@ -86,8 +90,8 @@ QtObject {
         case "system": return volume.places.includes("/") || volume.places.length === 0
             ? qsTr("Wild OS is running from here, so it can't be changed right now. To resize it, start your PC from a Wild OS USB stick.")
             : qsTr("Wild OS is using this, so it can't be changed right now.");
-        case "held": return qsTr("Something else on this PC is using this, such as a virtual machine, so it has to stay as it is.");
-        case "set": return qsTr("This is one part of a volume spread over several drives, so it can't be changed on its own.");
+        case "held":
+        case "set": return leftAlone(volume.why);
         case "table": return qsTr("This drive is laid out in a way Disks doesn't know, so its volumes have to stay as they are.");
         }
         if (volume.used >= 0) {
@@ -138,6 +142,15 @@ QtObject {
                 : qsTr("Done");
         case "failed": return reason(step);
         default: return Disks.state === "failed" ? qsTr("Not started") : qsTr("Waiting");
+        }
+    }
+    // What a step had done before it failed.
+    function partly(step) {
+        switch (step.partly) {
+        case "erased": return qsTr("What was on it has already been erased.");
+        case "made": return qsTr("The new volume is there, but it isn't ready to use yet.");
+        case "resized": return qsTr("It was only partly resized. Your files are still on it.");
+        default: return "";
         }
     }
     function reason(step) {

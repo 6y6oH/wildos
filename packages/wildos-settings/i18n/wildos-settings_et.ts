@@ -24093,10 +24093,6 @@
             <translation>Keera pööramiseks</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Lehed PDF-is</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Puuduta paremklõpsuks</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Nelja sõrme puudutus</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Leheküljed Lugejas</translation>
         </message>
     </context>
     <context>

@@ -24093,10 +24093,6 @@
             <translation>சுழற்ற திருப்பு</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF இல் பக்கங்கள்</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>வலது கிளிக் செய்யத் தட்டு</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>நான்கு விரல் தட்டு</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>வாசிப்பானில் பக்கங்கள்</translation>
         </message>
     </context>
     <context>

@@ -21,7 +21,7 @@ UI.Dialog {
     title: working ? qsTr("Making your changes") : refused ? qsTr("Nothing was changed") : failed ? (anyDone ? qsTr("Not everything was changed") : qsTr("That didn't work")) : qsTr("All done")
     text: working ? qsTr("Don't turn off your PC or unplug the drive.")
         : refused ? qsTr("%1. Your drives are as they were.").arg(broken ? Words.reason(broken) : "")
-        : failed ? qsTr("It stopped at the first thing that went wrong, and nothing after that was started.") : ""
+        : failed ? [Words.partly(broken), qsTr("It stopped at the first thing that went wrong, and nothing after that was started.")].join(" ").trim() : ""
     onClosed: Disks.finish()
 
     ColumnLayout {

@@ -1156,14 +1156,6 @@
             <translation>मेल, कॅलेंडर आणि लोक.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>वाचा, भरा आणि सही करा.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>कॅप्चर</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>तुमच्या फोनमधील मजकूर संदेश या PC वर.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>वाचक</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>पुस्तके, कॉमिक्स आणि PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>चित्रे</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>तुमचे फोटो, संपादन आणि इंपोर्टसह.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>डिस्क</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>तुमच्या ड्राइव्हवर काय आहे, आणि ते बदलण्याची सोय.</translation>
         </message>
     </context>
     <context>

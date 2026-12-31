@@ -1156,14 +1156,6 @@
             <translation>Mel, kalendar dan orang.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Baca, isi dan tandatangan.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Tangkapan</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>SMS telefon anda pada PC ini.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Pembaca</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Buku, komik dan PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Foto anda, dengan penyuntingan dan import.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Cakera</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Kandungan pemacu anda, dan ruang untuk mengubahnya.</translation>
         </message>
     </context>
     <context>

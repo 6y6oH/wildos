@@ -564,10 +564,6 @@
             <translation>Uložit jako obrázky</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Otevřít v PDF a podepsat</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Ukládání…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Neukládat</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Otevřít ve Čtečce a podepsat</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF se nepodařilo uložit do %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Uloženo do %1 a otevřeno v PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Uloženo do %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Obrázky se nepodařilo uložit do %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Uloženo do %1 a otevřeno ve Čtečce</translation>
         </message>
     </context>
     <context>

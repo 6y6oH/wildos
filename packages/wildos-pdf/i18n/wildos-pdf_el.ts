@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="el">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Περιεχόμενα</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Σελιδοδείκτες</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Σελιδοδείκτης</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Αφαίρεση σελιδοδείκτη</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Μέγεθος κειμένου</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Μικρότερο κείμενο</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Μεγαλύτερο κείμενο</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Γραμματοσειρά</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Βιβλίου</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Απλή</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Ευανάγνωστη</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Διάστιχο</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Κανονικό</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Πλατύ</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Σελίδες</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Μία</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Δύο</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Χαρτί</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Λευκό</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Ζεστό</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Σκούρο</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Μεγαλύτερο κείμενο</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Μικρότερο κείμενο</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Αντιγραφή</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Δεν έμεινε τίποτα για ανάγνωση φωναχτά από εδώ.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Η ανάγνωση φωναχτά δεν μπόρεσε να ξεκινήσει την ομιλία σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Πίσω στον Αναγνώστη</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Απόκρυψη περιεχομένων</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Περιεχόμενα</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Εύρεση</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Διακοπή ανάγνωσης</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ανάγνωση φωναχτά</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Κείμενο και σελίδα</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Αφαίρεση σελιδοδείκτη</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Σελιδοδείκτης σε αυτή τη σελίδα</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Περισσότερα</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Ανάγνωση αυτού φωναχτά</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Ανάγνωση φωναχτά από εδώ</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Επόμενη σελίδα</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Προηγούμενη σελίδα</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Θέση στο βιβλίο</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Τέλος</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Απομένει 1 λεπτό σε αυτό το κεφάλαιο</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Απομένει %n λεπτό σε αυτό το κεφάλαιο</numerusform>
+                <numerusform>Απομένουν %n λεπτά σε αυτό το κεφάλαιο</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Πίσω εκεί που ήσασταν</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Εύρεση σε αυτό το βιβλίο</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Δεν ήταν δυνατή η εύρεση του αρχείου.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Αυτό το κόμικ έχει κωδικό. Αποσυμπιέστε το πρώτα με την Αρχειοθήκη.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Αυτό το κόμικ είναι κατεστραμμένο ή δεν έχει σελίδες.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Μία σελίδα</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Δύο σελίδες</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>Αριστερά προς δεξιά</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>Δεξιά προς αριστερά</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Όλες οι σελίδες</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Έξοδος από πλήρη οθόνη</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Πλήρης οθόνη</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Προσαρμογή σελίδας</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Πίσω στον Αναγνώστη</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Περισσότερα</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Σελίδα %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Αυτή η σελίδα είναι κατεστραμμένη.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Επόμενη σελίδα</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Προηγούμενη σελίδα</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Σελίδες %1 και %2 από %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Σελίδα %1 από %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Θέση στο κόμικ</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Τα αρχεία σας</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Αναγνώστης</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Αναζήτηση</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Τίτλος, συγγραφέας ή όνομα αρχείου</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Άνοιγμα αρχείου</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Συνέχεια ανάγνωσης του %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Συνέχεια ανάγνωσης</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Σελίδα %1 από %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Όλα</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Βιβλία</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Κόμικς</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Έγγραφα</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Τίποτα εδώ δεν ταιριάζει.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Δεν υπάρχουν βιβλία ακόμα. Ανοίξτε ένα ή βάλτε το στα Έγγραφα ή στις Λήψεις.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Δεν υπάρχουν κόμικς ακόμα. Ανοίξτε ένα ή βάλτε το στα Έγγραφα ή στις Λήψεις.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Δεν υπάρχουν έγγραφα ακόμα. Όσα ανοίγετε διατηρούνται εδώ.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Δεν ήταν δυνατό να ανοίξει αυτό το αρχείο</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Ανοίξτε ένα PDF, ένα βιβλίο ή ένα κόμικ</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Ή αφήστε ένα εδώ.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Βιβλίο, ολοκληρώθηκε</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Βιβλίο, διαβάστηκε το %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Βιβλίου</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Κόμικ, ολοκληρώθηκε</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Κόμικ, σελίδα %1 από %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Κόμικ</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Κόμικ, 1 σελίδα</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Κόμικ, %n σελίδα</numerusform>
+                <numerusform>Κόμικ, %n σελίδες</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 σελίδα</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n σελίδα</numerusform>
+                <numerusform>%1, %n σελίδες</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Αυτό το PDF δεν έχει φόρμα για συμπλήρωση. Χρησιμοποιήστε το Κείμενο για να πληκτρολογήσετε πάνω του.</translation>
@@ -203,32 +621,12 @@
             <translation>Αυτό το PDF έχει κωδικό πρόσβασης</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Δεν ήταν δυνατό το άνοιγμα αυτού του PDF</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Ανοίξτε ένα PDF για να το διαβάσετε, να το συμπληρώσετε ή να το υπογράψετε</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Πληκτρολογήστε το για να δείτε τις σελίδες.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Ή σύρετε ένα εδώ.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Πληκτρολογήστε τον κωδικό πρόσβασης</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Άνοιγμα PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Πρόσφατα</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +720,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Η ανάγνωση φωναχτά δεν μπόρεσε να ξεκινήσει την ομιλία σε αυτόν τον υπολογιστή.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Αναγνώστης</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Πίσω στον Αναγνώστη</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Άνοιγμα σε νέο παράθυρο</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Κατάργηση από τη λίστα</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Άνοιγμα αρχείου</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Δεν ήταν δυνατή η εύρεση του αρχείου.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Ένα αρχείο DVI χρειάζεται τις γραμματοσειρές του TeX για να εμφανιστεί. Εγκαταστήστε το TeX Live και ανοίξτε το ξανά.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Αυτό το αρχείο είναι κατεστραμμένο ή ο Αναγνώστης δεν γνωρίζει το είδος του.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +794,6 @@
             <translation>Δεν ήταν δυνατή η εύρεση του αρχείου.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Το PDF δεν μπορεί να γράψει σε αυτόν τον φάκελο. Δοκιμάστε να το αποθηκεύσετε αλλού, όπως στα Έγγραφα.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>Δεν ήταν δυνατή η εγγραφή του PDF.</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Δεν ήταν δυνατή η επικοινωνία με τον εκτυπωτή.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Αυτό το αρχείο είναι κατεστραμμένο ή ο Αναγνώστης δεν γνωρίζει το είδος του.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Ο Αναγνώστης δεν μπορεί να γράψει σε αυτόν τον φάκελο. Δοκιμάστε να το αποθηκεύσετε αλλού, όπως στα Έγγραφα.</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Κατάργηση από τη λίστα</translation>
+            <source>Everything Reader opens</source>
+            <translation>Όλα όσα ανοίγει ο Αναγνώστης</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>Αρχεία PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Βιβλία</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Κόμικς</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Όλα τα αρχεία (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Αυτό το αρχείο είναι κατεστραμμένο ή ο Αναγνώστης δεν γνωρίζει το είδος του.</translation>
         </message>
     </context>
     <context>

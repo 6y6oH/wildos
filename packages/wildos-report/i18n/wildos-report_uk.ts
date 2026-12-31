@@ -498,10 +498,6 @@
             <translation>Віддалений доступ</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>Примітки</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>Повідомлення</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Читалка</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Зображення</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Диски</translation>
         </message>
     </context>
     <context>

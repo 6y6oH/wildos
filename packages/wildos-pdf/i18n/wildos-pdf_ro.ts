@@ -2,6 +2,296 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ro">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Cuprins</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Semne de carte</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Semn de carte</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Eliminare semn de carte</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Dimensiune text</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Text mai mic</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Text mai mare</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Carte</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Simplu</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Clar</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Spațiere rânduri</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Normală</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Largă</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Pagini</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Una</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Două</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Hârtie</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Alb</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Sepia</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Întunecat</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Text mai mare</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Text mai mic</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Copiere</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>De aici nu mai e nimic de citit cu voce tare.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Citirea cu voce tare nu a putut porni vorbirea pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Înapoi la Cititor</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Ascundere cuprins</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Cuprins</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Găsire</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Oprește citirea</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Citește cu voce tare</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Text și pagină</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Eliminare semn de carte</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Semn de carte aici</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Mai multe</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Citește asta cu voce tare</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Citește cu voce tare de aici</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Pagina următoare</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Pagina anterioară</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Poziția în carte</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Sfârșit</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>1 minut rămas din acest capitol</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>%n minut rămas din acest capitol</numerusform>
+                <numerusform>%n minute rămase din acest capitol</numerusform>
+                <numerusform>%n de minute rămase din acest capitol</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Înapoi unde erați</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Găsire în această carte</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Fișierul nu a fost găsit.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Această bandă desenată are parolă. Dezarhivați-o mai întâi cu Archive.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Această bandă desenată este deteriorată sau nu are pagini.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>O pagină</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Două pagini</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>De la stânga la dreapta</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>De la dreapta la stânga</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Toate paginile</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Ieșire din ecran complet</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Ecran complet</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Potrivire pe pagină</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Înapoi la Cititor</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Mai multe</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Pagina %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Această pagină este deteriorată.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Pagina următoare</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Pagina anterioară</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Paginile %1 și %2 din %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Pagina %1 din %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Poziția în bandă</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +323,142 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Fișierele dvs.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Cititor</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Căutare</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Titlu, autor sau nume de fișier</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Deschidere fișier</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Continuați lectura: %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Continuare lectură</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Pagina %1 din %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Toate</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Cărți</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Benzi desenate</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documente</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Nimic de aici nu se potrivește.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Nicio carte încă. Deschideți una sau puneți-o în Documente sau Descărcări.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Nicio bandă desenată încă. Deschideți una sau puneți-o în Documente sau Descărcări.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Niciun document încă. Cele pe care le deschideți se păstrează aici.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Fișierul nu a putut fi deschis</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Deschideți un PDF, o carte sau o bandă desenată</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Sau trageți unul aici.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Carte, terminată</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Carte, citită %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Carte</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Bandă desenată, terminată</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Bandă desenată, pagina %1 din %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Bandă desenată</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Bandă desenată, 1 pagină</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Bandă desenată, %n pagină</numerusform>
+                <numerusform>Bandă desenată, %n pagini</numerusform>
+                <numerusform>Bandă desenată, %n de pagini</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 pagină</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n pagină</numerusform>
+                <numerusform>%1, %n pagini</numerusform>
+                <numerusform>%1, %n de pagini</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Acest PDF nu are formular de completat. Utilizați în schimb Text pentru a scrie pe el.</translation>
@@ -203,32 +624,12 @@
             <translation>Acest PDF are parolă</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Acel PDF nu a putut fi deschis</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Deschideți un PDF pentru a-l citi, completa sau semna</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Tastați-o pentru a vedea paginile.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Sau trageți unul aici.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Tastați parola</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Deschidere PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Recente</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +723,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Citirea cu voce tare nu a putut porni vorbirea pe acest PC.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Cititor</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Înapoi la Cititor</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Deschidere într-o fereastră nouă</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Eliminare din listă</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Se deschide</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Deschidere fișier</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Fișierul nu a fost găsit.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Un fișier DVI are nevoie de fonturile TeX ca să fie afișat. Instalați TeX Live, apoi deschideți-l din nou.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Acest fișier este deteriorat sau e de un tip pe care Cititor nu îl cunoaște.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +797,6 @@
             <translation>Fișierul nu a fost găsit.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF nu poate scrie în acel folder. Încercați să-l salvați în altă parte, de exemplu în Documente.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF-ul nu a putut fi scris.</translation>
         </message>
@@ -387,6 +823,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Imprimanta nu a putut fi accesată.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Acest fișier este deteriorat sau e de un tip pe care Cititor nu îl cunoaște.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Cititor nu poate scrie în acel folder. Încercați să salvați în alt loc, de exemplu în Documente.</translation>
         </message>
     </context>
     <context>
@@ -587,10 +1031,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Eliminare din listă</translation>
+            <source>Everything Reader opens</source>
+            <translation>Tot ce deschide Cititor</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>Fișiere PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Cărți</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Benzi desenate</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Toate fișierele (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Acest fișier este deteriorat sau e de un tip pe care Cititor nu îl cunoaște.</translation>
         </message>
     </context>
     <context>

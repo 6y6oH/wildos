@@ -24078,10 +24078,6 @@
             <translation>Döndürmek için çevir</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF'deki sayfalar</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Sağ tık için dokun</translation>
         </message>
@@ -24164,6 +24160,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Dört parmakla dokunma</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Okuyucu'da sayfalar</translation>
         </message>
     </context>
     <context>

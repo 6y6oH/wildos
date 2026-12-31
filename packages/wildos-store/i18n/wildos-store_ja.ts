@@ -1156,14 +1156,6 @@
             <translation>メール、予定表、連絡先。</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>閲覧、入力、署名。</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>キャプチャ</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>スマートフォンの SMS をこの PC で。</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>リーダー</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>本、コミック、PDF。</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ピクチャ</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>写真の閲覧、編集、取り込み。</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>ディスク</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>ドライブの中身の確認と、容量の調整。</translation>
         </message>
     </context>
     <context>

@@ -5,634 +5,634 @@
         <name>CropBox</name>
         <message>
             <source>The part to keep. Arrow keys move it, with Shift they change its size.</source>
-            <translation type="unfinished" />
+            <translation>Ang bahaging ititira. Igagalaw ito ng mga arrow key, at binabago ang laki kapag may Shift.</translation>
         </message>
     </context>
     <context>
         <name>DetailsPanel</name>
         <message>
             <source>Details</source>
-            <translation type="unfinished" />
+            <translation>Mga detalye</translation>
         </message>
         <message>
             <source>When the file was last changed</source>
-            <translation type="unfinished" />
+            <translation>Kung kailan huling binago ang file</translation>
         </message>
         <message>
             <source>Show in Files</source>
-            <translation type="unfinished" />
+            <translation>Ipakita sa Mga File</translation>
         </message>
         <message>
             <source>This picture says where it was taken</source>
-            <translation type="unfinished" />
+            <translation>Nakasaad sa larawang ito kung saan ito kinunan</translation>
         </message>
         <message>
             <source>No location in this picture</source>
-            <translation type="unfinished" />
+            <translation>Walang lokasyon sa larawang ito</translation>
         </message>
         <message>
             <source>Anyone you send it to can read that.</source>
-            <translation type="unfinished" />
+            <translation>Mababasa iyan ng sinumang padadalhan mo nito.</translation>
         </message>
         <message>
             <source>Remove the location</source>
-            <translation type="unfinished" />
+            <translation>Alisin ang lokasyon</translation>
         </message>
     </context>
     <context>
         <name>EditView</name>
         <message>
             <source>Free</source>
-            <translation type="unfinished" />
+            <translation>Malaya</translation>
         </message>
         <message>
             <source>Original</source>
-            <translation type="unfinished" />
+            <translation>Orihinal</translation>
         </message>
         <message>
             <source>Square</source>
-            <translation type="unfinished" />
+            <translation>Parisukat</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pen</translation>
         </message>
         <message>
             <source>Arrow</source>
-            <translation type="unfinished" />
+            <translation>Arrow</translation>
         </message>
         <message>
             <source>Box</source>
-            <translation type="unfinished" />
+            <translation>Kahon</translation>
         </message>
         <message>
             <source>Text</source>
-            <translation type="unfinished" />
+            <translation>Teksto</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished" />
+            <translation>Itago</translation>
         </message>
         <message>
             <source>Red eye</source>
-            <translation type="unfinished" />
+            <translation>Pulang mata</translation>
         </message>
         <message>
             <source>Red</source>
-            <translation type="unfinished" />
+            <translation>Pula</translation>
         </message>
         <message>
             <source>Yellow</source>
-            <translation type="unfinished" />
+            <translation>Dilaw</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished" />
+            <translation>Berde</translation>
         </message>
         <message>
             <source>Blue</source>
-            <translation type="unfinished" />
+            <translation>Asul</translation>
         </message>
         <message>
             <source>White</source>
-            <translation type="unfinished" />
+            <translation>Puti</translation>
         </message>
         <message>
             <source>Black</source>
-            <translation type="unfinished" />
+            <translation>Itim</translation>
         </message>
         <message>
             <source>Back</source>
-            <translation type="unfinished" />
+            <translation>Bumalik</translation>
         </message>
         <message>
             <source>Undo</source>
-            <translation type="unfinished" />
+            <translation>I-undo</translation>
         </message>
         <message>
             <source>What to change</source>
-            <translation type="unfinished" />
+            <translation>Ano ang babaguhin</translation>
         </message>
         <message>
             <source>Crop</source>
-            <translation type="unfinished" />
+            <translation>I-crop</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Liwanag</translation>
         </message>
         <message>
             <source>Draw</source>
-            <translation type="unfinished" />
+            <translation>Mag-draw</translation>
         </message>
         <message>
             <source>Shape</source>
-            <translation type="unfinished" />
+            <translation>Hugis</translation>
         </message>
         <message>
             <source>Straighten</source>
-            <translation type="unfinished" />
+            <translation>Ituwid</translation>
         </message>
         <message>
             <source>Angle</source>
-            <translation type="unfinished" />
+            <translation>Anggulo</translation>
         </message>
         <message>
             <source>Turn</source>
-            <translation type="unfinished" />
+            <translation>Ipihit</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>I-rotate</translation>
         </message>
         <message>
             <source>Flip</source>
-            <translation type="unfinished" />
+            <translation>Baligtarin</translation>
         </message>
         <message>
             <source>Brightness</source>
-            <translation type="unfinished" />
+            <translation>Liwanag</translation>
         </message>
         <message>
             <source>Contrast</source>
-            <translation type="unfinished" />
+            <translation>Contrast</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished" />
+            <translation>Kulay</translation>
         </message>
         <message>
             <source>Warmth</source>
-            <translation type="unfinished" />
+            <translation>Init ng kulay</translation>
         </message>
         <message>
             <source>Reset all four</source>
-            <translation type="unfinished" />
+            <translation>I-reset ang apat</translation>
         </message>
         <message>
             <source>Drag over anything private. It is blocked out for good in the saved picture.</source>
-            <translation type="unfinished" />
+            <translation>I-drag sa anumang pribado. Tuluyan itong tatakpan sa na-save na larawan.</translation>
         </message>
         <message>
             <source>Click on each red eye.</source>
-            <translation type="unfinished" />
+            <translation>I-click ang bawat pulang mata.</translation>
         </message>
         <message>
             <source>This kind of file can't be written over. Your changes go in a copy.</source>
-            <translation type="unfinished" />
+            <translation>Hindi mapapatungan ang ganitong uri ng file. Mapupunta sa kopya ang mga pagbabago mo.</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation type="unfinished" />
+            <translation>I-save</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation type="unfinished" />
+            <translation>Mag-save ng kopya</translation>
         </message>
         <message>
             <source>Save your changes?</source>
-            <translation type="unfinished" />
+            <translation>I-save ang mga pagbabago mo?</translation>
         </message>
         <message>
             <source>The picture has changes that aren't saved yet.</source>
-            <translation type="unfinished" />
+            <translation>May mga pagbabago sa larawan na hindi pa nase-save.</translation>
         </message>
         <message>
             <source>Don't save</source>
-            <translation type="unfinished" />
+            <translation>Huwag i-save</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Kanselahin</translation>
         </message>
     </context>
     <context>
         <name>ImageFile</name>
         <message>
             <source>This picture is damaged or isn't a kind Pictures can open.</source>
-            <translation type="unfinished" />
+            <translation>Sira ang larawang ito o hindi ito uri na kayang buksan ng Mga Larawan.</translation>
         </message>
         <message>
             <source>This picture isn't there any more.</source>
-            <translation type="unfinished" />
+            <translation>Wala na roon ang larawang ito.</translation>
         </message>
         <message>
             <source>Pictures can't write this kind of file.</source>
-            <translation type="unfinished" />
+            <translation>Hindi makakasulat ng ganitong uri ng file ang Mga Larawan.</translation>
         </message>
         <message>
             <source>There is a file with that name already.</source>
-            <translation type="unfinished" />
+            <translation>May file na sa pangalang iyan.</translation>
         </message>
         <message>
             <source>This picture can't be turned.</source>
-            <translation type="unfinished" />
+            <translation>Hindi maiikot ang larawang ito.</translation>
         </message>
         <message>
             <source>This kind of picture can't be written over. Use Edit and Save a copy instead.</source>
-            <translation type="unfinished" />
+            <translation>Hindi mapapatungan ang ganitong uri ng larawan. Gamitin ang I-edit at Mag-save ng kopya.</translation>
         </message>
         <message>
             <source>The location can't be taken out of this kind of file. Save a copy as a JPEG without it from Edit.</source>
-            <translation type="unfinished" />
+            <translation>Hindi maaalis ang lokasyon sa ganitong uri ng file. Mag-save ng JPEG na kopya na wala ito mula sa I-edit.</translation>
         </message>
     </context>
     <context>
         <name>ImportPage</name>
         <message>
             <source>1 picture or video you haven't imported yet.</source>
-            <translation type="unfinished" />
+            <translation>1 larawan o video na hindi mo pa na-import.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures and videos you haven't imported yet.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n larawan at video na hindi mo pa na-import.</numerusform>
+                <numerusform>%n na larawan at video na hindi mo pa na-import.</numerusform>
             </translation>
         </message>
         <message>
             <source>1 picture you haven't imported yet.</source>
-            <translation type="unfinished" />
+            <translation>1 larawan na hindi mo pa na-import.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures you haven't imported yet.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n larawan na hindi mo pa na-import.</numerusform>
+                <numerusform>%n na larawan na hindi mo pa na-import.</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 %2</source>
             <comment>two sentences</comment>
-            <translation type="unfinished" />
+            <translation>%1 %2</translation>
         </message>
         <message>
             <source>The other one is already on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nasa PC na ito ang isa pa.</translation>
         </message>
         <message numerus="yes">
             <source>The other %n are already on this PC.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Nasa PC na ito ang iba pang %n.</numerusform>
+                <numerusform>Nasa PC na ito ang iba pang %n.</numerusform>
             </translation>
         </message>
         <message>
             <source>Select none</source>
-            <translation type="unfinished" />
+            <translation>Huwag piliin lahat</translation>
         </message>
         <message>
             <source>Select all</source>
-            <translation type="unfinished" />
+            <translation>Piliin lahat</translation>
         </message>
         <message>
             <source>Into %1</source>
-            <translation type="unfinished" />
+            <translation>Ilagay sa %1</translation>
         </message>
         <message>
             <source>Delete them from the camera once they are safely copied</source>
-            <translation type="unfinished" />
+            <translation>Burahin sa camera kapag ligtas nang nakopya</translation>
         </message>
         <message>
             <source>Copied %1 of %2. Leave it plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Nakopya ang %1 sa %2. Huwag munang hugutin.</translation>
         </message>
         <message>
             <source>Stop</source>
-            <translation type="unfinished" />
+            <translation>Itigil</translation>
         </message>
         <message>
             <source>Import 1 item</source>
-            <translation type="unfinished" />
+            <translation>Mag-import ng 1 item</translation>
         </message>
         <message numerus="yes">
             <source>Import %n items</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Mag-import ng %n item</numerusform>
+                <numerusform>Mag-import ng %n na item</numerusform>
             </translation>
         </message>
         <message>
             <source>Import 1 picture</source>
-            <translation type="unfinished" />
+            <translation>Mag-import ng 1 larawan</translation>
         </message>
         <message numerus="yes">
             <source>Import %n pictures</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Mag-import ng %n larawan</numerusform>
+                <numerusform>Mag-import ng %n na larawan</numerusform>
             </translation>
         </message>
         <message>
             <source>Looking for new pictures</source>
-            <translation type="unfinished" />
+            <translation>Naghahanap ng mga bagong larawan</translation>
         </message>
         <message>
             <source>The pictures can't be read yet</source>
-            <translation type="unfinished" />
+            <translation>Hindi pa mabasa ang mga larawan</translation>
         </message>
         <message>
             <source>Everything is already on this PC</source>
-            <translation type="unfinished" />
+            <translation>Nasa PC na ito ang lahat</translation>
         </message>
         <message>
             <source>No pictures on this device</source>
-            <translation type="unfinished" />
+            <translation>Walang larawan sa device na ito</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Subukan ulit</translation>
         </message>
     </context>
     <context>
         <name>Importer</name>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Telepono o camera</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Mga Larawan</translation>
         </message>
         <message>
             <source>Unlock the phone, choose to share files if it asks, then try again.</source>
-            <translation type="unfinished" />
+            <translation>I-unlock ang telepono, piliing magbahagi ng mga file kung magtanong ito, saka subukan ulit.</translation>
         </message>
         <message>
             <source>You can't add files to that folder.</source>
-            <translation type="unfinished" />
+            <translation>Hindi ka makakapagdagdag ng file sa folder na iyan.</translation>
         </message>
         <message>
             <source>There isn't enough room on the drive.</source>
-            <translation type="unfinished" />
+            <translation>Kulang ang espasyo sa drive.</translation>
         </message>
         <message>
             <source>%1 was unplugged.</source>
-            <translation type="unfinished" />
+            <translation>Nahugot ang %1.</translation>
         </message>
         <message>
             <source>Some pictures didn't arrive whole.</source>
-            <translation type="unfinished" />
+            <translation>May mga larawang hindi dumating nang buo.</translation>
         </message>
         <message>
             <source>Some copies didn't match and were left out.</source>
-            <translation type="unfinished" />
+            <translation>May mga kopyang hindi tumugma kaya hindi isinama.</translation>
         </message>
     </context>
     <context>
         <name>LibraryPage</name>
         <message>
             <source>Size of the pictures</source>
-            <translation type="unfinished" />
+            <translation>Laki ng mga larawan</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Maghanap</translation>
         </message>
         <message>
             <source>Name, folder or month</source>
-            <translation type="unfinished" />
+            <translation>Pangalan, folder o buwan</translation>
         </message>
         <message>
             <source>Slideshow</source>
-            <translation type="unfinished" />
+            <translation>Slideshow</translation>
         </message>
         <message>
             <source>Nothing found for “%1”</source>
-            <translation type="unfinished" />
+            <translation>Walang nahanap para sa “%1”</translation>
         </message>
         <message>
             <source>Looking for your pictures</source>
-            <translation type="unfinished" />
+            <translation>Hinahanap ang mga larawan mo</translation>
         </message>
         <message>
             <source>No favourites yet</source>
-            <translation type="unfinished" />
+            <translation>Wala pang paborito</translation>
         </message>
         <message>
             <source>No pictures here yet</source>
-            <translation type="unfinished" />
+            <translation>Wala pang larawan dito</translation>
         </message>
         <message>
             <source>Press the heart on a picture and it shows up here.</source>
-            <translation type="unfinished" />
+            <translation>Pindutin ang puso sa isang larawan at lalabas ito rito.</translation>
         </message>
         <message>
             <source>Pictures you save in your Pictures folder show up here. Plug in a phone, a camera or a card to bring some over.</source>
-            <translation type="unfinished" />
+            <translation>Lalabas dito ang mga larawang ise-save mo sa folder mong Mga Larawan. Magsaksak ng telepono, camera o card para makapaglipat.</translation>
         </message>
         <message numerus="yes">
             <source>%n selected</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ang napili</numerusform>
+                <numerusform>%n ang napili</numerusform>
             </translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Ibahagi</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Alisin sa mga paborito</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Gawing paborito</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>I-rotate</translation>
         </message>
         <message>
             <source>Copy to</source>
-            <translation type="unfinished" />
+            <translation>Kopyahin sa</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Ilipat sa Recycle Bin</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation type="unfinished" />
+            <translation>I-clear ang pinili</translation>
         </message>
     </context>
     <context>
         <name>Main</name>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Mga Larawan</translation>
         </message>
         <message>
             <source>%1 - Pictures</source>
-            <translation type="unfinished" />
+            <translation>%1 - Mga Larawan</translation>
         </message>
         <message>
             <source>Favourites</source>
-            <translation type="unfinished" />
+            <translation>Mga paborito</translation>
         </message>
         <message>
             <source>All pictures</source>
-            <translation type="unfinished" />
+            <translation>Lahat ng larawan</translation>
         </message>
         <message>
             <source>Add an email account or turn on Bluetooth to share from here</source>
-            <translation type="unfinished" />
+            <translation>Magdagdag ng email account o i-on ang Bluetooth para makapagbahagi mula rito</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished" />
+            <translation>Buksan</translation>
         </message>
         <message>
             <source>Unselect</source>
-            <translation type="unfinished" />
+            <translation>Alisin ang pili</translation>
         </message>
         <message>
             <source>Select</source>
-            <translation type="unfinished" />
+            <translation>Piliin</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Alisin sa mga paborito</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Gawing paborito</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>I-rotate</translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Ibahagi</translation>
         </message>
         <message>
             <source>Leave full screen</source>
-            <translation type="unfinished" />
+            <translation>Umalis sa full screen</translation>
         </message>
         <message>
             <source>Full screen</source>
-            <translation type="unfinished" />
+            <translation>Buong screen</translation>
         </message>
         <message>
             <source>Slideshow</source>
-            <translation type="unfinished" />
+            <translation>Slideshow</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Kopyahin</translation>
         </message>
         <message>
             <source>Copy to a folder</source>
-            <translation type="unfinished" />
+            <translation>Kopyahin sa folder</translation>
         </message>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>I-resize</translation>
         </message>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>I-print</translation>
         </message>
         <message>
             <source>Show in Files</source>
-            <translation type="unfinished" />
+            <translation>Ipakita sa Mga File</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Ilipat sa Recycle Bin</translation>
         </message>
         <message>
             <source>Undo</source>
-            <translation type="unfinished" />
+            <translation>I-undo</translation>
         </message>
         <message numerus="yes">
             <source>%n imported</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ang na-import</numerusform>
+                <numerusform>%n ang na-import</numerusform>
             </translation>
         </message>
         <message>
             <source>Show</source>
-            <translation type="unfinished" />
+            <translation>Ipakita</translation>
         </message>
         <message>
             <source>1 was copied and checked.</source>
-            <translation type="unfinished" />
+            <translation>1 ang nakopya at nasuri.</translation>
         </message>
         <message numerus="yes">
             <source>%n were copied and checked.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ang nakopya at nasuri.</numerusform>
+                <numerusform>%n ang nakopya at nasuri.</numerusform>
             </translation>
         </message>
         <message>
             <source>1 was not copied, and is still on the device.</source>
-            <translation type="unfinished" />
+            <translation>1 ang hindi nakopya, at nasa device pa rin.</translation>
         </message>
         <message numerus="yes">
             <source>%n were not copied, and are still on the device.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ang hindi nakopya, at nasa device pa rin.</numerusform>
+                <numerusform>%n ang hindi nakopya, at nasa device pa rin.</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>All of them were copied and checked. %n couldn't be deleted from the device.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Nakopya at nasuri ang lahat. %n ang hindi mabura sa device.</numerusform>
+                <numerusform>Nakopya at nasuri ang lahat. %n ang hindi mabura sa device.</numerusform>
             </translation>
         </message>
         <message>
             <source>Remove from Pictures</source>
-            <translation type="unfinished" />
+            <translation>Alisin sa Mga Larawan</translation>
         </message>
         <message>
             <source>Saved as a copy</source>
-            <translation type="unfinished" />
+            <translation>Na-save bilang kopya</translation>
         </message>
         <message>
             <source>Saved</source>
-            <translation type="unfinished" />
+            <translation>Naka-save</translation>
         </message>
         <message>
             <source>The import didn't finish</source>
-            <translation type="unfinished" />
+            <translation>Hindi natapos ang pag-import</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>OK</translation>
         </message>
         <message>
             <source>Add a folder</source>
-            <translation type="unfinished" />
+            <translation>Magdagdag ng folder</translation>
         </message>
         <message>
             <source>Copy to</source>
-            <translation type="unfinished" />
+            <translation>Kopyahin sa</translation>
         </message>
         <message>
             <source>Import into</source>
-            <translation type="unfinished" />
+            <translation>I-import sa</translation>
         </message>
     </context>
     <context>
         <name>PictureEditor</name>
         <message>
             <source>This picture has changed since you opened it. Use Save a copy to keep both.</source>
-            <translation type="unfinished" />
+            <translation>Nagbago na ang larawang ito mula nang buksan mo. Gamitin ang Mag-save ng kopya para pareho silang matira.</translation>
         </message>
         <message>
             <source>%1 (edited)</source>
-            <translation type="unfinished" />
+            <translation>%1 (na-edit)</translation>
         </message>
         <message>
             <source>%1 (edited %2)</source>
-            <translation type="unfinished" />
+            <translation>%1 (na-edit %2)</translation>
         </message>
     </context>
     <context>
@@ -640,454 +640,454 @@
         <message>
             <source>%1, %2</source>
             <comment>a date, then a time</comment>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
         <message>
             <source>%1 × %2</source>
             <comment>width and height of a picture</comment>
-            <translation type="unfinished" />
+            <translation>%1 × %2</translation>
         </message>
         <message>
             <source>%1 megapixels</source>
-            <translation type="unfinished" />
+            <translation>%1 megapixel</translation>
         </message>
         <message>
             <source>1/%1 s</source>
             <comment>shutter speed</comment>
-            <translation type="unfinished" />
+            <translation>1/%1 s</translation>
         </message>
         <message>
             <source>%1 s</source>
             <comment>shutter speed</comment>
-            <translation type="unfinished" />
+            <translation>%1 s</translation>
         </message>
         <message>
             <source>%1 mm</source>
             <comment>focal length</comment>
-            <translation type="unfinished" />
+            <translation>%1 mm</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Mga Larawan</translation>
         </message>
         <message>
             <source>1 picture couldn't be moved to the Recycle Bin.</source>
-            <translation type="unfinished" />
+            <translation>1 larawan ang hindi nailipat sa Recycle Bin.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures couldn't be moved to the Recycle Bin.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n larawan ang hindi nailipat sa Recycle Bin.</numerusform>
+                <numerusform>%n na larawan ang hindi nailipat sa Recycle Bin.</numerusform>
             </translation>
         </message>
         <message>
             <source>Moved to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Inilipat sa Recycle Bin</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures moved to the Recycle Bin</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n larawan ang inilipat sa Recycle Bin</numerusform>
+                <numerusform>%n na larawan ang inilipat sa Recycle Bin</numerusform>
             </translation>
         </message>
         <message>
             <source>Some pictures couldn't be put back. They are in the Recycle Bin.</source>
-            <translation type="unfinished" />
+            <translation>May mga larawang hindi naibalik. Nasa Recycle Bin sila.</translation>
         </message>
         <message>
             <source>Some pictures couldn't be copied there.</source>
-            <translation type="unfinished" />
+            <translation>May mga larawang hindi nakopya roon.</translation>
         </message>
         <message>
             <source>Copied to %1</source>
-            <translation type="unfinished" />
+            <translation>Nakopya sa %1</translation>
         </message>
         <message>
             <source>Copied</source>
-            <translation type="unfinished" />
+            <translation>Nakopya</translation>
         </message>
         <message>
             <source>Saved as %1</source>
-            <translation type="unfinished" />
+            <translation>Na-save bilang %1</translation>
         </message>
         <message>
             <source>That way of sharing isn't available any more. Pick another.</source>
-            <translation type="unfinished" />
+            <translation>Hindi na puwede ang paraang iyan ng pagbabahagi. Pumili ng iba.</translation>
         </message>
         <message>
             <source>Sharing didn't finish.</source>
-            <translation type="unfinished" />
+            <translation>Hindi natapos ang pagbabahagi.</translation>
         </message>
         <message>
             <source>Link copied. Paste it wherever you want to share it.</source>
-            <translation type="unfinished" />
+            <translation>Nakopya ang link. I-paste ito kung saan mo gustong ibahagi.</translation>
         </message>
     </context>
     <context>
         <name>PluggedIn</name>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telepono</translation>
         </message>
         <message>
             <source>Camera</source>
-            <translation type="unfinished" />
+            <translation>Camera</translation>
         </message>
         <message>
             <source>Memory card, %1</source>
-            <translation type="unfinished" />
+            <translation>Memory card, %1</translation>
         </message>
         <message>
             <source>USB drive, %1</source>
-            <translation type="unfinished" />
+            <translation>USB drive, %1</translation>
         </message>
         <message>
             <source>It isn't plugged in any more.</source>
-            <translation type="unfinished" />
+            <translation>Hindi na ito nakasaksak.</translation>
         </message>
         <message>
             <source>Pictures can't read this device.</source>
-            <translation type="unfinished" />
+            <translation>Hindi mabasa ng Mga Larawan ang device na ito.</translation>
         </message>
         <message>
             <source>This drive couldn't be opened.</source>
-            <translation type="unfinished" />
+            <translation>Hindi mabuksan ang drive na ito.</translation>
         </message>
     </context>
     <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>I-print</translation>
         </message>
         <message>
             <source>Printer</source>
-            <translation type="unfinished" />
+            <translation>Printer</translation>
         </message>
         <message>
             <source>Copies</source>
-            <translation type="unfinished" />
+            <translation>Mga kopya</translation>
         </message>
         <message>
             <source>Portrait</source>
-            <translation type="unfinished" />
+            <translation>Portrait</translation>
         </message>
         <message>
             <source>Landscape</source>
-            <translation type="unfinished" />
+            <translation>Landscape</translation>
         </message>
         <message>
             <source>Orientation</source>
-            <translation type="unfinished" />
+            <translation>Orientation</translation>
         </message>
         <message>
             <source>All pages</source>
-            <translation type="unfinished" />
+            <translation>Lahat ng pahina</translation>
         </message>
         <message>
             <source>Custom range</source>
-            <translation type="unfinished" />
+            <translation>Custom na range</translation>
         </message>
         <message>
             <source>Pages</source>
-            <translation type="unfinished" />
+            <translation>Mga Pahina</translation>
         </message>
         <message>
             <source>For example 1-3, 5</source>
-            <translation type="unfinished" />
+            <translation>Halimbawa 1-3, 5</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished" />
+            <translation>Kulay</translation>
         </message>
         <message>
             <source>Black and white</source>
-            <translation type="unfinished" />
+            <translation>Itim at puti</translation>
         </message>
         <message>
             <source>Colour mode</source>
-            <translation type="unfinished" />
+            <translation>Color mode</translation>
         </message>
         <message>
             <source>Paper size</source>
-            <translation type="unfinished" />
+            <translation>Laki ng papel</translation>
         </message>
         <message>
             <source>Print on one side</source>
-            <translation type="unfinished" />
+            <translation>I-print sa isang panig</translation>
         </message>
         <message>
             <source>Both sides, flip on long edge</source>
-            <translation type="unfinished" />
+            <translation>Magkabilang panig, i-flip sa mahabang gilid</translation>
         </message>
         <message>
             <source>Both sides, flip on short edge</source>
-            <translation type="unfinished" />
+            <translation>Magkabilang panig, i-flip sa maikling gilid</translation>
         </message>
         <message>
             <source>Print on both sides</source>
-            <translation type="unfinished" />
+            <translation>I-print sa magkabilang panig</translation>
         </message>
         <message>
             <source>More settings</source>
-            <translation type="unfinished" />
+            <translation>Higit pang setting</translation>
         </message>
         <message>
             <source>Previous page</source>
-            <translation type="unfinished" />
+            <translation>Nakaraang pahina</translation>
         </message>
         <message>
             <source>Next page</source>
-            <translation type="unfinished" />
+            <translation>Susunod na pahina</translation>
         </message>
         <message>
             <source>Save as PDF</source>
-            <translation type="unfinished" />
+            <translation>I-save bilang PDF</translation>
         </message>
         <message>
             <source>More sizes</source>
-            <translation type="unfinished" />
+            <translation>Higit pang laki</translation>
         </message>
         <message>
             <source>This document has 1 page.</source>
-            <translation type="unfinished" />
+            <translation>May 1 pahina ang dokumentong ito.</translation>
         </message>
         <message>
             <source>Type page numbers from 1 to %1, like 1-3, 5</source>
-            <translation type="unfinished" />
+            <translation>I-type ang mga numero ng pahina mula 1 hanggang %1, gaya ng 1-3, 5</translation>
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 sa %2</translation>
         </message>
         <message>
             <source>1 page</source>
-            <translation type="unfinished" />
+            <translation>1 pahina</translation>
         </message>
         <message numerus="yes">
             <source>%n pages</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n pahina</numerusform>
+                <numerusform>%n na pahina</numerusform>
             </translation>
         </message>
         <message>
             <source>1 sheet of paper</source>
-            <translation type="unfinished" />
+            <translation>1 sheet ng papel</translation>
         </message>
         <message numerus="yes">
             <source>%n sheets of paper</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n sheet ng papel</numerusform>
+                <numerusform>%n na sheet ng papel</numerusform>
             </translation>
         </message>
         <message>
             <source>Document</source>
-            <translation type="unfinished" />
+            <translation>Dokumento</translation>
         </message>
         <message>
             <source>PDF document (*.pdf)</source>
-            <translation type="unfinished" />
+            <translation>PDF na dokumento (*.pdf)</translation>
         </message>
     </context>
     <context>
         <name>PrintPictures</name>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Mga Larawan</translation>
         </message>
         <message>
             <source>Print %1</source>
-            <translation type="unfinished" />
+            <translation>I-print ang %1</translation>
         </message>
         <message>
             <source>Print pictures</source>
-            <translation type="unfinished" />
+            <translation>I-print ang mga larawan</translation>
         </message>
         <message>
             <source>Whole picture on the page</source>
-            <translation type="unfinished" />
+            <translation>Buong larawan sa pahina</translation>
         </message>
         <message>
             <source>Fill the page</source>
-            <translation type="unfinished" />
+            <translation>Punuin ang pahina</translation>
         </message>
         <message>
             <source>%1 × %2 cm</source>
-            <translation type="unfinished" />
+            <translation>%1 × %2 cm</translation>
         </message>
         <message>
             <source>Picture size</source>
-            <translation type="unfinished" />
+            <translation>Laki ng larawan</translation>
         </message>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>I-print</translation>
         </message>
         <message>
             <source>The printer couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Hindi maabot ang printer.</translation>
         </message>
         <message>
             <source>%1 couldn't be read and came out blank.</source>
-            <translation type="unfinished" />
+            <translation>Hindi mabasa ang %1 kaya lumabas itong blangko.</translation>
         </message>
     </context>
     <context>
         <name>ResizeDialog</name>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>I-resize</translation>
         </message>
         <message>
             <source>Saves a copy in the new size. The original stays as it is.</source>
-            <translation type="unfinished" />
+            <translation>Nagse-save ng kopya sa bagong laki. Mananatiling ganoon ang orihinal.</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Laki</translation>
         </message>
         <message>
             <source>Width</source>
-            <translation type="unfinished" />
+            <translation>Lapad</translation>
         </message>
         <message>
             <source>Height</source>
-            <translation type="unfinished" />
+            <translation>Taas</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation type="unfinished" />
+            <translation>Mag-save ng kopya</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Kanselahin</translation>
         </message>
     </context>
     <context>
         <name>SideRow</name>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
         <message>
             <source>All pictures</source>
-            <translation type="unfinished" />
+            <translation>Lahat ng larawan</translation>
         </message>
         <message>
             <source>Favourites</source>
-            <translation type="unfinished" />
+            <translation>Mga paborito</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation type="unfinished" />
+            <translation>Mga Folder</translation>
         </message>
         <message>
             <source>Add a folder</source>
-            <translation type="unfinished" />
+            <translation>Magdagdag ng folder</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Nakasaksak</translation>
         </message>
         <message>
             <source>%1 new</source>
-            <translation type="unfinished" />
+            <translation>%1 bago</translation>
         </message>
     </context>
     <context>
         <name>Slideshow</name>
         <message>
             <source>Previous</source>
-            <translation type="unfinished" />
+            <translation>Nakaraan</translation>
         </message>
         <message>
             <source>Pause</source>
-            <translation type="unfinished" />
+            <translation>I-pause</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation type="unfinished" />
+            <translation>I-play</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Susunod</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Isara</translation>
         </message>
     </context>
     <context>
         <name>Stage</name>
         <message>
             <source>This picture is damaged or isn't a kind Pictures can open.</source>
-            <translation type="unfinished" />
+            <translation>Sira ang larawang ito o hindi ito uri na kayang buksan ng Mga Larawan.</translation>
         </message>
     </context>
     <context>
         <name>Viewer</name>
         <message>
             <source>Back to pictures</source>
-            <translation type="unfinished" />
+            <translation>Balik sa mga larawan</translation>
         </message>
         <message>
             <source>Zoom out</source>
-            <translation type="unfinished" />
+            <translation>I-zoom out</translation>
         </message>
         <message>
             <source>Zoom in</source>
-            <translation type="unfinished" />
+            <translation>I-zoom in</translation>
         </message>
         <message>
             <source>Edit</source>
-            <translation type="unfinished" />
+            <translation>I-edit</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Alisin sa mga paborito</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Gawing paborito</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>I-rotate</translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Ibahagi</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Ilipat sa Recycle Bin</translation>
         </message>
         <message>
             <source>Details</source>
-            <translation type="unfinished" />
+            <translation>Mga detalye</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished" />
+            <translation>Higit pa</translation>
         </message>
         <message>
             <source>This picture isn't there any more.</source>
-            <translation type="unfinished" />
+            <translation>Wala na roon ang larawang ito.</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Susunod</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation type="unfinished" />
+            <translation>Nakaraan</translation>
         </message>
     </context>
 </TS>

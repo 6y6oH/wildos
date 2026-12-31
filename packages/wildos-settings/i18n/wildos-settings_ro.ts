@@ -24108,10 +24108,6 @@
             <translation>Răsucire pentru rotire</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Paginile din PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Atingere pentru clic dreapta</translation>
         </message>
@@ -24194,6 +24190,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Atingere cu patru degete</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Pagini în Cititor</translation>
         </message>
     </context>
     <context>

@@ -1146,6 +1146,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Kas laadida see brauser tootjalt alla ja installida?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Kas lubada rakendusel Kettad lugeda, mis on sinu draividel?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Kas teha muudatused, millega rakenduses Kettad nõustusid?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

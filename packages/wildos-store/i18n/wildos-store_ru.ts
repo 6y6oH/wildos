@@ -1156,14 +1156,6 @@
             <translation>Почта, календарь и люди.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Чтение, заполнение и подпись.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Capture</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>SMS с вашего телефона на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Читалка</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Книги, комиксы и PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Изображения</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Ваши фото, с редактированием и импортом.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Диски</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Что на ваших дисках и место, чтобы это изменить.</translation>
         </message>
     </context>
     <context>

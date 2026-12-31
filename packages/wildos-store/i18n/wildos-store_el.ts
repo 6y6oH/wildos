@@ -1156,14 +1156,6 @@
             <translation>Αλληλογραφία, ημερολόγιο και επαφές.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Ανάγνωση, συμπλήρωση και υπογραφή.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Καταγραφή</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Τα SMS του τηλεφώνου σας σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Αναγνώστης</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Βιβλία, κόμικς και PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Εικόνες</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Οι φωτογραφίες σας, με επεξεργασία και εισαγωγή.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Δίσκοι</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Τι υπάρχει στις μονάδες σας και χώρος για να το αλλάξετε.</translation>
         </message>
     </context>
     <context>

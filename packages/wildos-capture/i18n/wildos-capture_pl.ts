@@ -564,10 +564,6 @@
             <translation>Zapisz jako obrazy</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Otwórz w PDF, aby podpisać</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Zapisywanie…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Nie zapisuj</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Otwórz w Czytniku, aby podpisać</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>Nie można zapisać pliku PDF w: %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Zapisano w: %1 i otwarto w PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Zapisano w: %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Nie można zapisać obrazów w: %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Zapisano w %1 i otwarto w Czytniku</translation>
         </message>
     </context>
     <context>

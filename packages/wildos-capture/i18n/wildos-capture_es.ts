@@ -564,10 +564,6 @@
             <translation>Guardar como imágenes</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Abrir en PDF para firmar</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Guardando…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>No guardar</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Abrir en Lector para firmar</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>No se pudo guardar el PDF en %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Guardado en %1 y abierto en PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Guardado en %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>No se pudieron guardar las imágenes en %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Guardado en %1 y abierto en Lector</translation>
         </message>
     </context>
     <context>

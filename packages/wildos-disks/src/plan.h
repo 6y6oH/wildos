@@ -19,6 +19,8 @@ struct Volume {
     bool locked = false;
     // Opened as the PC starts, so it can't be erased or removed.
     bool listed = false;
+    // Found by its name when that happens, so it can't be renamed either.
+    bool named = false;
     QString dev;
     QString top;
     QString fs;
@@ -47,6 +49,8 @@ struct Drive {
     bool system = false;
     bool extended = false;
     QString table;
+    // Why the whole drive has to be left alone; empty when it doesn't.
+    QString held;
     QList<Volume> volumes;
 };
 

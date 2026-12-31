@@ -564,10 +564,6 @@
             <translation>चित्रों के रूप में सहेजें</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>हस्ताक्षर के लिए PDF में खोलें</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>सहेजा जा रहा है…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>न सहेजें</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>साइन करने के लिए रीडर में खोलें</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF को %1 में सहेजा नहीं जा सका</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>%1 में सहेजा गया और PDF में खोला गया</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>%1 में सहेजा गया</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>चित्रों को %1 में सहेजा नहीं जा सका</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>%1 में सहेजा गया और रीडर में खोला गया</translation>
         </message>
     </context>
     <context>

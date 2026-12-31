@@ -498,10 +498,6 @@
             <translation>Fjärråtkomst</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>Anteckningar</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>Meddelanden</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Läsare</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Bilder</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Diskar</translation>
         </message>
     </context>
     <context>

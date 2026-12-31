@@ -2,6 +2,294 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ko">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>목차</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>책갈피</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>책갈피</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>책갈피 제거</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>텍스트 크기</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>글자 작게</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>글자 크게</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>글꼴</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>책</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>고딕</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>또렷하게</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>줄 간격</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>닫기</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>보통</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>넓게</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>페이지</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>한 쪽</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>두 쪽</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>종이</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>흰색</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>세피아</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>어둡게</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>글자 크게</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>글자 작게</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>복사</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>여기부터는 소리 내어 읽을 내용이 없습니다.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>이 PC에서 소리 내어 읽기 음성을 시작할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>리더로 돌아가기</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>목차 숨기기</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>목차</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>찾기</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>읽기 중지</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>소리 내어 읽기</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>글자와 페이지</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>책갈피 제거</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>이 페이지에 책갈피</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>더 보기</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>이 부분 읽어 주기</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>여기서부터 소리 내어 읽기</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>다음 페이지</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>이전 페이지</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>책에서의 위치</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>끝</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>이 장은 1분 남았습니다</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>이 장은 %n분 남았습니다</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>있던 곳으로 돌아가기</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>이 책에서 찾기</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>파일을 찾을 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>이 만화에는 암호가 걸려 있습니다. 먼저 압축 관리자에서 압축을 푸세요.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>이 만화는 손상되었거나 페이지가 없습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>한 쪽 보기</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>두 쪽 보기</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>왼쪽에서 오른쪽</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>오른쪽에서 왼쪽</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>모든 페이지</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>전체 화면 종료</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>전체 화면</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>페이지에 맞춤</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>리더로 돌아가기</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>더 보기</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1페이지</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>이 페이지는 손상되었습니다.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>다음 페이지</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>이전 페이지</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>%3페이지 중 %1, %2페이지</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%2페이지 중 %1페이지</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>만화에서의 위치</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +321,138 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>내 파일</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>리더</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>검색</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>제목, 작가 또는 파일 이름</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>파일 열기</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>%1 이어 읽기</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>이어 읽기</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%2페이지 중 %1페이지</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>전체</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>책</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>만화</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>일치하는 항목이 없습니다.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>아직 책이 없습니다. 책을 열거나 문서 또는 다운로드 폴더에 넣으세요.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>아직 만화가 없습니다. 만화를 열거나 문서 또는 다운로드 폴더에 넣으세요.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>아직 문서가 없습니다. 연 문서는 여기에 남습니다.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>그 파일을 열 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>PDF, 책, 만화 열기</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>또는 여기에 끌어다 놓으세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>책, 다 읽음</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>책, %1% 읽음</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>책</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>만화, 다 읽음</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>만화, %2페이지 중 %1페이지</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>만화</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>만화, 1페이지</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>만화, %n페이지</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1페이지</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n페이지</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>이 PDF에는 작성할 양식이 없습니다. 대신 텍스트 도구로 직접 입력하세요.</translation>
@@ -203,32 +618,12 @@
             <translation>이 PDF에는 암호가 설정되어 있습니다</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>PDF를 열 수 없습니다</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>PDF를 열어 읽거나 작성하거나 서명하세요</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>암호를 입력하면 페이지가 표시됩니다.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>또는 여기에 파일을 끌어다 놓으세요.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>암호 입력</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>PDF 열기</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>최근 항목</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +717,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>이 PC에서 소리 내어 읽기 음성을 시작할 수 없습니다.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>리더</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>리더로 돌아가기</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>새 창에서 열기</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>목록에서 제거</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>여는 중</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>파일 열기</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>파일을 찾을 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>DVI 파일을 표시하려면 TeX 전용 글꼴이 필요합니다. TeX Live를 설치한 다음 다시 여세요.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>파일이 손상되었거나 리더가 알 수 없는 형식입니다.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +791,6 @@
             <translation>파일을 찾을 수 없습니다.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF에서 해당 폴더에 쓸 수 없습니다. 문서 같은 다른 위치에 저장해 보세요.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF를 쓸 수 없습니다.</translation>
         </message>
@@ -387,6 +817,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>프린터에 연결할 수 없었습니다.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>파일이 손상되었거나 리더가 알 수 없는 형식입니다.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>리더가 그 폴더에 기록할 수 없습니다. 문서 폴더처럼 다른 곳에 저장해 보세요.</translation>
         </message>
     </context>
     <context>
@@ -583,10 +1021,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>목록에서 제거</translation>
+            <source>Everything Reader opens</source>
+            <translation>리더에서 여는 모든 파일</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF 파일</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>책</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>만화</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>모든 파일 (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>파일이 손상되었거나 리더가 알 수 없는 형식입니다.</translation>
         </message>
     </context>
     <context>

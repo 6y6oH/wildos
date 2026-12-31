@@ -5,624 +5,624 @@
         <name>CropBox</name>
         <message>
             <source>The part to keep. Arrow keys move it, with Shift they change its size.</source>
-            <translation type="unfinished" />
+            <translation>Phần giữ lại. Phím mũi tên để di chuyển, giữ thêm Shift để đổi kích thước.</translation>
         </message>
     </context>
     <context>
         <name>DetailsPanel</name>
         <message>
             <source>Details</source>
-            <translation type="unfinished" />
+            <translation>Chi tiết</translation>
         </message>
         <message>
             <source>When the file was last changed</source>
-            <translation type="unfinished" />
+            <translation>Thời điểm tệp được thay đổi lần cuối</translation>
         </message>
         <message>
             <source>Show in Files</source>
-            <translation type="unfinished" />
+            <translation>Hiện trong Tệp</translation>
         </message>
         <message>
             <source>This picture says where it was taken</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này có ghi nơi chụp</translation>
         </message>
         <message>
             <source>No location in this picture</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này không có vị trí</translation>
         </message>
         <message>
             <source>Anyone you send it to can read that.</source>
-            <translation type="unfinished" />
+            <translation>Ai nhận được ảnh từ bạn đều đọc được thông tin đó.</translation>
         </message>
         <message>
             <source>Remove the location</source>
-            <translation type="unfinished" />
+            <translation>Xóa vị trí</translation>
         </message>
     </context>
     <context>
         <name>EditView</name>
         <message>
             <source>Free</source>
-            <translation type="unfinished" />
+            <translation>Tự do</translation>
         </message>
         <message>
             <source>Original</source>
-            <translation type="unfinished" />
+            <translation>Gốc</translation>
         </message>
         <message>
             <source>Square</source>
-            <translation type="unfinished" />
+            <translation>Vuông</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Bút</translation>
         </message>
         <message>
             <source>Arrow</source>
-            <translation type="unfinished" />
+            <translation>Mũi tên</translation>
         </message>
         <message>
             <source>Box</source>
-            <translation type="unfinished" />
+            <translation>Khung</translation>
         </message>
         <message>
             <source>Text</source>
-            <translation type="unfinished" />
+            <translation>Chữ</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished" />
+            <translation>Che</translation>
         </message>
         <message>
             <source>Red eye</source>
-            <translation type="unfinished" />
+            <translation>Mắt đỏ</translation>
         </message>
         <message>
             <source>Red</source>
-            <translation type="unfinished" />
+            <translation>Đỏ</translation>
         </message>
         <message>
             <source>Yellow</source>
-            <translation type="unfinished" />
+            <translation>Vàng</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished" />
+            <translation>Xanh lục</translation>
         </message>
         <message>
             <source>Blue</source>
-            <translation type="unfinished" />
+            <translation>Xanh lam</translation>
         </message>
         <message>
             <source>White</source>
-            <translation type="unfinished" />
+            <translation>Trắng</translation>
         </message>
         <message>
             <source>Black</source>
-            <translation type="unfinished" />
+            <translation>Đen</translation>
         </message>
         <message>
             <source>Back</source>
-            <translation type="unfinished" />
+            <translation>Quay lại</translation>
         </message>
         <message>
             <source>Undo</source>
-            <translation type="unfinished" />
+            <translation>Hoàn tác</translation>
         </message>
         <message>
             <source>What to change</source>
-            <translation type="unfinished" />
+            <translation>Cần thay đổi gì</translation>
         </message>
         <message>
             <source>Crop</source>
-            <translation type="unfinished" />
+            <translation>Cắt</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Ánh sáng</translation>
         </message>
         <message>
             <source>Draw</source>
-            <translation type="unfinished" />
+            <translation>Vẽ</translation>
         </message>
         <message>
             <source>Shape</source>
-            <translation type="unfinished" />
+            <translation>Hình dạng</translation>
         </message>
         <message>
             <source>Straighten</source>
-            <translation type="unfinished" />
+            <translation>Chỉnh thẳng</translation>
         </message>
         <message>
             <source>Angle</source>
-            <translation type="unfinished" />
+            <translation>Góc</translation>
         </message>
         <message>
             <source>Turn</source>
-            <translation type="unfinished" />
+            <translation>Xoay</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Xoay</translation>
         </message>
         <message>
             <source>Flip</source>
-            <translation type="unfinished" />
+            <translation>Lật</translation>
         </message>
         <message>
             <source>Brightness</source>
-            <translation type="unfinished" />
+            <translation>Độ sáng</translation>
         </message>
         <message>
             <source>Contrast</source>
-            <translation type="unfinished" />
+            <translation>Độ tương phản</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished" />
+            <translation>Màu</translation>
         </message>
         <message>
             <source>Warmth</source>
-            <translation type="unfinished" />
+            <translation>Độ ấm</translation>
         </message>
         <message>
             <source>Reset all four</source>
-            <translation type="unfinished" />
+            <translation>Đặt lại cả bốn</translation>
         </message>
         <message>
             <source>Drag over anything private. It is blocked out for good in the saved picture.</source>
-            <translation type="unfinished" />
+            <translation>Kéo lên phần riêng tư. Phần đó bị che vĩnh viễn trong ảnh đã lưu.</translation>
         </message>
         <message>
             <source>Click on each red eye.</source>
-            <translation type="unfinished" />
+            <translation>Bấm vào từng mắt đỏ.</translation>
         </message>
         <message>
             <source>This kind of file can't be written over. Your changes go in a copy.</source>
-            <translation type="unfinished" />
+            <translation>Không thể ghi đè loại tệp này. Thay đổi của bạn sẽ được lưu vào bản sao.</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation type="unfinished" />
+            <translation>Lưu</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation type="unfinished" />
+            <translation>Lưu bản sao</translation>
         </message>
         <message>
             <source>Save your changes?</source>
-            <translation type="unfinished" />
+            <translation>Lưu các thay đổi của bạn?</translation>
         </message>
         <message>
             <source>The picture has changes that aren't saved yet.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh có thay đổi chưa được lưu.</translation>
         </message>
         <message>
             <source>Don't save</source>
-            <translation type="unfinished" />
+            <translation>Không lưu</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>
         <name>ImageFile</name>
         <message>
             <source>This picture is damaged or isn't a kind Pictures can open.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này bị hỏng hoặc thuộc loại Ảnh không mở được.</translation>
         </message>
         <message>
             <source>This picture isn't there any more.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này không còn ở đó nữa.</translation>
         </message>
         <message>
             <source>Pictures can't write this kind of file.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh không ghi được loại tệp này.</translation>
         </message>
         <message>
             <source>There is a file with that name already.</source>
-            <translation type="unfinished" />
+            <translation>Đã có tệp trùng tên.</translation>
         </message>
         <message>
             <source>This picture can't be turned.</source>
-            <translation type="unfinished" />
+            <translation>Không thể xoay ảnh này.</translation>
         </message>
         <message>
             <source>This kind of picture can't be written over. Use Edit and Save a copy instead.</source>
-            <translation type="unfinished" />
+            <translation>Không thể ghi đè loại ảnh này. Hãy dùng Chỉnh sửa rồi Lưu bản sao.</translation>
         </message>
         <message>
             <source>The location can't be taken out of this kind of file. Save a copy as a JPEG without it from Edit.</source>
-            <translation type="unfinished" />
+            <translation>Không thể gỡ vị trí khỏi loại tệp này. Trong Chỉnh sửa, hãy lưu bản sao JPEG không kèm vị trí.</translation>
         </message>
     </context>
     <context>
         <name>ImportPage</name>
         <message>
             <source>1 picture or video you haven't imported yet.</source>
-            <translation type="unfinished" />
+            <translation>1 ảnh hoặc video bạn chưa nhập.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures and videos you haven't imported yet.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n ảnh và video bạn chưa nhập.</numerusform>
             </translation>
         </message>
         <message>
             <source>1 picture you haven't imported yet.</source>
-            <translation type="unfinished" />
+            <translation>1 ảnh bạn chưa nhập.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures you haven't imported yet.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n ảnh bạn chưa nhập.</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 %2</source>
             <comment>two sentences</comment>
-            <translation type="unfinished" />
+            <translation>%1 %2</translation>
         </message>
         <message>
             <source>The other one is already on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Mục còn lại đã có trên PC này.</translation>
         </message>
         <message numerus="yes">
             <source>The other %n are already on this PC.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n mục còn lại đã có trên PC này.</numerusform>
             </translation>
         </message>
         <message>
             <source>Select none</source>
-            <translation type="unfinished" />
+            <translation>Bỏ chọn tất cả</translation>
         </message>
         <message>
             <source>Select all</source>
-            <translation type="unfinished" />
+            <translation>Chọn tất cả</translation>
         </message>
         <message>
             <source>Into %1</source>
-            <translation type="unfinished" />
+            <translation>Vào %1</translation>
         </message>
         <message>
             <source>Delete them from the camera once they are safely copied</source>
-            <translation type="unfinished" />
+            <translation>Xóa khỏi camera sau khi đã sao chép an toàn</translation>
         </message>
         <message>
             <source>Copied %1 of %2. Leave it plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép %1 trong %2. Đừng rút thiết bị.</translation>
         </message>
         <message>
             <source>Stop</source>
-            <translation type="unfinished" />
+            <translation>Dừng</translation>
         </message>
         <message>
             <source>Import 1 item</source>
-            <translation type="unfinished" />
+            <translation>Nhập 1 mục</translation>
         </message>
         <message numerus="yes">
             <source>Import %n items</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Nhập %n mục</numerusform>
             </translation>
         </message>
         <message>
             <source>Import 1 picture</source>
-            <translation type="unfinished" />
+            <translation>Nhập 1 ảnh</translation>
         </message>
         <message numerus="yes">
             <source>Import %n pictures</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Nhập %n ảnh</numerusform>
             </translation>
         </message>
         <message>
             <source>Looking for new pictures</source>
-            <translation type="unfinished" />
+            <translation>Đang tìm ảnh mới</translation>
         </message>
         <message>
             <source>The pictures can't be read yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa đọc được ảnh</translation>
         </message>
         <message>
             <source>Everything is already on this PC</source>
-            <translation type="unfinished" />
+            <translation>Mọi thứ đã có trên PC này</translation>
         </message>
         <message>
             <source>No pictures on this device</source>
-            <translation type="unfinished" />
+            <translation>Không có ảnh trên thiết bị này</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Thử lại</translation>
         </message>
     </context>
     <context>
         <name>Importer</name>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Điện thoại hoặc camera</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>Unlock the phone, choose to share files if it asks, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Mở khóa điện thoại, chọn chia sẻ tệp nếu được hỏi, rồi thử lại.</translation>
         </message>
         <message>
             <source>You can't add files to that folder.</source>
-            <translation type="unfinished" />
+            <translation>Bạn không thể thêm tệp vào thư mục đó.</translation>
         </message>
         <message>
             <source>There isn't enough room on the drive.</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa không đủ chỗ.</translation>
         </message>
         <message>
             <source>%1 was unplugged.</source>
-            <translation type="unfinished" />
+            <translation>%1 đã bị rút ra.</translation>
         </message>
         <message>
             <source>Some pictures didn't arrive whole.</source>
-            <translation type="unfinished" />
+            <translation>Một số ảnh không được chuyển đầy đủ.</translation>
         </message>
         <message>
             <source>Some copies didn't match and were left out.</source>
-            <translation type="unfinished" />
+            <translation>Một số bản sao không khớp nên đã bị bỏ qua.</translation>
         </message>
     </context>
     <context>
         <name>LibraryPage</name>
         <message>
             <source>Size of the pictures</source>
-            <translation type="unfinished" />
+            <translation>Cỡ ảnh hiển thị</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Tìm kiếm</translation>
         </message>
         <message>
             <source>Name, folder or month</source>
-            <translation type="unfinished" />
+            <translation>Tên, thư mục hoặc tháng</translation>
         </message>
         <message>
             <source>Slideshow</source>
-            <translation type="unfinished" />
+            <translation>Trình chiếu</translation>
         </message>
         <message>
             <source>Nothing found for “%1”</source>
-            <translation type="unfinished" />
+            <translation>Không tìm thấy gì cho “%1”</translation>
         </message>
         <message>
             <source>Looking for your pictures</source>
-            <translation type="unfinished" />
+            <translation>Đang tìm ảnh của bạn</translation>
         </message>
         <message>
             <source>No favourites yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa có mục yêu thích</translation>
         </message>
         <message>
             <source>No pictures here yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa có ảnh nào ở đây</translation>
         </message>
         <message>
             <source>Press the heart on a picture and it shows up here.</source>
-            <translation type="unfinished" />
+            <translation>Nhấn trái tim trên một ảnh, ảnh đó sẽ hiện ở đây.</translation>
         </message>
         <message>
             <source>Pictures you save in your Pictures folder show up here. Plug in a phone, a camera or a card to bring some over.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh bạn lưu trong thư mục Ảnh sẽ hiện ở đây. Cắm điện thoại, camera hoặc thẻ nhớ để chuyển ảnh vào.</translation>
         </message>
         <message numerus="yes">
             <source>%n selected</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Đã chọn %n</numerusform>
             </translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Chia sẻ</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Xóa khỏi mục yêu thích</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Yêu thích</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Xoay</translation>
         </message>
         <message>
             <source>Copy to</source>
-            <translation type="unfinished" />
+            <translation>Sao chép đến</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Chuyển vào Thùng rác</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation type="unfinished" />
+            <translation>Bỏ chọn</translation>
         </message>
     </context>
     <context>
         <name>Main</name>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>%1 - Pictures</source>
-            <translation type="unfinished" />
+            <translation>%1 - Ảnh</translation>
         </message>
         <message>
             <source>Favourites</source>
-            <translation type="unfinished" />
+            <translation>Mục yêu thích</translation>
         </message>
         <message>
             <source>All pictures</source>
-            <translation type="unfinished" />
+            <translation>Tất cả ảnh</translation>
         </message>
         <message>
             <source>Add an email account or turn on Bluetooth to share from here</source>
-            <translation type="unfinished" />
+            <translation>Thêm tài khoản email hoặc bật Bluetooth để chia sẻ từ đây</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished" />
+            <translation>Mở</translation>
         </message>
         <message>
             <source>Unselect</source>
-            <translation type="unfinished" />
+            <translation>Bỏ chọn</translation>
         </message>
         <message>
             <source>Select</source>
-            <translation type="unfinished" />
+            <translation>Chọn</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Xóa khỏi mục yêu thích</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Yêu thích</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Xoay</translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Chia sẻ</translation>
         </message>
         <message>
             <source>Leave full screen</source>
-            <translation type="unfinished" />
+            <translation>Thoát toàn màn hình</translation>
         </message>
         <message>
             <source>Full screen</source>
-            <translation type="unfinished" />
+            <translation>Toàn màn hình</translation>
         </message>
         <message>
             <source>Slideshow</source>
-            <translation type="unfinished" />
+            <translation>Trình chiếu</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Sao chép</translation>
         </message>
         <message>
             <source>Copy to a folder</source>
-            <translation type="unfinished" />
+            <translation>Sao chép vào thư mục</translation>
         </message>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>Đổi kích thước</translation>
         </message>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>In</translation>
         </message>
         <message>
             <source>Show in Files</source>
-            <translation type="unfinished" />
+            <translation>Hiện trong Tệp</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Chuyển vào Thùng rác</translation>
         </message>
         <message>
             <source>Undo</source>
-            <translation type="unfinished" />
+            <translation>Hoàn tác</translation>
         </message>
         <message numerus="yes">
             <source>%n imported</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Đã nhập %n</numerusform>
             </translation>
         </message>
         <message>
             <source>Show</source>
-            <translation type="unfinished" />
+            <translation>Hiện</translation>
         </message>
         <message>
             <source>1 was copied and checked.</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép và kiểm tra 1 mục.</translation>
         </message>
         <message numerus="yes">
             <source>%n were copied and checked.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Đã sao chép và kiểm tra %n mục.</numerusform>
             </translation>
         </message>
         <message>
             <source>1 was not copied, and is still on the device.</source>
-            <translation type="unfinished" />
+            <translation>1 mục chưa được sao chép và vẫn còn trên thiết bị.</translation>
         </message>
         <message numerus="yes">
             <source>%n were not copied, and are still on the device.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n mục chưa được sao chép và vẫn còn trên thiết bị.</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>All of them were copied and checked. %n couldn't be deleted from the device.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Tất cả đã được sao chép và kiểm tra. Không thể xóa %n mục khỏi thiết bị.</numerusform>
             </translation>
         </message>
         <message>
             <source>Remove from Pictures</source>
-            <translation type="unfinished" />
+            <translation>Gỡ khỏi Ảnh</translation>
         </message>
         <message>
             <source>Saved as a copy</source>
-            <translation type="unfinished" />
+            <translation>Đã lưu thành bản sao</translation>
         </message>
         <message>
             <source>Saved</source>
-            <translation type="unfinished" />
+            <translation>Đã lưu</translation>
         </message>
         <message>
             <source>The import didn't finish</source>
-            <translation type="unfinished" />
+            <translation>Chưa nhập xong</translation>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>OK</translation>
         </message>
         <message>
             <source>Add a folder</source>
-            <translation type="unfinished" />
+            <translation>Thêm thư mục</translation>
         </message>
         <message>
             <source>Copy to</source>
-            <translation type="unfinished" />
+            <translation>Sao chép đến</translation>
         </message>
         <message>
             <source>Import into</source>
-            <translation type="unfinished" />
+            <translation>Nhập vào</translation>
         </message>
     </context>
     <context>
         <name>PictureEditor</name>
         <message>
             <source>This picture has changed since you opened it. Use Save a copy to keep both.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này đã thay đổi từ khi bạn mở. Dùng Lưu bản sao để giữ cả hai.</translation>
         </message>
         <message>
             <source>%1 (edited)</source>
-            <translation type="unfinished" />
+            <translation>%1 (đã sửa)</translation>
         </message>
         <message>
             <source>%1 (edited %2)</source>
-            <translation type="unfinished" />
+            <translation>%1 (đã sửa %2)</translation>
         </message>
     </context>
     <context>
@@ -630,450 +630,450 @@
         <message>
             <source>%1, %2</source>
             <comment>a date, then a time</comment>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
         <message>
             <source>%1 × %2</source>
             <comment>width and height of a picture</comment>
-            <translation type="unfinished" />
+            <translation>%1 × %2</translation>
         </message>
         <message>
             <source>%1 megapixels</source>
-            <translation type="unfinished" />
+            <translation>%1 megapixel</translation>
         </message>
         <message>
             <source>1/%1 s</source>
             <comment>shutter speed</comment>
-            <translation type="unfinished" />
+            <translation>1/%1 giây</translation>
         </message>
         <message>
             <source>%1 s</source>
             <comment>shutter speed</comment>
-            <translation type="unfinished" />
+            <translation>%1 giây</translation>
         </message>
         <message>
             <source>%1 mm</source>
             <comment>focal length</comment>
-            <translation type="unfinished" />
+            <translation>%1 mm</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>1 picture couldn't be moved to the Recycle Bin.</source>
-            <translation type="unfinished" />
+            <translation>Không thể chuyển 1 ảnh vào Thùng rác.</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures couldn't be moved to the Recycle Bin.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Không thể chuyển %n ảnh vào Thùng rác.</numerusform>
             </translation>
         </message>
         <message>
             <source>Moved to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Đã chuyển vào Thùng rác</translation>
         </message>
         <message numerus="yes">
             <source>%n pictures moved to the Recycle Bin</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Đã chuyển %n ảnh vào Thùng rác</numerusform>
             </translation>
         </message>
         <message>
             <source>Some pictures couldn't be put back. They are in the Recycle Bin.</source>
-            <translation type="unfinished" />
+            <translation>Một số ảnh không khôi phục được. Chúng đang ở trong Thùng rác.</translation>
         </message>
         <message>
             <source>Some pictures couldn't be copied there.</source>
-            <translation type="unfinished" />
+            <translation>Một số ảnh không sao chép được đến đó.</translation>
         </message>
         <message>
             <source>Copied to %1</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép đến %1</translation>
         </message>
         <message>
             <source>Copied</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép</translation>
         </message>
         <message>
             <source>Saved as %1</source>
-            <translation type="unfinished" />
+            <translation>Đã lưu thành %1</translation>
         </message>
         <message>
             <source>That way of sharing isn't available any more. Pick another.</source>
-            <translation type="unfinished" />
+            <translation>Cách chia sẻ đó không còn dùng được. Hãy chọn cách khác.</translation>
         </message>
         <message>
             <source>Sharing didn't finish.</source>
-            <translation type="unfinished" />
+            <translation>Chưa chia sẻ xong.</translation>
         </message>
         <message>
             <source>Link copied. Paste it wherever you want to share it.</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép liên kết. Hãy dán vào nơi bạn muốn chia sẻ.</translation>
         </message>
     </context>
     <context>
         <name>PluggedIn</name>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Điện thoại</translation>
         </message>
         <message>
             <source>Camera</source>
-            <translation type="unfinished" />
+            <translation>Camera</translation>
         </message>
         <message>
             <source>Memory card, %1</source>
-            <translation type="unfinished" />
+            <translation>Thẻ nhớ, %1</translation>
         </message>
         <message>
             <source>USB drive, %1</source>
-            <translation type="unfinished" />
+            <translation>Ổ USB, %1</translation>
         </message>
         <message>
             <source>It isn't plugged in any more.</source>
-            <translation type="unfinished" />
+            <translation>Thiết bị không còn được cắm.</translation>
         </message>
         <message>
             <source>Pictures can't read this device.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh không đọc được thiết bị này.</translation>
         </message>
         <message>
             <source>This drive couldn't be opened.</source>
-            <translation type="unfinished" />
+            <translation>Không mở được ổ đĩa này.</translation>
         </message>
     </context>
     <context>
         <name>PrintDialog</name>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>In</translation>
         </message>
         <message>
             <source>Printer</source>
-            <translation type="unfinished" />
+            <translation>Máy in</translation>
         </message>
         <message>
             <source>Copies</source>
-            <translation type="unfinished" />
+            <translation>Số bản</translation>
         </message>
         <message>
             <source>Portrait</source>
-            <translation type="unfinished" />
+            <translation>Dọc</translation>
         </message>
         <message>
             <source>Landscape</source>
-            <translation type="unfinished" />
+            <translation>Ngang</translation>
         </message>
         <message>
             <source>Orientation</source>
-            <translation type="unfinished" />
+            <translation>Hướng</translation>
         </message>
         <message>
             <source>All pages</source>
-            <translation type="unfinished" />
+            <translation>Tất cả các trang</translation>
         </message>
         <message>
             <source>Custom range</source>
-            <translation type="unfinished" />
+            <translation>Phạm vi tùy chỉnh</translation>
         </message>
         <message>
             <source>Pages</source>
-            <translation type="unfinished" />
+            <translation>Trang</translation>
         </message>
         <message>
             <source>For example 1-3, 5</source>
-            <translation type="unfinished" />
+            <translation>Ví dụ: 1-3, 5</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished" />
+            <translation>Màu</translation>
         </message>
         <message>
             <source>Black and white</source>
-            <translation type="unfinished" />
+            <translation>Đen trắng</translation>
         </message>
         <message>
             <source>Colour mode</source>
-            <translation type="unfinished" />
+            <translation>Chế độ màu</translation>
         </message>
         <message>
             <source>Paper size</source>
-            <translation type="unfinished" />
+            <translation>Khổ giấy</translation>
         </message>
         <message>
             <source>Print on one side</source>
-            <translation type="unfinished" />
+            <translation>In một mặt</translation>
         </message>
         <message>
             <source>Both sides, flip on long edge</source>
-            <translation type="unfinished" />
+            <translation>Hai mặt, lật theo cạnh dài</translation>
         </message>
         <message>
             <source>Both sides, flip on short edge</source>
-            <translation type="unfinished" />
+            <translation>Hai mặt, lật theo cạnh ngắn</translation>
         </message>
         <message>
             <source>Print on both sides</source>
-            <translation type="unfinished" />
+            <translation>In hai mặt</translation>
         </message>
         <message>
             <source>More settings</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt khác</translation>
         </message>
         <message>
             <source>Previous page</source>
-            <translation type="unfinished" />
+            <translation>Trang trước</translation>
         </message>
         <message>
             <source>Next page</source>
-            <translation type="unfinished" />
+            <translation>Trang tiếp theo</translation>
         </message>
         <message>
             <source>Save as PDF</source>
-            <translation type="unfinished" />
+            <translation>Lưu dưới dạng PDF</translation>
         </message>
         <message>
             <source>More sizes</source>
-            <translation type="unfinished" />
+            <translation>Khổ khác</translation>
         </message>
         <message>
             <source>This document has 1 page.</source>
-            <translation type="unfinished" />
+            <translation>Tài liệu này có 1 trang.</translation>
         </message>
         <message>
             <source>Type page numbers from 1 to %1, like 1-3, 5</source>
-            <translation type="unfinished" />
+            <translation>Nhập số trang từ 1 đến %1, ví dụ 1-3, 5</translation>
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 trong %2</translation>
         </message>
         <message>
             <source>1 page</source>
-            <translation type="unfinished" />
+            <translation>1 trang</translation>
         </message>
         <message numerus="yes">
             <source>%n pages</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n trang</numerusform>
             </translation>
         </message>
         <message>
             <source>1 sheet of paper</source>
-            <translation type="unfinished" />
+            <translation>1 tờ giấy</translation>
         </message>
         <message numerus="yes">
             <source>%n sheets of paper</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n tờ giấy</numerusform>
             </translation>
         </message>
         <message>
             <source>Document</source>
-            <translation type="unfinished" />
+            <translation>Tài liệu</translation>
         </message>
         <message>
             <source>PDF document (*.pdf)</source>
-            <translation type="unfinished" />
+            <translation>Tài liệu PDF (*.pdf)</translation>
         </message>
     </context>
     <context>
         <name>PrintPictures</name>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished" />
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>Print %1</source>
-            <translation type="unfinished" />
+            <translation>In %1</translation>
         </message>
         <message>
             <source>Print pictures</source>
-            <translation type="unfinished" />
+            <translation>In ảnh</translation>
         </message>
         <message>
             <source>Whole picture on the page</source>
-            <translation type="unfinished" />
+            <translation>Toàn bộ ảnh trên trang</translation>
         </message>
         <message>
             <source>Fill the page</source>
-            <translation type="unfinished" />
+            <translation>Lấp đầy trang</translation>
         </message>
         <message>
             <source>%1 × %2 cm</source>
-            <translation type="unfinished" />
+            <translation>%1 × %2 cm</translation>
         </message>
         <message>
             <source>Picture size</source>
-            <translation type="unfinished" />
+            <translation>Cỡ ảnh</translation>
         </message>
         <message>
             <source>Print</source>
-            <translation type="unfinished" />
+            <translation>In</translation>
         </message>
         <message>
             <source>The printer couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Không thể kết nối với máy in.</translation>
         </message>
         <message>
             <source>%1 couldn't be read and came out blank.</source>
-            <translation type="unfinished" />
+            <translation>Không đọc được %1 nên in ra trang trắng.</translation>
         </message>
     </context>
     <context>
         <name>ResizeDialog</name>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>Đổi kích thước</translation>
         </message>
         <message>
             <source>Saves a copy in the new size. The original stays as it is.</source>
-            <translation type="unfinished" />
+            <translation>Lưu một bản sao với kích thước mới. Bản gốc giữ nguyên.</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Kích thước</translation>
         </message>
         <message>
             <source>Width</source>
-            <translation type="unfinished" />
+            <translation>Chiều rộng</translation>
         </message>
         <message>
             <source>Height</source>
-            <translation type="unfinished" />
+            <translation>Chiều cao</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation type="unfinished" />
+            <translation>Lưu bản sao</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>
         <name>SideRow</name>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
         <message>
             <source>All pictures</source>
-            <translation type="unfinished" />
+            <translation>Tất cả ảnh</translation>
         </message>
         <message>
             <source>Favourites</source>
-            <translation type="unfinished" />
+            <translation>Mục yêu thích</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation type="unfinished" />
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>Add a folder</source>
-            <translation type="unfinished" />
+            <translation>Thêm thư mục</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Đang cắm</translation>
         </message>
         <message>
             <source>%1 new</source>
-            <translation type="unfinished" />
+            <translation>%1 mới</translation>
         </message>
     </context>
     <context>
         <name>Slideshow</name>
         <message>
             <source>Previous</source>
-            <translation type="unfinished" />
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Pause</source>
-            <translation type="unfinished" />
+            <translation>Tạm dừng</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation type="unfinished" />
+            <translation>Phát</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Đóng</translation>
         </message>
     </context>
     <context>
         <name>Stage</name>
         <message>
             <source>This picture is damaged or isn't a kind Pictures can open.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này bị hỏng hoặc thuộc loại Ảnh không mở được.</translation>
         </message>
     </context>
     <context>
         <name>Viewer</name>
         <message>
             <source>Back to pictures</source>
-            <translation type="unfinished" />
+            <translation>Quay lại danh sách ảnh</translation>
         </message>
         <message>
             <source>Zoom out</source>
-            <translation type="unfinished" />
+            <translation>Thu nhỏ</translation>
         </message>
         <message>
             <source>Zoom in</source>
-            <translation type="unfinished" />
+            <translation>Phóng to</translation>
         </message>
         <message>
             <source>Edit</source>
-            <translation type="unfinished" />
+            <translation>Chỉnh sửa</translation>
         </message>
         <message>
             <source>Remove from favourites</source>
-            <translation type="unfinished" />
+            <translation>Xóa khỏi mục yêu thích</translation>
         </message>
         <message>
             <source>Favourite</source>
-            <translation type="unfinished" />
+            <translation>Yêu thích</translation>
         </message>
         <message>
             <source>Rotate</source>
-            <translation type="unfinished" />
+            <translation>Xoay</translation>
         </message>
         <message>
             <source>Share</source>
-            <translation type="unfinished" />
+            <translation>Chia sẻ</translation>
         </message>
         <message>
             <source>Move to the Recycle Bin</source>
-            <translation type="unfinished" />
+            <translation>Chuyển vào Thùng rác</translation>
         </message>
         <message>
             <source>Details</source>
-            <translation type="unfinished" />
+            <translation>Chi tiết</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished" />
+            <translation>Thêm</translation>
         </message>
         <message>
             <source>This picture isn't there any more.</source>
-            <translation type="unfinished" />
+            <translation>Ảnh này không còn ở đó nữa.</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation type="unfinished" />
+            <translation>Trước</translation>
         </message>
     </context>
 </TS>

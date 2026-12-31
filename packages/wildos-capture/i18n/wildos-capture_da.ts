@@ -564,10 +564,6 @@
             <translation>Gem som billeder</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Åbn i PDF for at underskrive</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Gemmer…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Gem ikke</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Åbn i Læser for at underskrive</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>Kunne ikke gemme PDF'en i %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Gemt i %1 og åbnet i PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Gemt i %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Kunne ikke gemme billederne i %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Gemt i %1 og åbnet i Læser</translation>
         </message>
     </context>
     <context>

@@ -5,989 +5,1001 @@
         <name>ApplyDialog</name>
         <message>
             <source>Make this change?</source>
-            <translation type="unfinished" />
+            <translation>Να γίνει αυτή η αλλαγή;</translation>
         </message>
         <message numerus="yes">
             <source>Make these %n changes?</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Να γίνει %n αλλαγή;</numerusform>
+                <numerusform>Να γίνουν αυτές οι %n αλλαγές;</numerusform>
             </translation>
         </message>
         <message>
             <source>They run in this order. Resizing a full volume can take an hour, so keep your PC plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Εκτελούνται με αυτή τη σειρά. Η αλλαγή μεγέθους ενός γεμάτου τόμου μπορεί να διαρκέσει μία ώρα, γι' αυτό αφήστε τον υπολογιστή στην πρίζα.</translation>
         </message>
         <message>
             <source>Resizing a full volume can take an hour, so keep your PC plugged in.</source>
-            <translation type="unfinished" />
+            <translation>Η αλλαγή μεγέθους ενός γεμάτου τόμου μπορεί να διαρκέσει μία ώρα, γι' αυτό αφήστε τον υπολογιστή στην πρίζα.</translation>
         </message>
         <message>
             <source>They run in this order. Keep your PC on until they are done.</source>
-            <translation type="unfinished" />
+            <translation>Εκτελούνται με αυτή τη σειρά. Αφήστε τον υπολογιστή ανοιχτό μέχρι να ολοκληρωθούν.</translation>
         </message>
         <message>
             <source>Keep your PC on until it is done.</source>
-            <translation type="unfinished" />
+            <translation>Αφήστε τον υπολογιστή ανοιχτό μέχρι να ολοκληρωθεί.</translation>
         </message>
         <message>
             <source>I have a copy of anything I want to keep</source>
-            <translation type="unfinished" />
+            <translation>Έχω αντίγραφο από όσα θέλω να κρατήσω</translation>
         </message>
         <message>
             <source>Not yet</source>
-            <translation type="unfinished" />
+            <translation>Όχι ακόμα</translation>
         </message>
         <message>
             <source>Apply</source>
-            <translation type="unfinished" />
+            <translation>Εφαρμογή</translation>
         </message>
         <message>
             <source>Erase and apply</source>
-            <translation type="unfinished" />
+            <translation>Διαγραφή και εφαρμογή</translation>
         </message>
     </context>
     <context>
         <name>DriveMap</name>
         <message>
             <source>What is on this drive</source>
-            <translation type="unfinished" />
+            <translation>Τι υπάρχει στη μονάδα</translation>
         </message>
     </context>
     <context>
         <name>DriveRow</name>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
     </context>
     <context>
         <name>FormatForm</name>
         <message>
             <source>Wild OS only</source>
-            <translation type="unfinished" />
+            <translation>Μόνο Wild OS</translation>
         </message>
         <message>
             <source>The fastest and safest choice here. Windows and Macs can't open it.</source>
-            <translation type="unfinished" />
+            <translation>Η πιο γρήγορη και ασφαλής επιλογή εδώ. Τα Windows και τα Mac δεν μπορούν να το ανοίξουν.</translation>
         </message>
         <message>
             <source>Wild OS and Windows</source>
-            <translation type="unfinished" />
+            <translation>Wild OS και Windows</translation>
         </message>
         <message>
             <source>For a drive you share with a Windows PC.</source>
-            <translation type="unfinished" />
+            <translation>Για μονάδα που μοιράζεστε με υπολογιστή με Windows.</translation>
         </message>
         <message>
             <source>Anything</source>
-            <translation type="unfinished" />
+            <translation>Οτιδήποτε</translation>
         </message>
         <message>
             <source>Works with Windows, Macs, TVs, consoles and cameras.</source>
-            <translation type="unfinished" />
+            <translation>Λειτουργεί με Windows, Mac, τηλεοράσεις, κονσόλες και κάμερες.</translation>
         </message>
         <message>
             <source>New volume</source>
-            <translation type="unfinished" />
+            <translation>Νέος τόμος</translation>
         </message>
         <message>
             <source>Erase and format %1</source>
-            <translation type="unfinished" />
+            <translation>Διαγραφή και διαμόρφωση του %1</translation>
         </message>
         <message>
             <source>Uses some or all of the %1 of free space.</source>
-            <translation type="unfinished" />
+            <translation>Χρησιμοποιεί μέρος ή όλο τον ελεύθερο χώρο των %1.</translation>
         </message>
         <message>
             <source>Everything on it goes, all %1 of it. Copy anything you want to keep first.</source>
-            <translation type="unfinished" />
+            <translation>Θα διαγραφούν όλα όσα περιέχει, και τα %1. Αντιγράψτε πρώτα ό,τι θέλετε να κρατήσετε.</translation>
         </message>
         <message>
             <source>Everything on it goes. Copy anything you want to keep first.</source>
-            <translation type="unfinished" />
+            <translation>Θα διαγραφούν όλα όσα περιέχει. Αντιγράψτε πρώτα ό,τι θέλετε να κρατήσετε.</translation>
         </message>
         <message>
             <source>Name</source>
-            <translation type="unfinished" />
+            <translation>Όνομα</translation>
         </message>
         <message>
             <source>For example, Projects</source>
-            <translation type="unfinished" />
+            <translation>Για παράδειγμα, Έργα</translation>
         </message>
         <message>
             <source>That name is too long, or has something in it that a volume can't be called.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το όνομα είναι πολύ μεγάλο ή περιέχει κάτι που δεν επιτρέπεται σε όνομα τόμου.</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Μέγεθος</translation>
         </message>
         <message>
             <source>What will open it?</source>
-            <translation type="unfinished" />
+            <translation>Τι θα το ανοίγει;</translation>
         </message>
         <message>
             <source>Lock it with a password</source>
-            <translation type="unfinished" />
+            <translation>Κλείδωμα με κωδικό</translation>
         </message>
         <message>
             <source>You type it each time you open the drive.</source>
-            <translation type="unfinished" />
+            <translation>Τον πληκτρολογείτε κάθε φορά που ανοίγετε τη μονάδα.</translation>
         </message>
         <message>
             <source>Only for Wild OS volumes.</source>
-            <translation type="unfinished" />
+            <translation>Μόνο για τόμους του Wild OS.</translation>
         </message>
         <message>
             <source>Password</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός πρόσβασης</translation>
         </message>
         <message>
             <source>Password again</source>
-            <translation type="unfinished" />
+            <translation>Ξανά ο κωδικός</translation>
         </message>
         <message>
             <source>The two passwords aren't the same.</source>
-            <translation type="unfinished" />
+            <translation>Οι δύο κωδικοί δεν ταιριάζουν.</translation>
         </message>
         <message>
             <source>Keep it somewhere safe. Nobody can open the volume without it.</source>
-            <translation type="unfinished" />
+            <translation>Φυλάξτε τον κάπου ασφαλή. Κανείς δεν μπορεί να ανοίξει τον τόμο χωρίς αυτόν.</translation>
         </message>
         <message>
             <source>Add to the list</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη στη λίστα</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Άκυρο</translation>
         </message>
     </context>
     <context>
         <name>HealthDialog</name>
         <message>
             <source>Temperature</source>
-            <translation type="unfinished" />
+            <translation>Θερμοκρασία</translation>
         </message>
         <message>
             <source>Worn</source>
-            <translation type="unfinished" />
+            <translation>Φθορά</translation>
         </message>
         <message>
             <source>Damaged places</source>
-            <translation type="unfinished" />
+            <translation>Κατεστραμμένα σημεία</translation>
         </message>
         <message>
             <source>Written so far</source>
-            <translation type="unfinished" />
+            <translation>Εγγραφές ως τώρα</translation>
         </message>
         <message>
             <source>Time switched on</source>
-            <translation type="unfinished" />
+            <translation>Χρόνος λειτουργίας</translation>
         </message>
         <message>
             <source>1 hour</source>
-            <translation type="unfinished" />
+            <translation>1 ώρα</translation>
         </message>
         <message numerus="yes">
             <source>%n hours</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ώρα</numerusform>
+                <numerusform>%n ώρες</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n days</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ημέρα</numerusform>
+                <numerusform>%n ημέρες</numerusform>
             </translation>
         </message>
         <message>
             <source>Model</source>
-            <translation type="unfinished" />
+            <translation>Μοντέλο</translation>
         </message>
         <message>
             <source>Serial number</source>
-            <translation type="unfinished" />
+            <translation>Σειριακός αριθμός</translation>
         </message>
         <message>
             <source>Firmware</source>
-            <translation type="unfinished" />
+            <translation>Υλικολογισμικό</translation>
         </message>
         <message>
             <source>Drive health</source>
-            <translation type="unfinished" />
+            <translation>Κατάσταση μονάδας</translation>
         </message>
         <message>
             <source>This drive says it is healthy.</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα αναφέρει ότι είναι σε καλή κατάσταση.</translation>
         </message>
         <message>
             <source>This drive still works, but it is wearing out. Keep a copy of anything on it that matters.</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα λειτουργεί ακόμα, αλλά φθείρεται. Κρατήστε αντίγραφο από ό,τι σημαντικό έχει πάνω της.</translation>
         </message>
         <message>
             <source>This drive says it is failing. Copy your files off it now, and don't put anything new on it.</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα αναφέρει ότι πάει να χαλάσει. Αντιγράψτε τώρα τα αρχεία σας από αυτήν και μην βάλετε τίποτα καινούργιο πάνω της.</translation>
         </message>
         <message>
             <source>This drive doesn't say how healthy it is. Many USB sticks and memory cards don't.</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα δεν αναφέρει σε τι κατάσταση είναι. Πολλά στικάκια USB και κάρτες μνήμης δεν το κάνουν.</translation>
         </message>
         <message>
             <source>Asking the drive</source>
-            <translation type="unfinished" />
+            <translation>Ερώτηση προς τη μονάδα</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο</translation>
         </message>
     </context>
     <context>
         <name>Main</name>
         <message>
             <source>Disks</source>
-            <translation type="unfinished" />
+            <translation>Δίσκοι</translation>
         </message>
         <message>
             <source>That can't be done to this volume</source>
-            <translation type="unfinished" />
+            <translation>Αυτό δεν μπορεί να γίνει σε αυτόν τον τόμο</translation>
         </message>
         <message>
             <source>Changes are waiting for this drive. Apply or undo them first</source>
-            <translation type="unfinished" />
+            <translation>Υπάρχουν αλλαγές σε αναμονή για αυτή τη μονάδα. Εφαρμόστε ή αναιρέστε τις πρώτα</translation>
         </message>
         <message>
             <source>Look again</source>
-            <translation type="unfinished" />
+            <translation>Νέος έλεγχος</translation>
         </message>
         <message>
             <source>Eject</source>
-            <translation type="unfinished" />
+            <translation>Εξαγωγή</translation>
         </message>
         <message>
             <source>Erase this drive</source>
-            <translation type="unfinished" />
+            <translation>Διαγραφή αυτής της μονάδας</translation>
         </message>
         <message>
             <source>Done. The change was made</source>
-            <translation type="unfinished" />
+            <translation>Τέλος. Η αλλαγή έγινε</translation>
         </message>
         <message numerus="yes">
             <source>Done. All %n changes were made</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Τέλος. Έγινε %n αλλαγή</numerusform>
+                <numerusform>Τέλος. Έγιναν και οι %n αλλαγές</numerusform>
             </translation>
         </message>
         <message>
             <source>A drive changed, so the waiting list was emptied. Nothing was written</source>
-            <translation type="unfinished" />
+            <translation>Κάποια μονάδα άλλαξε, γι' αυτό η λίστα αναμονής άδειασε. Δεν γράφτηκε τίποτα</translation>
         </message>
         <message>
             <source>Something on %1 is still open. Close it and try again</source>
-            <translation type="unfinished" />
+            <translation>Κάτι στο %1 είναι ακόμα ανοιχτό. Κλείστε το και δοκιμάστε ξανά</translation>
         </message>
         <message>
             <source>%1 is closed and safe to unplug</source>
-            <translation type="unfinished" />
+            <translation>Το %1 έκλεισε και μπορεί να αποσυνδεθεί με ασφάλεια</translation>
         </message>
         <message>
             <source>You can unplug %1 now</source>
-            <translation type="unfinished" />
+            <translation>Μπορείτε να αποσυνδέσετε το %1 τώρα</translation>
         </message>
         <message>
             <source>Drive health</source>
-            <translation type="unfinished" />
+            <translation>Κατάσταση μονάδας</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished" />
+            <translation>Περισσότερα</translation>
         </message>
         <message>
             <source>No drives were found</source>
-            <translation type="unfinished" />
+            <translation>Δεν βρέθηκαν μονάδες</translation>
         </message>
         <message>
             <source>Disks can't read how this drive is laid out. If you don't need what is on it, More has Erase this drive.</source>
-            <translation type="unfinished" />
+            <translation>Η εφαρμογή Δίσκοι δεν μπορεί να διαβάσει τη διάταξη αυτής της μονάδας. Αν δεν χρειάζεστε ό,τι έχει πάνω της, στα Περισσότερα υπάρχει η Διαγραφή αυτής της μονάδας.</translation>
         </message>
         <message>
             <source>Close without making the changes?</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο χωρίς να γίνουν οι αλλαγές;</translation>
         </message>
         <message>
             <source>The list is forgotten. Nothing on your drives has changed.</source>
-            <translation type="unfinished" />
+            <translation>Η λίστα θα ξεχαστεί. Τίποτα στις μονάδες σας δεν έχει αλλάξει.</translation>
         </message>
         <message>
             <source>Close Disks</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο Δίσκων</translation>
         </message>
         <message>
             <source>Go back</source>
-            <translation type="unfinished" />
+            <translation>Πίσω</translation>
         </message>
     </context>
     <context>
         <name>RenameForm</name>
         <message>
             <source>Rename %1</source>
-            <translation type="unfinished" />
+            <translation>Μετονομασία του %1</translation>
         </message>
         <message>
             <source>Name</source>
-            <translation type="unfinished" />
+            <translation>Όνομα</translation>
         </message>
         <message>
             <source>Your files stay where they are.</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία σας μένουν στη θέση τους.</translation>
         </message>
         <message>
             <source>That name is too long, or has something in it that a volume can't be called.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το όνομα είναι πολύ μεγάλο ή περιέχει κάτι που δεν επιτρέπεται σε όνομα τόμου.</translation>
         </message>
         <message>
             <source>Add to the list</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη στη λίστα</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Άκυρο</translation>
         </message>
     </context>
     <context>
         <name>ResizeForm</name>
         <message>
             <source>This drive can't be written to. Look for a lock switch on its side.</source>
-            <translation type="unfinished" />
+            <translation>Δεν είναι δυνατή η εγγραφή σε αυτή τη μονάδα. Ψάξτε για διακόπτη κλειδώματος στο πλάι της.</translation>
         </message>
         <message>
             <source>This drive's volumes are laid out in an older way that Disks can't resize.</source>
-            <translation type="unfinished" />
+            <translation>Οι τόμοι αυτής της μονάδας έχουν παλαιότερη διάταξη, της οποίας η εφαρμογή Δίσκοι δεν μπορεί να αλλάξει το μέγεθος.</translation>
         </message>
         <message>
             <source>A volume in %1 can't change size. Copy your files off it, remove it, and make a new one the size you want.</source>
-            <translation type="unfinished" />
+            <translation>Ένας τόμος σε %1 δεν μπορεί να αλλάξει μέγεθος. Αντιγράψτε τα αρχεία σας από αυτόν, αφαιρέστε τον και δημιουργήστε νέο στο μέγεθος που θέλετε.</translation>
         </message>
         <message>
             <source>There is %1 free beside it to grow into.</source>
-            <translation type="unfinished" />
+            <translation>Δίπλα του υπάρχουν %1 ελεύθερα για να μεγαλώσει.</translation>
         </message>
         <message>
             <source>There is no free space beside it to grow into.</source>
-            <translation type="unfinished" />
+            <translation>Δεν υπάρχει ελεύθερος χώρος δίπλα του για να μεγαλώσει.</translation>
         </message>
         <message>
             <source>A volume in %1 can grow but not shrink.</source>
-            <translation type="unfinished" />
+            <translation>Ένας τόμος σε %1 μπορεί να μεγαλώσει αλλά όχι να μικρύνει.</translation>
         </message>
         <message>
             <source>It holds %1, and the smallest it can go is %2.</source>
-            <translation type="unfinished" />
+            <translation>Περιέχει %1 και το μικρότερο μέγεθος που μπορεί να πάρει είναι %2.</translation>
         </message>
         <message>
             <source>The smallest it can go is %1.</source>
-            <translation type="unfinished" />
+            <translation>Το μικρότερο μέγεθος που μπορεί να πάρει είναι %1.</translation>
         </message>
         <message>
             <source>It is as small as its files let it go.</source>
-            <translation type="unfinished" />
+            <translation>Έχει ήδη το μικρότερο μέγεθος που επιτρέπουν τα αρχεία του.</translation>
         </message>
         <message>
             <source>It can't be made smaller until it has been checked for errors.</source>
-            <translation type="unfinished" />
+            <translation>Δεν μπορεί να μικρύνει πριν ελεγχθεί για σφάλματα.</translation>
         </message>
         <message>
             <source>%1 %2</source>
-            <translation type="unfinished" />
+            <translation>%1 %2</translation>
         </message>
         <message>
             <source>Resize %1</source>
-            <translation type="unfinished" />
+            <translation>Αλλαγή μεγέθους του %1</translation>
         </message>
         <message>
             <source>Seeing how much room its files need</source>
-            <translation type="unfinished" />
+            <translation>Υπολογισμός του χώρου που χρειάζονται τα αρχεία</translation>
         </message>
         <message>
             <source>New size</source>
-            <translation type="unfinished" />
+            <translation>Νέο μέγεθος</translation>
         </message>
         <message>
             <source>No change yet.</source>
-            <translation type="unfinished" />
+            <translation>Καμία αλλαγή ακόμα.</translation>
         </message>
         <message>
             <source>%1 bigger, leaving %2 free.</source>
-            <translation type="unfinished" />
+            <translation>%1 μεγαλύτερος, μένουν %2 ελεύθερα.</translation>
         </message>
         <message>
             <source>%1 smaller, leaving %2 free.</source>
-            <translation type="unfinished" />
+            <translation>%1 μικρότερος, μένουν %2 ελεύθερα.</translation>
         </message>
         <message>
             <source>Your files stay where they are, but it has to close while it is resized.</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία σας μένουν στη θέση τους, αλλά πρέπει να κλείσει όσο αλλάζει το μέγεθός του.</translation>
         </message>
         <message>
             <source>Your files stay where they are.</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία σας μένουν στη θέση τους.</translation>
         </message>
         <message>
             <source>The password that opens it</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός που το ανοίγει</translation>
         </message>
         <message>
             <source>Add to the list</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη στη λίστα</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Άκυρο</translation>
         </message>
     </context>
     <context>
         <name>Sidebar</name>
         <message>
             <source>In this PC</source>
-            <translation type="unfinished" />
+            <translation>Στον υπολογιστή</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Συνδεδεμένες συσκευές</translation>
         </message>
     </context>
     <context>
         <name>UnlockDialog</name>
         <message>
             <source>Unlock %1</source>
-            <translation type="unfinished" />
+            <translation>Ξεκλείδωμα του %1</translation>
         </message>
         <message>
             <source>Type the password it was locked with.</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε τον κωδικό με τον οποίο κλειδώθηκε.</translation>
         </message>
         <message>
             <source>Password</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός πρόσβασης</translation>
         </message>
         <message>
             <source>That password doesn't open it. Check Caps Lock and try again.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο κωδικός δεν το ανοίγει. Ελέγξτε το Caps Lock και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Άκυρο</translation>
         </message>
         <message>
             <source>Unlock</source>
-            <translation type="unfinished" />
+            <translation>Ξεκλείδωμα</translation>
         </message>
     </context>
     <context>
         <name>VolumeFacts</name>
         <message>
             <source>%1 of free space</source>
-            <translation type="unfinished" />
+            <translation>%1 ελεύθερου χώρου</translation>
         </message>
         <message>
             <source>Nothing uses this yet. Make a volume to keep files on it, or grow the one beside it.</source>
-            <translation type="unfinished" />
+            <translation>Τίποτα δεν τον χρησιμοποιεί ακόμα. Δημιουργήστε έναν τόμο για να κρατάτε αρχεία ή μεγαλώστε τον διπλανό.</translation>
         </message>
         <message>
             <source>This drive can't be written to. Look for a lock switch on its side.</source>
-            <translation type="unfinished" />
+            <translation>Δεν είναι δυνατή η εγγραφή σε αυτή τη μονάδα. Ψάξτε για διακόπτη κλειδώματος στο πλάι της.</translation>
         </message>
         <message>
             <source>This drive's volumes are laid out in an older way, and Disks can't make another here.</source>
-            <translation type="unfinished" />
+            <translation>Οι τόμοι αυτής της μονάδας έχουν παλαιότερη διάταξη και η εφαρμογή Δίσκοι δεν μπορεί να δημιουργήσει άλλον εδώ.</translation>
         </message>
         <message>
             <source>This drive can only hold four volumes. Remove one to make another.</source>
-            <translation type="unfinished" />
+            <translation>Αυτή η μονάδα χωράει μόνο τέσσερις τόμους. Αφαιρέστε έναν για να δημιουργήσετε άλλον.</translation>
         </message>
         <message>
             <source>Not made yet. It is waiting in the list.</source>
-            <translation type="unfinished" />
+            <translation>Δεν έχει δημιουργηθεί ακόμα. Περιμένει στη λίστα.</translation>
         </message>
         <message>
             <source>This volume is locked. Unlock it to see how full it is or to change it.</source>
-            <translation type="unfinished" />
+            <translation>Ο τόμος είναι κλειδωμένος. Ξεκλειδώστε τον για να δείτε πόσο γεμάτος είναι ή να τον αλλάξετε.</translation>
         </message>
         <message>
             <source>%1. Your PC opens it each time it starts, so it can't be erased or removed.</source>
-            <translation type="unfinished" />
+            <translation>%1. Ο υπολογιστής σας τον ανοίγει σε κάθε εκκίνηση, γι' αυτό δεν μπορεί να διαγραφεί ή να αφαιρεθεί.</translation>
         </message>
         <message>
             <source>Used</source>
-            <translation type="unfinished" />
+            <translation>Σε χρήση</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Μέγεθος</translation>
         </message>
         <message>
             <source>Format</source>
-            <translation type="unfinished" />
+            <translation>Διαμόρφωση</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>
-            <translation type="unfinished" />
+            <translation>%1, κλειδωμένος με κωδικό</translation>
         </message>
         <message>
             <source>Opens at</source>
-            <translation type="unfinished" />
+            <translation>Ανοίγει στο</translation>
         </message>
         <message>
             <source>New volume</source>
-            <translation type="unfinished" />
+            <translation>Νέος τόμος</translation>
         </message>
         <message>
             <source>Unlock</source>
-            <translation type="unfinished" />
+            <translation>Ξεκλείδωμα</translation>
         </message>
         <message>
             <source>Resize</source>
-            <translation type="unfinished" />
+            <translation>Αλλαγή μεγέθους</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation type="unfinished" />
+            <translation>Μετονομασία</translation>
         </message>
         <message>
             <source>Check for errors</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος σφαλμάτων</translation>
         </message>
         <message>
             <source>Erase and format</source>
-            <translation type="unfinished" />
+            <translation>Διαγραφή και διαμόρφωση</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished" />
+            <translation>Αφαίρεση</translation>
         </message>
         <message>
             <source>Eject</source>
-            <translation type="unfinished" />
+            <translation>Εξαγωγή</translation>
         </message>
     </context>
     <context>
         <name>WaitingTray</name>
         <message>
             <source>1 change waiting</source>
-            <translation type="unfinished" />
+            <translation>1 αλλαγή σε αναμονή</translation>
         </message>
         <message numerus="yes">
             <source>%n changes waiting</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n αλλαγή σε αναμονή</numerusform>
+                <numerusform>%n αλλαγές σε αναμονή</numerusform>
             </translation>
         </message>
         <message>
             <source>Nothing on your drives has changed yet.</source>
-            <translation type="unfinished" />
+            <translation>Τίποτα στις μονάδες σας δεν έχει αλλάξει ακόμα.</translation>
         </message>
         <message>
             <source>Undo the last one</source>
-            <translation type="unfinished" />
+            <translation>Αναίρεση τελευταίας</translation>
         </message>
         <message>
             <source>Look over and apply</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος και εφαρμογή</translation>
         </message>
     </context>
     <context>
         <name>Words</name>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished" />
+            <translation>Κάρτα μνήμης</translation>
         </message>
         <message>
             <source>USB stick</source>
-            <translation type="unfinished" />
+            <translation>Μονάδα USB</translation>
         </message>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>Μονάδα USB</translation>
         </message>
         <message>
             <source>Internal drive</source>
-            <translation type="unfinished" />
+            <translation>Εσωτερική μονάδα</translation>
         </message>
         <message>
             <source>%1 SSD</source>
-            <translation type="unfinished" />
+            <translation>SSD %1</translation>
         </message>
         <message>
             <source>%1 hard drive</source>
-            <translation type="unfinished" />
+            <translation>Σκληρός δίσκος %1</translation>
         </message>
         <message>
             <source>%1 memory card</source>
-            <translation type="unfinished" />
+            <translation>Κάρτα μνήμης %1</translation>
         </message>
         <message>
             <source>%1 USB</source>
-            <translation type="unfinished" />
+            <translation>USB %1</translation>
         </message>
         <message>
             <source>Healthy</source>
-            <translation type="unfinished" />
+            <translation>Καλή κατάσταση</translation>
         </message>
         <message>
             <source>Wearing out</source>
-            <translation type="unfinished" />
+            <translation>Φθείρεται</translation>
         </message>
         <message>
             <source>Failing. Copy your files off it now</source>
-            <translation type="unfinished" />
+            <translation>Πάει να χαλάσει. Αντιγράψτε τα αρχεία σας τώρα</translation>
         </message>
         <message>
             <source>Plugged in</source>
-            <translation type="unfinished" />
+            <translation>Συνδεδεμένες συσκευές</translation>
         </message>
         <message>
             <source>%1, %2</source>
-            <translation type="unfinished" />
+            <translation>%1, %2</translation>
         </message>
         <message>
             <source>%1. %2</source>
-            <translation type="unfinished" />
+            <translation>%1. %2</translation>
         </message>
         <message>
             <source>Free space</source>
-            <translation type="unfinished" />
+            <translation>Ελεύθερος χώρος</translation>
         </message>
         <message>
             <source>Start-up</source>
-            <translation type="unfinished" />
+            <translation>Εκκίνηση</translation>
         </message>
         <message>
             <source>Kept by Windows</source>
-            <translation type="unfinished" />
+            <translation>Δεσμευμένο από Windows</translation>
         </message>
         <message>
             <source>Windows recovery</source>
-            <translation type="unfinished" />
+            <translation>Αποκατάσταση Windows</translation>
         </message>
         <message>
             <source>No name</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς όνομα</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Εναλλαγή (swap)</translation>
         </message>
         <message>
             <source>Not one Wild OS knows</source>
-            <translation type="unfinished" />
+            <translation>Άγνωστο στο Wild OS</translation>
         </message>
         <message>
             <source>Locked</source>
-            <translation type="unfinished" />
+            <translation>Κλειδωμένος</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>
-            <translation type="unfinished" />
+            <translation>%1, κλειδωμένος με κωδικό</translation>
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished" />
+            <translation>Νέος</translation>
         </message>
         <message>
             <source>Resized</source>
-            <translation type="unfinished" />
+            <translation>Άλλαξε μέγεθος</translation>
         </message>
         <message>
             <source>Erased</source>
-            <translation type="unfinished" />
+            <translation>Διαγράφηκε</translation>
         </message>
         <message>
             <source>Renamed</source>
-            <translation type="unfinished" />
+            <translation>Μετονομάστηκε</translation>
         </message>
         <message>
             <source>Your PC starts from here. It has to stay as it is.</source>
-            <translation type="unfinished" />
+            <translation>Ο υπολογιστής σας ξεκινά από εδώ. Πρέπει να μείνει ως έχει.</translation>
         </message>
         <message>
             <source>Wild OS is running from here, so it can't be changed right now. To resize it, start your PC from a Wild OS USB stick.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS εκτελείται από εδώ, γι' αυτό δεν μπορεί να αλλάξει τώρα. Για να αλλάξετε το μέγεθός του, ξεκινήστε τον υπολογιστή από στικάκι USB με Wild OS.</translation>
         </message>
         <message>
             <source>Wild OS is using this, so it can't be changed right now.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS το χρησιμοποιεί, γι' αυτό δεν μπορεί να αλλάξει τώρα.</translation>
         </message>
         <message>
             <source>Something else on this PC is using this, such as a virtual machine, so it has to stay as it is.</source>
-            <translation type="unfinished" />
+            <translation>Κάτι άλλο σε αυτόν τον υπολογιστή το χρησιμοποιεί, όπως μια εικονική μηχανή, γι' αυτό πρέπει να μείνει ως έχει.</translation>
         </message>
         <message>
             <source>This is one part of a volume spread over several drives, so it can't be changed on its own.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό είναι ένα μέρος τόμου που απλώνεται σε πολλές μονάδες, γι' αυτό δεν μπορεί να αλλάξει μόνο του.</translation>
         </message>
         <message>
             <source>This drive is laid out in a way Disks doesn't know, so its volumes have to stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα έχει διάταξη που η εφαρμογή Δίσκοι δεν γνωρίζει, γι' αυτό οι τόμοι της πρέπει να μείνουν ως έχουν.</translation>
         </message>
         <message>
             <source>%1 free of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 ελεύθερα από %2</translation>
         </message>
         <message>
             <source>Wild OS and Windows</source>
-            <translation type="unfinished" />
+            <translation>Wild OS και Windows</translation>
         </message>
         <message>
             <source>Anything</source>
-            <translation type="unfinished" />
+            <translation>Οτιδήποτε</translation>
         </message>
         <message>
             <source>Wild OS only</source>
-            <translation type="unfinished" />
+            <translation>Μόνο Wild OS</translation>
         </message>
         <message>
             <source>Grow %1 from %2 to %3</source>
-            <translation type="unfinished" />
+            <translation>Μεγέθυνση του %1 από %2 σε %3</translation>
         </message>
         <message>
             <source>Shrink %1 from %2 to %3</source>
-            <translation type="unfinished" />
+            <translation>Σμίκρυνση του %1 από %2 σε %3</translation>
         </message>
         <message>
             <source>Rename %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Μετονομασία του %1 σε %2</translation>
         </message>
         <message>
             <source>Take the name off %1</source>
-            <translation type="unfinished" />
+            <translation>Αφαίρεση του ονόματος από το %1</translation>
         </message>
         <message>
             <source>Check %1 for errors</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος του %1 για σφάλματα</translation>
         </message>
         <message>
             <source>Erase %1 on %2</source>
-            <translation type="unfinished" />
+            <translation>Διαγραφή του %1 στο %2</translation>
         </message>
         <message>
             <source>Remove %1 from %2</source>
-            <translation type="unfinished" />
+            <translation>Αφαίρεση του %1 από το %2</translation>
         </message>
         <message>
             <source>Erase all of %1</source>
-            <translation type="unfinished" />
+            <translation>Διαγραφή όλου του %1</translation>
         </message>
         <message>
             <source>Make %1, %2</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργία %1, %2</translation>
         </message>
         <message>
             <source>Make a volume, %1</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργία τόμου, %1</translation>
         </message>
         <message>
             <source>Deletes everything on it, %1</source>
-            <translation type="unfinished" />
+            <translation>Διαγράφει όλα όσα περιέχει, %1</translation>
         </message>
         <message>
             <source>Deletes everything on it</source>
-            <translation type="unfinished" />
+            <translation>Διαγράφει όλα όσα περιέχει</translation>
         </message>
         <message>
             <source>Your files stay where they are. It closes while this runs</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία σας μένουν στη θέση τους. Κλείνει όσο γίνεται αυτό</translation>
         </message>
         <message>
             <source>Your files stay where they are</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία σας μένουν στη θέση τους</translation>
         </message>
         <message>
             <source>Only looks. Nothing on it is changed</source>
-            <translation type="unfinished" />
+            <translation>Γίνεται μόνο έλεγχος. Δεν αλλάζει τίποτα</translation>
         </message>
         <message>
             <source>It closes while this runs, and what can be put right is</source>
-            <translation type="unfinished" />
+            <translation>Κλείνει όσο γίνεται αυτό και διορθώνεται ό,τι διορθώνεται</translation>
         </message>
         <message>
             <source>%1. Then named %2</source>
-            <translation type="unfinished" />
+            <translation>%1. Έπειτα ονομάζεται %2</translation>
         </message>
         <message>
             <source>Deletes every volume and everything on them</source>
-            <translation type="unfinished" />
+            <translation>Διαγράφει κάθε τόμο και όλα όσα περιέχουν</translation>
         </message>
         <message>
             <source>In the free space on %1. For %2, locked with a password</source>
-            <translation type="unfinished" />
+            <translation>Στον ελεύθερο χώρο του %1. Για %2, κλειδωμένος με κωδικό</translation>
         </message>
         <message>
             <source>In the free space on %1. Opens on anything</source>
-            <translation type="unfinished" />
+            <translation>Στον ελεύθερο χώρο του %1. Ανοίγει παντού</translation>
         </message>
         <message>
             <source>In the free space on %1. For Wild OS and Windows</source>
-            <translation type="unfinished" />
+            <translation>Στον ελεύθερο χώρο του %1. Για Wild OS και Windows</translation>
         </message>
         <message>
             <source>In the free space on %1. For Wild OS only</source>
-            <translation type="unfinished" />
+            <translation>Στον ελεύθερο χώρο του %1. Μόνο για Wild OS</translation>
         </message>
         <message>
             <source>Working on it</source>
-            <translation type="unfinished" />
+            <translation>Σε εξέλιξη</translation>
         </message>
         <message>
             <source>Done. No errors found</source>
-            <translation type="unfinished" />
+            <translation>Τέλος. Δεν βρέθηκαν σφάλματα</translation>
         </message>
         <message>
             <source>Done. Errors were found and put right</source>
-            <translation type="unfinished" />
+            <translation>Τέλος. Βρέθηκαν σφάλματα και διορθώθηκαν</translation>
         </message>
         <message>
             <source>Errors were found. Open it on a Windows PC to put them right</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκαν σφάλματα. Ανοίξτε το σε υπολογιστή με Windows για να διορθωθούν</translation>
         </message>
         <message>
             <source>Errors were found that Disks can't put right. Copy your files off it</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκαν σφάλματα που η εφαρμογή Δίσκοι δεν μπορεί να διορθώσει. Αντιγράψτε τα αρχεία σας από αυτό</translation>
         </message>
         <message>
             <source>Done</source>
-            <translation type="unfinished" />
+            <translation>Τέλος</translation>
         </message>
         <message>
             <source>Not started</source>
-            <translation type="unfinished" />
+            <translation>Δεν ξεκίνησε</translation>
         </message>
         <message>
             <source>Waiting</source>
-            <translation type="unfinished" />
+            <translation>Σε αναμονή</translation>
         </message>
         <message>
             <source>The drive was unplugged. Check what is on it before you use it again</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα αποσυνδέθηκε. Ελέγξτε τι έχει πάνω της πριν τη χρησιμοποιήσετε ξανά</translation>
         </message>
         <message>
             <source>It is still open in %1. Close that and try again</source>
-            <translation type="unfinished" />
+            <translation>Είναι ακόμα ανοιχτό στο %1. Κλείστε το εκεί και δοκιμάστε ξανά</translation>
         </message>
         <message>
             <source>Something still has it open. Close it and try again</source>
-            <translation type="unfinished" />
+            <translation>Κάτι το κρατά ακόμα ανοιχτό. Κλείστε το και δοκιμάστε ξανά</translation>
         </message>
         <message>
             <source>Something else is changing this drive. Try again in a moment</source>
-            <translation type="unfinished" />
+            <translation>Κάτι άλλο αλλάζει αυτή τη μονάδα. Δοκιμάστε ξανά σε λίγο</translation>
         </message>
         <message>
             <source>The drive isn't the way it was when you made the list</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα δεν είναι όπως όταν φτιάξατε τη λίστα</translation>
         </message>
         <message>
             <source>Its files need more room than that</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία του χρειάζονται περισσότερο χώρο από αυτόν</translation>
         </message>
         <message>
             <source>It has errors that have to be put right first</source>
-            <translation type="unfinished" />
+            <translation>Έχει σφάλματα που πρέπει πρώτα να διορθωθούν</translation>
         </message>
         <message>
             <source>Windows didn't close this volume properly. Start Windows, shut it down fully and try again</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows δεν έκλεισαν σωστά αυτόν τον τόμο. Ξεκινήστε τα Windows, κάντε πλήρη τερματισμό και δοκιμάστε ξανά</translation>
         </message>
         <message>
             <source>The drive wouldn't take what was written to it. It may be failing</source>
-            <translation type="unfinished" />
+            <translation>Η μονάδα δεν δέχτηκε όσα γράφτηκαν σε αυτήν. Ίσως πάει να χαλάσει</translation>
         </message>
         <message>
             <source>The drive's list of volumes couldn't be written</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η εγγραφή της λίστας τόμων της μονάδας</translation>
         </message>
         <message>
             <source>That password doesn't open it</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο κωδικός δεν το ανοίγει</translation>
         </message>
         <message>
             <source>It can't be checked while it is in use</source>
-            <translation type="unfinished" />
+            <translation>Δεν μπορεί να ελεγχθεί όσο χρησιμοποιείται</translation>
         </message>
         <message>
             <source>Part of Disks is missing. Install any updates and try again</source>
-            <translation type="unfinished" />
+            <translation>Λείπει μέρος της εφαρμογής Δίσκοι. Εγκαταστήστε τυχόν ενημερώσεις και δοκιμάστε ξανά</translation>
         </message>
         <message>
             <source>Your PC is running from it</source>
-            <translation type="unfinished" />
+            <translation>Ο υπολογιστής σας εκτελείται από αυτό</translation>
         </message>
         <message>
             <source>Something else on this PC is using it</source>
-            <translation type="unfinished" />
+            <translation>Κάτι άλλο σε αυτόν τον υπολογιστή το χρησιμοποιεί</translation>
         </message>
         <message>
             <source>Your PC opens it each time it starts</source>
-            <translation type="unfinished" />
+            <translation>Ο υπολογιστής σας το ανοίγει σε κάθε εκκίνηση</translation>
         </message>
         <message>
             <source>The drive can't be written to. Look for a lock switch on its side</source>
-            <translation type="unfinished" />
+            <translation>Δεν είναι δυνατή η εγγραφή στη μονάδα. Ψάξτε για διακόπτη κλειδώματος στο πλάι της</translation>
         </message>
         <message>
             <source>Something went wrong with it</source>
-            <translation type="unfinished" />
+            <translation>Κάτι πήγε στραβά με αυτό</translation>
+        </message>
+        <message>
+            <source>What was on it has already been erased.</source>
+            <translation>Ό,τι υπήρχε εκεί έχει ήδη διαγραφεί.</translation>
+        </message>
+        <message>
+            <source>The new volume is there, but it isn't ready to use yet.</source>
+            <translation>Ο νέος τόμος υπάρχει, αλλά δεν είναι ακόμη έτοιμος για χρήση.</translation>
+        </message>
+        <message>
+            <source>It was only partly resized. Your files are still on it.</source>
+            <translation>Το μέγεθος άλλαξε μόνο εν μέρει. Τα αρχεία σας είναι ακόμη εκεί.</translation>
         </message>
     </context>
     <context>
         <name>WorkingDialog</name>
         <message>
             <source>Making your changes</source>
-            <translation type="unfinished" />
+            <translation>Γίνονται οι αλλαγές σας</translation>
         </message>
         <message>
             <source>Nothing was changed</source>
-            <translation type="unfinished" />
+            <translation>Δεν άλλαξε τίποτα</translation>
         </message>
         <message>
             <source>Not everything was changed</source>
-            <translation type="unfinished" />
+            <translation>Δεν άλλαξαν όλα</translation>
         </message>
         <message>
             <source>That didn't work</source>
-            <translation type="unfinished" />
+            <translation>Η ενέργεια απέτυχε</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Όλα έγιναν</translation>
         </message>
         <message>
             <source>Don't turn off your PC or unplug the drive.</source>
-            <translation type="unfinished" />
+            <translation>Μην σβήσετε τον υπολογιστή και μην αποσυνδέσετε τη μονάδα.</translation>
         </message>
         <message>
             <source>%1. Your drives are as they were.</source>
-            <translation type="unfinished" />
+            <translation>%1. Οι μονάδες σας είναι όπως ήταν.</translation>
         </message>
         <message>
             <source>It stopped at the first thing that went wrong, and nothing after that was started.</source>
-            <translation type="unfinished" />
+            <translation>Σταμάτησε στο πρώτο πρόβλημα και τίποτα μετά από αυτό δεν ξεκίνησε.</translation>
         </message>
         <message>
             <source>Copy the details</source>
-            <translation type="unfinished" />
+            <translation>Αντιγραφή λεπτομερειών</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο</translation>
         </message>
     </context>
 </TS>

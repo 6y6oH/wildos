@@ -4,16 +4,19 @@ Everything is checked here again, whatever the window said: which drive it
 is, that it is still laid out as it was shown, that nothing on the list
 touches the running system, and that each size fits. The whole list is
 tried on paper first, so a list with a mistake in it changes nothing. Then
-before each step the drive is looked at once more. The first step that
-fails ends the run, and nothing after it is started.
+each step takes the drive's lock and looks at it once more, and only what it
+sees while it holds the lock counts. The first step that fails ends the run,
+and nothing after it is started.
 """
 
+import array
 import copy
 import fcntl
 import json
 import os
 import pwd
 import re
+import stat
 import subprocess
 import tempfile
 import time
@@ -33,6 +36,7 @@ GPT_TYPES = {"ext4": "0FC63DAF-8483-4772-8E79-3D69D8477DE4", "ntfs": "EBD0A0A2-B
              "exfat": "EBD0A0A2-B9E5-4433-87C0-68B6B72699C7"}
 DOS_TYPES = {"ext4": "83", "ntfs": "7", "exfat": "7"}
 BACKUPS = "/var/lib/wildos-disks"
+BLKGETDISKSEQ = 0x80081280
 
 
 class Refused(Exception):
@@ -126,6 +130,8 @@ def good_format(change):
 def on_paper(drive, change):
     """Makes one change to a copy of the layout, or refuses it."""
     kind = change.get("do")
+    if drive["held"]:
+        raise Refused(drive["held"])
     if kind == "wipe":
         if drive["readonly"]:
             raise Refused("readonly")
@@ -190,6 +196,8 @@ def on_paper(drive, change):
             raise Refused("locked")
         if volume["fs"] not in NAMED:
             raise Refused("format")
+        if volume.get("named"):
+            raise Refused("listed")
         good_name(change.get("name"), volume["fs"])
         volume["label"] = change["name"]
     elif kind == "resize":
@@ -225,6 +233,11 @@ def shape(drive):
     return [(v["start"], v["size"]) for v in drive["volumes"] if not v.get("free")]
 
 
+def marks(drive):
+    """How a drive is laid out and what each volume calls itself."""
+    return [[v["start"], v["size"], v["partuuid"], v["uuid"]] for v in drive["volumes"] if not v.get("free")]
+
+
 # The drive itself
 
 
@@ -232,6 +245,8 @@ class Drive:
     def __init__(self, asked):
         self.asked = asked
         self.paper = None
+        # How it was left by the step before, or shown in the window.
+        self.known = [list(v) for v in asked.get("seen", [])]
 
     def find(self):
         """The drive as it is now, sure that it is the same one, never taken
@@ -244,8 +259,7 @@ class Drive:
     def seen(self):
         """That it is laid out as the window showed it."""
         drive = self.find()
-        now = [[v["start"], v["size"], v["partuuid"], v["uuid"]] for v in drive["volumes"] if not v.get("free")]
-        if now != [list(v) for v in self.asked.get("seen", [])]:
+        if marks(drive) != self.known:
             raise Refused("changed")
         self.paper = copy.deepcopy(drive)
         return drive
@@ -255,29 +269,89 @@ class Step:
     """One change being made. Holds the drive's lock, so udev and anything
     else that keeps to the same rule leaves it alone meanwhile."""
 
-    def __init__(self, drive, change, person):
-        self.drive = drive
+    def __init__(self, whole, change, person):
+        self.whole = whole
         self.change = change
         self.person = person
-        self.dev = drive["dev"]
+        self.drive = None
+        self.dev = whole.find()["dev"]
         self.boxes = []
-        self.opened = []
+        self.claims = {}
         self.lock = None
+        # What a step that fails has done already: "erased", "made" or
+        # "resized".
+        self.partly = ""
 
     def __enter__(self):
         self.lock = os.open(self.dev, os.O_RDONLY | os.O_CLOEXEC)
-        until = time.monotonic() + 30
-        while True:
+        try:
+            until = time.monotonic() + 30
+            while True:
+                try:
+                    fcntl.flock(self.lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except OSError:
+                    if time.monotonic() > until:
+                        raise Failed("busy", "") from None
+                    time.sleep(0.2)
+            self.look_once_more()
+        except BaseException:
+            os.close(self.lock)
+            raise
+        return self
+
+    def look_once_more(self):
+        """The same rules again, on the drive as it is now that it is locked."""
+        plugged_in = array.array("Q", [0])
+        fcntl.ioctl(self.lock, BLKGETDISKSEQ, plugged_in)
+        if plugged_in[0] != self.whole.asked["seq"]:
+            raise Failed("gone")
+        self.drive = self.whole.find()
+        if self.drive["dev"] != self.dev:
+            raise Failed("gone")
+        if marks(self.drive) != self.whole.known:
+            raise Refused("changed")
+        on_paper(copy.deepcopy(self.drive), self.change)
+        if self.change["do"] in ("new", "remove", "resize", "format") and self.drive["table"] in ("gpt", "dos"):
+            self.compare_tables()
+        if self.change["do"] == "check" and volume_at(self.drive, self.change["start"])["why"]:
+            return
+        # Something with a drive open to write to may be a virtual machine
+        # that has been given it, which Linux itself doesn't mind.
+        until = time.monotonic() + 3
+        while names := who_writes(self.dev):
+            if time.monotonic() > until:
+                raise Failed("open", ", ".join(names))
+            time.sleep(0.3)
+
+    def compare_tables(self):
+        """The kernel can still be going by an older table than the drive
+        has, and then a volume's number means another one there."""
+        name = os.path.basename(self.dev)
+        kernel = set()
+        for part in os.listdir(f"/sys/class/block/{name}"):
             try:
-                fcntl.flock(self.lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-                return self
-            except OSError:
-                if time.monotonic() > until:
-                    os.close(self.lock)
-                    raise Failed("busy", "") from None
-                time.sleep(0.2)
+                facts = []
+                for fact in ("partition", "start", "size"):
+                    with open(f"/sys/class/block/{name}/{part}/{fact}", encoding="ascii") as number:
+                        facts.append(int(number.read()))
+            except (OSError, ValueError):
+                continue
+            kernel.add((facts[0], facts[1] * 512, facts[2] * 512))
+        written = set()
+        for entry in self.entries():
+            number = int(re.search(r"(\d+)$", entry["node"])[1])
+            written.add((number, entry["start"] * self.drive["sector"], entry["size"] * self.drive["sector"]))
+            # Of one that only holds others, the kernel shows just the start.
+            if str(entry.get("type", "")).lower() in ("5", "f", "85"):
+                written = {w for w in written if w[0] != number}
+                kernel = {k for k in kernel if k[0] != number}
+        if kernel != written:
+            raise Failed("changed")
 
     def __exit__(self, *_):
+        for dev in list(self.claims):
+            self.let_go(dev)
         for box in reversed(self.boxes):
             subprocess.run(["cryptsetup", "close", box], env=tool_env(), stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
                            stderr=subprocess.DEVNULL, check=False)
@@ -293,19 +367,36 @@ class Step:
     def close(self, volume):
         """Closes a volume, and says so if a program still has it open."""
         for place in reversed(volume["places"]):
-            self.opened.append(place)
             done = subprocess.run(["umount", "--", place], env=tool_env(), stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
                                   stderr=subprocess.STDOUT, check=False)
             if done.returncode:
                 raise Failed("open", ", ".join(who_has(place)))
         if volume["encrypted"] and volume["top"] and volume["top"] != volume["dev"]:
             tool("cryptsetup", "close", os.path.basename(volume["top"]) if volume["top"].startswith("/dev/mapper/") else volume["top"], code="open")
-        # Nothing else may have it: a program reading it directly, or a
-        # machine it has been given to.
+        self.claim(volume["dev"])
+        self.let_go(volume["dev"])
+
+    def claim(self, dev):
+        """Holds a volume, so that nothing can open or lock it meanwhile."""
         try:
-            os.close(os.open(volume["dev"], os.O_RDONLY | os.O_EXCL | os.O_CLOEXEC))
+            self.claims[dev] = os.open(dev, os.O_RDONLY | os.O_EXCL | os.O_CLOEXEC)
         except OSError as error:
             raise Failed("open", "") from error
+
+    def let_go(self, dev):
+        os.close(self.claims.pop(dev))
+
+    def blank(self, dev, code="write", holds=True):
+        """Takes off a closed volume or drive whatever says what it is. Held
+        all through, or someone could open it in Files at the last moment."""
+        if dev not in self.claims:
+            self.claim(dev)
+        if holds:
+            self.partly = self.partly or "erased"
+        try:
+            tool("wipefs", "--all", "--force", dev, code=code)
+        finally:
+            self.let_go(dev)
 
     def unlock(self, dev, password):
         box = f"wildos-disks-{os.getpid()}-{len(self.boxes)}"
@@ -345,7 +436,7 @@ class Step:
         name = os.path.basename(self.dev)
         if any(os.path.exists(f"/sys/class/block/{name}/{part}/partition") for part in os.listdir(f"/sys/class/block/{name}")):
             raise Failed("table")
-        tool("wipefs", "--all", "--force", self.dev, code="table")
+        self.blank(self.dev, code="table", holds=False)
         self.write_table(f"label: {kind}")
         self.drive["table"] = kind
 
@@ -369,7 +460,7 @@ class Step:
         return {"rename": self.rename, "format": self.format, "remove": self.remove, "resize": self.resize}[kind](volume)
 
     def make(self, dev, fs, name, password):
-        tool("wipefs", "--all", "--force", dev, code="write")
+        self.blank(dev)
         if password:
             tool("cryptsetup", "luksFormat", "--batch-mode", "--type", "luks2", "--label", name, "--key-file", "-", dev, data=password.encode(), code="write")
             top = self.unlock(dev, password)
@@ -400,6 +491,7 @@ class Step:
         if entry is None:
             raise Failed("table")
         number = re.search(r"(\d+)$", entry["node"])[1]
+        self.partly = "made"
         tool("partx", "--add", "--nr", number, self.dev, code="table")
         wait_for(entry["node"])
         self.make(entry["node"], change["fs"], change.get("name", ""), change.get("password") if change.get("lock") else None)
@@ -417,17 +509,21 @@ class Step:
         self.close(volume)
         self.table_ready()
         # Or a new volume in the same place would come up as this one.
-        tool("wipefs", "--all", "--force", volume["dev"], code="write")
+        self.blank(volume["dev"])
         tool("sfdisk", "--no-reread", "--no-tell-kernel", "--force", "--delete", self.dev, str(volume["number"]), code="table")
         tool("partx", "--delete", "--nr", str(volume["number"]), self.dev, code="table")
 
     def wipe(self):
-        for volume in self.drive["volumes"]:
-            if not volume.get("free"):
-                self.close(volume)
-        for volume in self.drive["volumes"]:
-            if not volume.get("free") and volume["number"]:
-                tool("wipefs", "--all", "--force", volume["dev"], code="write")
+        volumes = [v for v in self.drive["volumes"] if not v.get("free")]
+        # All of them held before the first is touched, so one that is in use
+        # stops it while everything is still there.
+        for volume in volumes:
+            self.close(volume)
+            if volume["number"]:
+                self.claim(volume["dev"])
+        for volume in volumes:
+            if volume["number"]:
+                self.blank(volume["dev"])
                 tool("partx", "--delete", "--nr", str(volume["number"]), self.dev, code="table")
         self.make_table("gpt")
 
@@ -478,11 +574,14 @@ class Step:
         if volume["encrypted"]:
             top = self.unlock(dev, password)
             inside = old - look.device_size(top)
+        if fs == "ntfs" and needs_windows(top):
+            raise Failed("windows")
         try:
             if size < old:
                 if mend(top, fs) == "bad":
                     raise Failed("damaged")
                 shrink(top, fs, size - inside)
+                self.partly = "resized"
                 if volume["encrypted"]:
                     self.shut()
                 self.set_size(volume, size)
@@ -492,6 +591,7 @@ class Step:
                 if volume["encrypted"]:
                     self.shut()
                 self.set_size(volume, size)
+                self.partly = "resized"
                 if volume["encrypted"]:
                     top = self.unlock(dev, password)
                 grow(top, fs)
@@ -513,6 +613,36 @@ def wait_for(path):
         if time.monotonic() > until:
             raise Failed("table")
         time.sleep(0.05)
+
+
+def who_writes(dev):
+    """The programs with a drive, or a volume on it, open to write to."""
+    name = os.path.basename(dev)
+    ours = set()
+    for path in [dev] + [f"/dev/{part}" for part in os.listdir(f"/sys/class/block/{name}") if part.startswith(name)]:
+        try:
+            ours.add(os.stat(path).st_rdev)
+        except OSError:
+            pass
+    names = []
+    for pid in filter(str.isdigit, os.listdir("/proc")):
+        try:
+            for fd in os.listdir(f"/proc/{pid}/fd"):
+                # Not a file on some network drive, which might never answer.
+                if not os.readlink(f"/proc/{pid}/fd/{fd}").startswith("/dev/"):
+                    continue
+                there = os.stat(f"/proc/{pid}/fd/{fd}")
+                if not stat.S_ISBLK(there.st_mode) or there.st_rdev not in ours:
+                    continue
+                with open(f"/proc/{pid}/fdinfo/{fd}", encoding="ascii") as facts:
+                    flags = int(re.search(r"^flags:\s*(\d+)", facts.read(), re.MULTILINE)[1], 8)
+                if flags & os.O_ACCMODE:
+                    with open(f"/proc/{pid}/comm", encoding="utf-8", errors="replace") as comm:
+                        names.append(comm.read().strip())
+                    break
+        except (OSError, TypeError):
+            pass
+    return sorted(set(names))[:4]
 
 
 def who_has(place):
@@ -553,6 +683,8 @@ def mend(dev, fs):
         done = subprocess.run(["e2fsck", "-f", "-y", dev], env=tool_env(), stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
         return "clean" if done.returncode == 0 else "mended" if done.returncode in (1, 2, 3) else "bad"
     if fs == "ntfs":
+        if needs_windows(dev):
+            return "bad"
         done = subprocess.run(["ntfsresize", "--info", "--force", "--no-progress-bar", dev], env=tool_env(), stdin=subprocess.DEVNULL,
                               stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
         return "clean" if done.returncode == 0 else "bad"
@@ -567,6 +699,22 @@ def mend(dev, fs):
         done = subprocess.run(["xfs_repair", dev], env=tool_env(), stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
         return "clean" if done.returncode == 0 else "bad"
     raise Failed("format")
+
+
+def needs_windows(dev):
+    """Whether an NTFS volume has asked for a check only Windows can do."""
+    done = subprocess.run(["ntfsresize", "--info", "--no-progress-bar", dev], env=tool_env(), stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                          stderr=subprocess.STDOUT, check=False)
+    return done.returncode != 0 and b"scheduled for check" in done.stdout
+
+
+def resize_ntfs(dev, *words):
+    """ntfsresize always leaves a mark that asks Windows for a check, and
+    until then Linux only opens the volume to read. There was none before
+    (needs_windows), so it comes off once the volume has passed again."""
+    tool("ntfsresize", "--force", "--force", "--no-progress-bar", *words, dev, code="write")
+    tool("ntfsresize", "--info", "--force", "--no-progress-bar", dev, code="damaged")
+    tool("ntfsfix", "--clear-dirty", dev, code="write")
 
 
 def look_only(volume):
@@ -614,8 +762,7 @@ def shrink(dev, fs, size):
         # Tried without writing first: it is far more particular than the
         # rest, above all about a Windows that is only asleep.
         tool("ntfsresize", "--force", "--force", "--no-action", "--no-progress-bar", "--size", str(size), dev, code="windows")
-        tool("ntfsresize", "--force", "--force", "--no-progress-bar", "--size", str(size), dev, code="write")
-        tool("ntfsfix", "--clear-dirty", dev, code="write")
+        resize_ntfs(dev, "--size", str(size))
     elif fs == "btrfs":
         with Opened(dev, fs) as place:
             tool("btrfs", "filesystem", "resize", str(size), place, code="full")
@@ -627,8 +774,7 @@ def grow(dev, fs):
     if fs in ("ext2", "ext3", "ext4"):
         tool("resize2fs", dev, code="write")
     elif fs == "ntfs":
-        tool("ntfsresize", "--force", "--force", "--no-progress-bar", dev, code="write")
-        tool("ntfsfix", "--clear-dirty", dev, code="write")
+        resize_ntfs(dev)
     elif fs == "btrfs":
         with Opened(dev, fs) as place:
             tool("btrfs", "filesystem", "resize", "max", place, code="write")
@@ -708,13 +854,10 @@ def work(asked, say):
         note = None
         step = None
         try:
-            now = drive.find()
-            # The same rules again, on the drive as it is this moment.
-            if shape(now) != shape(drive.paper):
-                raise Refused("changed")
-            on_paper(copy.deepcopy(now), change)
-            on_paper(drive.paper, change)
-            with Step(now, change, person) as step:
+            step = Step(drive, change, person)
+            with step:
+                now = step.drive
+                on_paper(drive.paper, change)
                 if change["do"] != "wipe":
                     was = next((v for v in now["volumes"] if not v.get("free") and v["start"] == change["start"]), None)
                     if change["do"] in ("new", "format") or (was and was["places"] and change["do"] != "remove"):
@@ -723,9 +866,12 @@ def work(asked, say):
                     for gone in [r for r in reopen if r[:2] == key and (change["do"] == "wipe" or r[2] == change["start"])]:
                         del reopen[gone]
                 note = step.do()
+                # Before anyone else gets a turn at it.
+                left = drive.find()
+                if shape(left) != shape(drive.paper):
+                    raise Failed("table")
+                drive.known = marks(left)
             settle()
-            if shape(drive.find()) != shape(drive.paper):
-                raise Failed("table")
         except Exception as why:  # noqa: BLE001 Whatever it was, the rest must not run.
             code, detail = getattr(why, "code", "tool"), getattr(why, "detail", f"{type(why).__name__}: {why}")
             # A tool that stops because the drive went says something else.
@@ -734,7 +880,7 @@ def work(asked, say):
                     code = "gone"
             except Failed:
                 code = "gone"
-            say({"step": number, "state": "failed", "why": code, "detail": detail})
+            say({"step": number, "state": "failed", "why": code, "detail": detail, "partly": step.partly if step else ""})
             finish(drives, reopen, person)
             return False
         say({"step": number, "state": "done", "note": note or ""})
@@ -754,8 +900,12 @@ def readable(dev):
 def finish(drives, reopen, person):
     settle()
     for drive in drives.values():
-        subprocess.run(["udevadm", "trigger", "--settle", "--action=change", drive.asked.get("dev", "") or "/dev/null"], env=tool_env(), stdin=subprocess.DEVNULL,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False, timeout=40)
+        try:
+            subprocess.run(["udevadm", "trigger", "--settle", "--action=change", drive.find()["dev"]], env=tool_env(), stdin=subprocess.DEVNULL,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False, timeout=40)
+        except (Failed, subprocess.TimeoutExpired):
+            # Gone, or slow to answer. What was done to it is still done.
+            pass
     for (one, seq, start), places in reopen.items():
         try:
             now = drives[one, seq].find()

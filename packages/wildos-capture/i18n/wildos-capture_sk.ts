@@ -564,10 +564,6 @@
             <translation>Uložiť ako obrázky</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Otvoriť v PDF na podpísanie</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Ukladá sa…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Neukladať</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Otvoriť v Čítačke a podpísať</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF sa nepodarilo uložiť do %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Uložené do %1 a otvorené v PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Uložené do %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Obrázky sa nepodarilo uložiť do %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Uložené do %1 a otvorené v Čítačke</translation>
         </message>
     </context>
     <context>

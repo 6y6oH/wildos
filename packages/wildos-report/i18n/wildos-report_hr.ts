@@ -498,10 +498,6 @@
             <translation>Udaljeni pristup</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>Bilješke</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>Poruke</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Čitač</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Slike</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Diskovi</translation>
         </message>
     </context>
     <context>

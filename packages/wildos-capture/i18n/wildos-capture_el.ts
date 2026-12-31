@@ -564,10 +564,6 @@
             <translation>Αποθήκευση ως εικόνες</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Άνοιγμα στο PDF για υπογραφή</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Γίνεται αποθήκευση…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Να μην αποθηκευτεί</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Άνοιγμα στον Αναγνώστη για υπογραφή</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>Δεν ήταν δυνατή η αποθήκευση του PDF στο %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Αποθηκεύτηκε στο %1 και ανοίχτηκε στο PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Αποθηκεύτηκε στο %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Δεν ήταν δυνατή η αποθήκευση των εικόνων στο %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Αποθηκεύτηκε στο %1 και άνοιξε στον Αναγνώστη</translation>
         </message>
     </context>
     <context>

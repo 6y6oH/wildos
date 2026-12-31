@@ -1146,6 +1146,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>ఈ బ్రౌజర్‌ను దాని తయారీదారు నుండి డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయాలా?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>మీ డ్రైవ్‌లలో ఉన్నదాన్ని డిస్క్‌లు చదవనివ్వాలా?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>డిస్క్‌లలో మీరు ఒప్పుకున్న మార్పులు చేయాలా?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

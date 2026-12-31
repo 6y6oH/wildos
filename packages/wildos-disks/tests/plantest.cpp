@@ -138,6 +138,28 @@ private Q_SLOTS:
         QVERIFY(plan.add(change(u"resize"_s, 1, 2000)));
     }
 
+    void namedAtStartKeepsItsName()
+    {
+        Volume v = volume(1, 1000);
+        v.listed = v.named = true;
+        Plan plan;
+        QVERIFY(plan.setDrives({drive({v, freeSpace(1001, 8999)})}));
+        QVERIFY(!plan.add(change(u"rename"_s, 1, 0, {}, u"Other"_s)));
+        QVERIFY(plan.add(change(u"resize"_s, 1, 2000)));
+    }
+
+    void heldDrivesStay()
+    {
+        Drive d = drive({});
+        d.table.clear();
+        d.held = u"held"_s;
+        Plan plan;
+        QVERIFY(plan.setDrives({d}));
+        QVERIFY(!Plan::canAdd(d));
+        QVERIFY(!plan.add(change(u"wipe"_s)));
+        QVERIFY(!plan.add(change(u"new"_s, 1, 100, u"ext4"_s)));
+    }
+
     void oldTables()
     {
         Drive d = drive({volume(1, 100), volume(101, 100), volume(201, 100), volume(301, 100), freeSpace(401, 9000)});

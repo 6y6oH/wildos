@@ -1145,6 +1145,14 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Letölti a böngészőt a gyártójától, és telepíti?</translation>
         </message>
+        <message>
+            <source>Let Disks read what is on your drives?</source>
+            <translation>Engedi, hogy a Lemezek beolvassa, mi van a meghajtóin?</translation>
+        </message>
+        <message>
+            <source>Make the changes you agreed to in Disks?</source>
+            <translation>Végrehajtja a Lemezekben jóváhagyott módosításokat?</translation>
+        </message>
     </context>
     <context>
         <name>Prompts</name>

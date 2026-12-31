@@ -564,10 +564,6 @@
             <translation>Запазване като картини</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Отваряне в PDF за подписване</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Запазва се…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Don't save</source>
             <translation>Не запазвай</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Отвори в Четец за подпис</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>PDF не можа да се запази в %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Запазено в %1 и отворено в PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Запазено в %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Картините не можаха да се запазят в %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Запазено в %1 и отворено в Четец</translation>
         </message>
     </context>
     <context>

@@ -24093,10 +24093,6 @@
             <translation>Στροφή για περιστροφή</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Σελίδες σε PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Πάτημα για δεξί κλικ</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Πάτημα με τέσσερα δάχτυλα</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Σελίδες στον Αναγνώστη</translation>
         </message>
     </context>
     <context>

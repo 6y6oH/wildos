@@ -24093,10 +24093,6 @@
             <translation>Zum Drehen drehen</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Seiten in PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Tippen für Rechtsklick</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Tippen mit vier Fingern</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Seiten in Leser</translation>
         </message>
     </context>
     <context>

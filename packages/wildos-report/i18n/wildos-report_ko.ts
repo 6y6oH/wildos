@@ -498,10 +498,6 @@
             <translation>원격 액세스</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
             <source>Notes</source>
             <translation>메모</translation>
         </message>
@@ -572,6 +568,18 @@
         <message>
             <source>Messages</source>
             <translation>메시지</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>리더</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>디스크</translation>
         </message>
     </context>
     <context>

@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hi">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>विषय-सूची</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>बुकमार्क</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>बुकमार्क करें</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>बुकमार्क हटाएँ</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>टेक्स्ट आकार</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>छोटे अक्षर</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>बड़े अक्षर</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>फ़ॉन्ट</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>किताबी</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>सादा</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>साफ़</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>पंक्तियों की दूरी</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>बंद करें</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>सामान्य</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>चौड़ी</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>पेज</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>एक</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>दो</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>कागज़</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>सफ़ेद</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>हल्का भूरा</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>गहरा</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>बड़े अक्षर</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>छोटे अक्षर</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>कॉपी करें</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>यहाँ से आगे ज़ोर से पढ़ने को कुछ नहीं बचा।</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>ज़ोर से पढ़ने के लिए इस पीसी पर आवाज़ शुरू नहीं हो सकी।</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>रीडर पर वापस</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>विषय-सूची छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>विषय-सूची</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>खोजें</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>पढ़ना बंद करें</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>ज़ोर से पढ़ें</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>टेक्स्ट और पेज</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>बुकमार्क हटाएँ</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>इस पेज को बुकमार्क करें</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>और</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>इसे ज़ोर से पढ़ें</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>यहाँ से ज़ोर से पढ़ें</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>अगला पेज</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>पिछला पेज</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>किताब में जगह</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>समाप्त</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>इस अध्याय में 1 मिनट बाकी</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>इस अध्याय में %n मिनट बाकी</numerusform>
+                <numerusform>इस अध्याय में %n मिनट बाकी</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>पहले वाली जगह पर लौटें</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>इस किताब में खोजें</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>फ़ाइल नहीं मिली।</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>इस कॉमिक पर पासवर्ड है। पहले आर्काइव से इसे अनपैक करें।</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>यह कॉमिक खराब है, या इसमें कोई पेज नहीं है।</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>एक पेज</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>दो पेज</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>बाएँ से दाएँ</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>दाएँ से बाएँ</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>सभी पेज</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>पूर्ण स्क्रीन छोड़ें</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>पूरी स्क्रीन</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>पूरा पेज दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>रीडर पर वापस</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>और</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>पेज %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>यह पेज खराब है।</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>अगला पेज</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>पिछला पेज</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>%3 में से पेज %1 और %2</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%2 में से पेज %1</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>कॉमिक में जगह</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>आपकी फ़ाइलें</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>रीडर</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>खोजें</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>शीर्षक, लेखक या फ़ाइल का नाम</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>फ़ाइल खोलें</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>%1 पढ़ना जारी रखें</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>पढ़ना जारी रखें</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>%2 में से पेज %1</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1। %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>सभी</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>किताबें</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>कॉमिक</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>दस्तावेज़</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>यहाँ इससे मिलता कुछ नहीं है।</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>अभी कोई किताब नहीं। कोई खोलें, या उसे दस्तावेज़ या डाउनलोड में रखें।</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>अभी कोई कॉमिक नहीं। कोई खोलें, या उसे दस्तावेज़ या डाउनलोड में रखें।</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>अभी कोई दस्तावेज़ नहीं। आपके खोले हुए दस्तावेज़ यहाँ रहते हैं।</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>वह फ़ाइल नहीं खोली जा सकी</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>कोई PDF, किताब या कॉमिक खोलें</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>या उसे यहाँ छोड़ें।</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>किताब, पूरी पढ़ी</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>किताब, %1% पढ़ी</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>किताबी</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>कॉमिक, पूरी पढ़ी</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>कॉमिक, %2 में से पेज %1</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>कॉमिक</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>कॉमिक, 1 पेज</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>कॉमिक, %n पेज</numerusform>
+                <numerusform>कॉमिक, %n पेज</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 पेज</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n पेज</numerusform>
+                <numerusform>%1, %n पेज</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>इस PDF में भरने के लिए कोई फ़ॉर्म नहीं है। इसके बजाय इस पर लिखने के लिए टेक्स्ट का उपयोग करें।</translation>
@@ -203,32 +621,12 @@
             <translation>इस PDF में पासवर्ड है</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>वह PDF खोली नहीं जा सकी</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>PDF को पढ़ने, भरने या उस पर हस्ताक्षर करने के लिए उसे खोलें</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>पेज देखने के लिए इसे टाइप करें।</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>या कोई फ़ाइल यहाँ छोड़ें।</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>पासवर्ड टाइप करें</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>PDF खोलें</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>हाल के</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +720,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>ज़ोर से पढ़ने के लिए इस पीसी पर आवाज़ शुरू नहीं हो सकी।</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>रीडर</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>रीडर पर वापस</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>नई विंडो में खोलें</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>सूची से हटाएँ</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>खुल रहा है</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>फ़ाइल खोलें</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>फ़ाइल नहीं मिली।</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>DVI फ़ाइल दिखाने के लिए TeX के अपने अक्षर चाहिए। TeX Live इंस्टॉल करें, फिर इसे दोबारा खोलें।</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>यह फ़ाइल खराब है, या ऐसी किस्म की है जिसे रीडर नहीं पहचानता।</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +794,6 @@
             <translation>फ़ाइल नहीं मिली।</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF उस फ़ोल्डर में नहीं लिख सकता। इसे कहीं और सहेजें, जैसे दस्तावेज़ में।</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF लिखी नहीं जा सकी।</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>प्रिंटर तक नहीं पहुँचा जा सका।</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>यह फ़ाइल खराब है, या ऐसी किस्म की है जिसे रीडर नहीं पहचानता।</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>रीडर उस फ़ोल्डर में नहीं लिख सकता। इसे कहीं और, जैसे दस्तावेज़ में, सहेजकर देखें।</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>सूची से हटाएँ</translation>
+            <source>Everything Reader opens</source>
+            <translation>रीडर जो कुछ खोलता है</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF फ़ाइलें</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>किताबें</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>कॉमिक</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>सभी फ़ाइलें (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>यह फ़ाइल खराब है, या ऐसी किस्म की है जिसे रीडर नहीं पहचानता।</translation>
         </message>
     </context>
     <context>

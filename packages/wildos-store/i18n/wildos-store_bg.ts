@@ -1156,14 +1156,6 @@
             <translation>Поща, календар и хора.</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>Четене, попълване и подписване.</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>Заснемане</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>SMS от телефона ви на този компютър.</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>Четец</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>Книги, комикси и PDF.</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Картини</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>Вашите снимки, с редактиране и внасяне.</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>Дискове</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>Какво има на устройствата ви и място да го промените.</translation>
         </message>
     </context>
     <context>

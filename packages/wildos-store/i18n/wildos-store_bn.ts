@@ -1156,14 +1156,6 @@
             <translation>মেল, ক্যালেন্ডার ও পরিচিতি।</translation>
         </message>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
-        </message>
-        <message>
-            <source>Read, fill in and sign.</source>
-            <translation>পড়ুন, পূরণ করুন ও সই করুন।</translation>
-        </message>
-        <message>
             <source>Capture</source>
             <translation>ক্যাপচার</translation>
         </message>
@@ -1346,6 +1338,30 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>আপনার ফোনের টেক্সট বার্তা এই পিসিতে।</translation>
+        </message>
+        <message>
+            <source>Reader</source>
+            <translation>রিডার</translation>
+        </message>
+        <message>
+            <source>Books, comics and PDFs.</source>
+            <translation>বই, কমিক ও PDF।</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Your photos, with editing and import.</source>
+            <translation>আপনার ফটো, সম্পাদনা ও ইমপোর্ট সহ।</translation>
+        </message>
+        <message>
+            <source>Disks</source>
+            <translation>ডিস্ক</translation>
+        </message>
+        <message>
+            <source>What is on your drives, and room to change it.</source>
+            <translation>আপনার ড্রাইভে কী আছে, আর তা বদলানোর সুযোগ।</translation>
         </message>
     </context>
     <context>

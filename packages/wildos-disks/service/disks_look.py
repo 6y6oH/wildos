@@ -73,39 +73,46 @@ def mounts():
     out = []
     with open("/proc/self/mountinfo", encoding="utf-8", errors="surrogateescape") as lines:
         for line in lines:
-            left, _, right = line.partition(" - ")
-            fields = left.split()
-            kind, source, extra = (right.split() + ["", "", ""])[:3]
+            # Only plain spaces part the fields. A name may hold other kinds.
+            left, _, right = line.rstrip("\n").partition(" - ")
+            fields = left.split(" ")
+            kind, source = (right.split(" ") + ["", ""])[:2]
             if source.startswith("/dev/"):
                 out.append((os.path.realpath(unescape(source)), unescape(fields[4]), kind, fields[5]))
     return out
 
 
-def listed_at_start():
-    """What fstab and crypttab name: the PC waits for these as it starts."""
+def listed_at_start(tables=(("/etc/fstab", 0), ("/etc/crypttab", 1))):
+    """What fstab and crypttab name, as (kind, name): the PC waits for these
+    as it starts."""
     names = set()
-    places = {}
-    for path, column in (("/etc/fstab", 0), ("/etc/crypttab", 1)):
+    for path, column in tables:
         try:
             with open(path, encoding="utf-8", errors="replace") as lines:
                 for line in lines:
-                    fields = line.split("#", 1)[0].split()
-                    if len(fields) > column:
-                        name = fields[column].strip('"')
-                        names.add(name)
-                        if path == "/etc/fstab" and len(fields) > 1:
-                            places[name] = unescape(fields[1])
+                    fields = re.split(r"[ \t]+", line.strip())
+                    if not fields[0] or fields[0].startswith("#") or len(fields) <= column:
+                        continue
+                    tag, is_tag, name = fields[column].partition("=")
+                    if not is_tag or tag not in ("UUID", "PARTUUID", "LABEL", "PARTLABEL", "ID"):
+                        tag, name = "", fields[column]
+                    if len(name) > 1 and name[0] == name[-1] and name[0] in "\"'":
+                        name = name[1:-1]
+                    name = unescape(name)
+                    if tag == "ID":
+                        tag, name = "", f"/dev/disk/by-id/{name}"
+                    names.add((tag, name.lower() if tag in ("UUID", "PARTUUID") else name))
         except OSError:
             pass
-    return names, places
+    return names
 
 
 def named_at_start(node, names):
-    found = [f"UUID={node.get('uuid')}", f"PARTUUID={node.get('partuuid')}", f"LABEL={node.get('label')}", node.get("path")]
-    for name in names:
-        if name in found or (name.startswith("/dev/") and os.path.realpath(name) == os.path.realpath(node["path"])):
-            return name
-    return None
+    """Which of those mean this volume."""
+    own = {("UUID", str(node.get("uuid")).lower()), ("PARTUUID", str(node.get("partuuid")).lower()), ("LABEL", node.get("label")),
+           ("PARTLABEL", node.get("partlabel"))}
+    here = os.path.realpath(node["path"])
+    return [name for name in names if name in own or (name[0] == "" and name[1].startswith("/dev/") and os.path.realpath(name[1]) == here)]
 
 
 def swaps():
@@ -113,7 +120,7 @@ def swaps():
     try:
         with open("/proc/swaps", encoding="utf-8") as lines:
             for line in list(lines)[1:]:
-                out.add(os.path.realpath(unescape(line.split()[0])))
+                out.add(os.path.realpath(unescape(re.split(r"[ \t]", line)[0])))
     except OSError:
         pass
     return out
@@ -238,6 +245,15 @@ def used(path, kind, places):
         return None
 
 
+# Volumes that are one piece of something bigger. Every maker's RAID has a
+# name of its own, all ending the same way.
+PIECES = ("LVM2_member", "LVM1_member", "bcache", "zfs_member", "ceph_bluestore", "drbd", "DM_snapshot_cow", "DM_verity_hash", "VMFS_volume_member")
+
+
+def is_piece(kind):
+    return bool(kind) and (kind in PIECES or kind.endswith("_raid_member"))
+
+
 def drive_kind(node):
     if node.get("type") == "rom":
         return "disc"
@@ -288,12 +304,12 @@ def look_at_volume(node, facts, whole=False, echoes=()):
                 why = "set"
         except OSError:
             pass
-    if not why and (kind or node.get("fstype")) in ("LVM2_member", "linux_raid_member", "bcache", "zfs_member", "ceph_bluestore", "ddf_raid_member", "isw_raid_member"):
+    if not why and is_piece(kind or node.get("fstype")):
         why = "set"
     if not why and facts["extended"] and str(node.get("parttype")) in ("0x5", "0xf", "0x85"):
         why = "extended"
 
-    listed = named_at_start(node, facts["listed"]) or (named_at_start(inner, facts["listed"]) if inner else None)
+    listed = named_at_start(node, facts["listed"]) + (named_at_start(inner, facts["listed"]) if inner else [])
     size = int(node["size"])
     return {
         "start": 0 if whole else int(node.get("start") or 0) * 512,
@@ -313,7 +329,9 @@ def look_at_volume(node, facts, whole=False, echoes=()):
         "why": why,
         # Taking away or erasing what is opened at start-up would leave the
         # PC waiting for it.
-        "listed": listed is not None,
+        "listed": bool(listed),
+        # Found by its name, so another name would lose it too.
+        "named": any(tag == "LABEL" or name.startswith("/dev/disk/by-label/") for tag, name in listed),
         "logical": str(node.get("partn") or "").isdigit() and facts["table"] == "dos" and int(node["partn"]) > 4,
     }
 
@@ -343,6 +361,9 @@ def look_at_drive(node, common):
         "table": node.get("pttype") or "",
         "system": facts["system_disk"],
         "extended": extended,
+        # Taken as it is by something that doesn't go by its volumes, such as
+        # a RAID or a lock with no header. It can look quite empty.
+        "held": "",
         "volumes": [],
     }
     volumes = []
@@ -367,8 +388,26 @@ def look_at_drive(node, common):
             volumes.append(volume)
         # Never blank, or it would look like an empty drive.
         drive["table"] = drive["table"] or "unreadable"
+    if is_piece(node.get("fstype")) or node.get("piece"):
+        drive["held"] = "set"
+    elif drive["table"] != "whole" and holders(node):
+        drive["held"] = "held"
+    for volume in volumes:
+        if not volume.get("free") and drive["held"]:
+            volume["why"] = volume["why"] or drive["held"]
+    if drive["held"]:
+        volumes = [v for v in volumes if not v.get("free")]
     drive["volumes"] = volumes
     return drive
+
+
+def holders(node):
+    if any(n.get("type") != "part" for n in node.get("children") or []):
+        return True
+    try:
+        return bool(os.listdir(f"/sys/class/block/{node['kname']}/holders"))
+    except OSError:
+        return False
 
 
 def usable(drive):
@@ -409,8 +448,30 @@ def read_off(node):
     facts = dict(line.split("=", 1) for line in said.splitlines() if "=" in line)
     for what, name in WRITTEN.items():
         node[what] = unhex(facts[name]) if name in facts else None
-    if code not in (0, 2):
+    # It says "nothing found" just the same when it couldn't read at all.
+    if code not in (0, 2) or (node.get("type") == "disk" and not node["pttype"] and not node["fstype"] and not can_be_read(node)):
         node["pttype"] = "unreadable"
+        if node.get("type") == "disk":
+            said = run("wipefs", "--no-act", "--noheadings", "--output", "TYPE", node["path"]) or ""
+            node["piece"] = any(is_piece(kind.strip()) for kind in said.splitlines())
+
+
+def can_be_read(node):
+    """Both ends of a drive, where everything that says what it is lives."""
+    size = int(node["size"] or 0)
+    try:
+        with open(node["path"], "rb", buffering=0) as device:
+            for at in (0, max(0, size - MIB)):
+                device.seek(at)
+                left = min(MIB, size)
+                while left:
+                    got = len(device.read(left))
+                    if not got:
+                        return False
+                    left -= got
+    except OSError:
+        return False
+    return True
 
 
 def read_tree():
@@ -439,7 +500,7 @@ def look():
     # A Windows disk Windows mode put together from pieces has more than one
     # parent, and lsblk then lists it under each.
     mounted = mounts()
-    names, _ = listed_at_start()
+    names = listed_at_start()
     system = set()
     for device, place, _, _ in mounted:
         if is_system_place(place) and device.startswith("/dev/") and not device.startswith("/dev/loop"):
@@ -485,7 +546,8 @@ def smallest(volume):
         inside = max(0, volume["size"] - device_size(path))
     if kind in ("ext2", "ext3", "ext4"):
         said = run("dumpe2fs", "-h", path)
-        size = re.search(r"Block size:\s*(\d+)", said or "")
+        # From the start of a line, as the volume's own name is in there too.
+        size = re.search(r"^Block size:\s*(\d+)", said or "", re.MULTILINE)
         least = re.search(r"minimum size of the filesystem:\s*(\d+)", run("resize2fs", "-P", path, timeout=300) or "")
         if not size or not least:
             return max(volume["used"] or 0, 0) * 11 // 10 + 64 * MIB + inside if volume["used"] is not None else None

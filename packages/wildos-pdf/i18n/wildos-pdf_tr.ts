@@ -2,6 +2,294 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="tr">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>İçindekiler</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Yer imleri</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Yer imi</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Yer imini kaldır</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Metin boyutu</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Daha küçük metin</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Daha büyük metin</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Yazı tipi</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Kitap</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Sade</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Net</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Satır aralığı</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Geniş</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Sayfalar</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Bir</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>İki</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Kağıt</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Beyaz</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Sıcak</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Koyu</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Daha büyük metin</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Daha küçük metin</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Kopyala</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Buradan sonra sesli okunacak bir şey kalmadı.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Sesli okuma bu bilgisayarda konuşmayı başlatamadı.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Okuyucu'ya dön</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>İçindekileri gizle</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>İçindekiler</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Bul</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Okumayı durdur</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Sesli oku</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Metin ve sayfa</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Yer imini kaldır</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Sayfaya yer imi koy</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Diğer</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Bunu sesli oku</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Buradan sesli oku</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Sonraki sayfa</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Önceki sayfa</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Kitaptaki yer</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Son</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>Bu bölümde 1 dakika kaldı</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>Bu bölümde %n dakika kaldı</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Kaldığınız yere dönün</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Bu kitapta bul</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Dosya bulunamadı.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Bu çizgi romanın parolası var. Önce Arşiv ile paketi açın.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Bu çizgi roman bozuk ya da içinde sayfa yok.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Tek sayfa</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>İki sayfa</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>Soldan sağa</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>Sağdan sola</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Tüm sayfalar</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Tam ekrandan çık</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Tam ekran</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>Sayfaya sığdır</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Okuyucu'ya dön</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Diğer</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Sayfa %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Bu sayfa bozuk.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Sonraki sayfa</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Önceki sayfa</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Sayfa %1 ve %2 / %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Sayfa %1 / %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Çizgi romandaki yer</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +321,138 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Dosyalarınız</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Okuyucu</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Ara</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Başlık, yazar veya dosya adı</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Dosya aç</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Okumaya devam et: %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Okumaya devam et</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Sayfa %1 / %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Tümü</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Kitaplar</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Çizgi romanlar</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Belgeler</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Burada bununla eşleşen bir şey yok.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Henüz kitap yok. Birini açın veya Belgeler ya da İndirilenler klasörüne koyun.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Henüz çizgi roman yok. Birini açın veya Belgeler ya da İndirilenler klasörüne koyun.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Henüz belge yok. Açtığınız belgeler burada tutulur.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>O dosya açılamadı</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Bir PDF, kitap veya çizgi roman açın</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Ya da buraya sürükleyip bırakın.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Kitap, bitti</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Kitap, %%1 okundu</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Kitap</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Çizgi roman, bitti</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Çizgi roman, sayfa %1 / %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Çizgi roman</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Çizgi roman, 1 sayfa</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Çizgi roman, %n sayfa</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 sayfa</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n sayfa</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Bu PDF'de doldurulacak form yok. Üzerine yazmak için Metin'i kullanın.</translation>
@@ -203,32 +618,12 @@
             <translation>Bu PDF parolalı</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Bu PDF açılamadı</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Okumak, doldurmak veya imzalamak için bir PDF açın</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Sayfaları görmek için yazın.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Veya buraya bir tane bırakın.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Parolayı yazın</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>PDF aç</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Son kullanılanlar</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +717,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Sesli okuma bu bilgisayarda konuşmayı başlatamadı.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Okuyucu</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Okuyucu'ya dön</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Yeni pencerede aç</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Listeden kaldır</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Açılıyor</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Dosya aç</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Dosya bulunamadı.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Bir DVI dosyasının gösterilmesi için TeX'in kendi yazı tipleri gerekir. TeX Live'ı kurup dosyayı yeniden açın.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Bu dosya bozuk ya da Okuyucu'nun tanıdığı bir türde değil.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +791,6 @@
             <translation>Dosya bulunamadı.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF bu klasöre yazamıyor. Belgeler gibi başka bir yere kaydetmeyi deneyin.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF yazılamadı.</translation>
         </message>
@@ -387,6 +817,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Yazıcıya ulaşılamadı.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Bu dosya bozuk ya da Okuyucu'nun tanıdığı bir türde değil.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Okuyucu o klasöre yazamıyor. Belgeler gibi başka bir yere kaydetmeyi deneyin.</translation>
         </message>
     </context>
     <context>
@@ -583,10 +1021,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Listeden kaldır</translation>
+            <source>Everything Reader opens</source>
+            <translation>Okuyucu'nun açtığı her şey</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF dosyaları</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Kitaplar</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Çizgi romanlar</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Tüm dosyalar (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Bu dosya bozuk ya da Okuyucu'nun tanıdığı bir türde değil.</translation>
         </message>
     </context>
     <context>

@@ -24093,10 +24093,6 @@
             <translation>Gira per rotar</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Pàgines en PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Toca per fer clic dret</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Toc amb quatre dits</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Pàgines a Lector</translation>
         </message>
     </context>
     <context>

@@ -24123,10 +24123,6 @@
             <translation>Obrat za vrtenje</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Strani v PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Dotik za desni klik</translation>
         </message>
@@ -24209,6 +24205,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Dotik s štirimi prsti</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Strani v Bralniku</translation>
         </message>
     </context>
     <context>

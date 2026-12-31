@@ -2,6 +2,299 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ar">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>المحتويات</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>الإشارات المرجعية</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>إشارة مرجعية</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>إزالة الإشارة المرجعية</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>حجم النص</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>نص أصغر</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>نص أكبر</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>الخط</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>كتاب</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>بسيط</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>واضح</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>تباعد الأسطر</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>عادي</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>واسع</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>الصفحات</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>واحدة</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>اثنتان</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>الورق</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>أبيض</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>دافئ</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>داكن</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>نص أكبر</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>نص أصغر</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>نسخ</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>لم يبق ما يُقرأ بصوت عالٍ من هنا.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>تعذّر بدء الكلام على هذا الكمبيوتر للقراءة بصوت عالٍ.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>الرجوع إلى القارئ</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>إخفاء المحتويات</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>المحتويات</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>بحث</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>إيقاف القراءة</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>القراءة بصوت عالٍ</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>النص والصفحة</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>إزالة الإشارة المرجعية</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>وضع إشارة على هذه الصفحة</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>المزيد</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>قراءة هذا بصوت عالٍ</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>القراءة بصوت عالٍ من هنا</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>الصفحة التالية</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>الصفحة السابقة</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>الموضع في الكتاب</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>النهاية</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>بقيت دقيقة واحدة في هذا الفصل</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>بقيت %n دقيقة في هذا الفصل</numerusform>
+                <numerusform>بقيت دقيقة واحدة في هذا الفصل</numerusform>
+                <numerusform>بقيت دقيقتان في هذا الفصل</numerusform>
+                <numerusform>بقيت %n دقائق في هذا الفصل</numerusform>
+                <numerusform>بقيت %n دقيقة في هذا الفصل</numerusform>
+                <numerusform>بقيت %n دقيقة في هذا الفصل</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>الرجوع إلى حيث كنت</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>بحث في هذا الكتاب</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>تعذر العثور على الملف.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>هذه القصة المصورة محمية بكلمة مرور. فكّ ضغطها أولًا بتطبيق الأرشيف.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>هذه القصة المصورة تالفة أو لا تحتوي على صفحات.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>صفحة واحدة</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>صفحتان</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>من اليسار إلى اليمين</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>من اليمين إلى اليسار</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>كل الصفحات</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>مغادرة وضع ملء الشاشة</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>ملء الشاشة</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>ملاءمة الصفحة</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>الرجوع إلى القارئ</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>المزيد</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>الصفحة %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>هذه الصفحة تالفة.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>الصفحة التالية</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>الصفحة السابقة</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>الصفحتان %1 و%2 من %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>الصفحة %1 من %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>الموضع في القصة المصورة</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +326,148 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>ملفاتك</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>القارئ</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>بحث</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>العنوان أو الكاتب أو اسم الملف</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>فتح ملف</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>متابعة قراءة %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>متابعة القراءة</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>الصفحة %1 من %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>الكل</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>الكتب</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>القصص المصورة</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>المستندات</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>لا شيء هنا يطابق ذلك.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>لا توجد كتب بعد. افتح كتابًا، أو ضعه في المستندات أو التنزيلات.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>لا توجد قصص مصورة بعد. افتح واحدة، أو ضعها في المستندات أو التنزيلات.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>لا توجد مستندات بعد. تُحفظ هنا المستندات التي تفتحها.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>تعذر فتح ذلك الملف</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>افتح ملف PDF أو كتابًا أو قصة مصورة</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>أو أفلت ملفًا هنا.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>كتاب، انتهيت منه</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>كتاب، قُرئ %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>كتاب</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>قصة مصورة، انتهيت منها</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>قصة مصورة، الصفحة %1 من %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>قصة مصورة</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>قصة مصورة، صفحة واحدة</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>قصة مصورة، %n صفحة</numerusform>
+                <numerusform>قصة مصورة، صفحة واحدة</numerusform>
+                <numerusform>قصة مصورة، صفحتان</numerusform>
+                <numerusform>قصة مصورة، %n صفحات</numerusform>
+                <numerusform>قصة مصورة، %n صفحة</numerusform>
+                <numerusform>قصة مصورة، %n صفحة</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1، صفحة واحدة</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1، %n صفحة</numerusform>
+                <numerusform>%1، صفحة واحدة</numerusform>
+                <numerusform>%1، صفحتان</numerusform>
+                <numerusform>%1، %n صفحات</numerusform>
+                <numerusform>%1، %n صفحة</numerusform>
+                <numerusform>%1، %n صفحة</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>ملف PDF هذا لا يحتوي على نموذج لملئه. استخدم «نص» للكتابة عليه بدلًا من ذلك.</translation>
@@ -203,32 +633,12 @@
             <translation>ملف PDF هذا محمي بكلمة مرور</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>تعذر فتح ملف PDF هذا</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>افتح ملف PDF لقراءته أو ملئه أو توقيعه</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>اكتب لعرض الصفحات.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>أو أفلت ملفًا هنا.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>اكتب كلمة المرور</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>فتح ملف PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>الأحدث</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +732,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>تعذّر بدء الكلام على هذا الكمبيوتر للقراءة بصوت عالٍ.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>القارئ</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>الرجوع إلى القارئ</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>فتح في نافذة جديدة</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>إزالة من القائمة</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>جارٍ الفتح</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>فتح ملف</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>تعذر العثور على الملف.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>يحتاج ملف DVI إلى خطوط TeX الخاصة لعرضه. ثبّت TeX Live، ثم افتحه مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>هذا الملف تالف، أو من نوع لا يعرفه القارئ.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +806,6 @@
             <translation>تعذر العثور على الملف.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>لا يستطيع PDF الكتابة في هذا المجلد. جرّب الحفظ في مكان آخر، مثل المستندات.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>تعذرت كتابة ملف PDF.</translation>
         </message>
@@ -387,6 +832,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>تعذر الوصول إلى الطابعة.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>هذا الملف تالف، أو من نوع لا يعرفه القارئ.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>لا يستطيع القارئ الكتابة في ذلك المجلد. جرّب حفظه في مكان آخر، مثل المستندات.</translation>
         </message>
     </context>
     <context>
@@ -593,10 +1046,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>إزالة من القائمة</translation>
+            <source>Everything Reader opens</source>
+            <translation>كل ما يفتحه القارئ</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>ملفات PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>الكتب</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>القصص المصورة</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>كل الملفات (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>هذا الملف تالف، أو من نوع لا يعرفه القارئ.</translation>
         </message>
     </context>
     <context>

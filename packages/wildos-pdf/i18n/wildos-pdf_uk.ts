@@ -2,6 +2,296 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="uk">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>Зміст</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Закладки</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>Закладка</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Видалити закладку</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>Розмір тексту</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Менший шрифт</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>Більший шрифт</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>Шрифт</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>Книжковий</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>Простий</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>Чіткий</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>Інтервал</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>Закрити</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>Звичайний</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>Широкий</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>Сторінки</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>Одна</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>Дві</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>Папір</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>Білий</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>Сепія</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>Темна</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>Більший шрифт</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>Менший шрифт</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>Копіювати</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>Звідси більше нічого читати вголос.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Читання вголос не змогло запустити мовлення на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Назад до Читалки</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>Сховати зміст</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>Зміст</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>Знайти</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Зупинити читання</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Читати вголос</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>Текст і сторінка</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>Видалити закладку</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>Додати закладку</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Ще</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>Прочитати вголос</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Читати вголос звідси</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Наступна сторінка</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Попередня сторінка</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>Місце в книжці</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>Кінець</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>До кінця розділу 1 хвилина</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>До кінця розділу %n хвилина</numerusform>
+                <numerusform>До кінця розділу %n хвилини</numerusform>
+                <numerusform>До кінця розділу %n хвилин</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>Повернутися, де були</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>Знайти в книжці</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Файл не знайдено.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>Цей комікс захищено паролем. Спочатку розпакуйте його в Архіваторі.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>Комікс пошкоджений, або в ньому немає сторінок.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>Одна сторінка</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>Дві сторінки</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>Зліва направо</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>Справа наліво</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>Усі сторінки</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>Вийти з повноекранного режиму</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>Повний екран</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>За розміром сторінки</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Назад до Читалки</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Ще</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Сторінка %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>Ця сторінка пошкоджена.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>Наступна сторінка</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>Попередня сторінка</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>Сторінки %1 і %2 з %3</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Сторінка %1 із %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>Місце в коміксі</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +323,142 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>Ваші файли</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Читалка</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>Пошук</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>Назва, автор або ім'я файлу</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Відкрити файл</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>Читати далі %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>Читати далі</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>Сторінка %1 із %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Усе</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Книжки</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Комікси</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>Нічого відповідного немає.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Книжок ще немає. Відкрийте книжку або покладіть її в «Документи» чи «Завантаження».</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>Коміксів ще немає. Відкрийте комікс або покладіть його в «Документи» чи «Завантаження».</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>Документів ще немає. Тут залишаються ті, які ви відкривали.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>Не вдалося відкрити цей файл</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>Відкрийте PDF, книжку або комікс</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>Або перетягніть файл сюди.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>Книжка, прочитана</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>Книжка, прочитано %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>Книжковий</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>Комікс, прочитаний</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>Комікс, сторінка %1 із %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>Комікс</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>Комікс, 1 сторінка</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>Комікс, %n сторінка</numerusform>
+                <numerusform>Комікс, %n сторінки</numerusform>
+                <numerusform>Комікс, %n сторінок</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 сторінка</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n сторінка</numerusform>
+                <numerusform>%1, %n сторінки</numerusform>
+                <numerusform>%1, %n сторінок</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>У цьому PDF немає форми для заповнення. Скористайтеся інструментом «Текст», щоб писати прямо на сторінці.</translation>
@@ -203,32 +624,12 @@
             <translation>Цей PDF захищено паролем</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>Не вдалося відкрити цей PDF</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>Відкрийте PDF, щоб прочитати, заповнити або підписати його</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>Введіть його, щоб побачити сторінки.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>Або перетягніть файл сюди.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>Введіть пароль</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>Відкрити PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>Нещодавні</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +723,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Читання вголос не змогло запустити мовлення на цьому ПК.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>Читалка</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>Назад до Читалки</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>Відкрити в новому вікні</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>Видалити зі списку</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>Відкриваємо</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Відкрити файл</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>Файл не знайдено.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>Щоб показати DVI-файл, потрібні власні шрифти TeX. Установіть TeX Live і відкрийте файл знову.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Файл пошкоджений, або Читалка не знає такий тип.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +797,6 @@
             <translation>Файл не знайдено.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF не може записувати в цю папку. Спробуйте зберегти в іншому місці, наприклад у «Документи».</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>Не вдалося записати PDF.</translation>
         </message>
@@ -387,6 +823,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Не вдалося зв'язатися з принтером.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Файл пошкоджений, або Читалка не знає такий тип.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Читалка не може записувати в цю папку. Збережіть в інше місце, наприклад у «Документи».</translation>
         </message>
     </context>
     <context>
@@ -587,10 +1031,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>Видалити зі списку</translation>
+            <source>Everything Reader opens</source>
+            <translation>Усе, що відкриває Читалка</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>Файли PDF</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>Книжки</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>Комікси</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Усі файли (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>Файл пошкоджений, або Читалка не знає такий тип.</translation>
         </message>
     </context>
     <context>

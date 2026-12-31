@@ -2,6 +2,294 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="zh_CN">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>目录</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>书签</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>书签</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>删除书签</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>文本大小</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>缩小文字</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>放大文字</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>字体</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>书籍</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>黑体</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>清晰</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>行距</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>标准</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>宽松</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>页面</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>单页</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>双页</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>纸张</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>白色</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>暖色</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>深色</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>放大文字</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>缩小文字</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>复制</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>从这里往后没有可朗读的内容了。</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>朗读无法在这台电脑上启动语音。</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>返回阅读器</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>隐藏目录</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>目录</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>查找</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>停止朗读</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>朗读</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>文字与页面</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>删除书签</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>为本页添加书签</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>更多</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>朗读这段</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>从此处朗读</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>下一页</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>上一页</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>书中位置</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>全书完</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>本章还剩 1 分钟</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>本章还剩 %n 分钟</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>回到刚才的位置</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>在本书中查找</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>找不到该文件。</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>这本漫画设有密码。请先用归档管理器解压。</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>这本漫画已损坏，或里面没有页面。</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>单页</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>双页</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>从左到右</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>从右到左</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>所有页面</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>退出全屏</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>全屏</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>适合页面</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>返回阅读器</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>更多</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>第 %1 页</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>此页已损坏。</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>下一页</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>上一页</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>第 %1 和 %2 页，共 %3 页</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>第 %1 页，共 %2 页</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>漫画中的位置</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +321,138 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>你的文件</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>阅读器</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>搜索</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>书名、作者或文件名</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>打开文件</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>继续阅读 %1</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>继续阅读</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>第 %1 页，共 %2 页</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1。%2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>全部</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>图书</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>漫画</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>文档</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>没有匹配的内容。</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>还没有图书。打开一本，或把它放进“文档”或“下载”。</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>还没有漫画。打开一本，或把它放进“文档”或“下载”。</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>还没有文档。你打开过的文档会保留在这里。</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>无法打开该文件</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>打开 PDF、图书或漫画</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>或将文件拖到这里。</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>图书，已读完</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>图书，已读 %1%</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>书籍</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>漫画，已读完</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>漫画，第 %1 页，共 %2 页</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>漫画</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>漫画，1 页</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>漫画，%n 页</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1，1 页</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1，%n 页</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>此 PDF 没有可填写的表单。请改用“文本”在上面输入。</translation>
@@ -203,32 +618,12 @@
             <translation>此 PDF 有密码</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>无法打开该 PDF</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>打开 PDF 以阅读、填写或签名</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>输入密码即可查看页面。</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>或将文件拖放到此处。</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>输入密码</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>打开 PDF</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>最近</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +717,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>朗读无法在这台电脑上启动语音。</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>阅读器</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>返回阅读器</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>在新窗口中打开</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>从列表中删除</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>正在打开</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>打开文件</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>找不到该文件。</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>显示 DVI 文件需要 TeX 自带的字体。请安装 TeX Live，然后重新打开。</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>此文件已损坏，或是阅读器无法识别的类型。</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +791,6 @@
             <translation>找不到该文件。</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF 无法写入该文件夹。请尝试保存到其他位置，例如“文档”。</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>无法写入 PDF。</translation>
         </message>
@@ -387,6 +817,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>无法连接到打印机。</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>此文件已损坏，或是阅读器无法识别的类型。</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>阅读器无法写入该文件夹。请尝试保存到其他位置，例如“文档”。</translation>
         </message>
     </context>
     <context>
@@ -583,10 +1021,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>从列表中删除</translation>
+            <source>Everything Reader opens</source>
+            <translation>阅读器可打开的所有文件</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF 文件</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>图书</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>漫画</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>所有文件 (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>此文件已损坏，或是阅读器无法识别的类型。</translation>
         </message>
     </context>
     <context>

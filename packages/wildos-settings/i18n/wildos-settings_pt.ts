@@ -24093,10 +24093,6 @@
             <translation>Rodar</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Páginas em PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Tocar para clicar com o botão direito</translation>
         </message>
@@ -24179,6 +24175,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Toque com quatro dedos</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Páginas no Leitor</translation>
         </message>
     </context>
     <context>

@@ -24078,10 +24078,6 @@
             <translation>Xoay hai ngón tay để xoay</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>Trang trong PDF</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>Chạm để bấm chuột phải</translation>
         </message>
@@ -24164,6 +24160,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Chạm bốn ngón tay</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>Trang trong Trình đọc</translation>
         </message>
     </context>
     <context>

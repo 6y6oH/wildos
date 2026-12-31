@@ -24078,10 +24078,6 @@
             <translation>돌리기로 회전</translation>
         </message>
         <message>
-            <source>Pages in PDF</source>
-            <translation>PDF의 페이지</translation>
-        </message>
-        <message>
             <source>Tap to right-click</source>
             <translation>탭하여 마우스 오른쪽 단추 클릭</translation>
         </message>
@@ -24164,6 +24160,10 @@
         <message>
             <source>Four-finger tap</source>
             <translation>네 손가락 탭</translation>
+        </message>
+        <message>
+            <source>Pages in Reader</source>
+            <translation>리더의 페이지</translation>
         </message>
     </context>
     <context>

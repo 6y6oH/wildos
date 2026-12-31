@@ -560,10 +560,6 @@
             <translation>Enregistrer en images</translation>
         </message>
         <message>
-            <source>Open in PDF to sign</source>
-            <translation>Ouvrir dans PDF pour signer</translation>
-        </message>
-        <message>
             <source>Saving…</source>
             <translation>Enregistrement…</translation>
         </message>
@@ -586,6 +582,10 @@
         <message>
             <source>Drag to move this page, or press Alt and the up or down arrow.</source>
             <translation>Faites glisser pour déplacer cette page, ou appuyez sur Alt et la flèche haut ou bas.</translation>
+        </message>
+        <message>
+            <source>Open in Reader to sign</source>
+            <translation>Ouvrir dans Lecteur pour signer</translation>
         </message>
     </context>
     <context>
@@ -727,10 +727,6 @@
             <translation>Impossible d'enregistrer le PDF dans %1</translation>
         </message>
         <message>
-            <source>Saved to %1 and opened in PDF</source>
-            <translation>Enregistré dans %1 et ouvert dans PDF</translation>
-        </message>
-        <message>
             <source>Saved to %1</source>
             <translation>Enregistré dans %1</translation>
         </message>
@@ -745,6 +741,10 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Impossible d'enregistrer les images dans %1</translation>
+        </message>
+        <message>
+            <source>Saved to %1 and opened in Reader</source>
+            <translation>Enregistré dans %1 et ouvert dans Lecteur</translation>
         </message>
     </context>
     <context>

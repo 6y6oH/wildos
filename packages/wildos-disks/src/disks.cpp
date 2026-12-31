@@ -149,6 +149,7 @@ QVariantList Disks::drives() const
             {u"system"_s, drive.system},
             {u"extended"_s, drive.extended},
             {u"table"_s, drive.table},
+            {u"held"_s, drive.held},
             {u"canAdd"_s, Plan::canAdd(drive)},
             {u"canRelayout"_s, Plan::canRelayout(drive)},
             {u"volumes"_s, volumes},
@@ -277,7 +278,8 @@ void Disks::read(const QByteArray &line)
     m_steps[step] = QVariantMap{{u"state"_s, said[u"state"].toString()},
                                 {u"why"_s, said[u"why"].toString()},
                                 {u"detail"_s, said[u"detail"].toString()},
-                                {u"note"_s, said[u"note"].toString()}};
+                                {u"note"_s, said[u"note"].toString()},
+                                {u"partly"_s, said[u"partly"].toString()}};
     setState(said[u"state"].toString() == "failed"_L1 ? u"failed"_s : u"working"_s);
 }
 

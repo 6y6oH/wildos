@@ -37,6 +37,7 @@ QList<Drive> Plan::read(const QJsonObject &look)
         drive.system = one[u"system"].toBool();
         drive.extended = one[u"extended"].toBool();
         drive.table = one[u"table"].toString();
+        drive.held = one[u"held"].toString();
         const QJsonArray volumes = one[u"volumes"].toArray();
         for (const QJsonValue &v : volumes) {
             Volume volume;
@@ -47,6 +48,7 @@ QList<Drive> Plan::read(const QJsonObject &look)
             volume.encrypted = v[u"encrypted"].toBool();
             volume.locked = v[u"locked"].toBool();
             volume.listed = v[u"listed"].toBool();
+            volume.named = v[u"named"].toBool();
             volume.dev = v[u"dev"].toString();
             volume.top = v[u"top"].toString();
             volume.fs = v[u"fs"].toString();
@@ -75,7 +77,7 @@ bool Plan::sameLayout(const Drive &a, const Drive &b)
         }
         return out;
     };
-    return a.size == b.size && a.readonly == b.readonly && facts(a) == facts(b);
+    return a.size == b.size && a.readonly == b.readonly && a.held == b.held && facts(a) == facts(b);
 }
 
 bool Plan::setDrives(const QList<Drive> &drives)
@@ -157,7 +159,7 @@ bool Plan::canCheck(const Volume &volume)
 bool Plan::canRename(const Volume &volume)
 {
     // The others can only be renamed closed, and closing a locked one locks it.
-    return canCheck(volume) && (!volume.encrypted || volume.fs.startsWith("ext"_L1) || volume.fs == "btrfs"_L1);
+    return canCheck(volume) && !volume.named && (!volume.encrypted || volume.fs.startsWith("ext"_L1) || volume.fs == "btrfs"_L1);
 }
 
 bool Plan::canRelayout(const Drive &drive)
@@ -167,7 +169,7 @@ bool Plan::canRelayout(const Drive &drive)
 
 bool Plan::canAdd(const Drive &drive)
 {
-    if (drive.readonly || drive.extended) {
+    if (drive.readonly || drive.extended || !drive.held.isEmpty()) {
         return false;
     }
     const auto count = std::ranges::count_if(drive.volumes, [](const Volume &v) {
@@ -189,7 +191,7 @@ qint64 Plan::room(const Drive &drive, const Volume &volume)
 bool Plan::onPaper(QList<Drive> &drives, const Change &change)
 {
     Drive *drive = find(drives, change.id, change.seq);
-    if (!drive) {
+    if (!drive || !drive->held.isEmpty()) {
         return false;
     }
     if (change.what == "wipe"_L1) {

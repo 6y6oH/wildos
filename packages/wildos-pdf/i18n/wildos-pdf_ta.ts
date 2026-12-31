@@ -2,6 +2,295 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ta">
     <context>
+        <name>BookContents</name>
+        <message>
+            <source>Contents</source>
+            <translation>பொருளடக்கம்</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>புத்தகக்குறிகள்</translation>
+        </message>
+        <message>
+            <source>Bookmark</source>
+            <translation>புத்தகக்குறி</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>புத்தகக்குறியை நீக்கு</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookLook</name>
+        <message>
+            <source>Text size</source>
+            <translation>உரை அளவு</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>சிறிய எழுத்து</translation>
+        </message>
+        <message>
+            <source>Bigger text</source>
+            <translation>பெரிய எழுத்து</translation>
+        </message>
+        <message>
+            <source>Lettering</source>
+            <translation>எழுத்துரு</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <comment>Lettering as in a printed book</comment>
+            <translation>புத்தகம்</translation>
+        </message>
+        <message>
+            <source>Plain</source>
+            <translation>எளிய</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <comment>Lettering that is easier to make out</comment>
+            <translation>தெளிவு</translation>
+        </message>
+        <message>
+            <source>Line spacing</source>
+            <translation>வரி இடைவெளி</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <comment>Lines close together</comment>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation>இயல்பு</translation>
+        </message>
+        <message>
+            <source>Wide</source>
+            <translation>அகலம்</translation>
+        </message>
+        <message>
+            <source>Pages</source>
+            <translation>பக்கங்கள்</translation>
+        </message>
+        <message>
+            <source>One</source>
+            <translation>ஒன்று</translation>
+        </message>
+        <message>
+            <source>Two</source>
+            <translation>இரண்டு</translation>
+        </message>
+        <message>
+            <source>Paper</source>
+            <translation>காகிதம்</translation>
+        </message>
+        <message>
+            <source>White</source>
+            <translation>வெள்ளை</translation>
+        </message>
+        <message>
+            <source>Warm</source>
+            <translation>இதமான</translation>
+        </message>
+        <message>
+            <source>Dark</source>
+            <translation>இருள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>BookView</name>
+        <message>
+            <source>Bigger text</source>
+            <translation>பெரிய எழுத்து</translation>
+        </message>
+        <message>
+            <source>Smaller text</source>
+            <translation>சிறிய எழுத்து</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation>நகலெடு</translation>
+        </message>
+        <message>
+            <source>There's nothing left to read aloud from here.</source>
+            <translation>இங்கிருந்து உரக்கப் படிக்க வேறு எதுவும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>உரக்கப் படிக்க இந்தக் கணினியில் பேச்சைத் தொடங்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>வாசிப்பானுக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>Hide the contents</source>
+            <translation>பொருளடக்கத்தை மறை</translation>
+        </message>
+        <message>
+            <source>Contents</source>
+            <translation>பொருளடக்கம்</translation>
+        </message>
+        <message>
+            <source>Find</source>
+            <translation>தேடு</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>படிப்பதை நிறுத்து</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>உரக்கப் படி</translation>
+        </message>
+        <message>
+            <source>Text and page</source>
+            <translation>உரையும் பக்கமும்</translation>
+        </message>
+        <message>
+            <source>Remove the bookmark</source>
+            <translation>புத்தகக்குறியை நீக்கு</translation>
+        </message>
+        <message>
+            <source>Bookmark this page</source>
+            <translation>இப்பக்கத்தைக் குறித்துவை</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>மேலும்</translation>
+        </message>
+        <message>
+            <source>Read this aloud</source>
+            <translation>இதை உரக்கப் படி</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>இங்கிருந்து உரக்கப் படி</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>அடுத்த பக்கம்</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>முந்தைய பக்கம்</translation>
+        </message>
+        <message>
+            <source>Place in the book</source>
+            <translation>புத்தகத்தில் இடம்</translation>
+        </message>
+        <message>
+            <source>The end</source>
+            <translation>முற்றும்</translation>
+        </message>
+        <message>
+            <source>1 minute left in this chapter</source>
+            <translation>இந்த அத்தியாயத்தில் 1 நிமிடம் மீதம்</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minutes left in this chapter</source>
+            <translation>
+                <numerusform>இந்த அத்தியாயத்தில் %n நிமிடம் மீதம்</numerusform>
+                <numerusform>இந்த அத்தியாயத்தில் %n நிமிடங்கள் மீதம்</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Back to where you were</source>
+            <translation>இருந்த இடத்துக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>Find in this book</source>
+            <translation>இந்தப் புத்தகத்தில் தேடு</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicFile</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>கோப்பைக் கண்டுபிடிக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>This comic has a password. Unpack it with Archive first.</source>
+            <translation>இந்தக் காமிக்கிற்குக் கடவுச்சொல் உள்ளது. முதலில் காப்பகம் மூலம் பிரித்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This comic is damaged, or has no pages in it.</source>
+            <translation>இந்தக் காமிக் சேதமடைந்துள்ளது, அல்லது அதில் பக்கங்கள் இல்லை.</translation>
+        </message>
+    </context>
+    <context>
+        <name>ComicView</name>
+        <message>
+            <source>One page</source>
+            <translation>ஒரு பக்கம்</translation>
+        </message>
+        <message>
+            <source>Two pages</source>
+            <translation>இரு பக்கங்கள்</translation>
+        </message>
+        <message>
+            <source>Left to right</source>
+            <translation>இடமிருந்து வலம்</translation>
+        </message>
+        <message>
+            <source>Right to left</source>
+            <translation>வலமிருந்து இடம்</translation>
+        </message>
+        <message>
+            <source>All pages</source>
+            <translation>எல்லாப் பக்கங்களும்</translation>
+        </message>
+        <message>
+            <source>Leave full screen</source>
+            <translation>முழுத்திரையிலிருந்து வெளியேறு</translation>
+        </message>
+        <message>
+            <source>Full screen</source>
+            <translation>முழுத் திரை</translation>
+        </message>
+        <message>
+            <source>Fit the page</source>
+            <translation>முழுப் பக்கம்</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>வாசிப்பானுக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>மேலும்</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>பக்கம் %1</translation>
+        </message>
+        <message>
+            <source>This page is damaged.</source>
+            <translation>இந்தப் பக்கம் சேதமடைந்துள்ளது.</translation>
+        </message>
+        <message>
+            <source>Next page</source>
+            <translation>அடுத்த பக்கம்</translation>
+        </message>
+        <message>
+            <source>Previous page</source>
+            <translation>முந்தைய பக்கம்</translation>
+        </message>
+        <message>
+            <source>Pages %1 and %2 of %3</source>
+            <translation>%3 இல் பக்கங்கள் %1, %2</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>பக்கம் %1 / %2</translation>
+        </message>
+        <message>
+            <source>Place in the comic</source>
+            <translation>காமிக்கில் இடம்</translation>
+        </message>
+    </context>
+    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -33,11 +322,140 @@
         </message>
     </context>
     <context>
-        <name>Main</name>
+        <name>HomePage</name>
         <message>
-            <source>PDF</source>
-            <translation>PDF</translation>
+            <source>Your files</source>
+            <translation>உங்கள் கோப்புகள்</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>வாசிப்பான்</translation>
+        </message>
+        <message>
+            <source>Search</source>
+            <translation>தேடு</translation>
+        </message>
+        <message>
+            <source>Title, writer or file name</source>
+            <translation>தலைப்பு, எழுத்தாளர், கோப்புப் பெயர்</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>கோப்பைத் திற</translation>
+        </message>
+        <message>
+            <source>Carry on reading %1</source>
+            <translation>%1 ஐத் தொடர்ந்து படி</translation>
+        </message>
+        <message>
+            <source>Carry on reading</source>
+            <translation>தொடர்ந்து படி</translation>
+        </message>
+        <message>
+            <source>Page %1 of %2</source>
+            <translation>பக்கம் %1 / %2</translation>
+        </message>
+        <message>
+            <source>%1. %2</source>
+            <comment>A book's writer, then its chapter</comment>
+            <translation>%1. %2</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>அனைத்தும்</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>புத்தகங்கள்</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>காமிக்ஸ்</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ஆவணங்கள்</translation>
+        </message>
+        <message>
+            <source>Nothing here matches that.</source>
+            <translation>அதற்குப் பொருந்துவது இங்கே எதுவும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>இன்னும் புத்தகங்கள் இல்லை. ஒன்றைத் திறக்கவும், அல்லது ஆவணங்கள் அல்லது பதிவிறக்கங்களில் வைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
+            <translation>இன்னும் காமிக்ஸ் இல்லை. ஒன்றைத் திறக்கவும், அல்லது ஆவணங்கள் அல்லது பதிவிறக்கங்களில் வைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>No documents yet. The ones you open are kept here.</source>
+            <translation>இன்னும் ஆவணங்கள் இல்லை. நீங்கள் திறப்பவை இங்கே வைக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>That file couldn't be opened</source>
+            <translation>அந்தக் கோப்பைத் திறக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Open a PDF, a book or a comic</source>
+            <translation>PDF, புத்தகம் அல்லது காமிக் திறக்கவும்</translation>
+        </message>
+        <message>
+            <source>Or drop one here.</source>
+            <translation>அல்லது இங்கே இழுத்து விடவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Library</name>
+        <message>
+            <source>Book, finished</source>
+            <translation>புத்தகம், படித்து முடித்தது</translation>
+        </message>
+        <message>
+            <source>Book, %1% read</source>
+            <translation>புத்தகம், %1% படித்தது</translation>
+        </message>
+        <message>
+            <source>Book</source>
+            <translation>புத்தகம்</translation>
+        </message>
+        <message>
+            <source>Comic, finished</source>
+            <translation>காமிக், படித்து முடித்தது</translation>
+        </message>
+        <message>
+            <source>Comic, page %1 of %2</source>
+            <translation>காமிக், பக்கம் %1 / %2</translation>
+        </message>
+        <message>
+            <source>Comic</source>
+            <translation>காமிக்</translation>
+        </message>
+        <message>
+            <source>Comic, 1 page</source>
+            <translation>காமிக், 1 பக்கம்</translation>
+        </message>
+        <message numerus="yes">
+            <source>Comic, %n pages</source>
+            <translation>
+                <numerusform>காமிக், %n பக்கம்</numerusform>
+                <numerusform>காமிக், %n பக்கங்கள்</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, 1 page</source>
+            <translation>%1, 1 பக்கம்</translation>
+        </message>
+        <message numerus="yes">
+            <source>%1, %n pages</source>
+            <translation>
+                <numerusform>%1, %n பக்கம்</numerusform>
+                <numerusform>%1, %n பக்கங்கள்</numerusform>
+            </translation>
+        </message>
+    </context>
+    <context>
+        <name>Main</name>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>இந்த PDF இல் நிரப்ப படிவம் இல்லை. அதற்குப் பதிலாக உரை கருவியைப் பயன்படுத்தி அதில் தட்டச்சு செய்யவும்.</translation>
@@ -203,32 +621,12 @@
             <translation>இந்த PDF க்குக் கடவுச்சொல் உள்ளது</translation>
         </message>
         <message>
-            <source>That PDF couldn't be opened</source>
-            <translation>அந்த PDF ஐத் திறக்க முடியவில்லை</translation>
-        </message>
-        <message>
-            <source>Open a PDF to read, fill in or sign it</source>
-            <translation>படிக்க, நிரப்ப அல்லது கையொப்பமிட PDF ஐத் திறக்கவும்</translation>
-        </message>
-        <message>
             <source>Type it to see the pages.</source>
             <translation>பக்கங்களைப் பார்க்க அதைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
-            <source>Or drop one here.</source>
-            <translation>அல்லது ஒன்றை இங்கே இழுத்து விடவும்.</translation>
-        </message>
-        <message>
             <source>Type the password</source>
             <translation>கடவுச்சொல்லைத் தட்டச்சு செய்யவும்</translation>
-        </message>
-        <message>
-            <source>Open a PDF</source>
-            <translation>PDF ஐத் திற</translation>
-        </message>
-        <message>
-            <source>Recent</source>
-            <translation>சமீபத்தியவை</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -322,6 +720,45 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>உரக்கப் படிக்க இந்தக் கணினியில் பேச்சைத் தொடங்க முடியவில்லை.</translation>
         </message>
+        <message>
+            <source>Reader</source>
+            <translation>வாசிப்பான்</translation>
+        </message>
+        <message>
+            <source>Back to Reader</source>
+            <translation>வாசிப்பானுக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>Open in a new window</source>
+            <translation>புதிய சாளரத்தில் திற</translation>
+        </message>
+        <message>
+            <source>Remove from the list</source>
+            <translation>பட்டியலிலிருந்து நீக்கு</translation>
+        </message>
+        <message>
+            <source>Opening</source>
+            <translation>திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>கோப்பைத் திற</translation>
+        </message>
+    </context>
+    <context>
+        <name>MakePdf</name>
+        <message>
+            <source>The file couldn't be found.</source>
+            <translation>கோப்பைக் கண்டுபிடிக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
+            <translation>DVI கோப்பைக் காட்ட TeX இன் சொந்த எழுத்துருக்கள் தேவை. TeX Live ஐ நிறுவி, மீண்டும் திறக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>இந்தக் கோப்பு சேதமடைந்துள்ளது, அல்லது வாசிப்பான் அறியாத வகை.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -357,10 +794,6 @@
             <translation>கோப்பைக் கண்டுபிடிக்க முடியவில்லை.</translation>
         </message>
         <message>
-            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>PDF ஆல் அந்தக் கோப்புறையில் எழுத முடியாது. ஆவணங்கள் போன்ற வேறு இடத்தில் சேமிக்க முயலவும்.</translation>
-        </message>
-        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF ஐ எழுத முடியவில்லை.</translation>
         </message>
@@ -387,6 +820,14 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>அச்சுப்பொறியை அணுக முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>இந்தக் கோப்பு சேதமடைந்துள்ளது, அல்லது வாசிப்பான் அறியாத வகை.</translation>
+        </message>
+        <message>
+            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>வாசிப்பானால் அந்தக் கோப்புறையில் எழுத முடியாது. ஆவணங்கள் போன்ற வேறு இடத்தில் சேமித்துப் பார்க்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -585,10 +1026,30 @@
         </message>
     </context>
     <context>
-        <name>RecentRow</name>
+        <name>Reader</name>
         <message>
-            <source>Remove from the list</source>
-            <translation>பட்டியலிலிருந்து நீக்கு</translation>
+            <source>Everything Reader opens</source>
+            <translation>வாசிப்பான் திறக்கும் அனைத்தும்</translation>
+        </message>
+        <message>
+            <source>PDF files</source>
+            <translation>PDF கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Books</source>
+            <translation>புத்தகங்கள்</translation>
+        </message>
+        <message>
+            <source>Comics</source>
+            <translation>காமிக்ஸ்</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>அனைத்துக் கோப்புகள் (*)</translation>
+        </message>
+        <message>
+            <source>This file is damaged, or isn't a kind Reader knows.</source>
+            <translation>இந்தக் கோப்பு சேதமடைந்துள்ளது, அல்லது வாசிப்பான் அறியாத வகை.</translation>
         </message>
     </context>
     <context>

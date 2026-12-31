@@ -85,7 +85,7 @@ UI.AppWindow {
         ];
         menu.popup(item, 0, item.height + 4);
     }
-    readonly property bool canWipe: drive !== null && !drive.readonly && !drive.system && !drive.volumes.some(v => !v.free && (v.why.length > 0 || v.listed || v.note === "new"))
+    readonly property bool canWipe: drive !== null && !drive.readonly && drive.held.length === 0 && !drive.system && !drive.volumes.some(v => !v.free && (v.why.length > 0 || v.listed || v.note === "new"))
         && (drive.volumes.some(v => !v.free) || !["", "gpt", "dos"].includes(drive.table))
 
     onDriveChanged: {
@@ -346,7 +346,8 @@ UI.AppWindow {
     Component {
         id: unknown
         UI.Label {
-            text: qsTr("Disks can't read how this drive is laid out. If you don't need what is on it, More has Erase this drive.")
+            text: window.drive && window.drive.held.length > 0 ? Words.leftAlone(window.drive.held)
+                : qsTr("Disks can't read how this drive is laid out. If you don't need what is on it, More has Erase this drive.")
             size: 13.5
             color: UI.Style.inkMuted
             wrapMode: Text.Wrap
