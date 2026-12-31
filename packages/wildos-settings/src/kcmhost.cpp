@@ -5,6 +5,8 @@
 #include <KQuickConfigModule>
 #include <KQuickConfigModuleLoader>
 
+#include <utility>
+
 namespace
 {
 std::shared_ptr<QQmlEngine> s_engine;
@@ -29,9 +31,22 @@ KcmHost::KcmHost(QObject *parent)
 {
 }
 
+KcmHost::~KcmHost()
+{
+    s_instance = nullptr;
+}
+
 void KcmHost::setEngine(const std::shared_ptr<QQmlEngine> &engine)
 {
     s_engine = engine;
+    if (engine || !s_instance) {
+        return;
+    }
+    // The engine owns the instance, and the instance and every module it
+    // loaded hold the engine: none of them would ever go.
+    const auto modules = s_instance->findChildren<KQuickConfigModule *>(Qt::FindDirectChildrenOnly);
+    qDeleteAll(modules);
+    std::exchange(s_instance->m_engine, nullptr).reset();
 }
 
 KcmHost *KcmHost::create(QQmlEngine *qmlEngine, QJSEngine *)

@@ -1,3 +1,12 @@
+wildos-settings (0.1.389) trixie; urgency=medium
+
+  * Settings no longer crashes as it closes after a page of KDE's was open
+    (#869).
+  * Updates waits for an install in the background to finish. Between two
+    packages it could take it for one that was cut off (#863).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 11:34:05 +0000
+
 wildos-settings (0.1.388) trixie; urgency=medium
 
   * Malware check says Recycle Bin, as the rest of Wild OS does.

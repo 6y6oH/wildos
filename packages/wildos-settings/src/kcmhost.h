@@ -14,6 +14,9 @@ class KcmHost : public QObject
     QML_SINGLETON
 
 public:
+    ~KcmHost() override;
+
+    // With none, everything here lets go of the engine, so that it can end.
     static void setEngine(const std::shared_ptr<QQmlEngine> &engine);
     static KcmHost *create(QQmlEngine *qmlEngine, QJSEngine *jsEngine);
 

@@ -200,6 +200,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_link_libraries(pcstate-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME pcstate COMMAND pcstate-test)
 
+    qt_add_executable(kcmhost-test tests/kcmhost_test.cpp src/kcmhost.cpp src/kcmhost.h)
+    target_include_directories(kcmhost-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(kcmhost-test PRIVATE Qt6::Quick Qt6::Test KF6::KCMUtils KF6::KCMUtilsQuick)
+    add_test(NAME kcmhost COMMAND kcmhost-test)
+
     qt_add_executable(suntimes-test tests/suntimes_test.cpp src/suntimes.cpp)
     target_include_directories(suntimes-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(suntimes-test PRIVATE Qt6::Core Qt6::Test)
