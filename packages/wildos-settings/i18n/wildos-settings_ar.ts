@@ -1167,18 +1167,6 @@
             <translation>لو وقع في يد شخص آخر وهو مطفأ</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>بدء الإعداد الموجّه</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>اختبار السكون البارد</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>معنى كل مستوى</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>حسابك ليس له كلمة مرور، لذا يحمي هذا حسابات الأشخاص الآخرين فقط.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>إبقاؤه كما هو</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>إعداد</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>اختبار السكون</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>مزيد من المعلومات</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>أوقف تسجيل الدخول التلقائي أولًا من الحسابات، خيارات تسجيل الدخول.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>عيّن كلمة مرور لكل حساب على هذا الكمبيوتر أولًا.</translation>
         </message>
     </context>
     <context>

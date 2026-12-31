@@ -46,6 +46,9 @@ Item {
         source: theatre.source
         videoOutput: output
         audioOutput: AudioOutput {
+            // Follows the default; by itself it stays on the first one.
+            property MediaDevices devices: MediaDevices {}
+            device: devices.defaultAudioOutput
             volume: theatre.sound.level
             muted: theatre.sound.muted
         }

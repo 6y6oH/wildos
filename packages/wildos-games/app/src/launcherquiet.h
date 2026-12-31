@@ -5,17 +5,17 @@
 #include <QStringList>
 #include <QTimer>
 
-// Keeps Steam's and Battle.net's own windows down while they start a game for us. Steam opens its whole main
-// window to say that it is preparing shaders, even when it was asked to stay silent. The same
-// window asks about cloud saves, licences and errors, so it comes back when it needs an answer.
-// Battle.net always opens its window and says nothing about what it is doing, so it comes back
-// when no game has opened a while after.
+// Keeps Steam's and Battle.net's own windows down while they start a game for us. Steam opens
+// its whole main window even when it was asked to stay silent. That window has the progress
+// when shaders take a while to prepare, and it asks about cloud saves, licences and errors, so
+// it comes back for those. Battle.net always opens its window and says nothing about what it is
+// doing, so it comes back when no game has opened a while after.
 class LauncherQuiet final : public QObject {
   Q_OBJECT
   Q_CLASSINFO("D-Bus Interface", "org.wildos.games.LauncherQuiet")
 
 public:
-  enum class Step { Unknown, Working, Passing, NeedsAnswer, Started, Failed };
+  enum class Step { Unknown, Working, Passing, Preparing, NeedsAnswer, Started, Failed };
 
   explicit LauncherQuiet(QObject* parent = nullptr);
   ~LauncherQuiet() override;
@@ -33,6 +33,7 @@ public slots:
 private:
   void look();
   void lookAtSteam();
+  void showProgress();
   void bringBack();
   void finish();
   void end();
@@ -45,5 +46,6 @@ private:
   QStringList m_windows;
   QTimer m_timer, m_settle;
   QElapsedTimer m_since, m_passing, m_down;
-  bool m_active = false, m_steam = false, m_heard = false, m_registered = false;
+  bool m_active = false, m_steam = false, m_heard = false, m_registered = false,
+       m_preparing = false, m_shown = false;
 };

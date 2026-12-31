@@ -17,7 +17,8 @@ PrivateNetwork=yes
 RestrictAddressFamilies=AF_UNIX AF_NETLINK
 ProtectHome=read-only
 PrivateTmp=yes
-ProtectKernelModules=yes
+# Not ProtectKernelModules: it empties /usr/lib/modules for this service, and
+# dracut then finds no kernel, builds nothing and still says it went well.
 ProtectKernelLogs=yes
 ProtectClock=yes
 ProtectHostname=yes

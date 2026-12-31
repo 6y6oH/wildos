@@ -1,9 +1,18 @@
-wildos-settings (0.1.391) trixie; urgency=medium
+wildos-settings (0.1.392) trixie; urgency=medium
 
   * App permissions shows an app as off under Location until it has been
     allowed.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:35:06 +0000
+
+wildos-settings (0.1.391) trixie; urgency=medium
+
+  * The buttons beside "How strong is this PC?" have shorter names and are
+    never narrower than them.
+  * Open the disk without a password says beforehand that automatic sign-in
+    has to be off, and where.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:30:00 +0000
 
 wildos-settings (0.1.390) trixie; urgency=medium
 

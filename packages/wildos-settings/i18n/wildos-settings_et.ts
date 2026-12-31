@@ -1167,18 +1167,6 @@
             <translation>Kui keegi teine saaks selle kätte, kui see on välja lülitatud</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Alusta juhendatud seadistust</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Proovi jahtumist</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Mida iga tase tähendab</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Teie kontol pole parooli, seega kaitseb see ainult teiste inimeste kontosid.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Jäta nii, nagu on</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Seadista</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Testi und</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Lisateave</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Lülita esmalt automaatne sisselogimine välja jaotises Kontod, Sisselogimisvalikud.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Määra esmalt igale selle arvuti kontole parool.</translation>
         </message>
     </context>
     <context>

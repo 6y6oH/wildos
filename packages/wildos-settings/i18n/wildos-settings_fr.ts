@@ -1167,18 +1167,6 @@
             <translation>Si quelqu'un d'autre mettait la main dessus pendant qu'il est éteint</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Lancer la configuration guidée</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Tester le passage à froid</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Signification de chaque niveau</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Votre compte n'a pas de mot de passe, donc cela ne protège que les comptes des autres personnes.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Laisser tel quel</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Configurer</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Tester la veille</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>En savoir plus</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Désactivez d'abord la connexion automatique, dans Comptes, Options de connexion.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Attribuez d'abord un mot de passe à chaque compte de ce PC.</translation>
         </message>
     </context>
     <context>

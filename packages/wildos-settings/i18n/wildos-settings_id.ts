@@ -1167,18 +1167,6 @@
             <translation>Jika orang lain mendapatkannya saat PC dalam keadaan mati</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Mulai penyiapan terpandu</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Uji mode dingin</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Arti setiap tingkat</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Akun Anda tidak memiliki kata sandi, jadi ini hanya melindungi akun orang lain.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Biarkan seperti ini</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Siapkan</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Uji tidur</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Pelajari selengkapnya</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Matikan masuk otomatis dahulu, di Akun, Opsi masuk.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Beri kata sandi pada setiap akun di PC ini dahulu.</translation>
         </message>
     </context>
     <context>

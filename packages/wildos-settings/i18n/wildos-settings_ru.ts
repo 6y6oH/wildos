@@ -1167,18 +1167,6 @@
             <translation>Если бы кто-то завладел им, пока он выключен</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Начать пошаговую настройку</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Проверить переход в холодный режим</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Что означает каждый уровень</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>У вашей учётной записи нет пароля, поэтому это защищает только учётные записи других людей.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Оставить как есть</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Настроить</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Проверить сон</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Подробнее</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Сначала отключите автоматический вход в разделе Учётные записи, Варианты входа.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Сначала задайте пароль для каждой учётной записи на этом компьютере.</translation>
         </message>
     </context>
     <context>

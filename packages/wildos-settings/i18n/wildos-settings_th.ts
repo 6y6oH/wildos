@@ -1167,18 +1167,6 @@
             <translation>หากมีคนอื่นได้เครื่องไปขณะที่ปิดอยู่</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>เริ่มการตั้งค่าแบบแนะนำ</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>ทดสอบการเข้าสู่สถานะเย็น</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>ความหมายของแต่ละระดับ</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>บัญชีของคุณไม่มีรหัสผ่าน ตัวเลือกนี้จึงปกป้องเฉพาะบัญชีของผู้อื่น</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>ใช้แบบเดิมต่อไป</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>ตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>ทดสอบสลีป</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>เรียนรู้เพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>ปิดการลงชื่อเข้าใช้อัตโนมัติก่อน ที่บัญชี ตัวเลือกการลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>ตั้งรหัสผ่านให้ทุกบัญชีบนพีซีนี้ก่อน</translation>
         </message>
     </context>
     <context>

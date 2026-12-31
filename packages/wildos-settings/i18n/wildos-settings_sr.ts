@@ -1167,18 +1167,6 @@
             <translation>Ако би неко други дошао до њега док је искључен</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Покрени вођено подешавање</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Испробај хлађење</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Шта значи сваки ниво</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ваш налог нема лозинку, па ово штити само налоге других особа.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Остави како јесте</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Подеси</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Испробај спавање</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Сазнајте више</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Прво искључите аутоматску пријаву у одељку Налози, Опције пријављивања.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Прво поставите лозинку за сваки налог на овом рачунару.</translation>
         </message>
     </context>
     <context>

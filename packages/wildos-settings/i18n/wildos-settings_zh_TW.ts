@@ -1167,18 +1167,6 @@
             <translation>如果有人在關機狀態下拿到它</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>開始引導式設定</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>測試進入冷狀態</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>各等級的意義</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>您的帳戶沒有密碼，因此這只能保護其他人的帳戶。</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>維持現狀</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>設定</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>測試睡眠</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>深入了解</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>請先在「帳戶」的「登入選項」中關閉自動登入。</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>請先為這部電腦上的每個帳戶設定密碼。</translation>
         </message>
     </context>
     <context>

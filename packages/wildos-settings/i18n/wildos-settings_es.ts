@@ -1167,18 +1167,6 @@
             <translation>Si alguien se hiciera con él mientras estaba apagado</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Iniciar la configuración guiada</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Probar el enfriamiento</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Qué significa cada nivel</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Tu cuenta no tiene contraseña, así que esto solo protege las cuentas de otras personas.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Dejarlo como está</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Configurar</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Probar suspensión</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Más información</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Primero desactiva el inicio de sesión automático en Cuentas, Opciones de inicio de sesión.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Primero pon una contraseña a todas las cuentas de este PC.</translation>
         </message>
     </context>
     <context>

@@ -1167,18 +1167,6 @@
             <translation>अगर बंद होने पर यह किसी और के हाथ लग जाए</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>निर्देशित सेटअप शुरू करें</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>ठंडा पड़ना आज़माएँ</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>हर स्तर का मतलब</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>आपके खाते में पासवर्ड नहीं है, इसलिए यह केवल दूसरे लोगों के खातों की सुरक्षा करता है।</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>जैसा है वैसा ही रखें</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>सेट अप करें</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>स्लीप जाँचें</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>और जानें</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>पहले खाते, साइन इन विकल्प में जाकर स्वचालित साइन इन बंद करें।</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>पहले इस PC के हर खाते के लिए पासवर्ड सेट करें।</translation>
         </message>
     </context>
     <context>

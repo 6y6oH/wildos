@@ -1167,18 +1167,6 @@
             <translation>Om någon annan fick tag i den medan den var avstängd</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Starta guidad konfiguration</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Testa kallt viloläge</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Vad varje nivå betyder</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ditt konto har inget lösenord, så detta skyddar bara andras konton.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Behåll som det är</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Konfigurera</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Testa viloläge</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Läs mer</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Stäng först av automatisk inloggning under Konton, Inloggningsalternativ.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Ge först varje konto på den här datorn ett lösenord.</translation>
         </message>
     </context>
     <context>
