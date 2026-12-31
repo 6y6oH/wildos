@@ -1267,8 +1267,40 @@
             <translation>Næste opstart beder om din diskadgangskode</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Hvis du hellere vil bruge en PIN-kode, skal du vælge "Sæt op" øverst på denne side.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN-kode til opstart</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Skriv en kort pinkode, når denne pc starter, i stedet for din diskadgangskode. Den virker kun på denne pc.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Skift PIN-kode</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Angiv PIN-kode</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Hvis du hellere vil bruge en pinkode, skal du vælge Angiv PIN-kode under PIN-kode til opstart.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 til 20 cifre. Bogstaver er også tilladt. Den er adskilt fra den pinkode, du logger på med.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Disken åbner ikke længere uden adgangskode.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Ny PIN-kode</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Skriv den igen</translation>
         </message>
     </context>
     <context>

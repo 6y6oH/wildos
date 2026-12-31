@@ -1267,8 +1267,40 @@
             <translation>A következő indítás a lemezjelszavát kéri</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Ha inkább PIN-kódot használna, válassza a „Beállítás” gombot az oldal tetején.</translation>
+            <source>Start-up PIN</source>
+            <translation>Indítási PIN-kód</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>A gép indulásakor a lemezjelszó helyett egy rövid PIN-kódot kell beírnia. Csak ezen a gépen működik.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>PIN-kód módosítása</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>PIN-kód beállítása</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Ha inkább PIN-kódot használna, válassza a(z) „PIN-kód beállítása” lehetőséget a(z) „Indítási PIN-kód” résznél.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 - 20 számjegy. Betűk is használhatók. Ez nem azonos a bejelentkezéshez használt PIN-kóddal.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>A lemez jelszó nélkül többé nem nyílik meg.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Új PIN-kód</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Írja be újra</translation>
         </message>
     </context>
     <context>

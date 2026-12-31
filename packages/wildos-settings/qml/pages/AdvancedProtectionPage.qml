@@ -408,6 +408,32 @@ PageScroll {
                         }
                     }
                 }
+
+                UI.SettingRow {
+                    id: pinRow
+
+                    readonly property bool pinSet: openRow.tokens.some(t => t.type === "systemd-tpm2" && t.pin)
+
+                    width: parent ? parent.width : implicitWidth
+                    minHeight: 54
+                    leading: PathIcon {
+                        anchors.verticalCenter: parent.verticalCenter
+                        name: "pin-pad"
+                        size: 19
+                        strokeWidth: 1.8
+                        color: UI.Style.ink
+                    }
+                    title: qsTr("Start-up PIN")
+                    description: !openRow.secureBoot ? qsTr("Turn on Secure Boot first.")
+                        : qsTr("Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.")
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        text: pinRow.pinSet ? qsTr("Change PIN") : qsTr("Set PIN")
+                        enabled: openRow.secureBoot && !ProtectPC.busy
+                        onClicked: pinDialog.open()
+                    }
+                }
             }
         }
 
@@ -454,7 +480,7 @@ PageScroll {
                         if (result.pin) {
                             notice.show(qsTr("The next start asks for your PIN"), qsTr("Your disk password opens the disk too, if you ever forget the PIN."), false);
                         } else {
-                            notice.show(qsTr("The next start asks for your disk password"), qsTr("To use a PIN instead, choose Set up at the top of this page."), false);
+                            notice.show(qsTr("The next start asks for your disk password"), qsTr("To use a PIN instead, choose Set PIN under Start-up PIN."), false);
                         }
                     }
                 }
@@ -506,6 +532,117 @@ PageScroll {
                     text: qsTr("Keep it as it is")
                     enabled: !openDialog.working
                     onClicked: openDialog.close()
+                }
+            ]
+        }
+
+        UI.Dialog {
+            id: pinDialog
+
+            property bool working: false
+            property string error
+            readonly property bool ready: /^[A-Za-z0-9]{6,20}$/.test(newPin.text) && newPin.text === samePin.text && pinUnlock.text.length > 0
+
+            keepInHistory: false
+            title: qsTr("Start-up PIN")
+            text: [qsTr("6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.")]
+                .concat(openRow.on ? [qsTr("The disk stops opening without a password.")] : []).join(" ")
+            closePolicy: working ? T.Popup.NoAutoClose : T.Popup.CloseOnEscape
+
+            function forget() {
+                for (const field of [newPin, samePin, pinUnlock]) {
+                    field.text = "";
+                }
+            }
+
+            function start() {
+                if (!ready || working) {
+                    return;
+                }
+                error = "";
+                working = true;
+                ProtectPC.apply("tpm-pin", { pin: newPin.text, unlock: pinUnlock.text });
+            }
+
+            onOpened: {
+                error = "";
+                forget();
+                newPin.forceActiveFocus();
+            }
+            onClosed: forget()
+
+            Connections {
+                target: ProtectPC
+                enabled: pinDialog.working
+                function onStepDone(step, result) {
+                    if (step === "tpm-pin") {
+                        pinDialog.working = false;
+                        pinDialog.close();
+                        notice.show(qsTr("The next start asks for your PIN"), qsTr("Your disk password opens the disk too, if you ever forget the PIN."), false);
+                    }
+                }
+                function onStepFailed(step, message) {
+                    if (step === "tpm-pin") {
+                        pinDialog.working = false;
+                        pinDialog.error = message;
+                    }
+                }
+            }
+
+            ColumnLayout {
+                Layout.fillWidth: true
+                spacing: 12
+
+                UI.TextField {
+                    id: newPin
+                    Layout.fillWidth: true
+                    revealable: true
+                    maximumLength: 20
+                    enabled: !pinDialog.working
+                    placeholderText: qsTr("New PIN")
+                    accessibleName: placeholderText
+                }
+
+                UI.TextField {
+                    id: samePin
+                    Layout.fillWidth: true
+                    revealable: true
+                    maximumLength: 20
+                    enabled: !pinDialog.working
+                    placeholderText: qsTr("Type it again")
+                    accessibleName: placeholderText
+                    error: text.length > 0 && !newPin.text.startsWith(text)
+                }
+
+                ProtectUnlockField {
+                    id: pinUnlock
+                    Layout.fillWidth: true
+                    enabled: !pinDialog.working
+                    onAccepted: pinDialog.start()
+                }
+
+                UI.Label {
+                    Layout.fillWidth: true
+                    visible: text.length > 0
+                    text: pinDialog.error.length > 0 ? pinDialog.error : pinDialog.working ? qsTr("Setting up the chip. This can take a few minutes.") : ""
+                    size: 12.5
+                    wrapMode: Text.Wrap
+                    color: pinDialog.error.length > 0 ? UI.Style.warning : UI.Style.inkMuted
+                }
+            }
+
+            buttons: [
+                UI.Button {
+                    text: qsTr("Cancel")
+                    enabled: !pinDialog.working
+                    onClicked: pinDialog.close()
+                },
+                UI.Button {
+                    kind: "primary"
+                    text: pinRow.pinSet ? qsTr("Change PIN") : qsTr("Set PIN")
+                    busy: pinDialog.working
+                    enabled: pinDialog.ready && !pinDialog.working
+                    onClicked: pinDialog.start()
                 }
             ]
         }

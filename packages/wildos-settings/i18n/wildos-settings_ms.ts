@@ -1267,8 +1267,40 @@
             <translation>Permulaan seterusnya akan meminta kata laluan cakera anda</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Untuk menggunakan PIN sebagai ganti, pilih "Sediakan" di bahagian atas halaman ini.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN permulaan</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Taip PIN pendek apabila PC ini bermula, dan bukannya kata laluan cakera. Ia hanya berfungsi pada PC ini.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Tukar PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Tetapkan PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Untuk menggunakan PIN, pilih Tetapkan PIN di bawah PIN permulaan.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 hingga 20 digit. Huruf juga dibenarkan. Ini berasingan daripada PIN yang anda guna untuk daftar masuk.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Cakera tidak lagi terbuka tanpa kata laluan.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>PIN baharu</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Taip sekali lagi</translation>
         </message>
     </context>
     <context>

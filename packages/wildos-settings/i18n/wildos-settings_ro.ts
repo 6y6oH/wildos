@@ -1267,8 +1267,40 @@
             <translation>La următoarea pornire se va cere parola discului</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Pentru a folosi în schimb un PIN, alegeți „Configurare” în partea de sus a acestei pagini.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN de pornire</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Tastați un PIN scurt la pornirea acestui PC, în locul parolei discului. Funcționează numai pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Schimbare PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Setare PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Pentru a folosi un PIN, alegeți „Setare PIN” la „PIN de pornire”.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>Între 6 și 20 de cifre. Sunt permise și litere. Este separat de PIN-ul cu care vă conectați.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Discul nu se mai deschide fără parolă.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>PIN nou</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Tastați-o din nou</translation>
         </message>
     </context>
     <context>

@@ -1267,8 +1267,40 @@
             <translation>Nākamajā startēšanas reizē tiks prasīta diska parole</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Lai tā vietā izmantotu PIN, šīs lapas augšdaļā izvēlieties “Iestatīt”.</translation>
+            <source>Start-up PIN</source>
+            <translation>Startēšanas PIN</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Startējot šo datoru, ievadiet īsu PIN diska paroles vietā. Tas darbojas tikai šajā datorā.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Mainīt PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Iestatīt PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Lai izmantotu PIN, izvēlieties “Iestatīt PIN” sadaļā “Startēšanas PIN”.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 līdz 20 cipari. Atļauti arī burti. Tas ir atsevišķs no PIN, ar kuru pierakstāties.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Disks vairs neatveras bez paroles.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Jaunais PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Ievadiet to vēlreiz</translation>
         </message>
     </context>
     <context>

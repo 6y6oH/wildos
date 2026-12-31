@@ -1,4 +1,4 @@
-wildos-branding (0.1.380) trixie; urgency=medium
+wildos-branding (0.1.381) trixie; urgency=medium
 
   * Photos open in Pictures, which takes over the pins Gwenview had, and
     books, comics and documents in Reader, which takes over from Okular.
@@ -6,6 +6,13 @@ wildos-branding (0.1.380) trixie; urgency=medium
   * Icons for both, and the Reader badge on PDF files.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 18:00:00 +0000
+
+wildos-branding (0.1.380) trixie; urgency=medium
+
+  * Start: the highlight stays under the pointer while the pinned apps
+    scroll (#884).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 15:35:00 +0000
 
 wildos-branding (0.1.379) trixie; urgency=medium
 

@@ -1267,8 +1267,40 @@
             <translation>Der nächste Start fragt nach Ihrem Festplattenkennwort</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Wenn Sie stattdessen eine PIN verwenden möchten, wählen Sie oben auf dieser Seite „Einrichten“.</translation>
+            <source>Start-up PIN</source>
+            <translation>Start-PIN</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Gib beim Start dieses PCs eine kurze PIN statt deines Festplattenpassworts ein. Sie funktioniert nur auf diesem PC.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>PIN ändern</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>PIN festlegen</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Wenn du stattdessen eine PIN verwenden möchtest, wähle „PIN festlegen“ unter „Start-PIN“.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 bis 20 Ziffern. Buchstaben sind auch erlaubt. Sie ist unabhängig von der PIN, mit der du dich anmeldest.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Die Festplatte öffnet sich nicht mehr ohne Passwort.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Neue PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Erneut eingeben</translation>
         </message>
     </context>
     <context>

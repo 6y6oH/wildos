@@ -1267,8 +1267,40 @@
             <translation>Startup berikutnya akan meminta kata sandi disk Anda</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Untuk menggunakan PIN sebagai gantinya, pilih "Siapkan" di bagian atas halaman ini.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN startup</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Ketik PIN pendek saat PC ini dinyalakan, sebagai pengganti kata sandi disk. PIN ini hanya berfungsi di PC ini.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Ubah PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Atur PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Untuk memakai PIN, pilih Atur PIN di bawah PIN startup.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 sampai 20 angka. Huruf juga boleh. Ini terpisah dari PIN yang Anda pakai untuk masuk.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Disk tidak lagi terbuka tanpa kata sandi.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>PIN baru</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Ketik lagi</translation>
         </message>
     </context>
     <context>

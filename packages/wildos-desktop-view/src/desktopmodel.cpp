@@ -275,8 +275,10 @@ DesktopModel::Entry DesktopModel::entryFor(const KFileItem &item) const
     e.type = Format::typeName(mime, e.isDir);
     if (mime.name() == QLatin1String("application/x-desktop") && item.isLocalFile()) {
         // A shortcut shows the name written in it, the way a .lnk does.
-        const KDesktopFile desktop(item.localPath());
-        e.name = desktop.readName();
+        e.name = Format::linkName(item.localPath());
+        if (e.name.isEmpty()) {
+            e.name = KDesktopFile(item.localPath()).readName();
+        }
     }
     if (e.name.isEmpty()) {
         e.name = Format::visibleName(e.fileName, e.isDir, DeskOps::instance()->showExtensions());
