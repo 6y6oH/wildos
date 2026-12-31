@@ -1443,10 +1443,6 @@
             <translation>Schermlezer</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Aan/uit</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Slaapstand</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Sluimerstand</translation>
         </message>
     </context>
     <context>

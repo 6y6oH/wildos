@@ -1443,10 +1443,6 @@
             <translation>Αναγνώστης οθόνης</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Τροφοδοσία</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Αναστολή λειτουργίας</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Αδρανοποίηση</translation>
         </message>
     </context>
     <context>

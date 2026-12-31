@@ -1444,10 +1444,6 @@
             <translation>Ekrano skaitytuvas</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Maitinimas</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Miegas</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Paleisti iš naujo</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernuoti</translation>
         </message>
     </context>
     <context>

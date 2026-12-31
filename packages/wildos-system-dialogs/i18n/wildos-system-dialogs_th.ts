@@ -1442,10 +1442,6 @@
             <translation>โปรแกรมอ่านหน้าจอ</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>พลังงาน</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>สลีป</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>เริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>ไฮเบอร์เนต</translation>
         </message>
     </context>
     <context>

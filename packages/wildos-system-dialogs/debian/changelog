@@ -1,3 +1,22 @@
+wildos-system-dialogs (0.1.74) trixie; urgency=medium
+
+  * Ctrl+Alt+Del shows the power screen's row of boxes under your picture and
+    name, solid enough to read on any wallpaper (#824).
+  * It opens with Lock picked, wherever the pointer happens to rest.
+  * Escape closes it after a menu in the corner was open.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:30:00 +0000
+
+wildos-system-dialogs (0.1.73) trixie; urgency=medium
+
+  * The password prompt and Ctrl+Alt+Del cover the whole screen when apps are
+    set to run through X11 (QT_QPA_PLATFORM=xcb). They were a small square in
+    the top left corner.
+  * If the Wild OS prompt keeps failing, KDE's own takes over until it works
+    again, so there is always one.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:30:00 +0000
+
 wildos-system-dialogs (0.1.72) trixie; urgency=medium
 
   * The questions before changing a charge limit and installing a browser, in

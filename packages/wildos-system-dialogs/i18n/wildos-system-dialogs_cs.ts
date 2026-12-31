@@ -1444,10 +1444,6 @@
             <translation>Předčítač obrazovky</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Napájení</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Režim spánku</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Restartovat</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernace</translation>
         </message>
     </context>
     <context>

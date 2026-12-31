@@ -1442,10 +1442,6 @@
             <translation>화면 읽기 프로그램</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>전원</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>절전</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>다시 시작</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>최대 절전</translation>
         </message>
     </context>
     <context>

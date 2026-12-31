@@ -1,3 +1,10 @@
+wildos-branding (0.1.370) trixie; urgency=medium
+
+  * The boxes on the power screen are solid and stand out on any wallpaper
+    (#824), and the whole row fits on a 1024 pixel wide screen.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:30:00 +0000
+
 wildos-branding (0.1.368) trixie; urgency=medium
 
   * The security panel on the taskbar has a row for Malware check: whether

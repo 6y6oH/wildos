@@ -1443,10 +1443,6 @@
             <translation>Screen reader</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Alimentazione</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Sospendi</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Riavvia</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Iberna</translation>
         </message>
     </context>
     <context>

@@ -1443,10 +1443,6 @@
             <translation>Lecteur d'écran</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Alimentation</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Mettre en veille</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Redémarrer</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Mettre en veille prolongée</translation>
         </message>
     </context>
     <context>

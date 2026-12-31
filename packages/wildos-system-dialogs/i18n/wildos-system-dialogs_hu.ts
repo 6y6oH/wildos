@@ -1442,10 +1442,6 @@
             <translation>Képernyőolvasó</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Be/ki</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Alvó állapot</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>Újraindítás</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernálás</translation>
         </message>
     </context>
     <context>

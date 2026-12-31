@@ -1443,10 +1443,6 @@
             <translation>Näytönlukija</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Virta</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Lepotila</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Käynnistä uudelleen</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Horrostila</translation>
         </message>
     </context>
     <context>

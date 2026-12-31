@@ -1444,10 +1444,6 @@
             <translation>Екранний диктор</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Живлення</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Режим сну</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Перезавантаження</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Глибокий сон</translation>
         </message>
     </context>
     <context>

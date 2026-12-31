@@ -1,88 +1,232 @@
 import QtQuick
-import QtQuick.Layouts
 import WildOS.UI as UI
 import WildOS.SystemDialogs.Backend
 
-// What the Ctrl+Alt+Del screen shows (CtrlAltDel.dc): the security options
-// in a 300px column with Cancel below, and the network, accessibility and
-// power buttons at the bottom right. Options the computer cannot offer
-// (no display manager to switch user, no Task Manager) are left out
-// rather than shown dead. Up and Down move between them, Escape cancels.
+// What the Ctrl+Alt+Del screen shows: the power screen's row of boxes
+// (Logout.qml in wildos-branding) under your picture and name, with
+// Change password and Cancel below, and network and accessibility in the
+// corner. Options the computer cannot offer (no display manager to switch
+// user, no Task Manager) are left out rather than shown dead. The arrow
+// keys move between them, Escape cancels.
 FocusScope {
     id: content
 
     property bool previewHover: false
+    property bool pointerInUse: previewHover
+    property point pointerRest: Qt.point(-1, -1)
+
+    readonly property var buttons: [lockBox, switchBox, signOutBox, taskBox, sleepBox, hibernateBox, restartBox, shutDownBox,
+                                    passwordButton, cancelButton, networkButton, accessButton]
+
+    readonly property var session: [lockBox, switchBox, signOutBox, taskBox].filter(b => b.offered)
+    readonly property var power: [sleepBox, hibernateBox, restartBox, shutDownBox].filter(b => b.offered)
+    readonly property real room: width - 48
+    readonly property int gap: compact ? 8 : 12
+
+    function widthOf(boxes, tight) {
+        return boxes.reduce((sum, b) => sum + (tight ? b.compactWidth : b.fullWidth), (boxes.length - 1) * (tight ? 8 : 12));
+    }
+
+    // One row as on the power screen while it fits, then the same row with
+    // less room in each box, then the power choices on a row of their own.
+    readonly property bool oneRow: widthOf(session, false) + widthOf(power, false) + 36 <= room
+    readonly property bool stacked: !oneRow && widthOf(session, true) + widthOf(power, true) + 28 > room
+    readonly property bool compact: !oneRow && (!stacked || Math.max(widthOf(session, false), widthOf(power, false)) > room)
+    readonly property real boxHeight: Math.max(...session.concat(power).map(b => b.implicitHeight))
+
+    LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
+    LayoutMirroring.childrenInherit: true
 
     function takeFocus() {
-        lockLink.forceActiveFocus();
+        pointerInUse = previewHover;
+        pointerRest = Qt.point(-1, -1);
+        lockBox.forceActiveFocus();
+    }
+
+    // By where things are on the screen, so it holds with the boxes on one
+    // row or two and in languages that run right to left.
+    function navigate(from, dx, dy) {
+        const middle = item => item.mapToItem(content, item.width / 2, item.height / 2);
+        const start = middle(from);
+        const others = buttons.filter(b => b.visible).map(b => ({ button: b, at: middle(b) }));
+        let next = null;
+        if (dx !== 0) {
+            const row = others.filter(o => Math.abs(o.at.y - start.y) < 10).sort((a, b) => a.at.x - b.at.x);
+            const i = row.findIndex(o => o.button === from);
+            next = row[(i + dx + row.length) % row.length];
+        } else {
+            const ahead = others.filter(o => (o.at.y - start.y) * dy >= 10);
+            const near = Math.min(...ahead.map(o => Math.abs(o.at.y - start.y)));
+            next = ahead.filter(o => Math.abs(o.at.y - start.y) < near + 10)
+                        .sort((a, b) => Math.abs(a.at.x - start.x) - Math.abs(b.at.x - start.x))[0];
+        }
+        if (next) {
+            next.button.forceActiveFocus(Qt.TabFocusReason);
+        }
     }
 
     Keys.onEscapePressed: Security.close()
 
+    HoverHandler {
+        onPointChanged: {
+            const at = point.position;
+            if (content.pointerRest.x < 0) {
+                content.pointerRest = Qt.point(at.x, at.y);
+            } else if (Math.abs(at.x - content.pointerRest.x) + Math.abs(at.y - content.pointerRest.y) > 2) {
+                content.pointerInUse = true;
+            }
+        }
+    }
+
     Column {
         id: options
-        anchors.horizontalCenter: parent.horizontalCenter
-        y: Math.max(24, Math.round((content.height - height) / 2 - content.height * 0.03))
-        spacing: 6
 
-        SecurityLink {
-            id: lockLink
-            text: qsTr("Lock")
-            onClicked: Security.lock()
-            KeyNavigation.down: switchLink.visible ? switchLink : signOutLink
-        }
+        // The picture is the first to go on a short screen, and the rest
+        // shrinks only if it still does not fit.
+        readonly property real rest: name.height + 32 + choices.height + 28 + below.height
+        readonly property bool pictured: content.height - 48 >= rest + 106
+        readonly property real fit: Math.min(1, (content.height - 48) / Math.max(1, height), content.room / Math.max(1, choices.width, below.width))
 
-        SecurityLink {
-            id: switchLink
-            visible: Security.canSwitchUser
-            text: qsTr("Switch user")
-            onClicked: Security.switchUser()
-            KeyNavigation.up: lockLink
-            KeyNavigation.down: signOutLink
-        }
+        anchors.centerIn: parent
+        anchors.verticalCenterOffset: -Math.min(24, Math.max(0, (content.height - height) / 2 - 24))
+        scale: fit
 
-        SecurityLink {
-            id: signOutLink
-            visible: Security.canSignOut
-            text: qsTr("Sign out")
-            onClicked: Security.signOut()
-            KeyNavigation.up: switchLink.visible ? switchLink : lockLink
-            KeyNavigation.down: passwordLink.visible ? passwordLink : taskLink
-        }
-
-        SecurityLink {
-            id: passwordLink
-            visible: Security.canChangePassword
-            text: qsTr("Change password")
-            onClicked: Security.changePassword()
-            KeyNavigation.up: signOutLink
-            KeyNavigation.down: taskLink.visible ? taskLink : cancelButton
-        }
-
-        SecurityLink {
-            id: taskLink
-            visible: Security.canTaskManager
-            text: qsTr("Task Manager")
-            previewHover: content.previewHover
-            onClicked: Security.taskManager()
-            KeyNavigation.up: passwordLink.visible ? passwordLink : signOutLink
-            KeyNavigation.down: cancelButton
-        }
-
-        Item {
-            width: 1
-            height: 14
-        }
-
-        UI.Button {
-            id: cancelButton
+        UI.Avatar {
             anchors.horizontalCenter: parent.horizontalCenter
-            onWallpaper: true
-            size: "large"
-            leftPadding: 28
-            text: qsTr("Cancel")
-            onClicked: Security.close()
-            KeyNavigation.up: taskLink.visible ? taskLink : passwordLink.visible ? passwordLink : signOutLink
+            visible: options.pictured
+            size: 88
+            ring: true
+            source: Security.userPicture
+        }
+
+        Item { width: 1; height: 18; visible: options.pictured }
+
+        UI.Label {
+            id: name
+            anchors.horizontalCenter: parent.horizontalCenter
+            width: Math.min(implicitWidth, content.room)
+            text: Security.userName
+            size: 18
+            font.weight: UI.Style.weightSemiBold
+        }
+
+        Item { width: 1; height: 32 }
+
+        Grid {
+            id: choices
+            anchors.horizontalCenter: parent.horizontalCenter
+            columns: content.stacked ? 1 : 3
+            spacing: content.gap
+            horizontalItemAlignment: Grid.AlignHCenter
+
+            Row {
+                spacing: content.gap
+
+                Box {
+                    id: lockBox
+                    text: qsTr("Lock")
+                    iconName: "lock"
+                    onClicked: Security.lock()
+                }
+
+                Box {
+                    id: switchBox
+                    offered: Security.canSwitchUser
+                    text: qsTr("Switch user")
+                    iconName: "switch-user"
+                    onClicked: Security.switchUser()
+                }
+
+                Box {
+                    id: signOutBox
+                    offered: Security.canSignOut
+                    text: qsTr("Sign out")
+                    iconName: "sign-out"
+                    onClicked: Security.signOut()
+                }
+
+                Box {
+                    id: taskBox
+                    offered: Security.canTaskManager
+                    text: qsTr("Task Manager")
+                    iconName: "task-manager"
+                    previewHover: content.previewHover
+                    onClicked: Security.taskManager()
+                }
+            }
+
+            Item {
+                width: content.compact ? 4 : 12
+                height: content.boxHeight
+                visible: !content.stacked && content.power.length > 0
+
+                Rectangle {
+                    anchors.centerIn: parent
+                    width: 1
+                    height: 64
+                    color: UI.Style.borderMenu
+                }
+            }
+
+            Row {
+                spacing: content.gap
+                visible: content.power.length > 0
+
+                Box {
+                    id: sleepBox
+                    offered: Security.canSleep
+                    text: qsTr("Sleep")
+                    iconName: "moon"
+                    onClicked: Security.sleep()
+                }
+
+                Box {
+                    id: hibernateBox
+                    offered: Security.canHibernate
+                    text: qsTr("Hibernate")
+                    iconName: "hibernate"
+                    onClicked: Security.hibernate()
+                }
+
+                Box {
+                    id: restartBox
+                    offered: Security.canRestart
+                    text: qsTr("Restart")
+                    iconName: "restart"
+                    onClicked: Security.restart()
+                }
+
+                Box {
+                    id: shutDownBox
+                    offered: Security.canShutDown
+                    text: qsTr("Shut down")
+                    iconName: "power"
+                    onClicked: Security.shutDown()
+                }
+            }
+        }
+
+        Item { width: 1; height: 28 }
+
+        Row {
+            id: below
+            anchors.horizontalCenter: parent.horizontalCenter
+            spacing: 8
+
+            SolidButton {
+                id: passwordButton
+                visible: Security.canChangePassword
+                text: qsTr("Change password")
+                onClicked: Security.changePassword()
+                onNavigate: (dx, dy) => content.navigate(passwordButton, dx, dy)
+            }
+
+            SolidButton {
+                id: cancelButton
+                text: qsTr("Cancel")
+                onClicked: Security.close()
+                onNavigate: (dx, dy) => content.navigate(cancelButton, dx, dy)
+            }
         }
     }
 
@@ -94,9 +238,11 @@ FocusScope {
         spacing: 10
 
         CornerButton {
+            id: networkButton
             visible: Security.networkAvailable
             iconName: Security.networkConnected ? "wifi" : "wifi-off"
             label: qsTr("Network")
+            onNavigate: (dx, dy) => content.navigate(networkButton, dx, dy)
             entries: [
                 { text: Security.networkText, enabled: false },
                 { separator: true },
@@ -105,8 +251,10 @@ FocusScope {
         }
 
         CornerButton {
+            id: accessButton
             iconName: "accessibility"
             label: qsTr("Accessibility")
+            onNavigate: (dx, dy) => content.navigate(accessButton, dx, dy)
             entries: {
                 const list = [
                     { text: qsTr("Magnifier"), checked: Security.magnifier, run: () => Security.setMagnifier(!Security.magnifier) },
@@ -118,19 +266,13 @@ FocusScope {
                 return list;
             }
         }
+    }
 
-        CornerButton {
-            iconName: "power"
-            label: qsTr("Power")
-            entries: {
-                const list = [];
-                if (Security.canSleep) {
-                    list.push({ text: qsTr("Sleep"), icon: "moon", run: () => Security.sleep() });
-                }
-                list.push({ text: qsTr("Shut down"), icon: "power", run: () => Security.shutDown() });
-                list.push({ text: qsTr("Restart"), icon: "restart", run: () => Security.restart() });
-                return list;
-            }
-        }
+    component Box: ChoiceBox {
+        id: box
+        height: content.boxHeight
+        compact: content.compact
+        pointerInUse: content.pointerInUse
+        onNavigate: (dx, dy) => content.navigate(box, dx, dy)
     }
 }

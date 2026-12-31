@@ -1444,10 +1444,6 @@
             <translation>Экранный диктор</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Питание</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Спящий режим</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Перезагрузка</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Гибернация</translation>
         </message>
     </context>
     <context>

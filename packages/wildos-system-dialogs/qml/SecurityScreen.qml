@@ -7,8 +7,8 @@ import WildOS.SystemDialogs.Backend
 // The Ctrl+Alt+Del screen on the desktop. The session service keeps it
 // loaded and hidden, so it appears the moment KWin sees the keys, and it
 // never runs inside the desktop shell, so a frozen shell or app cannot
-// stop it. A layer surface over every screen: the desktop blurred and at
-// 55% brightness (CtrlAltDel.dc blur(30px) brightness(0.55)).
+// stop it. A layer surface over every screen: the desktop blurred under the
+// page's own colour, strong enough that the name reads on any wallpaper.
 Window {
     id: window
 
@@ -24,8 +24,9 @@ Window {
     }
 
     Rectangle {
+        id: dim
         anchors.fill: parent
-        color: Qt.rgba(UI.Style.wallpaperDim.r, UI.Style.wallpaperDim.g, UI.Style.wallpaperDim.b, surface.blurAvailable ? 0.5 : 0.85)
+        color: Qt.alpha(UI.Style.ground, surface.blurAvailable ? 0.7 : 0.92)
     }
 
     MouseArea {
@@ -38,12 +39,19 @@ Window {
         focus: true
     }
 
+    ParallelAnimation {
+        id: arrive
+        NumberAnimation { target: dim; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+        NumberAnimation { target: content; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+    }
+
     Instantiator {
         model: Qt.application.screens
         delegate: Backdrop {
             required property var modelData
             required property int index
-            dim: 0.5
+            tint: UI.Style.ground
+            dim: 0.7
             // From the list itself (see PermissionPrompt.qml).
             targetScreen: Qt.application.screens[index]
             open: surface.host.length > 0 && !shares(surface.host)
@@ -54,6 +62,7 @@ Window {
         if (Security.open) {
             surface.show();
             content.takeFocus();
+            arrive.restart();
         } else {
             surface.hide();
         }

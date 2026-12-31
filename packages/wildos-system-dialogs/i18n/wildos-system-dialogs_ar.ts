@@ -1447,10 +1447,6 @@
             <translation>قارئ الشاشة</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>الطاقة</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>السكون</translation>
         </message>
@@ -1461,6 +1457,10 @@
         <message>
             <source>Restart</source>
             <translation>إعادة التشغيل</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>الإسبات</translation>
         </message>
     </context>
     <context>

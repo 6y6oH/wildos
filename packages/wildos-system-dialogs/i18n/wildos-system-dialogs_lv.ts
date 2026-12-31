@@ -1444,10 +1444,6 @@
             <translation>Ekrāna lasītājs</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Barošana</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Miega režīms</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Restartēt</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernācija</translation>
         </message>
     </context>
     <context>

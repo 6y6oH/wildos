@@ -2,6 +2,7 @@
 
 #include <QObject>
 #include <QString>
+#include <QUrl>
 
 // What the Ctrl+Alt+Del screen does. Every action goes straight to the
 // service that owns it (logind, the display manager, the session manager)
@@ -17,7 +18,11 @@ class Security : public QObject
     Q_PROPERTY(bool canChangePassword READ canChangePassword NOTIFY refreshed)
     Q_PROPERTY(bool canTaskManager READ canTaskManager NOTIFY refreshed)
     Q_PROPERTY(bool canSleep READ canSleep NOTIFY refreshed)
+    Q_PROPERTY(bool canHibernate READ canHibernate NOTIFY refreshed)
+    Q_PROPERTY(bool canRestart READ canRestart NOTIFY refreshed)
     Q_PROPERTY(bool canShutDown READ canShutDown NOTIFY refreshed)
+    Q_PROPERTY(QString userName READ userName NOTIFY refreshed)
+    Q_PROPERTY(QUrl userPicture READ userPicture NOTIFY refreshed)
     Q_PROPERTY(bool networkAvailable READ networkAvailable NOTIFY refreshed)
     Q_PROPERTY(QString networkText READ networkText NOTIFY refreshed)
     Q_PROPERTY(bool networkConnected READ networkConnected NOTIFY refreshed)
@@ -35,7 +40,11 @@ public:
     bool canChangePassword() const;
     bool canTaskManager() const;
     bool canSleep() const { return m_canSleep; }
+    bool canHibernate() const { return m_canHibernate; }
+    bool canRestart() const { return m_canRestart; }
     bool canShutDown() const { return m_canShutDown; }
+    QString userName() const { return m_userName; }
+    QUrl userPicture() const { return m_userPicture; }
     bool networkAvailable() const { return m_networkAvailable; }
     QString networkText() const { return m_networkText; }
     bool networkConnected() const { return m_networkConnected; }
@@ -53,6 +62,7 @@ public:
     Q_INVOKABLE void changePassword();
     Q_INVOKABLE void taskManager();
     Q_INVOKABLE void sleep();
+    Q_INVOKABLE void hibernate();
     Q_INVOKABLE void shutDown();
     Q_INVOKABLE void restart();
     Q_INVOKABLE void networkSettings();
@@ -71,6 +81,7 @@ Q_SIGNALS:
 private:
     void refresh();
     void lockSession();
+    void logindSleep(const QString &method);
     void shutdownCall(const QString &kdeMethod, const QString &logindMethod);
 
     bool m_open = false;
@@ -78,7 +89,11 @@ private:
     bool m_canSwitchUser = false;
     bool m_canSignOut = false;
     bool m_canSleep = false;
-    bool m_canShutDown = false;
+    bool m_canHibernate = false;
+    bool m_canRestart = true;
+    bool m_canShutDown = true;
+    QString m_userName;
+    QUrl m_userPicture;
     bool m_networkAvailable = false;
     bool m_networkConnected = false;
     QString m_networkText;

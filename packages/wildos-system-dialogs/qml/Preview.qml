@@ -53,7 +53,7 @@ Window {
         visible: window.board !== "installs" && !window.board.startsWith("firstsetup")
         color: window.permission || window.countdown ? Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, 0.55)
              : window.winmode ? UI.Style.scrim
-             : window.board === "security" ? Qt.rgba(UI.Style.wallpaperDim.r, UI.Style.wallpaperDim.g, UI.Style.wallpaperDim.b, 0.5)
+             : window.board === "security" ? Qt.alpha(UI.Style.ground, 0.7)
              : Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, 0.2)
     }
 

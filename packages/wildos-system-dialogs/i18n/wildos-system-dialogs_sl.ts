@@ -1445,10 +1445,6 @@
             <translation>Bralnik zaslona</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Napajanje</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Spanje</translation>
         </message>
@@ -1459,6 +1455,10 @@
         <message>
             <source>Restart</source>
             <translation>Znova zaženi</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Mirovanje</translation>
         </message>
     </context>
     <context>

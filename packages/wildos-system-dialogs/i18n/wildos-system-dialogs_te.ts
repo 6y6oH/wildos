@@ -1443,10 +1443,6 @@
             <translation>స్క్రీన్ రీడర్</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>పవర్</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>నిద్ర</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>హైబర్నేట్</translation>
         </message>
     </context>
     <context>

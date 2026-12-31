@@ -1442,10 +1442,6 @@
             <translation>Trình đọc màn hình</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Nguồn</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Ngủ</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>Khởi động lại</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Ngủ đông</translation>
         </message>
     </context>
     <context>

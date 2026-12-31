@@ -1443,10 +1443,6 @@
             <translation>স্ক্রিন রিডার</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>পাওয়ার</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>স্লিপ</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>রিস্টার্ট</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>হাইবারনেট</translation>
         </message>
     </context>
     <context>

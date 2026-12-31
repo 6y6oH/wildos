@@ -114,7 +114,21 @@ int main(int argc, char *argv[])
 {
     const bool killer = QFileInfo(QString::fromLocal8Bit(argv[0])).fileName() == QLatin1String("kwin_killer_helper");
 
+    // Only a layer surface goes above every window and holds the keyboard,
+    // and only Wayland has them. Setting QT_QPA_PLATFORM=xcb for the whole
+    // session, common advice for one app that misbehaves, sent the password
+    // prompt through Xwayland. Programs started from here keep the setting.
+    const bool platformSet = qEnvironmentVariableIsSet("QT_QPA_PLATFORM");
+    const QByteArray platform = qgetenv("QT_QPA_PLATFORM");
+    const bool waylandSession = !qEnvironmentVariableIsEmpty("WAYLAND_DISPLAY") || qgetenv("XDG_SESSION_TYPE") == "wayland";
+    const bool preferWayland = waylandSession && (platform.isEmpty() || platform.startsWith("xcb"));
+    if (preferWayland) {
+        qputenv("QT_QPA_PLATFORM", "wayland;xcb");
+    }
     QGuiApplication app(argc, argv);
+    if (preferWayland) {
+        platformSet ? qputenv("QT_QPA_PLATFORM", platform) : qunsetenv("QT_QPA_PLATFORM");
+    }
     app.setApplicationName(QStringLiteral("wildos-dialogs"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
     app.setApplicationDisplayName(QStringLiteral("Wild OS"));

@@ -1442,10 +1442,6 @@
             <translation>朗讀程式</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>電源</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>睡眠</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>重新啟動</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>休眠</translation>
         </message>
     </context>
     <context>

@@ -1442,10 +1442,6 @@
             <translation>Ekran okuyucu</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Güç</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Uyku</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>Yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hazırda beklet</translation>
         </message>
     </context>
     <context>

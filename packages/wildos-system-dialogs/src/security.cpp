@@ -3,6 +3,7 @@
 
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <KUser>
 
 #include <QCoreApplication>
 #include <QDBusConnection>
@@ -123,7 +124,21 @@ void Security::refresh()
         return answer == QLatin1String("yes") || answer == QLatin1String("challenge");
     };
     m_canSleep = can(QStringLiteral("CanSuspend"));
-    m_canShutDown = can(QStringLiteral("CanPowerOff")) || registered(session, QStringLiteral("org.kde.Shutdown"));
+    m_canHibernate = can(QStringLiteral("CanHibernate"));
+    // Only a plain no takes these two away. No answer at all is what a PC in
+    // trouble gives, and that is when they are needed most.
+    const auto cannot = [&system](const QString &method) {
+        const QString answer = call(system, login1, login1Path, login1Manager, method);
+        return answer == QLatin1String("no") || answer == QLatin1String("na");
+    };
+    m_canRestart = !cannot(QStringLiteral("CanReboot"));
+    m_canShutDown = !cannot(QStringLiteral("CanPowerOff"));
+
+    const KUser user(KUser::UseRealUserID);
+    const QString fullName = user.property(KUser::FullName).toString();
+    m_userName = fullName.isEmpty() ? user.loginName() : fullName;
+    const QString picture = user.faceIconPath();
+    m_userPicture = picture.isEmpty() ? QUrl() : QUrl::fromLocalFile(picture);
 
     const QString nm = QStringLiteral("org.freedesktop.NetworkManager");
     m_networkAvailable = registered(system, nm);
@@ -149,7 +164,7 @@ void Security::refresh()
     }
     // Design reviews show every option, as the board does.
     if (preview()) {
-        m_canSwitchUser = m_canSignOut = m_canSleep = m_canShutDown = m_networkAvailable = m_networkConnected = true;
+        m_canSwitchUser = m_canSignOut = m_canSleep = m_canHibernate = m_canRestart = m_canShutDown = m_networkAvailable = m_networkConnected = true;
         m_networkText = QStringLiteral("Connected to Home");
     }
     Q_EMIT refreshed();
@@ -246,12 +261,22 @@ void Security::taskManager()
     startApp(hasApp(QStringLiteral("org.wildos.taskmanager.desktop")) ? QStringLiteral("org.wildos.taskmanager") : QStringLiteral("org.kde.plasma-systemmonitor"));
 }
 
-void Security::sleep()
+void Security::logindSleep(const QString &method)
 {
     close();
-    auto message = QDBusMessage::createMethodCall(login1, login1Path, login1Manager, QStringLiteral("Suspend"));
+    auto message = QDBusMessage::createMethodCall(login1, login1Path, login1Manager, method);
     message << true;
     QDBusConnection::systemBus().asyncCall(message);
+}
+
+void Security::sleep()
+{
+    logindSleep(QStringLiteral("Suspend"));
+}
+
+void Security::hibernate()
+{
+    logindSleep(QStringLiteral("Hibernate"));
 }
 
 void Security::shutDown()

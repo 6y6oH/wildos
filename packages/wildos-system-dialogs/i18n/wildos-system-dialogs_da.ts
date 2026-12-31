@@ -1443,10 +1443,6 @@
             <translation>Skærmlæser</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Strøm</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Slumre</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Genstart</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Dvale</translation>
         </message>
     </context>
     <context>

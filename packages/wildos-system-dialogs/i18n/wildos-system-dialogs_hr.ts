@@ -1444,10 +1444,6 @@
             <translation>Čitač zaslona</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Napajanje</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Stanje mirovanja</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Ponovno pokreni</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernacija</translation>
         </message>
     </context>
     <context>

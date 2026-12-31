@@ -1442,10 +1442,6 @@
             <translation>スクリーン リーダー</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>電源</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>スリープ</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>再起動</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>休止状態</translation>
         </message>
     </context>
     <context>

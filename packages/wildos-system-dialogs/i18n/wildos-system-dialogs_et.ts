@@ -1443,10 +1443,6 @@
             <translation>Ekraanilugeja</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Toide</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Unerežiim</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Taaskäivita</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Talveunerežiim</translation>
         </message>
     </context>
     <context>

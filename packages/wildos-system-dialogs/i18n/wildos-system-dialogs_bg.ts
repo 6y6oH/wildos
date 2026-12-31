@@ -1443,10 +1443,6 @@
             <translation>Екранен четец</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Захранване</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Спящ режим</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Рестартиране</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Хибернация</translation>
         </message>
     </context>
     <context>

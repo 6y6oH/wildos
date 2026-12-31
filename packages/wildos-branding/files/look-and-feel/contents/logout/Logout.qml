@@ -176,6 +176,15 @@ Item {
         opacity: 0
         scale: UI.Style.scaleEnter
 
+        // A screen too small even for the tighter boxes.
+        readonly property real fit: Math.min(1, (root.width - 48) / Math.max(1, choices.width), (root.height - 48) / Math.max(1, height))
+        transform: Scale {
+            origin.x: content.width / 2
+            origin.y: content.height / 2
+            xScale: content.fit
+            yScale: content.fit
+        }
+
         // Fade and grow end together, as every Wild OS dialog arrives.
         ParallelAnimation {
             running: true
@@ -222,7 +231,13 @@ Item {
             id: choices
 
             anchors.horizontalCenter: parent.horizontalCenter
-            spacing: 12
+            spacing: compact ? 8 : 12
+
+            // Eight boxes are wider than a 1024 pixel screen, and long words
+            // make them wider still.
+            readonly property var offered: buttons.filter(b => b.visible)
+            readonly property bool compact: offered.reduce((sum, b) => sum + b.fullWidth + 12, 12) > root.width - 48
+            readonly property real tallest: Math.max(...offered.map(b => b.implicitHeight))
 
             readonly property var buttons: [lockButton, switchUserButton, signOutButton, taskManagerButton, sleepButton, hibernateButton, restartButton, shutDownButton]
 
@@ -235,7 +250,7 @@ Item {
                 shown[(i + delta + shown.length) % shown.length].forceActiveFocus(delta < 0 ? Qt.BacktabFocusReason : Qt.TabFocusReason);
             }
 
-            PowerButton {
+            Choice {
                 id: lockButton
                 text: qsTr("Lock")
                 iconName: "lock"
@@ -244,7 +259,7 @@ Item {
                 onNavigate: step => choices.step(lockButton, step)
             }
 
-            PowerButton {
+            Choice {
                 id: switchUserButton
                 text: qsTr("Switch user")
                 iconName: "switch-user"
@@ -256,7 +271,7 @@ Item {
                 onNavigate: step => choices.step(switchUserButton, step)
             }
 
-            PowerButton {
+            Choice {
                 id: signOutButton
                 text: qsTr("Sign out")
                 iconName: "sign-out"
@@ -267,7 +282,7 @@ Item {
                 onNavigate: step => choices.step(signOutButton, step)
             }
 
-            PowerButton {
+            Choice {
                 id: taskManagerButton
                 text: qsTr("Task Manager")
                 iconName: "task-manager"
@@ -279,8 +294,8 @@ Item {
             // Separates leaving the session from the power choices, as the
             // divider does in Start's power menu.
             Item {
-                width: 12
-                height: 120
+                width: choices.compact ? 4 : 12
+                height: choices.tallest
                 visible: (lockButton.visible || switchUserButton.visible || signOutButton.visible || taskManagerButton.visible)
                          && (sleepButton.visible || hibernateButton.visible || restartButton.visible || shutDownButton.visible)
 
@@ -292,7 +307,7 @@ Item {
                 }
             }
 
-            PowerButton {
+            Choice {
                 id: sleepButton
                 text: qsTr("Sleep")
                 iconName: "moon"
@@ -301,7 +316,7 @@ Item {
                 onNavigate: step => choices.step(sleepButton, step)
             }
 
-            PowerButton {
+            Choice {
                 id: hibernateButton
                 text: qsTr("Hibernate")
                 iconName: "hibernate"
@@ -310,7 +325,7 @@ Item {
                 onNavigate: step => choices.step(hibernateButton, step)
             }
 
-            PowerButton {
+            Choice {
                 id: restartButton
                 text: root.updatesPending ? qsTr("Update and restart") : qsTr("Restart")
                 iconName: "restart"
@@ -321,7 +336,7 @@ Item {
                 onNavigate: step => choices.step(restartButton, step)
             }
 
-            PowerButton {
+            Choice {
                 id: shutDownButton
                 text: root.updatesPending ? qsTr("Update and shut down") : qsTr("Shut down")
                 iconName: "power"
@@ -390,6 +405,11 @@ Item {
         }
     }
 
+    component Choice: PowerButton {
+        compact: choices.compact
+        height: choices.tallest
+    }
+
     component Note: UI.Label {
         width: parent.width
         horizontalAlignment: Text.AlignHCenter
@@ -400,6 +420,15 @@ Item {
 
     // Typing on any of these stops the countdown, as on the big choices.
     component SecondaryButton: UI.Button {
+        Rectangle {
+            z: -2
+            anchors.fill: parent
+            radius: UI.Style.radiusSm
+            color: UI.Style.contrast ? UI.Style.ground : UI.Style.dark ? Qt.tint(UI.Style.ground, UI.Style.surfaceTrack) : "#ffffff"
+            border.width: 1
+            border.color: UI.Style.dark ? UI.Style.borderOnWallpaperField : UI.Style.borderControl
+        }
+
         Keys.onPressed: event => {
             AutoTriggerTimer.cancelAutoTrigger();
             if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {

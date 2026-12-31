@@ -7,6 +7,7 @@ include(GNUInstallDirs)
 
 find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui DBus Qml Quick QuickControls2)
 find_package(KF6Config REQUIRED)
+find_package(KF6CoreAddons REQUIRED)
 find_package(KF6Service REQUIRED)
 find_package(KF6WindowSystem REQUIRED)
 find_package(KF6IdleTime REQUIRED)
@@ -50,7 +51,7 @@ qt_add_qml_module(wildos-dialogs
 target_include_directories(wildos-dialogs PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildos-dialogs PRIVATE
     Qt6::Gui Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2
-    KF6::ConfigCore KF6::Service KF6::WindowSystem KF6::IdleTime
+    KF6::ConfigCore KF6::CoreAddons KF6::Service KF6::WindowSystem KF6::IdleTime
     LayerShellQt::Interface
     PolkitQt6-1::Agent PolkitQt6-1::Core
     PkgConfig::UDEV
@@ -129,7 +130,7 @@ install(FILES data/wildos-32bit-prompt.service DESTINATION ${CMAKE_INSTALL_PREFI
 install(PROGRAMS data/record-package-sources DESTINATION ${LIBEXEC})
 install(FILES data/80wildos-package-sources DESTINATION ${CMAKE_INSTALL_FULL_SYSCONFDIR}/apt/apt.conf.d)
 install(FILES data/org.wildos.security.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
-install(FILES data/wildos-dialogs.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
+install(FILES data/wildos-dialogs.service data/wildos-dialogs-fallback.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 install(FILES data/plasma-polkit-agent-wildos.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user/plasma-polkit-agent.service.d RENAME wildos.conf)
 install(FILES data/powerdevil.notifyrc data/networkmanagement.notifyrc DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg)
 install(FILES data/wildos-updates.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)

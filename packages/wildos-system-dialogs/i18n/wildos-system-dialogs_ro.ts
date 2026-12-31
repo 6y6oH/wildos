@@ -1444,10 +1444,6 @@
             <translation>Cititor de ecran</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Alimentare</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Repaus</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Repornire</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernare</translation>
         </message>
     </context>
     <context>

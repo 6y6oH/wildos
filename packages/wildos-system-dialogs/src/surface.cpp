@@ -147,8 +147,12 @@ void Surface::prepare()
     }
 
     if (!layerShell()) {
+        // Only a cover goes past the window manager: a window that does is
+        // never given the keyboard, and the password goes into an overlay.
         m_window->setFlags(m_window->flags() | Qt::FramelessWindowHint | Qt::WindowStaysOnTopHint
-                           | (fullScreen() ? Qt::BypassWindowManagerHint : Qt::Dialog));
+                           | (m_role == QLatin1String("backdrop") ? Qt::BypassWindowManagerHint
+                              : fullScreen()                      ? Qt::Window
+                                                                  : Qt::Dialog));
         return;
     }
 
@@ -214,8 +218,10 @@ void Surface::show()
     // A full-screen surface takes its screen's place and size before the
     // layer surface is set up: that makes the native window, and Qt puts a
     // new window on the screen that holds its position. Left at 0,0, every
-    // screen's cover went to the first screen, over the dialog.
-    if (fullScreen() && layerShell()) {
+    // screen's cover went to the first screen, over the dialog. On X11 no one
+    // else sizes a window that goes past the window manager: left without a
+    // size, the prompt was a 160 pixel square in the corner of the screen.
+    if (fullScreen()) {
         if (QScreen *screen = m_window->screen()) {
             m_window->setGeometry(screen->geometry());
         }

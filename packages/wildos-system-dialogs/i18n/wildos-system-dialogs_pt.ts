@@ -1443,10 +1443,6 @@
             <translation>Leitor de ecrã</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Energia</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Suspender</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Reiniciar</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernar</translation>
         </message>
     </context>
     <context>

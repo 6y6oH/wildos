@@ -1443,10 +1443,6 @@
             <translation>Skjermleser</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Strøm</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Hvilemodus</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Start på nytt</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Dvalemodus</translation>
         </message>
     </context>
     <context>

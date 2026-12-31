@@ -1443,10 +1443,6 @@
             <translation>Sprachausgabe</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Energie</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Energie sparen</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Neu starten</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Ruhezustand</translation>
         </message>
     </context>
     <context>

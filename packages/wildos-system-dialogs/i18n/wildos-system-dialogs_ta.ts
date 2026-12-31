@@ -1443,10 +1443,6 @@
             <translation>திரை வாசிப்பி</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>ஆற்றல்</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>உறக்கம்</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>உறக்கநிலை</translation>
         </message>
     </context>
     <context>

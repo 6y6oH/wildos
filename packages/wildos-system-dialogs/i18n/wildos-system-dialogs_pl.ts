@@ -1444,10 +1444,6 @@
             <translation>Czytnik ekranu</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Zasilanie</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Uśpij</translation>
         </message>
@@ -1458,6 +1454,10 @@
         <message>
             <source>Restart</source>
             <translation>Uruchom ponownie</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernuj</translation>
         </message>
     </context>
     <context>

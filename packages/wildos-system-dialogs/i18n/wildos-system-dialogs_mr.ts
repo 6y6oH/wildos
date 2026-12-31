@@ -1443,10 +1443,6 @@
             <translation>स्क्रीन रीडर</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>पॉवर</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>स्लीप</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>रीस्टार्ट</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>हायबरनेट</translation>
         </message>
     </context>
     <context>

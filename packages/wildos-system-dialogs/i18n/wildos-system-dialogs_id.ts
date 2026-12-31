@@ -1442,10 +1442,6 @@
             <translation>Pembaca layar</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Daya</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Tidur</translation>
         </message>
@@ -1456,6 +1452,10 @@
         <message>
             <source>Restart</source>
             <translation>Mulai ulang</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernasi</translation>
         </message>
     </context>
     <context>

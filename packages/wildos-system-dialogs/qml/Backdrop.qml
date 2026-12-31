@@ -10,6 +10,7 @@ Window {
 
     property bool open: false
     property real dim: 0.55
+    property color tint: UI.Style.wallpaperDim
     // The screen this cover belongs on. It is given to the window right
     // before it shows, never as a binding: Qt puts a window made inside
     // another back on that window's screen while it is being made, and a
@@ -47,7 +48,7 @@ Window {
     Rectangle {
         id: cover
         anchors.fill: parent
-        color: Qt.rgba(UI.Style.wallpaperDim.r, UI.Style.wallpaperDim.g, UI.Style.wallpaperDim.b, surface.blurAvailable ? window.dim : Math.min(0.9, window.dim + 0.3))
+        color: Qt.alpha(window.tint, surface.blurAvailable ? window.dim : Math.min(0.92, window.dim + 0.3))
     }
 
     NumberAnimation {

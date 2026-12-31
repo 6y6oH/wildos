@@ -1443,10 +1443,6 @@
             <translation>Skärmläsare</translation>
         </message>
         <message>
-            <source>Power</source>
-            <translation>Ström</translation>
-        </message>
-        <message>
             <source>Sleep</source>
             <translation>Viloläge</translation>
         </message>
@@ -1457,6 +1453,10 @@
         <message>
             <source>Restart</source>
             <translation>Starta om</translation>
+        </message>
+        <message>
+            <source>Hibernate</source>
+            <translation>Hibernering</translation>
         </message>
     </context>
     <context>
