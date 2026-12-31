@@ -351,7 +351,14 @@ def _tpm_binding() -> list[str]:
 
 def _rebuild_initramfs(progress, step):
     progress(step, 0.8, "Updating the start-up image")
+    def made() -> dict[str, int]:
+        return {i: os.stat(i).st_mtime_ns for i in glob.glob("/boot/initrd.img-*")}
+    before = made()
     _run(["dracut", "-f", "--regenerate-all"])
+    # dracut also ends well when it found no kernel to build for.
+    if made() == before:
+        print("dracut built no start-up image", file=sys.stderr, flush=True)
+        raise StepError("The start-up image couldn't be updated.")
 
 
 def step_tpm_pin(args: dict, progress) -> dict:
@@ -532,7 +539,8 @@ def step_tpm_open(args: dict, progress) -> dict:
         values = startup.predict(recipe)
         _seal_for_next_start(device, key, values)
         _write_private(OPEN_STATE, json.dumps({"recipe": recipe, "sealed": values, "secure_boot": startup.current(7)}))
-    except (StepError, startup.Unknown, OSError, subprocess.SubprocessError):
+    except (StepError, startup.Unknown, OSError, subprocess.SubprocessError) as e:
+        print(f"the disk can't open by itself: {e!r}", file=sys.stderr, flush=True)
         step_tpm_open_off({}, progress)
         raise StepError("Something went wrong, so nothing was changed.") from None
     # Its stop, at the next shutdown, is the last look at the start-up files.
