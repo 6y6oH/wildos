@@ -1,3 +1,11 @@
+wildos-branding (0.1.378) trixie; urgency=medium
+
+  * A space at the end of a search in Start no longer leaves it searching
+    for ever (#873).
+  * The outline in Alt+Tab passes in front of the window pictures.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 13:05:00 +0000
+
 wildos-branding (0.1.377) trixie; urgency=medium
 
   * Search in Start answers questions in everyday words, with the steps

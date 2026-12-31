@@ -19,6 +19,7 @@ FocusScope {
     // best match, which changes as more is typed.
     property bool chosen: false
     property bool finished: false
+    property string searched: ""
     property int favouritesRevision: 0
 
     // Nothing to show yet and the search still running. Most searches answer
@@ -234,7 +235,7 @@ FocusScope {
             return true;
         }
         if (entry.kind === "settings") {
-            return entry.titled;
+            return entry.titled || entry.leads;
         }
         if (Helpers.queryWords(launcher.query).length < 3 || Helpers.namedBy(launcher.query, entry.title)) {
             return true;
@@ -552,7 +553,13 @@ FocusScope {
     Connections {
         target: search.launcher
         function onQueryChanged() {
-            search.finished = false;
+            // A space at either end is no new search to the runners, which
+            // then never say they have finished one.
+            const words = search.launcher.query.trim();
+            if (words !== search.searched) {
+                search.searched = words;
+                search.finished = false;
+            }
             rebuildTimer.restart();
         }
         function onHiddenAppsChanged() {
