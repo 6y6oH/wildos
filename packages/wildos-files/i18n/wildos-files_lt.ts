@@ -2045,6 +2045,22 @@
             <source>Hide cloud drives</source>
             <translation>Slėpti debesies diskus</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Failus atidaryti ties</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Pradžia</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Šis kompiuteris</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Šis aplankas (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

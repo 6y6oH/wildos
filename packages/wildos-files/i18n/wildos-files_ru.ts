@@ -2045,6 +2045,22 @@
             <source>Hide cloud drives</source>
             <translation>Скрыть облачные диски</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Открывать «Файлы» в разделе</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Домашняя папка</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Этот компьютер</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Эта папка (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

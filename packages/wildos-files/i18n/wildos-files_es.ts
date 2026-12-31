@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>Ocultar las unidades en la nube</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Abrir Archivos en</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Carpeta personal</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Este equipo</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Esta carpeta (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

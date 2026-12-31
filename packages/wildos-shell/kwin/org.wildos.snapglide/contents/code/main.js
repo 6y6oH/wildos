@@ -21,6 +21,15 @@ const least = 48;
 // together; changes this soon after one are left to the maximise effect.
 const settle = 400;
 
+// Snapped windows beside an edge being dragged follow the pointer (the tiling
+// plugin and KWin's own tiles), and the last step of one can land just after
+// the button is let go.
+let dragged = 0;
+
+function edgeDragged() {
+    return Date.now() - dragged < settle || effects.stackingOrder.some(w => w.resize);
+}
+
 function glides(w) {
     return w.normalWindow && w.visible && !w.minimized && !w.fullScreen && !w.move && !w.resize;
 }
@@ -30,6 +39,13 @@ function manage(w) {
     w.windowMaximizedStateChanged.connect(win => { win.wildosGlideQuiet = Date.now(); });
     w.windowFullScreenChanged.connect(win => { win.wildosGlideQuiet = Date.now(); });
     w.windowFrameGeometryChanged.connect(onGeometry);
+    w.windowFinishUserMovedResized.connect(win => {
+        if (win.wildosResizing) {
+            dragged = Date.now();
+        }
+        win.wildosResizing = false;
+    });
+    w.windowStartUserMovedResized.connect(win => { win.wildosResizing = win.resize; });
 }
 
 function onGeometry(w, old) {
@@ -39,7 +55,7 @@ function onGeometry(w, old) {
     const now = w.geometry;
     const moved = Math.abs(now.x - old.x) >= least || Math.abs(now.y - old.y) >= least;
     const resized = Math.abs(now.width - old.width) >= least || Math.abs(now.height - old.height) >= least;
-    if (!moved && !resized) {
+    if ((!moved && !resized) || edgeDragged()) {
         return;
     }
     // A second snap during a glide starts again from KWin's last place.

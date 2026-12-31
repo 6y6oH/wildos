@@ -2045,6 +2045,22 @@
             <source>Hide cloud drives</source>
             <translation>Сакриј дискове у облаку</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Отвори Датотеке на</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Лична фасцикла</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Овај рачунар</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Ова фасцикла (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

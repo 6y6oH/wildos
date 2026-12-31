@@ -1,3 +1,10 @@
+wildos-files (0.1.112) trixie; urgency=medium
+
+  * New windows and tabs open on Home, This computer or a folder you choose,
+    in the three-dot menu under Open Files on.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 10:10:00 +0000
+
 wildos-files (0.1.111) trixie; urgency=medium
 
   * A Google Drive, OneDrive or Dropbox sign-in that isn't finished leaves

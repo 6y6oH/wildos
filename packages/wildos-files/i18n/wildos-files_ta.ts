@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>கிளவுட் டிரைவ்களை மறை</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>கோப்புகள் திறக்கும் இடம்</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>முகப்பு</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>இந்தக் கணினி</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>இந்தக் கோப்புறை (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

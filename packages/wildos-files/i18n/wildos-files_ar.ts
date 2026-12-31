@@ -2051,6 +2051,22 @@
             <source>Hide cloud drives</source>
             <translation>إخفاء محركات الأقراص السحابية</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>فتح "الملفات" على</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>الرئيسية</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>هذا المجلد (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

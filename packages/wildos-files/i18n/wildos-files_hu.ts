@@ -2041,6 +2041,22 @@
             <source>Hide cloud drives</source>
             <translation>Felhőmeghajtók elrejtése</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>A Fájlok megnyitása itt</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Saját mappa</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Ez a számítógép</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Ez a mappa (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

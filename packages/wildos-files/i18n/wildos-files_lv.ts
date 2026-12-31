@@ -2045,6 +2045,22 @@
             <source>Hide cloud drives</source>
             <translation>Paslēpt mākoņdiskus</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Atvērt Failus šeit</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Mājas mape</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Šis dators</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Šī mape (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

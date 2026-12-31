@@ -2041,6 +2041,22 @@
             <source>Hide cloud drives</source>
             <translation>クラウド ドライブを非表示</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>「ファイル」の起動時に開く場所</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>ホーム</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>このフォルダー (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
