@@ -5512,6 +5512,10 @@
             <source>Ignored</source>
             <translation>दुर्लक्षित</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>अधिक जाणून घ्या</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

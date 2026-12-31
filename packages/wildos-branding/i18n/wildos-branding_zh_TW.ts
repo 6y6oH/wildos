@@ -5509,6 +5509,10 @@
             <source>Ignored</source>
             <translation>已忽略</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>深入了解</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

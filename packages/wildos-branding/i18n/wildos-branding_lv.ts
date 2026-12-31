@@ -5515,6 +5515,10 @@
             <source>Ignored</source>
             <translation>Ignorēts</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Uzzināt vairāk</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

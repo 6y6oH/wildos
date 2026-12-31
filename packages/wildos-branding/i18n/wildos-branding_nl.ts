@@ -5512,6 +5512,10 @@
             <source>Ignored</source>
             <translation>Genegeerd</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Meer informatie</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

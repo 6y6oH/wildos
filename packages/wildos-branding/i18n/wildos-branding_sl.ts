@@ -5518,6 +5518,10 @@
             <source>Ignored</source>
             <translation>Prezrto</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Več informacij</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>

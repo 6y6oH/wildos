@@ -5515,6 +5515,10 @@
             <source>Ignored</source>
             <translation>Ignorat</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Aflați mai multe</translation>
+        </message>
     </context>
     <context>
         <name>messages</name>
