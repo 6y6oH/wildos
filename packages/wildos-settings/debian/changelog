@@ -1,3 +1,10 @@
+wildos-settings (0.1.386) trixie; urgency=medium
+
+  * Updates counts the packages in a Wild OS build as well, so the rows add up
+    to the number at the top (#862).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:46:43 +0000
+
 wildos-settings (0.1.385) trixie; urgency=medium
 
   * Privacy and security has a Malware check page: the switch, a check of any

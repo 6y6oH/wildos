@@ -535,8 +535,11 @@ PageScroll {
                         // update could not install) is not a new build to name.
                         title: wildos && list.toBuild > list.fromBuild ? qsTr("Wild OS build %1").arg(list.toBuild)
                             : modelData.group === "app" ? modelData.app : page.groupTitle(modelData.group, modelData.security)
-                        description: wildos && list.summary.length > 0 ? page.sentence(list.summary)
-                            : modelData.group === "app" ? qsTr("App update") : (modelData.count === 1 ? qsTr("1 update") : qsTr("%1 updates").arg(modelData.count))
+                        readonly property string counted: modelData.count === 1 ? qsTr("1 update") : qsTr("%1 updates").arg(modelData.count)
+                        // With its count too, so the rows add up to the number
+                        // at the top of the page (#862).
+                        description: wildos && list.summary.length > 0 ? page.sentence(counted) + " " + page.sentence(list.summary)
+                            : modelData.group === "app" ? qsTr("App update") : counted
                         status: modelData.security ? qsTr("Security fix") : ""
                         below: BuildNotes {
                             width: parent ? parent.width : 0
