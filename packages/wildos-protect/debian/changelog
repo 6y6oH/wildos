@@ -1,3 +1,12 @@
+wildos-protect (0.1.6) trixie; urgency=medium
+
+  * A PC whose disk isn't encrypted no longer wakes from sleep to wipe a key
+    it doesn't have (#866).
+  * Open without a password: the log says what about the start couldn't be
+    checked (#865).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 11:34:05 +0000
+
 wildos-protect (0.1.5) trixie; urgency=medium
 
   * The TPM can open the disk with nothing typed, for people who ask for it.

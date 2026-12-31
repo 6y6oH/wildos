@@ -10,6 +10,10 @@
 minutes=$(sed -n 's/^sleep_cold_minutes=//p' /etc/wildos/protect.conf 2>/dev/null | tail -n 1)
 [ -n "$minutes" ] && [ "$minutes" -gt 0 ] 2>/dev/null || exit 0
 [ "$2" = suspend ] || exit 0
+# With no encrypted disk there is no key to wipe, and the PC would wake for
+# nothing each time.
+set -- "$1" "$2" /dev/mapper/luks-*
+[ -e "$3" ] || exit 0
 alarm=/sys/class/rtc/rtc0/wakealarm
 [ -w "$alarm" ] || exit 0
 at=/run/wildos-sleep-at

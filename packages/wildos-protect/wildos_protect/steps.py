@@ -21,6 +21,7 @@ import pwd
 import re
 import secrets
 import subprocess
+import sys
 import threading
 
 from . import check, startup, strength
@@ -490,7 +491,9 @@ def step_tpm_open(args: dict, progress) -> dict:
     unlock = args.get("unlock", "")
     try:
         recipe = startup.recipe()
-    except (startup.Unknown, OSError):
+    except (startup.Unknown, OSError) as e:
+        # A problem report has the log, and only this tells them apart.
+        print(f"start can't be checked: {e}", file=sys.stderr, flush=True)
         raise StepError("This PC's start can't be checked yet. Restart it, then try again.") from None
     if not os.path.exists(SHUT_UNIT):
         raise StepError("Something went wrong, so nothing was changed.")

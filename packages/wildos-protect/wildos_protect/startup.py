@@ -181,21 +181,23 @@ def recipe() -> dict:
             elif pcr == 9 and data.startswith(b"("):
                 path = local_path(data.split(b"\0")[0].decode("utf-8", "replace"))
                 if path is None or file_hash(path) != digest:
-                    raise Unknown("a start-up file has changed since this start")
+                    raise Unknown(f"{path or data[:120]} has changed since this start")
                 steps.append(["file", path])
             elif pcr == 9 and digest == images_hash(images):
                 steps.append(["images"])
             elif pcr == 9:
-                raise Unknown("something in this start isn't known")
+                raise Unknown(f"entry {len(steps)} of PCR 9 isn't known: {data[:120]}")
             else:
                 # The firmware's own entries, the same at every start.
                 steps.append(["fixed", digest.hex()])
         out[str(pcr)] = steps
     # Without these the key would be tied to less than it says.
     if ["kernel"] not in out["4"] or ["command-line"] not in out["9"] or ["images"] not in out["9"]:
-        raise Unknown("the kernel's part of the start isn't recorded")
-    if {int(p): v for p, v in predict(out).items()} != {p: current(p) for p in TIED}:
-        raise Unknown("the TPM recorded something else")
+        raise Unknown("the kernel's part of the start isn't recorded: "
+                      + ", ".join(step[0] for p in out.values() for step in p if step[0] != "fixed"))
+    wrong = [p for p, v in predict(out).items() if v != current(int(p))]
+    if wrong:
+        raise Unknown("the TPM recorded something else in PCR " + " and ".join(wrong))
     return out
 
 
