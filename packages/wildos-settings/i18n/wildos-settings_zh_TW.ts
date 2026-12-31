@@ -196,10 +196,6 @@
             <translation>取得協助</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>在 help.wildos.io 上使用和修正 Wild OS 的指南</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>回報問題</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>謝謝。在 GitHub 上查看已關閉的回報。</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Wild OS 使用與問題解決指南</translation>
         </message>
     </context>
     <context>

@@ -196,10 +196,6 @@
             <translation>รับความช่วยเหลือ</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>คู่มือการใช้และแก้ปัญหา Wild OS ที่ help.wildos.io</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>รายงานปัญหา</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>ขอบคุณ ดูรายงานที่ปิดแล้วบน GitHub</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>คู่มือการใช้งานและแก้ไขปัญหา Wild OS</translation>
         </message>
     </context>
     <context>

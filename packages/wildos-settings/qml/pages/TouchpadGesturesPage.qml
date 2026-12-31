@@ -314,7 +314,7 @@ PageScroll {
             UI.LinkButton {
                 text: qsTr("Learn more")
                 Accessible.name: qsTr("Learn more about touchpad gestures")
-                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/touchpad-gestures/")
+                onClicked: UI.Help.open("using/touchpad-gestures")
             }
 
             Item {

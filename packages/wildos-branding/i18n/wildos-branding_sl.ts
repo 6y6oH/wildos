@@ -2809,8 +2809,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Išči aplikacije, datoteke in nastavitve</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Iščite ali vprašajte, kako kaj narediti</translation>
         </message>
     </context>
     <context>
@@ -2917,6 +2917,50 @@
         <message>
             <source>Capture</source>
             <translation>Capture</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Pomoč</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Pokaži</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Odpri %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Celoten vodnik v Pomoči</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Ali ste morda mislili</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>To bi lahko pomagalo</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Raje prebrskaj Pomoč</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Vsi vodniki po temah.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Odpri Pomoč</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Nič se ne ujema s tem</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Poskusite povedati drugače ali z manj besedami.</translation>
         </message>
     </context>
     <context>

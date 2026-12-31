@@ -196,10 +196,6 @@
             <translation>Segítség kérése</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Útmutatók a Wild OS használatához és javításához a help.wildos.io oldalon</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>Probléma jelentése</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Köszönjük. Tekintse meg a lezárt bejelentéseket a GitHubon.</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Útmutatók a Wild OS használatához és a hibák javításához</translation>
         </message>
     </context>
     <context>

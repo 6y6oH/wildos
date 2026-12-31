@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Пошук програм, файлів і параметрів</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Знайдіть або запитайте, як щось зробити</translation>
         </message>
     </context>
     <context>
@@ -2915,6 +2915,50 @@
         <message>
             <source>Capture</source>
             <translation>Захоплення</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Довідка</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Показати</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Відкрити %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Повний посібник у Довідці</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Можливо, ви мали на увазі</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Це може допомогти</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Переглянути Довідку</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Усі посібники за темами.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Відкрити Довідку</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Нічого не знайдено</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Спробуйте сказати інакше або коротше.</translation>
         </message>
     </context>
     <context>

@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Buscar aplicaciones, archivos y configuración</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Busca o pregunta cómo hacer algo</translation>
         </message>
     </context>
     <context>
@@ -2913,6 +2913,50 @@
         <message>
             <source>Capture</source>
             <translation>Captura</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Ayuda</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Mostrar</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Abrir %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Guía completa en Ayuda</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>O quizás querías decir</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Esto podría ayudarte</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Explorar la Ayuda</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Todas las guías, por temas.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Abrir Ayuda</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>No hay nada que coincida</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Prueba a decirlo de otra forma o con menos palabras.</translation>
         </message>
     </context>
     <context>

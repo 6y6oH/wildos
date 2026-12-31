@@ -350,7 +350,7 @@ PageScroll {
                     UI.Button {
                         Layout.fillWidth: true
                         text: qsTr("What each level means")
-                        onClicked: Qt.openUrlExternally("https://help.wildos.io/security/protect-this-pc/")
+                        onClicked: UI.Help.open("security/protect-this-pc")
                     }
                 }
             }

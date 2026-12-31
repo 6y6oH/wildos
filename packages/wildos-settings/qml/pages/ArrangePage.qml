@@ -150,7 +150,7 @@ PageScroll {
 
             UI.LinkButton {
                 text: qsTr("Learn more")
-                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/arranged-windows/")
+                onClicked: UI.Help.open("using/arranged-windows")
             }
         }
 

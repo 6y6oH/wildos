@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>অ্যাপ, ফাইল ও সেটিংস অনুসন্ধান করুন</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>খুঁজুন, অথবা কোনো কিছু কীভাবে করবেন জিজ্ঞাসা করুন</translation>
         </message>
     </context>
     <context>
@@ -2913,6 +2913,50 @@
         <message>
             <source>Capture</source>
             <translation>ক্যাপচার</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>সহায়তা</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>দেখান</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 খুলুন</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>সম্পূর্ণ গাইড সহায়তায় আছে</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>অথবা আপনি কি এটি বোঝাতে চেয়েছেন</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>এগুলো কাজে লাগতে পারে</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>এর বদলে সহায়তা ব্রাউজ করুন</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>সব গাইড, বিষয় অনুযায়ী।</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>সহায়তা খুলুন</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>এর সঙ্গে কিছু মেলেনি</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>অন্যভাবে বা কম শব্দে লিখে দেখুন।</translation>
         </message>
     </context>
     <context>

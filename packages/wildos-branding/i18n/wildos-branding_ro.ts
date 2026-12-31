@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Căutați aplicații, fișiere și setări</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Căutați sau întrebați cum se face ceva</translation>
         </message>
     </context>
     <context>
@@ -2915,6 +2915,50 @@
         <message>
             <source>Capture</source>
             <translation>Captură</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Ajutor</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Arată-mi</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Deschidere %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Ghid complet în Ajutor</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Sau ați vrut să spuneți</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Acestea v-ar putea ajuta</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Răsfoiți în schimb Ajutorul</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Toate ghidurile, pe subiecte.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Deschideți Ajutorul</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Nu există nicio potrivire</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Încercați să spuneți altfel sau în mai puține cuvinte.</translation>
         </message>
     </context>
     <context>

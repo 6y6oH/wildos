@@ -320,7 +320,7 @@ PageScroll {
         UI.LinkButton {
             text: qsTr("Learn more")
             size: 13
-            onClicked: Qt.openUrlExternally("https://help.wildos.io/troubleshooting/restore-points/")
+            onClicked: UI.Help.open("troubleshooting/restore-points")
         }
     }
 

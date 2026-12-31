@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Tìm ứng dụng, tệp và cài đặt</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Tìm kiếm hoặc hỏi cách làm việc gì đó</translation>
         </message>
     </context>
     <context>
@@ -2911,6 +2911,50 @@
         <message>
             <source>Capture</source>
             <translation>Chụp</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Trợ giúp</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Chỉ cho tôi</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Mở %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Xem hướng dẫn đầy đủ trong Trợ giúp</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Hay ý bạn là</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Những mục này có thể hữu ích</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Duyệt Trợ giúp</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Mọi hướng dẫn, theo chủ đề.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Mở Trợ giúp</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Không có kết quả nào khớp</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Hãy thử diễn đạt cách khác hoặc dùng ít từ hơn.</translation>
         </message>
     </context>
     <context>

@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>앱, 파일, 설정 검색</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>검색하거나 사용 방법을 물어보세요</translation>
         </message>
     </context>
     <context>
@@ -2911,6 +2911,50 @@
         <message>
             <source>Capture</source>
             <translation>캡처</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>도움말</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>위치 보기</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 열기</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>도움말에서 전체 가이드 보기</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>다음을 찾으셨나요?</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>도움이 될 만한 항목</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>도움말 둘러보기</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>모든 가이드를 주제별로 볼 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>도움말 열기</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>일치하는 항목이 없습니다</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>다르게 표현하거나 더 짧게 입력해 보세요.</translation>
         </message>
     </context>
     <context>

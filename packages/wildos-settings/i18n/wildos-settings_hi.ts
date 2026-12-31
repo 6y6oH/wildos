@@ -196,10 +196,6 @@
             <translation>मदद पाएँ</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>help.wildos.io पर Wild OS के उपयोग और समस्याएँ ठीक करने की गाइड</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>समस्या की रिपोर्ट करें</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>धन्यवाद। GitHub पर बंद हो चुकी रिपोर्ट देखें।</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Wild OS का उपयोग करने और उसे ठीक करने की गाइड</translation>
         </message>
     </context>
     <context>

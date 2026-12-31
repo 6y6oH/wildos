@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Otsi rakendusi, faile ja sätteid</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Otsi või küsi, kuidas midagi teha</translation>
         </message>
     </context>
     <context>
@@ -2913,6 +2913,50 @@
         <message>
             <source>Capture</source>
             <translation>Hõive</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Spikker</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Näita</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Ava %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Täielik juhend Spikris</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Või mõtlesid sa</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Neist võib abi olla</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Sirvi selle asemel Spikrit</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Kõik juhendid teemade kaupa.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Ava Spikker</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Sellele ei vasta miski</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Proovi seda öelda teisiti või vähemate sõnadega.</translation>
         </message>
     </context>
     <context>

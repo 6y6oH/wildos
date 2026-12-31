@@ -573,6 +573,13 @@
         </message>
     </context>
     <context>
+        <name>ShowMe</name>
+        <message>
+            <source>Got it</source>
+            <translation>Разумем</translation>
+        </message>
+    </context>
+    <context>
         <name>StepList</name>
         <message>
             <source>%1, done</source>

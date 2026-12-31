@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Hledat aplikace, soubory a nastavení</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Hledejte nebo se zeptejte, jak něco udělat</translation>
         </message>
     </context>
     <context>
@@ -2915,6 +2915,50 @@
         <message>
             <source>Capture</source>
             <translation>Zachytit</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Nápověda</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Ukázat</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Otevřít %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Celý návod v Nápovědě</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Nebo jste měli na mysli</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Tohle by mohlo pomoct</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Raději procházet Nápovědu</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Všechny návody podle témat.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Otevřít Nápovědu</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Tomu nic neodpovídá</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Zkuste to říct jinak nebo použít méně slov.</translation>
         </message>
     </context>
     <context>
