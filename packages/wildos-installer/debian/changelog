@@ -1,3 +1,10 @@
+wildos-installer (0.1.28) trixie; urgency=medium
+
+  * Installing over an existing partition names it wildos-root, as a whole
+    disk is (D858).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:31:35 +0000
+
 wildos-installer (0.1.27) trixie; urgency=medium
 
   * On a screen smaller than the installer it is drawn smaller, so its

@@ -52,6 +52,13 @@ if lsblk -nso TYPE "$root_dev" 2>/dev/null | grep -qx crypt; then
     : > "$root/etc/wildos/encrypted"
 fi
 
+# Taking over a partition that is there already leaves it without a name, and
+# other systems on the computer then list Wild OS by its size alone. The name
+# is the one a whole disk gets (partition.conf). One the person gave stays.
+if [ "$(findmnt -nvo FSTYPE "$root")" = btrfs ] && [ -z "$(btrfs filesystem label "$root" 2>/dev/null)" ]; then
+    btrfs filesystem label "$root" wildos-root || true
+fi
+
 # Windows on the same computer gets its own entry in the start-up menu. The
 # installed system has no os-prober, and Debian's GRUB leaves it off anyway,
 # so the entry is written once here, from what the live system can see.
