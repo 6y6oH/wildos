@@ -1,3 +1,11 @@
+wildos-capture (0.1.37) trixie; urgency=medium
+
+  * Recording a screen where little moves takes far less work: the red dot on
+    the recording bar changes once a second instead of fading, which made 60
+    new frames a second by itself
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 13:40:04 +0000
+
 wildos-capture (0.1.36) trixie; urgency=medium
 
   * Ctrl+C while choosing an area no longer plays a camera sound
