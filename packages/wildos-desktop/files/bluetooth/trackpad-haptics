@@ -80,15 +80,16 @@ def main():
     time.sleep(1)
     fd = os.open(f"/dev/{node}", os.O_RDWR)
     try:
-        for attempt in range(3):
+        # Just after connecting it can refuse for a good few seconds.
+        for wait in (1, 1, 2, 3, 5, 8, 0):
             try:
                 set_feature(fd, prefix + report(CLICK, click))
                 set_feature(fd, prefix + report(RELEASE, release))
                 return
             except OSError:
-                if attempt == 2:
+                if not wait:
                     raise
-                time.sleep(1)
+                time.sleep(wait)
     finally:
         os.close(fd)
 
