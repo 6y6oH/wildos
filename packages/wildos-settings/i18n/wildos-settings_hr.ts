@@ -1167,18 +1167,6 @@
             <translation>Ako bi ga netko drugi dobio u ruke dok je bilo isključeno</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Pokreni vođeno postavljanje</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Testiraj hlađenje</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Što znači svaka razina</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Vaš račun nema zaporku, pa ovo štiti samo račune drugih osoba.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Ostavi kako jest</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Postavi</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Isprobaj mirovanje</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Saznajte više</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Najprije isključite automatsku prijavu u odjeljku Računi, Mogućnosti prijave.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Najprije postavite zaporku za svaki račun na ovom računalu.</translation>
         </message>
     </context>
     <context>

@@ -1167,18 +1167,6 @@
             <translation>அது அணைக்கப்பட்டிருக்கும்போது வேறொருவர் கையில் கிடைத்தால்</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>வழிகாட்டப்பட்ட அமைப்பைத் தொடங்கு</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>குளிர்வதைச் சோதி</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>ஒவ்வொரு நிலையின் பொருள்</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>உங்கள் கணக்கிற்குக் கடவுச்சொல் இல்லை, எனவே இது மற்றவர்களின் கணக்குகளை மட்டுமே பாதுகாக்கிறது.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>இப்படியே வைத்திரு</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>அமை</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>உறக்கத்தைச் சோதி</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>மேலும் அறிக</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>முதலில் கணக்குகள், உள்நுழைவு விருப்பங்கள் பகுதியில் தானியங்கி உள்நுழைவை முடக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>முதலில் இந்தக் கணினியில் உள்ள ஒவ்வொரு கணக்கிற்கும் கடவுச்சொல் அமைக்கவும்.</translation>
         </message>
     </context>
     <context>

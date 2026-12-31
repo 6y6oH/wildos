@@ -1167,18 +1167,6 @@
             <translation>Kapalıyken başka biri onu ele geçirirse</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Rehberli kurulumu başlat</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Soğumayı dene</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Her düzeyin anlamı</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Hesabınızın parolası yok, bu yüzden bu yalnızca diğer kişilerin hesaplarını korur.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Olduğu gibi bırak</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Kur</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Uykuyu test et</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Daha fazla bilgi</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Önce Hesaplar, Oturum açma seçenekleri altında otomatik oturum açmayı kapatın.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Önce bu bilgisayardaki her hesaba bir parola verin.</translation>
         </message>
     </context>
     <context>

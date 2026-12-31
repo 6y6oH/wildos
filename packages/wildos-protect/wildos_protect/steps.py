@@ -433,6 +433,12 @@ def _without_password() -> bool:
         return False
 
 
+def sign_in() -> dict:
+    """What would leave nothing to type between the power button and the
+    desktop once the disk opens by itself."""
+    return {"automatic": _signs_in_by_itself(), "without_password": _without_password()}
+
+
 def _open_state() -> dict:
     try:
         with open(OPEN_STATE, encoding="utf-8") as f:
@@ -485,8 +491,10 @@ def step_tpm_open(args: dict, progress) -> dict:
         raise StepError("This PC has no TPM chip.")
     if any(t["type"] == "systemd-fido2" for t in state["disk"]["tokens"]):
         raise StepError("Your YubiKey opens this disk, so it can't be used as well.")
-    if _without_password() or _signs_in_by_itself():
-        raise StepError("Every account needs a password that is asked for at sign-in first.")
+    if _signs_in_by_itself():
+        raise StepError("Turn off automatic sign-in first, under Accounts, Sign-in options.")
+    if _without_password():
+        raise StepError("Give every account on this PC a password first.")
     device = state["disk"]["device"]
     unlock = args.get("unlock", "")
     try:

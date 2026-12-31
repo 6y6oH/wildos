@@ -1167,18 +1167,6 @@
             <translation>Jei kas nors jį gautų, kol jis išjungtas</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Pradėti nustatymą su vedliu</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Išbandyti atvėsimą</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Ką reiškia kiekvienas lygis</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Jūsų paskyra neturi slaptažodžio, todėl tai apsaugo tik kitų žmonių paskyras.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Palikti kaip yra</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Nustatyti</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Išbandyti miegą</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Sužinoti daugiau</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Pirmiausia išjunkite automatinį prisijungimą skiltyje Paskyros, Prisijungimo parinktys.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Pirmiausia nustatykite slaptažodį kiekvienai šio kompiuterio paskyrai.</translation>
         </message>
     </context>
     <context>

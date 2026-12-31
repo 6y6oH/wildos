@@ -1167,18 +1167,6 @@
             <translation>Якби хтось інший заволодів ним, поки він вимкнений</translation>
         </message>
         <message>
-            <source>Start guided set-up</source>
-            <translation>Почати налаштування з підказками</translation>
-        </message>
-        <message>
-            <source>Test going cold</source>
-            <translation>Перевірити холодний сон</translation>
-        </message>
-        <message>
-            <source>What each level means</source>
-            <translation>Що означає кожен рівень</translation>
-        </message>
-        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ваш обліковий запис не має пароля, тому це захищає лише облікові записи інших людей.</translation>
         </message>
@@ -1245,6 +1233,26 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Залишити як є</translation>
+        </message>
+        <message>
+            <source>Set up</source>
+            <translation>Налаштувати</translation>
+        </message>
+        <message>
+            <source>Test sleep</source>
+            <translation>Перевірити сон</translation>
+        </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Докладніше</translation>
+        </message>
+        <message>
+            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
+            <translation>Спочатку вимкніть автоматичний вхід у розділі Облікові записи, Параметри входу.</translation>
+        </message>
+        <message>
+            <source>Give every account on this PC a password first.</source>
+            <translation>Спочатку задайте пароль для кожного облікового запису на цьому ПК.</translation>
         </message>
     </context>
     <context>

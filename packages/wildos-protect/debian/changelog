@@ -1,3 +1,10 @@
+wildos-protect (0.1.7) trixie; urgency=medium
+
+  * Opening the disk without a password says which sign-in setting is in the
+    way, instead of asking for a password first.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:30:00 +0000
+
 wildos-protect (0.1.6) trixie; urgency=medium
 
   * A PC whose disk isn't encrypted no longer wakes from sleep to wipe a key
