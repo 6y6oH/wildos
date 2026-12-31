@@ -2,7 +2,7 @@ Source: wildos-shell
 Section: x11
 Priority: optional
 Maintainer: Wild OS Developers <dev@wildos.io>
-Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qt6-declarative-dev,
+Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev,
  extra-cmake-modules, kwin-dev (>= 4:6.3), kwin-dev (<< 4:6.4), libkf6config-dev,
  libkf6screen-dev, libkf6windowsystem-dev, libkf6kio-dev, libkf6globalaccel-dev, libinput-dev (>= 1.27), pkgconf,
  qt6-tools-dev, qt6-l10n-tools, qt6-shadertools-dev, qt6-multimedia-dev,
@@ -69,6 +69,8 @@ Description: Wild OS changes to Plasma and KWin
     windows side by side in tab rows, groups shown live at reduced size
     and stepped into with a zoom, and the trail out of a group on the
     taskbar;
+  * a KWin plugin that runs Task view and the Alt+Tab switcher at the
+    monitor's own refresh rate instead of 60 frames a second;
   * a "Wild OS" sign-in session in place of Plasma's own entries.
  .
  The patched files are taken from the Plasma and KWin versions named in the

@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Templates as T
 
 // A raised group inside a window: radius 12, surface-raised 0.05 with a
@@ -29,24 +28,28 @@ T.Pane {
         border.width: 1
         border.color: control.tinted ? Style.accentBorder : Style.borderSubtle
 
-        Item {
-            id: mask
-            anchors.fill: parent
-            visible: false
-            layer.enabled: true
-
-            Rectangle {
-                anchors.fill: parent
-                radius: control.radius
-            }
+        // The card's picture is a whole number of the screen's pixels, so
+        // the words in it stay as sharp as those outside at any scale.
+        DeviceScale {
+            id: pixels
+            readonly property real wide: Math.ceil(control.width * ratio - 0.01) / ratio
+            readonly property real high: Math.ceil(control.height * ratio - 0.01) / ratio
         }
     }
 
-    layer.enabled: clipContent
-    layer.effect: MultiEffect {
-        maskEnabled: true
-        maskSource: mask
-        maskThresholdMin: 0.5
-        maskSpreadAtMin: 1.0
+    layer.enabled: clipContent && width > 0 && height > 0
+    layer.sourceRect: Qt.rect(0, 0, pixels.wide, pixels.high)
+    layer.textureSize: Qt.size(Math.round(pixels.wide * pixels.ratio), Math.round(pixels.high * pixels.ratio))
+    // Only felt while a dialog grows or shrinks with a card in it.
+    layer.smooth: true
+    layer.effect: ShaderEffect {
+        readonly property real ratio: pixels.ratio
+        readonly property real radius: Math.min(control.radius, control.width / 2, control.height / 2)
+        readonly property size itemSize: Qt.size(width, height)
+        readonly property size pictureSize: Qt.size(pixels.wide, pixels.high)
+        readonly property size windowSize: Window.window ? Qt.size(Window.width, Window.height) : Qt.size(1, 1)
+
+        vertexShader: "shaders/roundclip.vert.qsb"
+        fragmentShader: "shaders/roundclip.frag.qsb"
     }
 }

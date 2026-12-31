@@ -56,6 +56,7 @@
 @define-color wos_progress_track rgba(46, 48, 52, 0.075);
 @define-color wos_title_hover alpha(@theme_fg_color_breeze, 0.09);
 @define-color wos_title_pressed alpha(@theme_fg_color_breeze, 0.05);
+@define-color wos_tab_strip shade(@theme_bg_color_breeze, 0.93);
 @define-color wos_muted alpha(@theme_fg_color_breeze, 0.75);
 @define-color wos_placeholder alpha(@theme_fg_color_breeze, 0.6);
 @define-color wos_disabled alpha(@theme_fg_color_breeze, 0.38);
@@ -837,6 +838,10 @@ headerbar .subtitle, .titlebar .subtitle { font-size: smaller; color: @wos_muted
 headerbar:backdrop .title, headerbar:backdrop .subtitle { color: @theme_titlebar_foreground_backdrop_breeze; }
 .titlebar:not(headerbar) > separator, headerbar separator.titlebutton, headerbar > windowhandle > box > separator { background-color: transparent; }
 headerbar.flat, headerbar.default-decoration, .titlebar.flat { box-shadow: none; }
+/* Chromium takes the colour behind its tabs from a header bar with a class of
+   its own, and the toolbar and active tab from the window. In one colour the
+   active tab has no edge (#800). */
+headerbar.header-bar { background-color: @wos_tab_strip; }
 headerbar.selection-mode { color: @theme_selected_fg_color_breeze; background-color: @theme_selected_bg_color_breeze; }
 
 headerbar entry, headerbar spinbutton, headerbar separator:not(.sidebar), headerbar button:not(.titlebutton),

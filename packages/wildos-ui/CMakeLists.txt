@@ -62,9 +62,11 @@ qt_add_qml_module(wildosui
         src/spring.cpp src/spring.h
         src/pointertrack.cpp src/pointertrack.h
         src/pressfeel.cpp src/pressfeel.h
+        src/devicescale.cpp src/devicescale.h
 )
 
-# BoxShadow's shader, built into the plugin beside the QML that loads it.
+# BoxShadow's and Card's shaders, built into the plugin beside the QML that
+# loads them.
 # 120 and 150 cover the compatibility and core profiles KWin and the apps
 # get, 100es and 300es the GLES drivers.
 qt_add_shaders(wildosui "wildosui-shaders"
@@ -74,6 +76,8 @@ qt_add_shaders(wildosui "wildosui-shaders"
     NOMSL
     FILES
         shaders/boxshadow.frag
+        shaders/roundclip.vert
+        shaders/roundclip.frag
 )
 
 target_include_directories(wildosui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

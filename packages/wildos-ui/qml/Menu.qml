@@ -78,8 +78,14 @@ T.Menu {
             }
         }
     }
-    onXChanged: updateBackdrop()
-    onYChanged: updateBackdrop()
+    onXChanged: {
+        lineUp();
+        updateBackdrop();
+    }
+    onYChanged: {
+        lineUp();
+        updateBackdrop();
+    }
     onWidthChanged: updateBackdrop()
     onHeightChanged: updateBackdrop()
 
@@ -107,12 +113,12 @@ T.Menu {
     // Rounded up: a menu window is a whole number of pixels wide, and
     // rounding down left the longest row half a pixel short, which cut it
     // off with an ellipsis.
-    implicitWidth: Math.ceil(Math.max(minimumWidth, Math.min(maximumWidth, widest + leftPadding + rightPadding)))
+    implicitWidth: wholePixels(Math.ceil(Math.max(minimumWidth, Math.min(maximumWidth, widest + leftPadding + rightPadding))))
     // A long menu takes the room its window has before it scrolls, so its last
     // rows, where Delete tends to be, aren't out of sight for nothing.
     readonly property real roomiest: popupType === T.Popup.Item && parent?.Window.window ? Math.max(640, parent.Window.window.height - 16) : 640
-    implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, roomiest)
-    padding: 6
+    implicitHeight: wholePixels(Math.min(contentItem.implicitHeight + topPadding + bottomPadding, roomiest))
+    padding: Math.round(6 * pixelRatio) / pixelRatio
     margins: 6
     overlap: 6
     delegate: MenuItem {
@@ -289,6 +295,7 @@ T.Menu {
     // without moving to it first. The list takes the keys: the menu's own
     // arrow and Enter handling sits behind it and still gets the rest.
     onOpened: {
+        lineUp();
         updateBackdrop();
         if (hasAccessKeys()) {
             contentItem.forceActiveFocus();
@@ -314,6 +321,21 @@ T.Menu {
         }
     }
 
+    // Lined up with the screen's own pixels, which at 125% or 150% are not
+    // the window's: Qt puts letters on whole ones, so rows part of the way
+    // between two would move against their words as the menu comes to rest.
+    // A menu in a window of its own is lined up by the compositor.
+    property real pixelRatio: 1
+    function wholePixels(length: real): real {
+        return popupType === T.Popup.Window ? Math.ceil(length - 0.01) : Math.ceil(length * pixelRatio - 0.01) / pixelRatio;
+    }
+    function lineUp(): void {
+        const holder = background ? background.parent : null;
+        const at = holder && popupType !== T.Popup.Window ? holder.mapToItem(null, 0, 0) : Qt.point(0, 0);
+        drop.x = Math.round(at.x * pixelRatio) / pixelRatio - at.x;
+        drop.restY = Math.round(at.y * pixelRatio) / pixelRatio - at.y;
+    }
+
     // Set where a menu is placed above its button while belonging to
     // something larger, whose edges say nothing of where the button is.
     property bool above: false
@@ -331,11 +353,24 @@ T.Menu {
         T.ScrollBar.vertical: ScrollBar {}
         header: control.quickActions.length > 0 ? quickRow : null
         transform: drop
+
+        // Moving, the rows are one picture. Drawn straight onto the window
+        // their words jump from one pixel to the next while the panel
+        // glides, which shows as the menu slows down (#851).
+        layer.enabled: control.sliding && width > 0 && height > 0
+        layer.smooth: true
+        layer.sourceRect: Qt.rect(0, 0, width, height)
+        layer.textureSize: Qt.size(Math.ceil(width * control.pixelRatio - 0.01), Math.ceil(height * control.pixelRatio - 0.01))
     }
+
+    property bool sliding: false
 
     // Moves the panel and its rows together while it opens.
     Translate {
         id: drop
+        property real restY: 0
+        property real slide: 0
+        y: restY + slide
     }
 
     // Whether it opened upwards: it sits wholly above what opened it (a
@@ -399,6 +434,13 @@ T.Menu {
         implicitWidth: control.minimumWidth
         transform: drop
 
+        DeviceScale {
+            onRatioChanged: {
+                control.pixelRatio = ratio;
+                control.lineUp();
+            }
+        }
+
         Item {
             anchors.fill: parent
             visible: control.backdrop !== null
@@ -461,14 +503,20 @@ T.Menu {
     enter: Transition {
         SequentialAnimation {
             ScriptAction {
-                script: drop.y = control.openedUpwards() ? Style.travelSmall : -Style.travelSmall
+                script: {
+                    control.lineUp();
+                    drop.slide = control.openedUpwards() ? Style.travelSmall : -Style.travelSmall;
+                    control.sliding = !Style.reducedMotion;
+                }
             }
             ParallelAnimation {
                 NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
-                NumberAnimation { target: drop; property: "y"; to: 0; duration: Style.motionNormal; easing: Style.easeDecelerate }
+                NumberAnimation { target: drop; property: "slide"; to: 0; duration: Style.motionNormal; easing: Style.easeDecelerate }
             }
+            ScriptAction { script: control.sliding = false }
         }
     }
+    onClosed: sliding = false
     exit: Transition {
         NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFaster; easing: Style.easeAccelerate }
     }

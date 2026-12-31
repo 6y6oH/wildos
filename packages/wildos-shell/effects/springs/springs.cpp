@@ -150,10 +150,12 @@ Feel SpringsEffect::paced(Feel feel) const
     return {feel.response * effects->animationTimeFactor(), feel.damping};
 }
 
-// The windows people think of as windows: those with a taskbar button.
+// The windows people think of as windows: those with a taskbar button. The
+// panels KWin draws itself, such as the layouts under the maximise button,
+// say they are normal windows too, but have no button to fly out of.
 bool SpringsEffect::flies(EffectWindow *w) const
 {
-    return w->window() && w->isManaged() && w->isNormalWindow() && !w->isPopupWindow() && !w->window()->skipTaskbar()
+    return w->window() && !w->internalWindow() && w->isManaged() && w->isNormalWindow() && !w->isPopupWindow() && !w->window()->skipTaskbar()
         && !w->transientFor() && panelName(w).isEmpty();
 }
 

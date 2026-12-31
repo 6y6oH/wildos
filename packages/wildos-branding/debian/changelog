@@ -1,3 +1,10 @@
+wildos-branding (0.1.375) trixie; urgency=medium
+
+  * Brave and other Chromium browsers on the system look have a darker
+    strip behind their tabs, so the active tab stands out (#800).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:48:01 +0000
+
 wildos-branding (0.1.374) trixie; urgency=medium
 
   * The security panel's Malware check row in 43 languages.

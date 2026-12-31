@@ -1,3 +1,18 @@
+wildos-ui (0.1.133) trixie; urgency=medium
+
+  * Words in a right-click menu glide with it as it opens instead of
+    jumping a pixel at the end (#851). Menu icons sit on whole pixels at
+    125% and 150%.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:48:01 +0000
+
+wildos-ui (0.1.132) trixie; urgency=medium
+
+  * Words and icons in cards, as on most Settings pages, are as sharp as
+    the rest of the window at 125% and 150% (#852).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:48:01 +0000
+
 wildos-ui (0.1.131) trixie; urgency=medium
 
   * A crash in Files, the Store and the other apps that open files through

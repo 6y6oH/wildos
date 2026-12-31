@@ -40,11 +40,17 @@ T.MenuItem {
     readonly property bool hasIcon: iconName.length > 0 || themeIcon.length > 0 || hasSource
     readonly property real markWidth: markColumn ? 22 : 0
     readonly property bool tickRight: checked && hasIcon && !markColumn
+    // Icons are thin lines, soft when they sit part of the way between two of
+    // the screen's own pixels, as 125% and 150% would have them.
+    readonly property real pixelRatio: menu?.pixelRatio ?? 1
+    function lined(length: real): real {
+        return Math.round(length * pixelRatio) / pixelRatio;
+    }
     readonly property bool lit: (highlighted || previewHover) && enabled
 
     implicitWidth: 38 + markWidth + label.implicitWidth + (shortcutText.length > 0 ? 16 + shortcut.implicitWidth : 0)
         + (subMenu ? 24 : 0) + (tickRight ? 24 : 0) + 12
-    implicitHeight: Math.max(Style.menuItemHeight, label.implicitHeight + 14)
+    implicitHeight: lined(Math.max(Style.menuItemHeight, label.implicitHeight + 14))
     padding: 0
     hoverEnabled: true
     opacity: enabled ? 1 : 0.45
@@ -65,8 +71,8 @@ T.MenuItem {
     contentItem: Item {
         Icon {
             visible: control.iconName.length > 0 && control.themeIcon.length === 0 && !control.hasSource
-            x: 11 + control.markWidth
-            anchors.verticalCenter: parent.verticalCenter
+            x: control.lined(11 + control.markWidth)
+            y: control.lined((parent.height - height) / 2)
             name: control.iconName
             size: 16
             strokeWidth: 1.8
@@ -80,8 +86,8 @@ T.MenuItem {
         ThemeIcon {
             fallback: ""
             visible: (control.themeIcon.length > 0 || control.hasSource) && valid
-            x: 11 + control.markWidth
-            anchors.verticalCenter: parent.verticalCenter
+            x: control.lined(11 + control.markWidth)
+            y: control.lined((parent.height - height) / 2)
             width: 16
             height: 16
             name: control.themeIcon
@@ -90,8 +96,8 @@ T.MenuItem {
 
         Icon {
             visible: control.checked && !control.radio
-            x: control.tickRight ? parent.width - 10 - size : control.markColumn ? 9 : 11
-            anchors.verticalCenter: parent.verticalCenter
+            x: control.lined(control.tickRight ? parent.width - 10 - size : control.markColumn ? 9 : 11)
+            y: control.lined((parent.height - height) / 2)
             name: "check"
             size: 14
             strokeWidth: 2.2
@@ -134,8 +140,8 @@ T.MenuItem {
 
     arrow: Icon {
         visible: control.subMenu
-        x: control.width - width - 10
-        y: (control.height - height) / 2
+        x: control.lined(control.width - width - 10)
+        y: control.lined((control.height - height) / 2)
         name: "chevron"
         size: 12
         strokeWidth: 2
