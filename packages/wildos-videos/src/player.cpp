@@ -319,11 +319,11 @@ void Player::handleEvent(const mpv_event *event)
             const bool ended = has && *static_cast<int *>(property->data) != 0;
             if (ended != m_ended) {
                 m_ended = ended;
-                if (ended && m_duration > 0) {
+                if (ended && m_duration > 0 && !m_editing) {
                     Positions::instance()->markWatched(m_path, m_duration);
                 }
                 Q_EMIT playingChanged();
-                if (ended && m_queued && canNext()) {
+                if (ended && m_queued && !m_editing && canNext()) {
                     next();
                 }
             }
@@ -345,9 +345,13 @@ void Player::handleEvent(const mpv_event *event)
         }
         case VideoParamsProperty: {
             const QVariantMap params = has ? toVariant(static_cast<mpv_node *>(property->data)).toMap() : QVariantMap();
-            // The size it is shown at: rotation and the pixel shape applied.
-            const int width = params.value(QStringLiteral("dw")).toInt();
-            const int height = params.value(QStringLiteral("dh")).toInt();
+            // The size it is shown at: mpv applies the pixel shape here, but
+            // not a phone video's rotation.
+            int width = params.value(QStringLiteral("dw")).toInt();
+            int height = params.value(QStringLiteral("dh")).toInt();
+            if (params.value(QStringLiteral("rotate")).toInt() % 180 == 90) {
+                std::swap(width, height);
+            }
             if (width != m_videoWidth || height != m_videoHeight) {
                 m_videoWidth = width;
                 m_videoHeight = height;
@@ -809,7 +813,21 @@ void Player::setAspect(const QString &aspect)
     m_aspect = aspect;
     Q_EMIT aspectChanged();
     m_settings.start();
-    setMpv("video-aspect-override", aspect.isEmpty() ? QStringLiteral("no") : aspect);
+    setMpv("video-aspect-override", aspect.isEmpty() || m_editing ? QStringLiteral("no") : aspect);
+}
+
+void Player::setEditing(bool editing)
+{
+    if (editing == m_editing) {
+        return;
+    }
+    if (editing) {
+        rememberPosition();
+    }
+    m_editing = editing;
+    setMpv("video-aspect-override", m_aspect.isEmpty() || editing ? QStringLiteral("no") : m_aspect);
+    setMpv("sub-visibility", !editing);
+    Q_EMIT editingChanged();
 }
 
 QString Player::chapterAt(double seconds) const
@@ -833,7 +851,7 @@ void Player::rememberPosition()
 {
     // Until the first frame plays the position still reads 0, and noting
     // that would wipe the place a reopened video was picked up from.
-    if (!m_path.isEmpty() && m_loaded && m_positionKnown && m_duration > 0) {
+    if (!m_path.isEmpty() && !m_editing && m_loaded && m_positionKnown && m_duration > 0) {
         Positions::instance()->remember(m_path, m_ended ? m_duration : m_position, m_duration);
     }
 }

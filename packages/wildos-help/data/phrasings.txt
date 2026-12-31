@@ -8471,6 +8471,20 @@ drag files out of a zip
 gz file
 extract all
 
+[apps/notes-music-videos-and-archive#trim-and-crop-a-video]
+trim a video
+cut a video shorter
+crop a video
+cut the start off a clip
+cut the end off a recording
+make a video square
+shorten a screen recording
+video editor
+how do i edit a video
+save part of a video
+remove black bars from a video
+change a video to vertical
+
 [apps/pdf]
 open a pdf
 pdf reader
