@@ -170,8 +170,6 @@ KWin.TabBoxSwitcher {
                         visible: card !== null
                         radius: UI.Style.radiusLg
                         color: UI.Style.accentSoft
-                        border.width: 2
-                        border.color: UI.Style.accent
 
                         // Opening puts it straight on the first card.
                         onCardChanged: if (card && !settled) Qt.callLater(() => highlight.settled = true)
@@ -213,6 +211,20 @@ KWin.TabBoxSwitcher {
                                 onCloseRequested: tabBox.model.close(index)
                             }
                         }
+                    }
+
+                    // The outline goes over the cards: behind them it was cut
+                    // up by every picture it slid past.
+                    Rectangle {
+                        x: highlight.x
+                        y: highlight.y
+                        width: highlight.width
+                        height: highlight.height
+                        visible: highlight.visible
+                        radius: highlight.radius
+                        color: "transparent"
+                        border.width: 2
+                        border.color: UI.Style.accent
                     }
                 }
 
