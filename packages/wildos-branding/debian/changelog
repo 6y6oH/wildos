@@ -1,3 +1,10 @@
+wildos-branding (0.1.384) trixie; urgency=medium
+
+  * Text on the top bar's Clear look turns dark on a pale wallpaper (#891),
+    and its buttons answer right up to the edge of the screen (#890).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
+
 wildos-branding (0.1.383) trixie; urgency=medium
 
   * The Start and Task view icons are sharp at 125% and other scales (#881).
