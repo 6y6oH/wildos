@@ -47,6 +47,7 @@ Depends:
  kio-audiocd,
  libimage-exiftool-perl,
  ntfs-3g,
+ openssl,
  python3,
  python3-mutagen,
  qml6-module-qtcore,

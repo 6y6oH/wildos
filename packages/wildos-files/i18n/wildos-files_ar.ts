@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>إذا قال Google إن الوصول محظور أو إنه تم بلوغ حد ما، فهو يحد من عمليات تسجيل الدخول في الوقت الحالي. لا توجد مشكلة في حسابك. حاول مرة أخرى لاحقًا.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>هذا الاتصال غير آمن</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>اكتب العنوان الذي تستخدمه لفتح Nextcloud في المستعرض.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>خادمك الخاص، أو خادم يديره شخص آخر من أجلك</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>لا تتصل إلا إذا كنت تثق بكل من على هذه الشبكة.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>عنوان الخادم</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>جارٍ البحث عن خادمك…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>الاتصال على أي حال</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>توصيل</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>يحد Google من عمليات تسجيل الدخول في الوقت الحالي. لا توجد مشكلة في حسابك. حاول مرة أخرى لاحقًا.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>اكتب عنوانًا مثل cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>لا يوجد Nextcloud على %1. تحقق من العنوان ومن أي مجلد بعده، مثل cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>يتعذر الوصول إلى %1. تحقق من العنوان ومن أن الخادم يعمل.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>شهادة %1 غير صالحة، لذا لا يمكن التأكد من أنه الخادم الصحيح. يمكن لمن يدير الخادم إصلاح ذلك.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>لا يستخدم %1 بروتوكول https، لذا قد يتمكن آخرون على الشبكة نفسها من قراءة ملفاتك وبيانات تسجيل دخولك.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>لا يستخدم %1 بروتوكول https وليس على شبكتك المحلية، لذا لن يتم تسجيل الدخول إليه.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>قدّم %1 صفحة تسجيل دخول على خادم آخر، لذا توقف تسجيل الدخول. على من يدير الخادم التحقق من إعدادات عنوانه.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>سجّل الخادم خروج هذا الكمبيوتر من %1. أزله، ثم أضفه مرة أخرى.</translation>
         </message>
     </context>
     <context>
@@ -2067,6 +2135,10 @@
             <source>This folder (%1)</source>
             <translation>هذا المجلد (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>إظهار محركات الأقراص السحابية</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2889,6 +2961,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>الاسم (اختياري)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>اسم المستخدم أو كلمة المرور غير صحيحة. تحقق منهما وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>تُستخدم لعرض مجلداته المشتركة، وتُحفظ للمجلد الذي تربطه.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
         </message>
     </context>
     <context>
@@ -4073,6 +4157,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>تعذرت إضافة %1. ربما هو مفتوح في تطبيق آخر أو ربما لا يُسمح لك بقراءته.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>المجلدات المشتركة على %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>على شبكتك</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>البحث مرة أخرى</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>لا يشارك %1 أي مجلدات.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>لم يُعثر على شيء. يمكنك كتابة العنوان أعلاه بدلاً من ذلك.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>جارٍ البحث عن المجلدات المشتركة…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>جارٍ البحث عن أجهزة الكمبيوتر وأجهزة NAS…</translation>
         </message>
     </context>
 </TS>

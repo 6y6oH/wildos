@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Ja Google ziņo, ka piekļuve ir bloķēta vai ir sasniegts ierobežojums, tas pašlaik ierobežo pierakstīšanos. Ar jūsu kontu viss ir kārtībā. Vēlāk mēģiniet vēlreiz.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Šis savienojums nav drošs</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Ierakstiet adresi, ar kuru pārlūkprogrammā atverat Nextcloud.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Jūsu serveris vai tāds, ko kāds jums uztur</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Izveidojiet savienojumu tikai tad, ja uzticaties visiem šajā tīklā.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Servera adrese</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Meklē jūsu serveri…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Tomēr izveidot savienojumu</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pievienot</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google pašlaik ierobežo pierakstīšanos. Ar jūsu kontu viss ir kārtībā. Vēlāk mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Ierakstiet adresi, piemēram, cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Adresē %1 nav Nextcloud. Pārbaudiet adresi un mapi aiz tās, piemēram, cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 nav sasniedzams. Pārbaudiet adresi un to, vai serveris ir ieslēgts.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 sertifikāts nav derīgs, tāpēc nav droši zināms, ka tas ir īstais serveris. To var salabot servera uzturētājs.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 neizmanto https, tāpēc citi tajā pašā tīklā varētu lasīt jūsu failus un pierakstīšanās datus.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 neizmanto https un nav jūsu lokālajā tīklā, tāpēc pierakstīšanās netiks veikta.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 norādīja pierakstīšanās lapu citā serverī, tāpēc pierakstīšanās tika apturēta. Uzturētājam jāpārbauda adreses iestatījumi.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Serveris šo datoru ir izrakstījis no %1. Noņemiet to un pievienojiet vēlreiz.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Šī mape (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Rādīt mākoņdiskus</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nosaukums (neobligāti)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Lietotājvārds vai parole nav pareiza. Pārbaudiet tos un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Tiek izmantots, lai parādītu koplietotās mapes, un saglabāts mapei, kuru pievienosiet.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nevarēja pievienot. Iespējams, tas ir atvērts citā lietotnē vai jums nav atļaujas to lasīt.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Koplietotās mapes: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Jūsu tīklā</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Meklēt vēlreiz</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nekoplieto nevienu mapi.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nekas nav atrasts. Varat ierakstīt adresi augšpusē.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Meklē koplietotas mapes…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Meklē datorus un NAS ierīces…</translation>
         </message>
     </context>
 </TS>

@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google에서 액세스가 차단되었거나 한도에 도달했다고 표시되면 지금 Google이 로그인을 제한하고 있는 것입니다. 계정에는 문제가 없습니다. 나중에 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>이 연결은 안전하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>브라우저에서 Nextcloud를 열 때 쓰는 주소를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>직접 운영하거나 다른 사람이 운영해 주는 서버</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>이 네트워크의 모든 사용자를 신뢰하는 경우에만 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>서버 주소</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>서버를 찾는 중…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>그래도 연결</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>연결</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>지금 Google이 로그인을 제한하고 있습니다. 계정에는 문제가 없습니다. 나중에 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>cloud.example.com과 같은 주소를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>%1에 Nextcloud가 없습니다. cloud.example.com/nextcloud처럼 뒤에 붙는 폴더까지 주소를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1에 연결할 수 없습니다. 주소와 서버가 켜져 있는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1의 인증서가 유효하지 않아 올바른 서버인지 확인할 수 없습니다. 서버 운영자가 해결할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1은(는) https를 사용하지 않으므로 같은 네트워크의 다른 사람이 파일과 로그인 정보를 볼 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1은(는) https를 사용하지 않고 로컬 네트워크에도 없으므로 로그인하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1에서 다른 서버의 로그인 페이지를 제공하여 중지했습니다. 서버 운영자가 주소 설정을 확인해야 합니다.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>서버가 이 PC를 %1에서 로그아웃했습니다. 제거한 다음 다시 추가하세요.</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>이 폴더(%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>클라우드 드라이브 표시</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>이름(선택 사항)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>사용자 이름 또는 암호가 올바르지 않습니다. 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>공유 폴더를 보는 데 사용되며, 연결하는 폴더용으로 저장됩니다.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1을(를) 추가할 수 없었습니다. 다른 앱에서 열려 있거나 읽을 권한이 없을 수 있습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1의 공유 폴더</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>내 네트워크에서</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>다시 검색</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1에서 공유 중인 폴더가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>찾은 항목이 없습니다. 위에 주소를 직접 입력해도 됩니다.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>공유 폴더를 찾는 중…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>컴퓨터와 NAS를 찾는 중…</translation>
         </message>
     </context>
 </TS>

@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>அணுகல் தடுக்கப்பட்டுள்ளது அல்லது வரம்பு எட்டப்பட்டது என்று Google கூறினால், அது தற்போது உள்நுழைவுகளைக் கட்டுப்படுத்துகிறது. உங்கள் கணக்கில் எந்தச் சிக்கலும் இல்லை. பின்னர் மீண்டும் முயலவும்.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>இந்த இணைப்பு பாதுகாப்பானது அல்ல</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>உலாவியில் Nextcloud ஐத் திறக்க நீங்கள் பயன்படுத்தும் முகவரியைத் தட்டச்சு செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>உங்கள் சொந்த சேவையகம், அல்லது உங்களுக்காக வேறொருவர் நடத்துவது</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>இந்த நெட்வொர்க்கில் உள்ள அனைவரையும் நம்பினால் மட்டும் இணைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>சேவையக முகவரி</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>உங்கள் சேவையகத்தைத் தேடுகிறது…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>இருந்தாலும் இணை</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>இணை</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google தற்போது உள்நுழைவுகளைக் கட்டுப்படுத்துகிறது. உங்கள் கணக்கில் எந்தச் சிக்கலும் இல்லை. பின்னர் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>cloud.example.com போன்ற முகவரியைத் தட்டச்சு செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>%1 இல் Nextcloud இல்லை. முகவரியையும் அதற்குப் பின் வரும் கோப்புறையையும் சரிபார்க்கவும், எ.கா. cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 ஐ அணுக முடியவில்லை. முகவரியையும் சேவையகம் இயங்குகிறதா என்பதையும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 இன் சான்றிதழ் செல்லுபடியாகாது, எனவே இது சரியான சேவையகமா என்று உறுதியாகத் தெரியவில்லை. அதை நடத்துபவர் சரிசெய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 https ஐப் பயன்படுத்தவில்லை, எனவே அதே நெட்வொர்க்கில் உள்ள மற்றவர்கள் உங்கள் கோப்புகளையும் உள்நுழைவு விவரங்களையும் படிக்கக்கூடும்.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 https ஐப் பயன்படுத்தவில்லை, உங்கள் உள்ளூர் நெட்வொர்க்கிலும் இல்லை, எனவே அதில் உள்நுழையாது.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 வேறொரு சேவையகத்தின் உள்நுழைவுப் பக்கத்தைக் கொடுத்ததால் நிறுத்தப்பட்டது. அதை நடத்துபவர் முகவரி அமைப்புகளைச் சரிபார்க்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>சேவையகம் இந்தக் கணினியை %1 இலிருந்து வெளியேற்றியது. அதை அகற்றி, மீண்டும் சேர்க்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>இந்தக் கோப்புறை (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>கிளவுட் டிரைவ்களைக் காட்டு</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>பெயர் (விருப்பத்தேர்வு)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>பயனர்பெயர் அல்லது கடவுச்சொல் சரியில்லை. அவற்றைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>அதன் பகிரப்பட்ட கோப்புறைகளைப் பார்க்கப் பயன்படும், நீங்கள் இணைக்கும் கோப்புறைக்காகச் சேமிக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 ஐச் சேர்க்க முடியவில்லை. அது வேறொரு பயன்பாட்டில் திறந்திருக்கலாம் அல்லது அதைப் படிக்க உங்களுக்கு அனுமதி இல்லாமல் இருக்கலாம்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 இல் பகிரப்பட்ட கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>உங்கள் நெட்வொர்க்கில்</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>மீண்டும் தேடு</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 எந்தக் கோப்புறையையும் பகிரவில்லை.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>எதுவும் கிடைக்கவில்லை. அதற்குப் பதிலாக மேலே முகவரியைத் தட்டச்சு செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>பகிரப்பட்ட கோப்புறைகளைத் தேடுகிறது…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>கணினிகளையும் NAS சாதனங்களையும் தேடுகிறது…</translation>
         </message>
     </context>
 </TS>

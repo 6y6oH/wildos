@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>หาก Google แจ้งว่าการเข้าถึงถูกบล็อกหรือถึงขีดจำกัดแล้ว แสดงว่า Google กำลังจำกัดการลงชื่อเข้าใช้ในขณะนี้ บัญชีของคุณไม่มีปัญหาใดๆ โปรดลองอีกครั้งในภายหลัง</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>การเชื่อมต่อนี้ไม่ปลอดภัย</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>พิมพ์ที่อยู่ที่คุณใช้เปิด Nextcloud ในเบราว์เซอร์</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>เซิร์ฟเวอร์ของคุณเอง หรือที่มีคนดูแลให้คุณ</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>เชื่อมต่อเฉพาะเมื่อคุณเชื่อใจทุกคนในเครือข่ายนี้</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>ที่อยู่เซิร์ฟเวอร์</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>กำลังค้นหาเซิร์ฟเวอร์ของคุณ…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>เชื่อมต่อต่อไป</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>ย้อนกลับ</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>เชื่อมต่อ</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google กำลังจำกัดการลงชื่อเข้าใช้ในขณะนี้ บัญชีของคุณไม่มีปัญหาใดๆ โปรดลองอีกครั้งในภายหลัง</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>พิมพ์ที่อยู่ เช่น cloud.example.com</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>ไม่มี Nextcloud ที่ %1 ตรวจสอบที่อยู่และโฟลเดอร์ที่ต่อท้าย เช่น cloud.example.com/nextcloud</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>เข้าถึง %1 ไม่ได้ ตรวจสอบที่อยู่และดูว่าเซิร์ฟเวอร์เปิดอยู่หรือไม่</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>ใบรับรองของ %1 ไม่ถูกต้อง จึงไม่แน่ใจว่าเป็นเซิร์ฟเวอร์ที่ถูกต้อง ผู้ดูแลเซิร์ฟเวอร์แก้ไขเรื่องนี้ได้</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 ไม่ได้ใช้ https คนอื่นในเครือข่ายเดียวกันจึงอาจอ่านไฟล์และข้อมูลการลงชื่อเข้าใช้ของคุณได้</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 ไม่ได้ใช้ https และไม่ได้อยู่ในเครือข่ายภายในของคุณ จึงจะไม่ลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 ให้หน้าลงชื่อเข้าใช้บนเซิร์ฟเวอร์อื่น จึงหยุดการลงชื่อเข้าใช้ ผู้ดูแลเซิร์ฟเวอร์ควรตรวจสอบการตั้งค่าที่อยู่</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>เซิร์ฟเวอร์ได้นำพีซีนี้ออกจากระบบ %1 แล้ว ให้ลบออกแล้วเพิ่มใหม่อีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>โฟลเดอร์นี้ (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>แสดงไดรฟ์ระบบคลาวด์</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>ชื่อ (ไม่บังคับ)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง ตรวจสอบแล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>ใช้เพื่อดูโฟลเดอร์ที่แชร์ และเก็บไว้สำหรับโฟลเดอร์ที่คุณแมป</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>ย้อนกลับ</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>ไม่สามารถเพิ่ม %1 ได้ ไฟล์อาจเปิดอยู่ในแอปอื่น หรือคุณอาจไม่ได้รับอนุญาตให้อ่าน</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>ย้อนกลับ</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>โฟลเดอร์ที่แชร์บน %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>ในเครือข่ายของคุณ</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>ค้นหาอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ไม่ได้แชร์โฟลเดอร์ใด</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>ไม่พบอะไร คุณพิมพ์ที่อยู่ด้านบนแทนได้</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>กำลังค้นหาโฟลเดอร์ที่แชร์…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>กำลังค้นหาคอมพิวเตอร์และ NAS…</translation>
         </message>
     </context>
 </TS>

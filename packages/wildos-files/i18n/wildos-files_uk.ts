@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Якщо Google повідомляє, що доступ заблоковано або досягнуто обмеження, зараз він обмежує вхід. З вашим обліковим записом усе гаразд. Спробуйте пізніше.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Це підключення не захищене</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Введіть адресу, за якою ви відкриваєте Nextcloud у браузері.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Ваш власний сервер або той, який хтось веде для вас</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Підключайтеся, лише якщо довіряєте всім у цій мережі.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Адреса сервера</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Пошук вашого сервера…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Усе одно підключитися</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Підключити</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Зараз Google обмежує вхід. З вашим обліковим записом усе гаразд. Спробуйте пізніше.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Введіть адресу, наприклад cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>За адресою %1 немає Nextcloud. Перевірте адресу й папку після неї, наприклад cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Сервер %1 недоступний. Перевірте адресу й чи ввімкнено сервер.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Сертифікат %1 недійсний, тому не можна бути певним, що це потрібний сервер. Виправити це може той, хто його веде.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 не використовує https, тому інші люди в тій самій мережі можуть прочитати ваші файли й дані для входу.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 не використовує https і не належить до вашої локальної мережі, тому вхід не буде виконано.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 надав сторінку входу на іншому сервері, тому вхід зупинено. Тому, хто веде сервер, слід перевірити налаштування адреси.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Сервер завершив сеанс %1 на цьому комп'ютері. Вилучіть диск і додайте його знову.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Ця папка (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Показати хмарні диски</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Назва (необов'язково)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Ім'я користувача або пароль неправильні. Перевірте їх і повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Потрібні, щоб побачити спільні папки, і зберігаються для тієї, яку ви підключите.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Не вдалося додати %1. Можливо, його відкрито в іншій програмі або вам не дозволено його читати.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Спільні папки на %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>У вашій мережі</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Шукати знову</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 не має спільних папок.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Нічого не знайдено. Можна ввести адресу вище.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Пошук спільних папок…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Пошук комп'ютерів і пристроїв NAS…</translation>
         </message>
     </context>
 </TS>

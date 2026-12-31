@@ -1,3 +1,17 @@
+wildos-files (0.1.113) trixie; urgency=medium
+
+  * Map network drive lists the computers and NAS boxes on your network and
+    the folders they share, while its window is open. Picking a folder fills
+    in the address, and a computer that asks for a password asks here.
+  * A shared folder with # in its name can be mapped.
+  * Nextcloud is a fourth cloud drive. Type the address of the server, sign in
+    on it in the browser, and it is a folder in Home like the others.
+    Removing it signs this PC out at the server.
+  * Show cloud drives in the menus of This computer brings them back after
+    Hide.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 11:30:00 +0000
+
 wildos-files (0.1.112) trixie; urgency=medium
 
   * New windows and tabs open on Home, This computer or a folder you choose,

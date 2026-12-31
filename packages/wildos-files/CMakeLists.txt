@@ -53,6 +53,7 @@ qt_add_qml_module(wildos-files
         src/rewind.cpp src/rewind.h
         src/linkeddevices.cpp src/linkeddevices.h
         src/clouddrives.cpp src/clouddrives.h
+        src/networkplaces.cpp src/networkplaces.h
         src/zipjob.cpp src/zipjob.h
         src/convertpictures.cpp
         src/extractjob.cpp src/extractjob.h
@@ -150,7 +151,7 @@ install(PROGRAMS data/network-drive DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/
 install(FILES data/org.wildos.files.network-drive.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 install(FILES data/wildos-network-drives.service DESTINATION lib/systemd/system)
 install(PROGRAMS data/network-drives-dispatcher DESTINATION lib/NetworkManager/dispatcher.d RENAME 90-wildos-network-drives)
-# Cloud drives (OneDrive, Google Drive, Dropbox) as folders in Home: the
+# Cloud drives (OneDrive, Google Drive, Dropbox, Nextcloud) as folders in Home: the
 # helper Files runs as the person, and their per-person rclone mounts.
 install(PROGRAMS data/cloud-drive DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/wildos-cloud@.service data/wildos-cloud-keep@.service data/wildos-cloud-keep@.timer data/wildos-cloud-online.target
@@ -162,9 +163,11 @@ install(FILES data/org.wildos.files.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}
 install(FILES data/org.wildos.Files.service data/org.wildos.files.FileManager1.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 install(FILES data/fm-shim-wildos-files.conf DESTINATION lib/systemd/user/fm-shim.service.d RENAME 50-wildos-files.conf)
 # OneDrive's, Google Drive's and Dropbox's own logos, as they publish them.
+# Nextcloud's is drawn from the shape in Simple Icons 16.42.0
+# (https://simpleicons.org, CC0-1.0), in Nextcloud's blue.
 # The page the browser ends on after signing in to one, filled in by the helper.
 install(FILES data/signed-in.html data/safebox-bus.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files)
-install(FILES logos/onedrive.png logos/google-drive.png logos/dropbox.png DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files/logos)
+install(FILES logos/onedrive.png logos/google-drive.png logos/dropbox.png logos/nextcloud.png DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files/logos)
 install(FILES data/kcmcddbrc DESTINATION /etc/xdg)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

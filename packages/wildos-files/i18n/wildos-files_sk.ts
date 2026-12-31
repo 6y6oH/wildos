@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Ak Google hlási, že prístup je zablokovaný alebo že sa dosiahol limit, práve obmedzuje prihlasovanie. S vaším kontom je všetko v poriadku. Skúste to znova neskôr.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Toto pripojenie nie je zabezpečené</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Napíšte adresu, na ktorej otvárate Nextcloud v prehliadači.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Váš vlastný server alebo server, ktorý pre vás niekto prevádzkuje</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Pripojte sa, len ak dôverujete všetkým v tejto sieti.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Adresa servera</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Hľadá sa váš server…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Napriek tomu pripojiť</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pripojiť</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google práve obmedzuje prihlasovanie. S vaším kontom je všetko v poriadku. Skúste to znova neskôr.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Napíšte adresu, napríklad cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Na adrese %1 nie je žiadny Nextcloud. Skontrolujte adresu aj priečinok za ňou, napríklad cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Server %1 nie je dostupný. Skontrolujte adresu a či je server zapnutý.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Certifikát servera %1 nie je platný, takže nie je isté, že ide o správny server. Opraviť to môže jeho správca.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 nepoužíva https, takže ostatní v rovnakej sieti by mohli čítať vaše súbory a prihlasovacie údaje.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 nepoužíva https a nie je vo vašej lokálnej sieti, preto sa k nemu nedá prihlásiť.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 poskytol prihlasovaciu stránku na inom serveri, preto sa prihlásenie zastavilo. Správca by mal skontrolovať nastavenia adresy.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Server odhlásil tento počítač z %1. Odstráňte jednotku a pridajte ju znova.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Tento priečinok (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Zobraziť cloudové jednotky</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Názov (nepovinné)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Používateľské meno alebo heslo nie je správne. Skontrolujte ich a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Slúžia na zobrazenie zdieľaných priečinkov a uložia sa pre ten, ktorý pripojíte.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 sa nepodarilo pridať. Môže byť otvorený v inej aplikácii alebo nemáte povolenie ho čítať.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Zdieľané priečinky na %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>vo vašej sieti</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Hľadať znova</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nezdieľa žiadne priečinky.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nič sa nenašlo. Adresu môžete napísať vyššie.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Hľadajú sa zdieľané priečinky…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Hľadajú sa počítače a zariadenia NAS…</translation>
         </message>
     </context>
 </TS>

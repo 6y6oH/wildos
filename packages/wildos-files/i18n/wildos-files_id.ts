@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Jika Google mengatakan akses diblokir atau batas telah tercapai, Google sedang membatasi proses masuk untuk saat ini. Tidak ada masalah dengan akun Anda. Coba lagi nanti.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Koneksi ini tidak aman</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Ketik alamat yang Anda pakai untuk membuka Nextcloud di browser.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Server Anda sendiri, atau yang dikelola orang lain untuk Anda</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Sambungkan hanya jika Anda memercayai semua orang di jaringan ini.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Alamat server</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Mencari server Anda…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Tetap sambungkan</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Sambungkan</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google sedang membatasi proses masuk untuk saat ini. Tidak ada masalah dengan akun Anda. Coba lagi nanti.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Ketik alamat seperti cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Tidak ada Nextcloud di %1. Periksa alamatnya beserta folder setelahnya, misalnya cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 tidak dapat dijangkau. Periksa alamatnya dan pastikan server menyala.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Sertifikat %1 tidak valid, jadi tidak bisa dipastikan ini server yang benar. Pengelolanya bisa memperbaikinya.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 tidak memakai https, jadi orang lain di jaringan yang sama bisa membaca file dan info masuk Anda.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 tidak memakai https dan tidak berada di jaringan lokal Anda, jadi tidak akan masuk ke sana.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 memberikan halaman masuk di server lain, jadi proses masuk dihentikan. Pengelolanya perlu memeriksa pengaturan alamatnya.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Server telah mengeluarkan PC ini dari %1. Hapus, lalu tambahkan lagi.</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>Folder ini (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Tampilkan drive cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nama (opsional)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Nama pengguna atau kata sandi salah. Periksa lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Dipakai untuk melihat folder bersamanya, dan disimpan untuk folder yang Anda petakan.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 tidak dapat ditambahkan. Mungkin sedang dibuka di aplikasi lain atau Anda tidak diizinkan membacanya.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Folder bersama di %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Di jaringan Anda</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Cari lagi</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 tidak membagikan folder apa pun.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Tidak ada yang ditemukan. Anda bisa mengetik alamatnya di atas.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Mencari folder bersama…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Mencari komputer dan perangkat NAS…</translation>
         </message>
     </context>
 </TS>

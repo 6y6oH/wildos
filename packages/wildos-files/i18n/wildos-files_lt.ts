@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Jei „Google“ praneša, kad prieiga užblokuota arba pasiekta riba, šiuo metu ji riboja prisijungimus. Jūsų paskyrai nieko nenutiko. Bandykite dar kartą vėliau.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Šis ryšys nesaugus</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Įveskite adresą, kuriuo naršyklėje atidarote „Nextcloud“.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Jūsų serveris arba serveris, kurį kas nors jums prižiūri</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Junkitės tik jei pasitikite visais šiame tinkle.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Serverio adresas</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Ieškoma jūsų serverio…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Vis tiek prisijungti</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Prijungti</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>„Google“ šiuo metu riboja prisijungimus. Jūsų paskyrai nieko nenutiko. Bandykite dar kartą vėliau.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Įveskite adresą, pvz., cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Adresu %1 nėra „Nextcloud“. Patikrinkite adresą ir po jo esantį aplanką, pvz., cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 nepasiekiamas. Patikrinkite adresą ir ar serveris įjungtas.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 sertifikatas negalioja, todėl neaišku, ar tai tinkamas serveris. Tai gali ištaisyti jo prižiūrėtojas.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 nenaudoja „https“, todėl kiti tame pačiame tinkle galėtų perskaityti jūsų failus ir prisijungimo duomenis.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 nenaudoja „https“ ir nėra jūsų vietiniame tinkle, todėl prie jo nebus prisijungta.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 pateikė prisijungimo puslapį kitame serveryje, todėl prisijungimas sustabdytas. Prižiūrėtojas turėtų patikrinti adreso nustatymus.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Serveris atjungė šį kompiuterį nuo %1. Pašalinkite diską ir pridėkite jį iš naujo.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Šis aplankas (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Rodyti debesies diskus</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Pavadinimas (neprivaloma)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Vartotojo vardas arba slaptažodis neteisingas. Patikrinkite juos ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Naudojama jo bendrinamiems aplankams parodyti ir išsaugoma tam, kurį prijungsite.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nepavyko pridėti. Jis gali būti atidarytas kitoje programoje arba galite neturėti leidimo jį skaityti.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Bendrinami aplankai: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Jūsų tinkle</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Ieškoti dar kartą</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nebendrina jokių aplankų.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nieko nerasta. Galite įvesti adresą aukščiau.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Ieškoma bendrinamų aplankų…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Ieškoma kompiuterių ir NAS įrenginių…</translation>
         </message>
     </context>
 </TS>

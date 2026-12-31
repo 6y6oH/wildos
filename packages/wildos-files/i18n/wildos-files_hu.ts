@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Ha a Google azt írja, hogy a hozzáférés le van tiltva, vagy elért egy korlátot, akkor most korlátozza a bejelentkezéseket. A fiókjával nincs semmi baj. Próbálja újra később.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Ez a kapcsolat nem biztonságos</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Írja be azt a címet, amelyen a böngészőben megnyitja a Nextcloudot.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Saját kiszolgáló, vagy egy, amelyet más üzemeltet Önnek</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Csak akkor csatlakozzon, ha mindenkiben megbízik ezen a hálózaton.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Kiszolgáló címe</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>A kiszolgáló keresése…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Csatlakozás mindenképp</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Csatlakozás</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>A Google most korlátozza a bejelentkezéseket. A fiókjával nincs semmi baj. Próbálja újra később.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Írjon be egy címet, például cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Nincs Nextcloud itt: %1. Ellenőrizze a címet és az utána álló mappát, például cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 nem érhető el. Ellenőrizze a címet, és hogy a kiszolgáló be van-e kapcsolva.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 tanúsítványa érvénytelen, ezért nem biztos, hogy ez a megfelelő kiszolgáló. Az üzemeltetője ki tudja javítani.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 nem használ https-t, így mások ugyanezen a hálózaton elolvashatják a fájljait és a bejelentkezési adatait.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 nem használ https-t, és nincs a helyi hálózatán, ezért nem lehet bejelentkezni rá.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 egy másik kiszolgálón lévő bejelentkezési oldalt adott meg, ezért a bejelentkezés leállt. Az üzemeltetőnek ellenőriznie kell a címbeállításokat.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>A kiszolgáló kijelentkeztette ezt a számítógépet innen: %1. Távolítsa el, majd adja hozzá újra.</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>Ez a mappa (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Felhőmeghajtók megjelenítése</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Név (nem kötelező)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>A felhasználónév vagy a jelszó nem megfelelő. Ellenőrizze őket, és próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>A megosztott mappák megjelenítéséhez kell, és ahhoz a mappához megőrizzük, amelyet csatlakoztat.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>A(z) %1 nem adható hozzá. Lehet, hogy egy másik alkalmazásban nyitva van, vagy nincs engedélye az olvasásához.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Megosztott mappák itt: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>A hálózaton</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Keresés újra</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nem oszt meg mappákat.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nincs találat. A címet fent be is írhatja.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Megosztott mappák keresése…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Számítógépek és NAS-eszközök keresése…</translation>
         </message>
     </context>
 </TS>

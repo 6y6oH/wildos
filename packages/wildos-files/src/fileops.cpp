@@ -1506,9 +1506,9 @@ QVariantMap FileOps::checkNetworkDrive(const QString &text) const
     return Drives::checkNetworkAddress(text);
 }
 
-QUrl FileOps::mapNetworkDrive(const QString &text)
+QUrl FileOps::mapNetworkDrive(const QString &text, const QString &user, const QString &password)
 {
-    return Drives::instance()->mapNetworkDrive(text);
+    return Drives::instance()->mapNetworkDrive(text, user, password);
 }
 
 bool FileOps::isNetworkDrive(const QString &udi) const

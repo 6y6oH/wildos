@@ -38,7 +38,7 @@ struct Drive {
     // in it, "audiocd" for a drive with a music CD in it, which opens at url
     // through kio-audiocd. Empty for everything else.
     QString kind;
-    // Which cloud drive it is: "onedrive", "drive" or "dropbox".
+    // Which cloud drive it is: "onedrive", "drive", "dropbox" or "nextcloud".
     QString service;
 
     // Where opening the drive goes; empty while it is not mounted.
@@ -89,7 +89,7 @@ public:
     static QVariantMap checkNetworkAddress(const QString &text);
     // Adds the share and returns its address, or an empty one when the
     // address is not one.
-    QUrl mapNetworkDrive(const QString &text);
+    QUrl mapNetworkDrive(const QString &text, const QString &user = QString(), const QString &password = QString());
     void disconnectNetworkDrive(const QUrl &url);
     // What the drive is called here; empty for the name it came with.
     void renameNetworkDrive(const QUrl &url, const QString &name);

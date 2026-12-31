@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Als Google meldt dat de toegang is geblokkeerd of dat een limiet is bereikt, beperkt Google op dit moment het aantal aanmeldingen. Er is niets mis met je account. Probeer het later opnieuw.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Deze verbinding is niet veilig</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Typ het adres waarmee je Nextcloud in je browser opent.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Je eigen server, of een die iemand voor je beheert</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Maak alleen verbinding als je iedereen op dit netwerk vertrouwt.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Serveradres</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Je server zoeken…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Toch verbinden</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Terug</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Verbinden</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google beperkt op dit moment het aantal aanmeldingen. Er is niets mis met je account. Probeer het later opnieuw.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Typ een adres zoals cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Er is geen Nextcloud op %1. Controleer het adres en de map erachter, zoals cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 is niet bereikbaar. Controleer het adres en of de server aanstaat.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Het certificaat van %1 is niet geldig, dus het is niet zeker dat dit de juiste server is. Wie de server beheert, kan dit oplossen.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 gebruikt geen https, dus anderen op hetzelfde netwerk kunnen je bestanden en aanmeldgegevens lezen.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 gebruikt geen https en zit niet in je lokale netwerk, dus er wordt niet aangemeld.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 gaf een aanmeldpagina op een andere server, dus het aanmelden is gestopt. Wie de server beheert, moet de adresinstellingen controleren.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>De server heeft deze pc afgemeld bij %1. Verwijder de schijf en voeg hem opnieuw toe.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Deze map (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Cloudschijven tonen</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Naam (optioneel)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>De gebruikersnaam of het wachtwoord klopt niet. Controleer ze en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Hiermee worden de gedeelde mappen getoond. Voor de map die je koppelt, worden ze bewaard.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Terug</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 kon niet worden toegevoegd. Het is mogelijk geopend in een andere app of je mag het niet lezen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Terug</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Gedeelde mappen op %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>In je netwerk</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Opnieuw zoeken</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 deelt geen mappen.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Niets gevonden. Je kunt het adres hierboven typen.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Gedeelde mappen zoeken…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Computers en NAS-apparaten zoeken…</translation>
         </message>
     </context>
 </TS>

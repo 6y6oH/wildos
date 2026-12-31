@@ -10,10 +10,10 @@ import "clicks.js" as Clicks
 
 // This computer, as ThisComputer.dc.html: the Home folders as a grid of
 // tiles, then the drives as cards with how full each one is, then OneDrive,
-// Google Drive and Dropbox. The drives are the folder model's rows, so selection, the context menu, Properties and
-// the keyboard work as in any other folder; a click picks, a double click
-// or Enter opens, as in File Explorer (one click with Click items as
-// follows set to single-click).
+// Google Drive, Dropbox and Nextcloud. The drives are the folder model's
+// rows, so selection, the context menu, Properties and the keyboard work
+// as in any other folder; a click picks, a double click or Enter opens, as in
+// File Explorer (one click with Click items as follows set to single-click).
 FocusScope {
     id: computer
 
@@ -445,11 +445,11 @@ FocusScope {
                 }
             }
 
-            // OneDrive, Google Drive and Dropbox: the ones added, then the
+            // OneDrive, Google Drive, Dropbox and Nextcloud: the ones added, then the
             // ones that can be.
             Column {
                 id: cloudSection
-                readonly property var offered: CloudDrives.canAdd() ? ["onedrive", "drive", "dropbox"].filter(kind => !CloudDrives.services.includes(kind)) : []
+                readonly property var offered: CloudDrives.canAdd() ? ["onedrive", "drive", "dropbox", "nextcloud"].filter(kind => !CloudDrives.services.includes(kind)) : []
 
                 visible: CloudDrives.any || (CloudDrives.canAdd() && !Settings.hideCloudDrives)
                 width: parent.width
@@ -533,10 +533,12 @@ FocusScope {
 
                 Grid {
                     id: cloudGrid
-                    readonly property real cardWidth: (width - 2 * columnSpacing) / 3
+                    readonly property real cardWidth: (width - (columns - 1) * columnSpacing) / columns
 
                     width: parent.width
-                    columns: 3
+                    // The four offers share a row, so none is left on its own
+                    // below. rowBeside counts on three once one is added.
+                    columns: CloudDrives.any || cloudSection.offered.length !== 4 ? 3 : width >= 640 ? 4 : 2
                     columnSpacing: 10
                     rowSpacing: 10
 

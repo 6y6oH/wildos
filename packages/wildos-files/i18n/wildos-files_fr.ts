@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Si Google indique que l’accès est bloqué ou qu’une limite est atteinte, c’est qu’il limite les connexions pour le moment. Votre compte n’a aucun problème. Réessayez plus tard.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Cette connexion n'est pas sécurisée</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Saisissez l'adresse que vous utilisez pour ouvrir Nextcloud dans votre navigateur.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Votre propre serveur, ou un serveur géré par quelqu'un pour vous</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Ne vous connectez que si vous faites confiance à toutes les personnes de ce réseau.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Adresse du serveur</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Recherche de votre serveur…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Se connecter quand même</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Retour</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecter</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google limite les connexions pour le moment. Votre compte n’a aucun problème. Réessayez plus tard.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Saisissez une adresse comme cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Aucun Nextcloud à l'adresse %1. Vérifiez l'adresse et le dossier qui la suit, comme cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 est injoignable. Vérifiez l'adresse et que le serveur est allumé.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Le certificat de %1 n'est pas valide, impossible donc d'être sûr que c'est le bon serveur. La personne qui le gère peut corriger cela.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 n'utilise pas https : d'autres personnes sur le même réseau pourraient lire vos fichiers et vos identifiants.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 n'utilise pas https et n'est pas sur votre réseau local, la connexion n'aura donc pas lieu.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 a donné une page de connexion sur un autre serveur, la connexion a donc été arrêtée. La personne qui le gère devrait vérifier ses réglages d'adresse.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Le serveur a déconnecté ce PC de %1. Supprimez ce lecteur, puis ajoutez-le de nouveau.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Ce dossier (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Afficher les lecteurs cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nom (facultatif)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Le nom d'utilisateur ou le mot de passe est incorrect. Vérifiez-les, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Ils servent à voir ses dossiers partagés et sont conservés pour celui que vous connectez.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Retour</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 n'a pas pu être ajouté. Il est peut-être ouvert dans une autre application, ou vous n'avez pas l'autorisation de le lire.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Retour</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Dossiers partagés sur %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Sur votre réseau</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Rechercher à nouveau</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ne partage aucun dossier.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Rien trouvé. Vous pouvez saisir l'adresse ci-dessus.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Recherche de dossiers partagés…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Recherche d'ordinateurs et de NAS…</translation>
         </message>
     </context>
 </TS>

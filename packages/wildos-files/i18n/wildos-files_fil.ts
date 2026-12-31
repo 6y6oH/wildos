@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Kung sinasabi ng Google na naka-block ang access o may naabot na limitasyon, nililimitahan nito ang mga pag-sign in sa ngayon. Walang problema sa account mo. Subukan ulit mamaya.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Hindi secure ang koneksiyong ito</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>I-type ang address na ginagamit mo para buksan ang Nextcloud sa browser mo.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Sarili mong server, o isang pinapatakbo ng iba para sa iyo</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Kumonekta lang kung may tiwala ka sa lahat ng nasa network na ito.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Address ng server</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Hinahanap ang server mo…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Kumonekta pa rin</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Bumalik</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kumonekta</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Nililimitahan ng Google ang mga pag-sign in sa ngayon. Walang problema sa account mo. Subukan ulit mamaya.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Mag-type ng address gaya ng cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Walang Nextcloud sa %1. Tingnan ang address, kasama ang folder pagkatapos nito, gaya ng cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Hindi maabot ang %1. Tingnan ang address at kung naka-on ang server.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Hindi valid ang certificate ng %1, kaya hindi matiyak kung ito ang tamang server. Maaayos ito ng nagpapatakbo nito.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>Hindi gumagamit ng https ang %1, kaya puwedeng mabasa ng iba sa parehong network ang mga file at pag-sign in mo.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>Hindi gumagamit ng https ang %1 at wala ito sa lokal mong network, kaya hindi magsa-sign in dito.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>Nagbigay ang %1 ng sign-in page sa ibang server, kaya itinigil ito. Dapat tingnan ng nagpapatakbo nito ang mga setting ng address.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Na-sign out ng server ang PC na ito sa %1. Alisin ito, pagkatapos ay idagdag ulit.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Folder na ito (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Ipakita ang mga cloud drive</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Pangalan (opsyonal)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Mali ang user name o password. Suriin ang mga ito at subukang muli.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Ginagamit para makita ang mga shared folder nito, at itinatago para sa ima-map mo.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Bumalik</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Hindi naidagdag ang %1. Maaaring nakabukas ito sa ibang app o maaaring hindi ka pinapayagang basahin ito.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Bumalik</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Mga shared folder sa %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Sa network mo</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Maghanap ulit</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>Walang folder na ibinabahagi ang %1.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Walang nakita. Puwede mong i-type ang address sa itaas.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Naghahanap ng mga shared folder…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Naghahanap ng mga computer at NAS…</translation>
         </message>
     </context>
 </TS>

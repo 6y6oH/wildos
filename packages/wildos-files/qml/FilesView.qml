@@ -836,6 +836,9 @@ Item {
         if (folder.kind === "computer") {
             entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
             entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => root.addCloudDrive() });
+            if (cloudDrivesHidden()) {
+                entries.push(showCloudEntry());
+            }
         }
         entries.push({ separator: true });
         entries.push({ text: qsTr("Properties"), icon: "info", shortcut: qsTr("Alt+Enter"), enabled: folder.kind !== "computer" || folder.selectedCount > 0, run: () => root.properties() });
@@ -926,6 +929,15 @@ Item {
     // Whether Cloud drives is there only to offer them, so it can be hidden.
     function cloudDrivesOffered() {
         return !CloudDrives.any && CloudDrives.canAdd() && !Settings.hideCloudDrives;
+    }
+
+    // Where Hide put it away, This computer's menus bring it back.
+    function cloudDrivesHidden() {
+        return !CloudDrives.any && CloudDrives.canAdd() && Settings.hideCloudDrives;
+    }
+
+    function showCloudEntry() {
+        return { text: qsTr("Show cloud drives"), icon: "eye", run: () => Settings.hideCloudDrives = false };
     }
 
     function hideCloudEntry() {
@@ -1401,6 +1413,8 @@ Item {
             entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => root.addCloudDrive() });
             if (cloudDrivesOffered()) {
                 entries.push(hideCloudEntry());
+            } else if (cloudDrivesHidden()) {
+                entries.push(showCloudEntry());
             }
         }
         if (f.kind === "home") {
@@ -1452,6 +1466,9 @@ Item {
         if (place.kind === "computer") {
             entries.push({ separator: true });
             entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
+            if (root.cloudDrivesHidden()) {
+                entries.push(root.showCloudEntry());
+            }
         }
         const formattable = place.removable && place.udi.length > 0 && DriveFormat.canFormat(place.udi);
         if ((place.removable && hasUrl) || formattable) {

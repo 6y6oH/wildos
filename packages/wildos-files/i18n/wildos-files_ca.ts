@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Si Google diu que l’accés està blocat o que s’ha arribat a un límit, és que ara limita els inicis de sessió. El teu compte està bé. Torna-ho a provar més tard.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Aquesta connexió no és segura</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Escriu l'adreça que fas servir per obrir Nextcloud al navegador.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>El teu propi servidor o un que algú gestiona per a tu</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Connecta't només si confies en tothom d'aquesta xarxa.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Adreça del servidor</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>S'està cercant el servidor…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Connecta igualment</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecta</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Ara Google limita els inicis de sessió. El teu compte està bé. Torna-ho a provar més tard.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Escriu una adreça com ara cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>No hi ha cap Nextcloud a %1. Comprova l'adreça i la carpeta que la segueix, com ara cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>No es pot accedir a %1. Comprova l'adreça i que el servidor estigui encès.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>El certificat de %1 no és vàlid i no es pot saber si és el servidor correcte. Qui el gestiona ho pot arreglar.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 no fa servir https, de manera que altres persones de la mateixa xarxa podrien llegir els teus fitxers i l'inici de sessió.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 no fa servir https i no és a la teva xarxa local, per això Fitxers no hi iniciarà la sessió.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 ha donat una pàgina d'inici de sessió d'un altre servidor i s'ha aturat. Qui el gestiona hauria de revisar-ne la configuració d'adreces.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>El servidor ha tancat la sessió de %1 en aquest PC. Elimina'l i torna'l a afegir.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Aquesta carpeta (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Mostra les unitats al núvol</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nom (opcional)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>El nom d'usuari o la contrasenya no són correctes. Comprova'ls i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Es fan servir per veure'n les carpetes compartides i es desen per a la que connectis.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>No s'ha pogut afegir %1. Pot ser que estigui obert en una altra aplicació o que no tinguis permís per llegir-lo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Carpetes compartides a %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>A la teva xarxa</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Torna a cercar</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 no comparteix cap carpeta.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>No s'ha trobat res. També pots escriure l'adreça a dalt.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>S'estan cercant carpetes compartides…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>S'estan cercant ordinadors i dispositius NAS…</translation>
         </message>
     </context>
 </TS>

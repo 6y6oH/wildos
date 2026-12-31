@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Pokud Google hlásí, že je přístup zablokovaný nebo že byl dosažen limit, právě omezuje přihlašování. S vaším účtem je vše v pořádku. Zkuste to znovu později.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Toto připojení není zabezpečené</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Napište adresu, na které otevíráte Nextcloud v prohlížeči.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Váš vlastní server nebo server, který pro vás někdo provozuje</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Připojte se, jen pokud důvěřujete všem v této síti.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Adresa serveru</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Hledání serveru…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Přesto připojit</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Zpět</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Připojit</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google právě omezuje přihlašování. S vaším účtem je vše v pořádku. Zkuste to znovu později.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Napište adresu, například cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Na adrese %1 není žádný Nextcloud. Zkontrolujte adresu i složku za ní, například cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Server %1 není dostupný. Zkontrolujte adresu a jestli je server zapnutý.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Certifikát serveru %1 není platný, takže nelze ověřit, že jde o správný server. Opravit to může jeho správce.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 nepoužívá https, takže ostatní ve stejné síti by mohli číst vaše soubory a přihlašovací údaje.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 nepoužívá https a není ve vaší místní síti, proto se k němu nelze přihlásit.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 poskytl přihlašovací stránku na jiném serveru, proto se přihlášení zastavilo. Správce by měl zkontrolovat nastavení adresy.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Server tento počítač odhlásil z %1. Odeberte jednotku a přidejte ji znovu.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Tato složka (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Zobrazit cloudové jednotky</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Název (nepovinné)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Uživatelské jméno nebo heslo není správné. Zkontrolujte je a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Slouží k zobrazení sdílených složek a uloží se pro tu, kterou připojíte.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Zpět</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 se nepodařilo přidat. Možná je otevřený v jiné aplikaci nebo ho nemáte oprávnění číst.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Zpět</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Sdílené složky na %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>V síti</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Hledat znovu</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nesdílí žádné složky.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nic se nenašlo. Adresu můžete napsat výše.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Hledání sdílených složek…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Hledání počítačů a zařízení NAS…</translation>
         </message>
     </context>
 </TS>

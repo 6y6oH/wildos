@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Ako Google javi da je pristup blokiran ili da je dosegnuto ograničenje, trenutačno ograničava prijave. S vašim je računom sve u redu. Pokušajte ponovno poslije.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Ova veza nije sigurna</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Upišite adresu kojom otvarate Nextcloud u pregledniku.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Vaš vlastiti poslužitelj ili onaj koji netko vodi za vas</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Povežite se samo ako vjerujete svima na ovoj mreži.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Adresa poslužitelja</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Traženje poslužitelja…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Ipak poveži</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Natrag</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Poveži</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google trenutačno ograničava prijave. S vašim je računom sve u redu. Pokušajte ponovno poslije.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Upišite adresu, na primjer cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Na adresi %1 nema Nextclouda. Provjerite adresu i mapu iza nje, na primjer cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 nije dostupan. Provjerite adresu i je li poslužitelj uključen.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Certifikat za %1 nije valjan pa nije sigurno da je to pravi poslužitelj. Može ga popraviti onaj tko ga vodi.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 ne koristi https pa bi drugi na istoj mreži mogli čitati vaše datoteke i podatke za prijavu.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 ne koristi https i nije na vašoj lokalnoj mreži pa prijava nije moguća.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 je dao stranicu za prijavu na drugom poslužitelju pa je prijava zaustavljena. Onaj tko ga vodi treba provjeriti postavke adrese.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Poslužitelj je odjavio ovo računalo s usluge %1. Uklonite pogon, a zatim ga ponovno dodajte.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Ova mapa (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Prikaži pogone u oblaku</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Naziv (neobavezno)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Korisničko ime ili lozinka nisu točni. Provjerite ih i pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Služe za prikaz zajedničkih mapa i spremaju se za onu koju povežete.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Natrag</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nije se mogao dodati. Možda je otvoren u drugoj aplikaciji ili ga nemate dopuštenje čitati.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Natrag</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Zajedničke mape na %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Na vašoj mreži</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Traži ponovno</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ne dijeli nijednu mapu.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Ništa nije pronađeno. Adresu možete upisati iznad.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Traženje zajedničkih mapa…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Traženje računala i NAS uređaja…</translation>
         </message>
     </context>
 </TS>

@@ -215,8 +215,9 @@ public:
     // Map network drive: { ok, url, name, message } for what was typed.
     Q_INVOKABLE QVariantMap checkNetworkDrive(const QString &text) const;
     // Adds the share to This computer and the sidebar and returns its
-    // address to open.
-    Q_INVOKABLE QUrl mapNetworkDrive(const QString &text);
+    // address to open. With a user name and password when the person has
+    // given them for this computer already.
+    Q_INVOKABLE QUrl mapNetworkDrive(const QString &text, const QString &user = QString(), const QString &password = QString());
     Q_INVOKABLE bool isNetworkDrive(const QString &udi) const;
     Q_INVOKABLE void disconnectNetworkDrive(const QString &udi);
     Q_INVOKABLE void renameNetworkDrive(const QString &udi, const QString &name);

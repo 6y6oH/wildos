@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>アクセスがブロックされた、または上限に達したと Google に表示される場合は、Google が現在サインインを制限しています。お使いのアカウントに問題はありません。後でもう一度お試しください。</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>この接続は安全ではありません</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>ブラウザーで Nextcloud を開くときのアドレスを入力してください。</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>自分のサーバー、または誰かが運用しているサーバー</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>このネットワークの全員を信頼できる場合にのみ接続してください。</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>サーバーのアドレス</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>サーバーを探しています…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>それでも接続する</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>接続</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google が現在サインインを制限しています。お使いのアカウントに問題はありません。後でもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>cloud.example.com のようなアドレスを入力してください。</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>%1 に Nextcloud はありません。cloud.example.com/nextcloud のように、後ろのフォルダーも含めてアドレスを確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 に接続できません。アドレスと、サーバーの電源が入っているかを確認してください。</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 の証明書が有効でないため、正しいサーバーかどうか確認できません。サーバーの管理者が修正できます。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 は https を使用していないため、同じネットワークの他の人にファイルやサインイン情報を読まれる可能性があります。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 は https を使用しておらず、ローカル ネットワーク上にもないため、サインインしません。</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 が別のサーバーのサインイン ページを返したため、中止しました。サーバーの管理者がアドレスの設定を確認する必要があります。</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>サーバーがこの PC を %1 からサインアウトさせました。削除してから、もう一度追加してください。</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>このフォルダー (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>クラウド ドライブを表示</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>名前 (省略可)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>ユーザー名またはパスワードが正しくありません。確認してもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>共有フォルダーの表示に使い、割り当てたフォルダー用に保存されます。</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 を追加できませんでした。他のアプリで開かれているか、読み取りが許可されていない可能性があります。</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 の共有フォルダー</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>ネットワーク上</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>再検索</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 が共有しているフォルダーはありません。</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>何も見つかりませんでした。上にアドレスを入力することもできます。</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>共有フォルダーを探しています…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>コンピューターと NAS を探しています…</translation>
         </message>
     </context>
 </TS>

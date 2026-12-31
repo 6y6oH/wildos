@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Αν η Google αναφέρει ότι η πρόσβαση έχει αποκλειστεί ή ότι συμπληρώθηκε κάποιο όριο, προς το παρόν περιορίζει τις συνδέσεις. Δεν υπάρχει πρόβλημα με τον λογαριασμό σας. Δοκιμάστε ξανά αργότερα.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Αυτή η σύνδεση δεν είναι ασφαλής</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Πληκτρολογήστε τη διεύθυνση με την οποία ανοίγετε το Nextcloud στο πρόγραμμα περιήγησης.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Ο δικός σας διακομιστής ή κάποιος που διαχειρίζεται άλλος για εσάς</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Συνδεθείτε μόνο αν εμπιστεύεστε όλους σε αυτό το δίκτυο.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Διεύθυνση διακομιστή</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Αναζήτηση του διακομιστή σας…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Σύνδεση παρ' όλα αυτά</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Σύνδεση</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Η Google προς το παρόν περιορίζει τις συνδέσεις. Δεν υπάρχει πρόβλημα με τον λογαριασμό σας. Δοκιμάστε ξανά αργότερα.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Πληκτρολογήστε μια διεύθυνση όπως cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Δεν υπάρχει Nextcloud στο %1. Ελέγξτε τη διεύθυνση και τυχόν φάκελο μετά από αυτήν, όπως cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Δεν είναι δυνατή η πρόσβαση στο %1. Ελέγξτε τη διεύθυνση και ότι ο διακομιστής είναι ενεργός.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Το πιστοποιητικό του %1 δεν είναι έγκυρο, οπότε δεν είναι βέβαιο ότι είναι ο σωστός διακομιστής. Μπορεί να το διορθώσει όποιος τον διαχειρίζεται.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>Το %1 δεν χρησιμοποιεί https, οπότε άλλοι στο ίδιο δίκτυο θα μπορούσαν να διαβάσουν τα αρχεία και τα στοιχεία σύνδεσής σας.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>Το %1 δεν χρησιμοποιεί https και δεν βρίσκεται στο τοπικό σας δίκτυο, οπότε δεν θα γίνει σύνδεση.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>Το %1 έδωσε σελίδα σύνδεσης σε άλλον διακομιστή, οπότε η σύνδεση σταμάτησε. Όποιος τον διαχειρίζεται πρέπει να ελέγξει τις ρυθμίσεις διεύθυνσης.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Ο διακομιστής αποσύνδεσε αυτόν τον υπολογιστή από το %1. Καταργήστε το και προσθέστε το ξανά.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Αυτός ο φάκελος (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Εμφάνιση μονάδων cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Όνομα (προαιρετικό)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Το όνομα χρήστη ή ο κωδικός πρόσβασης δεν είναι σωστά. Ελέγξτε τα και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Χρησιμοποιούνται για να δείτε τους κοινόχρηστους φακέλους του και αποθηκεύονται για αυτόν που θα αντιστοιχίσετε.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Το %1 δεν ήταν δυνατό να προστεθεί. Ίσως είναι ανοιχτό σε άλλη εφαρμογή ή ίσως δεν επιτρέπεται να το διαβάσετε.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Κοινόχρηστοι φάκελοι στο %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Στο δίκτυό σας</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Νέα αναζήτηση</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>Το %1 δεν μοιράζεται φακέλους.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Δεν βρέθηκε τίποτα. Μπορείτε να πληκτρολογήσετε τη διεύθυνση παραπάνω.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Αναζήτηση κοινόχρηστων φακέλων…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Αναζήτηση υπολογιστών και συσκευών NAS…</translation>
         </message>
     </context>
 </TS>

@@ -17,6 +17,9 @@ Restart=on-failure
 RestartSec=15s
 RestartSteps=6
 RestartMaxDelaySec=10min
+# A Nextcloud that has signed this PC out only gets slower for everyone at
+# home the more often it is asked.
+RestartPreventExitStatus=10
 TimeoutStartSec=90s
 # rclone unmounts on SIGTERM; changes not uploaded yet stay in its cache
 # and go up the next time the drive connects.

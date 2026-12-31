@@ -14,8 +14,8 @@ class QProcess;
 class QSocketNotifier;
 class QTimer;
 
-// Cloud drives, as File Explorer shows OneDrive: OneDrive, Google Drive
-// and Dropbox accounts mounted by rclone at a folder in Home through
+// Cloud drives, as File Explorer shows OneDrive: OneDrive, Google Drive,
+// Dropbox and Nextcloud accounts mounted by rclone at a folder in Home through
 // data/cloud-drive and the wildos-cloud@ user service, so every app can
 // open them. Files lists them with the drives (udi "cloud:<remote>") and
 // shows Files On-Demand's status on what is inside: online only, on this
@@ -42,7 +42,7 @@ class CloudDrives : public QObject
     Q_PROPERTY(bool any READ any NOTIFY changed)
     // Goes up when what is on this PC may have changed, so badges ask again.
     Q_PROPERTY(int revision READ revision NOTIFY revisionChanged)
-    // The services signed in to: "onedrive", "drive", "dropbox".
+    // The services signed in to: "onedrive", "drive", "dropbox", "nextcloud".
     Q_PROPERTY(QStringList services READ services NOTIFY changed)
     Q_PROPERTY(bool adding READ adding NOTIFY addingChanged)
 
@@ -72,7 +72,10 @@ public:
     // Add a cloud drive: the helper opens the browser to sign in and
     // reports with addProgress; cancelAdd() stops it and forgets the account.
     Q_INVOKABLE bool canAdd() const;
-    Q_INVOKABLE void add(const QString &kind);
+    // Nextcloud needs the address of the person's server. A server on the
+    // local network without https is only signed in to when insecure says
+    // they know, after addProgress "insecure" asked.
+    Q_INVOKABLE void add(const QString &kind, const QString &address = {}, bool insecure = false);
     Q_INVOKABLE void cancelAdd();
     // The name of a service, and its logo's address, empty for anything else.
     Q_INVOKABLE QString serviceName(const QString &kind) const;
@@ -97,7 +100,8 @@ Q_SIGNALS:
     void revisionChanged();
     void addingChanged();
     // step: "browser" (url is the sign-in page, for when the browser did not
-    // open), "connecting", "done" (folder opens) or "failed" (message).
+    // open), "insecure" (message), "connecting", "done" (folder opens) or
+    // "failed" (message).
     void addProgress(const QString &step, const QUrl &url, const QString &message, const QUrl &folder);
     void mounted(const QString &udi, const QString &folder);
     void failed(const QString &message);
@@ -119,6 +123,7 @@ private:
     int m_revision = 0;
     QProcess *m_add = nullptr;
     QString m_addFolder;
+    QString m_addServer;
     QStringList m_connecting;
     // What rclone keeps about each copy is watched in the folders being
     // shown, so a file turns green once it has downloaded.

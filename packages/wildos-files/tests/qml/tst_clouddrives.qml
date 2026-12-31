@@ -98,7 +98,7 @@ Item {
 
         function test_offers() {
             root.fill(1, []);
-            for (const service of ["onedrive", "drive", "dropbox"]) {
+            for (const service of ["onedrive", "drive", "dropbox", "nextcloud"]) {
                 const card = root.named(computer, CloudDrives.serviceName(service) + ", Connect");
                 verify(card);
                 mouseClick(card);

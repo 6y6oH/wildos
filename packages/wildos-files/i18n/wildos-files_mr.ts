@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google ने अ‍ॅक्सेस ब्लॉक आहे किंवा मर्यादा गाठली आहे असे सांगितल्यास, ते सध्या साइन-इन मर्यादित करत आहे. तुमच्या खात्यात कोणतीही समस्या नाही. नंतर पुन्हा प्रयत्न करा.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>हे कनेक्शन सुरक्षित नाही</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>ब्राउझरमध्ये Nextcloud उघडण्यासाठी तुम्ही वापरता तो पत्ता टाइप करा.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>तुमचा स्वतःचा सर्व्हर, किंवा कोणीतरी तुमच्यासाठी चालवत असलेला</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>या नेटवर्कवरील सर्वांवर विश्वास असेल तरच कनेक्ट करा.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>सर्व्हरचा पत्ता</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>तुमचा सर्व्हर शोधत आहे…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>तरीही कनेक्ट करा</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>मागे</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>कनेक्ट करा</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google सध्या साइन-इन मर्यादित करत आहे. तुमच्या खात्यात कोणतीही समस्या नाही. नंतर पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>cloud.example.com सारखा पत्ता टाइप करा.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>%1 वर Nextcloud नाही. पत्ता आणि त्यानंतरचे फोल्डर तपासा, जसे की cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 पर्यंत पोहोचता आले नाही. पत्ता तपासा आणि सर्व्हर चालू असल्याची खात्री करा.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 चे प्रमाणपत्र वैध नाही, त्यामुळे हा योग्य सर्व्हर आहे याची खात्री नाही. तो चालवणारी व्यक्ती हे दुरुस्त करू शकते.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 https वापरत नाही, त्यामुळे त्याच नेटवर्कवरील इतर लोक तुमच्या फाइल आणि साइन-इन माहिती वाचू शकतात.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 https वापरत नाही आणि तुमच्या स्थानिक नेटवर्कवर नाही, त्यामुळे त्यात साइन इन केले जाणार नाही.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 ने दुसऱ्या सर्व्हरवरील साइन-इन पृष्ठ दिले, त्यामुळे साइन-इन थांबवले. तो चालवणाऱ्याने पत्त्याच्या सेटिंग्ज तपासाव्यात.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>सर्व्हरने या पीसीला %1 मधून साइन आउट केले आहे. तो काढून टाका आणि पुन्हा जोडा.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>हे फोल्डर (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>क्लाउड ड्राइव्ह दाखवा</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>नाव (ऐच्छिक)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>वापरकर्ता नाव किंवा पासवर्ड बरोबर नाही. ते तपासा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>त्यावरील सामायिक फोल्डर पाहण्यासाठी वापरले जाते, आणि तुम्ही मॅप कराल त्या फोल्डरसाठी जतन केले जाते.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>मागे</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 जोडता आले नाही. ते दुसऱ्या ॲपमध्ये उघडे असू शकते किंवा ते वाचण्याची तुम्हाला परवानगी नसेल.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>मागे</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 वरील सामायिक फोल्डर</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>तुमच्या नेटवर्कवर</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>पुन्हा शोधा</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 कोणतेही फोल्डर सामायिक करत नाही.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>काहीही सापडले नाही. त्याऐवजी तुम्ही वर पत्ता टाइप करू शकता.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>सामायिक फोल्डर शोधत आहे…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>संगणक आणि NAS उपकरणे शोधत आहे…</translation>
         </message>
     </context>
 </TS>

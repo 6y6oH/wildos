@@ -12,7 +12,7 @@ QtObject {
         return ready;
     }
     function serviceName(kind) {
-        return { onedrive: "OneDrive", drive: "Google Drive", dropbox: "Dropbox" }[kind] ?? "";
+        return { onedrive: "OneDrive", drive: "Google Drive", dropbox: "Dropbox", nextcloud: "Nextcloud" }[kind] ?? "";
     }
     function logo(kind) {
         return "";

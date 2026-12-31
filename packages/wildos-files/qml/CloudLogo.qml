@@ -1,7 +1,7 @@
 import QtQuick
 import WildOS.Files
 
-// OneDrive's, Google Drive's or Dropbox's logo, whole and in its own
+// OneDrive's, Google Drive's, Dropbox's or Nextcloud's logo, whole and in its own
 // colours, fitted into the size given.
 Image {
     property string service

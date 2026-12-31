@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Hvis Google sier at tilgangen er blokkert eller at en grense er nådd, begrenser Google pålogginger akkurat nå. Det er ikke noe galt med kontoen din. Prøv igjen senere.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Denne tilkoblingen er ikke sikker</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Skriv inn adressen du bruker for å åpne Nextcloud i nettleseren.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Din egen server, eller en som noen driver for deg</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Koble til bare hvis du stoler på alle på dette nettverket.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Serveradresse</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Ser etter serveren din…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Koble til likevel</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tilbake</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Koble til</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google begrenser pålogginger akkurat nå. Det er ikke noe galt med kontoen din. Prøv igjen senere.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Skriv inn en adresse, for eksempel cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Det finnes ingen Nextcloud på %1. Kontroller adressen og eventuell mappe etter den, for eksempel cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Får ikke kontakt med %1. Kontroller adressen, og at serveren er på.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Sertifikatet til %1 er ikke gyldig, så det er ikke sikkert at det er riktig server. Den som driver den, kan rette det.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 bruker ikke https, så andre på samme nettverk kan lese filene og påloggingen din.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 bruker ikke https og er ikke på det lokale nettverket ditt, så du blir ikke logget på.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 ga en påloggingsside på en annen server, så påloggingen ble stoppet. Den som driver den, bør sjekke adresseinnstillingene.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Serveren har logget denne PC-en av %1. Fjern den, og legg den til på nytt.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Denne mappen (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Vis skystasjoner</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Navn (valgfritt)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Brukernavnet eller passordet er feil. Sjekk dem og prøv igjen.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Brukes til å vise de delte mappene og lagres for den du kobler til.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tilbake</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 kunne ikke legges til. Den kan være åpen i en annen app, eller du har kanskje ikke lov til å lese den.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Tilbake</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Delte mapper på %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>På nettverket ditt</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Søk på nytt</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 deler ingen mapper.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Fant ingenting. Du kan skrive inn adressen ovenfor i stedet.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Ser etter delte mapper…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Ser etter datamaskiner og NAS-enheter…</translation>
         </message>
     </context>
 </TS>

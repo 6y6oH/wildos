@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Nếu Google báo rằng quyền truy cập bị chặn hoặc đã đạt đến giới hạn thì hiện Google đang hạn chế đăng nhập. Tài khoản của bạn không có vấn đề gì. Hãy thử lại sau.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Kết nối này không an toàn</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Nhập địa chỉ bạn dùng để mở Nextcloud trong trình duyệt.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Máy chủ của riêng bạn, hoặc máy chủ do người khác vận hành cho bạn</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Chỉ kết nối nếu bạn tin tưởng mọi người trên mạng này.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Địa chỉ máy chủ</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Đang tìm máy chủ của bạn…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Vẫn kết nối</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Quay lại</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kết nối</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Hiện Google đang hạn chế đăng nhập. Tài khoản của bạn không có vấn đề gì. Hãy thử lại sau.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Nhập một địa chỉ như cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Không có Nextcloud tại %1. Hãy kiểm tra địa chỉ và thư mục phía sau, chẳng hạn cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Không thể kết nối tới %1. Hãy kiểm tra địa chỉ và xem máy chủ có đang bật không.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Chứng chỉ của %1 không hợp lệ nên không thể chắc đây là đúng máy chủ. Người vận hành máy chủ có thể khắc phục.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 không dùng https nên những người khác trên cùng mạng có thể đọc tệp và thông tin đăng nhập của bạn.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 không dùng https và không nằm trong mạng cục bộ của bạn nên sẽ không đăng nhập.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 đưa ra trang đăng nhập trên một máy chủ khác nên việc đăng nhập đã dừng. Người vận hành nên kiểm tra cài đặt địa chỉ.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Máy chủ đã đăng xuất PC này khỏi %1. Hãy xóa rồi thêm lại.</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>Thư mục này (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Hiện ổ đĩa đám mây</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Tên (tùy chọn)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Tên người dùng hoặc mật khẩu không đúng. Hãy kiểm tra lại rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Dùng để xem các thư mục được chia sẻ và được giữ lại cho thư mục bạn ánh xạ.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Quay lại</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Không thể thêm %1. Tệp có thể đang mở trong ứng dụng khác hoặc bạn không được phép đọc.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Quay lại</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Thư mục được chia sẻ trên %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Trên mạng của bạn</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Tìm lại</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 không chia sẻ thư mục nào.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Không tìm thấy gì. Bạn có thể nhập địa chỉ ở trên.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Đang tìm thư mục được chia sẻ…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Đang tìm máy tính và thiết bị NAS…</translation>
         </message>
     </context>
 </TS>

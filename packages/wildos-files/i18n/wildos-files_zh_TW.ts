@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>如果 Google 表示存取遭到封鎖或已達上限，代表它目前正在限制登入。您的帳戶沒有問題。請稍後再試。</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>此連線不安全</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>輸入你在瀏覽器中開啟 Nextcloud 時使用的位址。</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>你自己的伺服器，或由他人為你營運的伺服器</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>只有在你信任此網路上的所有人時才連線。</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>伺服器位址</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>正在尋找你的伺服器…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>仍要連線</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>連線</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google 目前正在限制登入。您的帳戶沒有問題。請稍後再試。</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>請輸入類似 cloud.example.com 的位址。</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>%1 上沒有 Nextcloud。請檢查位址以及後面的資料夾，例如 cloud.example.com/nextcloud。</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>無法連線到 %1。請檢查位址以及伺服器是否已開啟。</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1 的憑證無效，因此無法確定它是正確的伺服器。伺服器的管理者可以修正此問題。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 未使用 https，因此同一網路上的其他人可能會讀取你的檔案和登入資訊。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 未使用 https，也不在你的區域網路上，因此不會登入。</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 提供了另一部伺服器上的登入頁面，因此已停止。伺服器的管理者應檢查其位址設定。</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>伺服器已將這部電腦從 %1 登出。請將它移除，然後重新加入。</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2125,10 @@
             <source>This folder (%1)</source>
             <translation>此資料夾(%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>顯示雲端硬碟</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2859,6 +2931,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>名稱（選用）</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>使用者名稱或密碼不正確。請檢查後再試一次。</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>用來查看其共用資料夾，並為你對應的資料夾保存。</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
         </message>
     </context>
     <context>
@@ -4003,6 +4087,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>無法新增 %1。它可能已在另一個應用程式中開啟，或您沒有讀取它的權限。</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 上的共用資料夾</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>在您的網路上</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>再次搜尋</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 沒有共用任何資料夾。</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>找不到任何項目。你可以改在上方輸入位址。</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>正在尋找共用資料夾…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>正在尋找電腦和 NAS…</translation>
         </message>
     </context>
 </TS>

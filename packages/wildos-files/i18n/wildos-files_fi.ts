@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Jos Google sanoo, että käyttö on estetty tai raja on tullut vastaan, se rajoittaa kirjautumisia juuri nyt. Tilissäsi ei ole mitään vikaa. Yritä myöhemmin uudelleen.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Tämä yhteys ei ole suojattu</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Kirjoita osoite, jolla avaat Nextcloudin selaimessa.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Oma palvelimesi tai jonkun puolestasi ylläpitämä</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Yhdistä vain, jos luotat kaikkiin tässä verkossa.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Palvelimen osoite</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Etsitään palvelinta…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Yhdistä silti</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Yhdistä</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google rajoittaa kirjautumisia juuri nyt. Tilissäsi ei ole mitään vikaa. Yritä myöhemmin uudelleen.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Kirjoita osoite, esimerkiksi cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Osoitteessa %1 ei ole Nextcloudia. Tarkista osoite ja sen perässä oleva kansio, esimerkiksi cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>Palvelimeen %1 ei saada yhteyttä. Tarkista osoite ja että palvelin on päällä.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Palvelimen %1 varmenne ei ole kelvollinen, joten ei ole varmaa, että palvelin on oikea. Sen ylläpitäjä voi korjata asian.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 ei käytä https:ää, joten muut samassa verkossa voivat lukea tiedostosi ja kirjautumistietosi.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 ei käytä https:ää eikä ole lähiverkossasi, joten siihen ei kirjauduta.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 antoi kirjautumissivun toiselta palvelimelta, joten kirjautuminen keskeytettiin. Ylläpitäjän kannattaa tarkistaa osoiteasetukset.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Palvelin on kirjannut tämän tietokoneen ulos: %1. Poista se ja lisää se uudelleen.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>Tämä kansio (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Näytä pilviasemat</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nimi (valinnainen)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Käyttäjänimi tai salasana on väärä. Tarkista ne ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Näillä näytetään sen jaetut kansiot, ja ne tallennetaan kansiolle, jonka yhdistät.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Kohdetta %1 ei voitu lisätä. Se voi olla auki toisessa sovelluksessa tai sinulla ei ole lukuoikeutta siihen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Jaetut kansiot: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Verkossasi</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Hae uudelleen</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ei jaa kansioita.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Mitään ei löytynyt. Voit kirjoittaa osoitteen yllä olevaan kenttään.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Etsitään jaettuja kansioita…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Etsitään tietokoneita ja NAS-laitteita…</translation>
         </message>
     </context>
 </TS>

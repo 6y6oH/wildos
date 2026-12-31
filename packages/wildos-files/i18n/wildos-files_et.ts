@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Kui Google ütleb, et juurdepääs on blokeeritud või piirang on täis, piirab ta praegu sisselogimisi. Teie kontoga on kõik korras. Proovige hiljem uuesti.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>See ühendus pole turvaline</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Kirjutage aadress, millega avate Nextcloudi brauseris.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Teie enda server või selline, mida keegi teie jaoks haldab</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Ühenduge ainult siis, kui usaldate kõiki selles võrgus.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Serveri aadress</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Serveri otsimine…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Ühenda ikkagi</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Ühenda</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google piirab praegu sisselogimisi. Teie kontoga on kõik korras. Proovige hiljem uuesti.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Kirjutage aadress, näiteks cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Aadressil %1 pole Nextcloudi. Kontrollige aadressi koos sellele järgneva kaustaga, näiteks cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 pole kättesaadav. Kontrollige aadressi ja seda, kas server töötab.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Serveri %1 sertifikaat ei kehti, seega pole kindel, et see on õige server. Serveri haldaja saab selle parandada.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 ei kasuta https-i, nii et teised samas võrgus võivad teie faile ja sisselogimisandmeid lugeda.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 ei kasuta https-i ega ole teie kohtvõrgus, seega sinna sisse ei logita.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 andis sisselogimislehe teises serveris, seega sisselogimine peatati. Serveri haldaja peaks kontrollima aadressi seadeid.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Server logis selle arvuti teenusest %1 välja. Eemaldage see ja lisage uuesti.</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>See kaust (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Näita pilvedraive</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nimi (valikuline)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Kasutajanimi või parool pole õige. Kontrollige neid ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Nendega vaadatakse selle ühiskaustu ja need jäetakse meelde kausta jaoks, mille ühendad.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 lisamine ei õnnestunud. See võib olla mõnes teises rakenduses avatud või sul ei pruugi olla õigust seda lugeda.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Ühiskaustad: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Sinu võrgus</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Otsi uuesti</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ei jaga ühtegi kausta.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Midagi ei leitud. Võid selle asemel aadressi üles kirjutada.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Ühiskaustade otsimine…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Arvutite ja NAS-seadmete otsimine…</translation>
         </message>
     </context>
 </TS>

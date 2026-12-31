@@ -9,6 +9,10 @@ import WildOS.UI as UI
 // Network in the Home folder, which every app can open, and comes back by
 // itself at start-up. A share that needs a user name and password asks for
 // them here, the first time and whenever they stop working.
+//
+// Under the address are the computers and NAS boxes on the network and the
+// folders they share, looked for only while this is open: picking a folder
+// fills in its address, as Browse does on Windows.
 UI.Dialog {
     id: dialog
 
@@ -18,21 +22,30 @@ UI.Dialog {
     property bool busy: false
     property bool login: false
     property string problem
+    // The password is for seeing which folders a computer shares, rather
+    // than for a share itself.
+    property bool browsing: false
+    // Who that computer knows: { computer, user, password, works, server },
+    // so mapping one of its folders (all under server) doesn't ask again.
+    property var known: null
     readonly property var check: FileOps.checkNetworkDrive(addressBox.text)
     readonly property string shareText: dialog.address.toString().length > 0
         ? "\\\\" + decodeURIComponent(dialog.address.toString().replace(/^smb:\/\//, "")).replace(/\//g, "\\")
         : ""
+    readonly property string loginText: browsing ? "\\\\" + browser.computerName : shareText
 
     signal mapped(url address)
 
     title: login ? qsTr("Enter network password") : qsTr("Map network drive")
-    text: login ? qsTr("Type the user name and password for %1.").arg(shareText)
+    text: login ? qsTr("Type the user name and password for %1.").arg(loginText)
                 : qsTr("A shared folder on another computer or a NAS, listed with your drives.")
 
     function startOver() {
         tried = false;
         busy = false;
         login = false;
+        browsing = false;
+        known = null;
         problem = "";
         address = "";
         nameBox.text = "";
@@ -45,6 +58,52 @@ UI.Dialog {
         addressBox.text = "";
         open();
         addressBox.forceActiveFocus();
+        look();
+    }
+
+    // A public network keeps other computers out, and says so instead.
+    function look() {
+        if (publicNote.needed) {
+            browser.stop();
+        } else {
+            browser.start();
+        }
+    }
+
+    function askToBrowse() {
+        if (login) {
+            busy = false;
+            problem = qsTr("The user name or password is not right. Check them and try again.");
+            passwordBox.selectAll();
+            passwordBox.forceActiveFocus();
+            return;
+        }
+        if (known !== null && known.works && known.computer === browser.computer.toString()) {
+            known.works = false;
+            browser.signIn(known.user, known.password);
+            return;
+        }
+        browsing = true;
+        login = true;
+        problem = "";
+        userBox.text = "";
+        passwordBox.text = "";
+        userBox.forceActiveFocus();
+    }
+
+    // Back from the password to the list, with nothing signed in to.
+    function stopBrowsing() {
+        browsing = false;
+        login = false;
+        busy = false;
+        problem = "";
+        browser.out();
+    }
+
+    onClosed: {
+        browser.stop();
+        known = null;
+        passwordBox.text = "";
     }
 
     // A mapped drive that needs its password again.
@@ -75,6 +134,11 @@ UI.Dialog {
             }
             problem = "";
             busy = true;
+            if (browsing) {
+                known = { computer: browser.computer.toString(), user: userBox.text.trim(), password: passwordBox.text, works: false, server: "" };
+                browser.signIn(known.user, known.password);
+                return;
+            }
             FileOps.connectNetworkDrive(address, userBox.text.trim(), passwordBox.text);
             return;
         }
@@ -83,7 +147,9 @@ UI.Dialog {
             addressBox.forceActiveFocus();
             return;
         }
-        const share = FileOps.mapNetworkDrive(addressBox.text);
+        const mine = known !== null && known.server.length > 0 && addressBox.text.trim().toLowerCase().startsWith(known.server);
+        const share = mine ? FileOps.mapNetworkDrive(addressBox.text, known.user, known.password)
+                           : FileOps.mapNetworkDrive(addressBox.text);
         if (share.toString().length > 0 && FileOps.isFolderShare(share)) {
             problem = "";
             address = share;
@@ -178,10 +244,56 @@ UI.Dialog {
         elide: Text.ElideNone
     }
 
+    NetworkBrowser {
+        id: browser
+        Layout.fillWidth: true
+        Layout.topMargin: 6
+        visible: available && !dialog.login && !publicNote.needed
+        enabled: !dialog.busy
+        // Shorter in a short window, so the buttons stay in it.
+        room: Math.max(84, Math.min(164, (dialog.parent?.height ?? 720) - 420))
+        chosen: addressBox.text.trim()
+        onPicked: (address, again) => {
+            dialog.tried = false;
+            dialog.problem = "";
+            addressBox.text = address;
+            if (dialog.known !== null && dialog.known.computer === computer.toString()) {
+                dialog.known.server = address.slice(0, address.lastIndexOf("\\") + 1).toLowerCase();
+            }
+            if (again) {
+                dialog.map();
+            }
+        }
+        onPasswordAsked: dialog.askToBrowse()
+        onFolderStateChanged: {
+            if (folderState !== "done" && folderState !== "failed") {
+                return;
+            }
+            if (dialog.known !== null && dialog.known.computer === computer.toString()) {
+                dialog.known.works = folderState === "done";
+            }
+            if (!dialog.browsing) {
+                return;
+            }
+            dialog.busy = false;
+            if (folderState === "failed") {
+                dialog.problem = folderMessage;
+                return;
+            }
+            dialog.browsing = false;
+            dialog.login = false;
+            dialog.problem = "";
+            passwordBox.text = "";
+            Qt.callLater(focusList);
+        }
+    }
+
     // Names such as nas are looked up by asking the network, which a public
     // one keeps out.
     UI.PublicNetworkNote {
+        id: publicNote
         Layout.fillWidth: true
+        onNeededChanged: if (dialog.visible && !dialog.login) dialog.look()
         visible: needed && !dialog.login
         onChangeAsked: dialog.close()
     }
@@ -225,8 +337,9 @@ UI.Dialog {
     UI.Label {
         Layout.fillWidth: true
         visible: dialog.login
-        text: dialog.busy ? qsTr("Connecting to %1…").arg(dialog.shareText)
+        text: dialog.busy ? qsTr("Connecting to %1…").arg(dialog.loginText)
               : dialog.problem.length > 0 ? dialog.problem
+              : dialog.browsing ? qsTr("Used to see its shared folders, and kept for the one you map.")
               : qsTr("Kept on this PC so the drive connects by itself after a restart.")
         font.pixelSize: UI.Style.px(12)
         color: !dialog.busy && dialog.problem.length > 0 ? UI.Style.danger : UI.Style.inkMuted
@@ -236,8 +349,8 @@ UI.Dialog {
 
     buttons: [
         UI.Button {
-            text: qsTr("Cancel")
-            onClicked: dialog.close()
+            text: dialog.browsing ? qsTr("Back") : qsTr("Cancel")
+            onClicked: dialog.browsing ? dialog.stopBrowsing() : dialog.close()
         },
         UI.Button {
             kind: "primary"

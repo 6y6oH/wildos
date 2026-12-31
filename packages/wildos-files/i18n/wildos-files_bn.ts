@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google যদি বলে যে অ্যাক্সেস ব্লক করা হয়েছে বা কোনো সীমা পূর্ণ হয়েছে, তাহলে এটি আপাতত সাইন-ইন সীমিত করছে। আপনার অ্যাকাউন্টে কোনো সমস্যা নেই। পরে আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>এই সংযোগটি নিরাপদ নয়</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>ব্রাউজারে Nextcloud খুলতে যে ঠিকানা ব্যবহার করেন সেটি লিখুন।</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>আপনার নিজের সার্ভার, অথবা অন্য কেউ আপনার জন্য চালান এমন সার্ভার</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>এই নেটওয়ার্কের সবাইকে বিশ্বাস করলে তবেই সংযোগ করুন।</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>সার্ভারের ঠিকানা</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>আপনার সার্ভার খোঁজা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>তবুও সংযোগ করুন</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>সংযুক্ত করুন</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google আপাতত সাইন-ইন সীমিত করছে। আপনার অ্যাকাউন্টে কোনো সমস্যা নেই। পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>cloud.example.com-এর মতো একটি ঠিকানা লিখুন।</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>%1-এ কোনো Nextcloud নেই। ঠিকানা ও তার পরের ফোল্ডার দেখে নিন, যেমন cloud.example.com/nextcloud।</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1-এ পৌঁছানো যাচ্ছে না। ঠিকানা ঠিক আছে কি না এবং সার্ভার চালু আছে কি না দেখুন।</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>%1-এর সার্টিফিকেট বৈধ নয়, তাই এটি সঠিক সার্ভার কি না নিশ্চিত হওয়া যাচ্ছে না। যিনি এটি চালান তিনি ঠিক করতে পারবেন।</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 https ব্যবহার করে না, তাই একই নেটওয়ার্কের অন্যরা আপনার ফাইল ও সাইন-ইনের তথ্য পড়তে পারে।</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 https ব্যবহার করে না এবং আপনার স্থানীয় নেটওয়ার্কে নেই, তাই এতে সাইন ইন করা হবে না।</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 অন্য সার্ভারের একটি সাইন-ইন পৃষ্ঠা দিয়েছে, তাই সাইন-ইন থামানো হয়েছে। যিনি এটি চালান তাঁর ঠিকানার সেটিংস দেখা উচিত।</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>সার্ভার এই পিসিকে %1 থেকে সাইন আউট করেছে। এটি সরিয়ে আবার যোগ করুন।</translation>
         </message>
     </context>
     <context>
@@ -2059,6 +2127,10 @@
             <source>This folder (%1)</source>
             <translation>এই ফোল্ডার (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>ক্লাউড ড্রাইভ দেখান</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2865,6 +2937,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>নাম (ঐচ্ছিক)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>ব্যবহারকারীর নাম বা পাসওয়ার্ড ঠিক নয়। এগুলো যাচাই করে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>এর শেয়ার করা ফোল্ডারগুলো দেখতে ব্যবহার করা হয়, আর আপনি যেটি ম্যাপ করবেন তার জন্য রাখা হয়।</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
         </message>
     </context>
     <context>
@@ -4017,6 +4101,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 যোগ করা যায়নি। এটি অন্য অ্যাপে খোলা থাকতে পারে বা পড়ার অনুমতি আপনার নেই।</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1-এ শেয়ার করা ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>আপনার নেটওয়ার্কে</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>আবার অনুসন্ধান করুন</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 কোনো ফোল্ডার শেয়ার করছে না।</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>কিছু পাওয়া যায়নি। এর বদলে আপনি উপরে ঠিকানাটি লিখতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>শেয়ার করা ফোল্ডার খোঁজা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>কম্পিউটার ও NAS ডিভাইস খোঁজা হচ্ছে…</translation>
         </message>
     </context>
 </TS>

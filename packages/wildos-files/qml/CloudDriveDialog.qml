@@ -6,36 +6,43 @@ import QtQuick.Templates as T
 import WildOS.Files
 import WildOS.UI as UI
 
-// Add a cloud drive: OneDrive, Google Drive or Dropbox, signed in to in
-// the browser, then a folder in Home that every app can open, listed in the
+// Add a cloud drive: OneDrive, Google Drive, Dropbox or a Nextcloud server,
+// signed in to in the browser, then a folder in Home that every app can open, listed in the
 // sidebar and This computer as File Explorer lists OneDrive. Files stay
 // online until they are opened.
 UI.Dialog {
     id: dialog
 
     property string kind: "onedrive"
-    // "choose", "signin" (waiting for the browser) or "connecting".
+    // "choose", "signin" (waiting for the browser) or "connecting". Nextcloud
+    // asks for its server first: "address", "checking", and "insecure" when
+    // that server has no https.
     property string step: "choose"
     property url signInUrl
     property string problem
 
     signal added(url folder)
 
-    readonly property bool waiting: step !== "choose"
+    readonly property bool waiting: step === "signin" || step === "connecting" || step === "checking"
     // The logo stands to the left of the heading while waiting.
     readonly property int logoRoom: 62
     readonly property string service: CloudDrives.serviceName(kind)
 
-    title: step === "choose" ? qsTr("Add a cloud drive") : step === "signin" ? qsTr("Sign in to %1").arg(service) : qsTr("Opening %1").arg(service)
+    title: step === "choose" ? qsTr("Add a cloud drive")
+        : step === "insecure" ? qsTr("This connection isn't secure")
+        : step === "connecting" ? qsTr("Opening %1").arg(service)
+        : qsTr("Sign in to %1").arg(service)
     text: step === "choose" ? qsTr("Your files show in a folder in Home and stay online until you open them.")
+        : step === "insecure" ? problem
+        : step === "address" || step === "checking" ? qsTr("Type the address you use to open Nextcloud in your browser.")
         : step === "signin" ? qsTr("Sign in and allow access in your browser, then come back here.")
         : qsTr("Your files stay online until you open them.")
     width: Math.min(Math.max(452, Math.ceil(contentNeed) + leftPadding + rightPadding), 600, parent ? parent.width - 48 : 600)
-    leftPadding: waiting ? 24 + logoRoom : 24
+    leftPadding: step !== "choose" ? 24 + logoRoom : 24
 
     CloudLogo {
         parent: dialog.contentItem.parent
-        visible: dialog.waiting
+        visible: dialog.step !== "choose"
         x: 24
         y: 24
         width: 46
@@ -48,6 +55,7 @@ UI.Dialog {
         step = "choose";
         signInUrl = "";
         problem = "";
+        addressBox.text = "";
         open();
         choices.itemAt(0).forceActiveFocus();
     }
@@ -65,8 +73,30 @@ UI.Dialog {
         kind = service;
         problem = "";
         signInUrl = "";
+        if (kind === "nextcloud") {
+            askAddress("");
+            return;
+        }
         step = "signin";
         CloudDrives.add(kind);
+    }
+
+    function askAddress(message) {
+        problem = message;
+        step = "address";
+        addressBox.forceActiveFocus();
+        addressBox.selectAll();
+    }
+
+    function look(insecure) {
+        if (addressBox.text.trim().length === 0) {
+            addressBox.forceActiveFocus();
+            return;
+        }
+        problem = "";
+        signInUrl = "";
+        step = "checking";
+        CloudDrives.add(kind, addressBox.text, insecure);
     }
 
     function moveChoice(service, by) {
@@ -89,12 +119,19 @@ UI.Dialog {
         function onAddProgress(step, url, message, folder) {
             if (step === "browser") {
                 dialog.signInUrl = url;
+                dialog.step = "signin";
+            } else if (step === "insecure") {
+                dialog.problem = message;
+                dialog.step = "insecure";
+                backButton.forceActiveFocus();
             } else if (step === "connecting") {
                 dialog.step = "connecting";
             } else if (step === "done") {
                 dialog.step = "choose";
                 dialog.close();
                 dialog.added(folder);
+            } else if (step === "failed" && dialog.kind === "nextcloud" && dialog.step !== "connecting") {
+                dialog.askAddress(message);
             } else if (step === "failed") {
                 dialog.step = "choose";
                 dialog.problem = message;
@@ -110,7 +147,7 @@ UI.Dialog {
 
         Repeater {
             id: choices
-            model: ["onedrive", "drive", "dropbox"]
+            model: ["onedrive", "drive", "dropbox", "nextcloud"]
 
             delegate: T.AbstractButton {
                 id: choice
@@ -180,7 +217,9 @@ UI.Dialog {
                             id: about
                             width: parent.width
                             text: choice.modelData === "onedrive" ? qsTr("A Microsoft account, personal or from work or school")
-                                : choice.modelData === "drive" ? qsTr("A Google account") : qsTr("A Dropbox account")
+                                : choice.modelData === "drive" ? qsTr("A Google account")
+                                : choice.modelData === "dropbox" ? qsTr("A Dropbox account")
+                                : qsTr("Your own server, or one someone runs for you")
                             size: 12
                             color: UI.Style.inkMuted
                             wrapMode: Text.Wrap
@@ -202,6 +241,39 @@ UI.Dialog {
         }
     }
 
+    UI.Label {
+        Layout.fillWidth: true
+        visible: dialog.step === "insecure"
+        text: qsTr("Connect only if you trust everyone on this network.")
+        font.weight: UI.Style.weightMedium
+        wrapMode: Text.Wrap
+        elide: Text.ElideNone
+    }
+
+    UI.Label {
+        Layout.fillWidth: true
+        Layout.leftMargin: -dialog.logoRoom
+        visible: addressBox.visible
+        text: qsTr("Server address")
+        font.weight: UI.Style.weightMedium
+    }
+
+    UI.TextField {
+        id: addressBox
+        Layout.fillWidth: true
+        Layout.leftMargin: -dialog.logoRoom
+        // Stays where it is while the server is looked for.
+        visible: dialog.step === "address" || dialog.step === "checking"
+        enabled: dialog.step === "address"
+        inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
+        Accessible.name: qsTr("Server address")
+        placeholderText: "cloud.example.com"
+        error: dialog.step === "address" && dialog.problem.length > 0
+        onTextEdited: dialog.problem = ""
+        Keys.onReturnPressed: dialog.look(false)
+        Keys.onEnterPressed: dialog.look(false)
+    }
+
     RowLayout {
         Layout.fillWidth: true
         Layout.leftMargin: -dialog.logoRoom
@@ -214,7 +286,8 @@ UI.Dialog {
 
         UI.Label {
             Layout.fillWidth: true
-            text: dialog.step === "signin" ? qsTr("Waiting for you to sign in…") : qsTr("Connecting your drive…")
+            text: dialog.step === "signin" ? qsTr("Waiting for you to sign in…")
+                : dialog.step === "checking" ? qsTr("Looking for your server…") : qsTr("Connecting your drive…")
             wrapMode: Text.Wrap
             elide: Text.ElideNone
         }
@@ -247,7 +320,8 @@ UI.Dialog {
 
     UI.Label {
         Layout.fillWidth: true
-        visible: dialog.step === "choose" && (dialog.problem.length > 0 || !CloudDrives.canAdd())
+        Layout.leftMargin: dialog.step === "address" ? -dialog.logoRoom : 0
+        visible: dialog.step === "address" ? dialog.problem.length > 0 : dialog.step === "choose" && (dialog.problem.length > 0 || !CloudDrives.canAdd())
         text: dialog.problem.length > 0 ? dialog.problem : qsTr("Cloud drives need rclone, which is not installed on this PC.")
         font.pixelSize: UI.Style.px(12)
         color: UI.Style.danger
@@ -262,8 +336,28 @@ UI.Dialog {
             onClicked: Qt.openUrlExternally(dialog.signInUrl)
         },
         UI.Button {
+            text: qsTr("Connect anyway")
+            visible: dialog.step === "insecure"
+            onClicked: dialog.look(true)
+        },
+        UI.Button {
+            id: backButton
+            kind: "primary"
+            text: qsTr("Back")
+            visible: dialog.step === "insecure"
+            onClicked: dialog.askAddress("")
+        },
+        UI.Button {
             text: qsTr("Cancel")
+            visible: dialog.step !== "insecure"
             onClicked: dialog.close()
+        },
+        UI.Button {
+            kind: "primary"
+            text: qsTr("Connect")
+            visible: dialog.step === "address" || dialog.step === "checking"
+            enabled: dialog.step === "address" && addressBox.text.trim().length > 0
+            onClicked: dialog.look(false)
         }
     ]
 }

@@ -125,6 +125,42 @@
             <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Dacă Google spune că accesul este blocat sau că s-a atins o limită, înseamnă că limitează conectările pentru moment. Contul dvs. nu are nicio problemă. Încercați din nou mai târziu.</translation>
         </message>
+        <message>
+            <source>This connection isn't secure</source>
+            <translation>Această conexiune nu este sigură</translation>
+        </message>
+        <message>
+            <source>Type the address you use to open Nextcloud in your browser.</source>
+            <translation>Scrieți adresa cu care deschideți Nextcloud în browser.</translation>
+        </message>
+        <message>
+            <source>Your own server, or one someone runs for you</source>
+            <translation>Propriul server sau unul pe care îl administrează cineva pentru dvs.</translation>
+        </message>
+        <message>
+            <source>Connect only if you trust everyone on this network.</source>
+            <translation>Conectați-vă doar dacă aveți încredere în toți cei din această rețea.</translation>
+        </message>
+        <message>
+            <source>Server address</source>
+            <translation>Adresa serverului</translation>
+        </message>
+        <message>
+            <source>Looking for your server…</source>
+            <translation>Se caută serverul…</translation>
+        </message>
+        <message>
+            <source>Connect anyway</source>
+            <translation>Conectare oricum</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Conectare</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -199,6 +235,38 @@
         <message>
             <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
             <translation>Google limitează conectările pentru moment. Contul dvs. nu are nicio problemă. Încercați din nou mai târziu.</translation>
+        </message>
+        <message>
+            <source>Type an address such as cloud.example.com.</source>
+            <translation>Scrieți o adresă precum cloud.example.com.</translation>
+        </message>
+        <message>
+            <source>There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.</source>
+            <translation>Nu există niciun Nextcloud la %1. Verificați adresa și folderul de după ea, de exemplu cloud.example.com/nextcloud.</translation>
+        </message>
+        <message>
+            <source>%1 can't be reached. Check the address, and that the server is on.</source>
+            <translation>%1 nu poate fi accesat. Verificați adresa și dacă serverul este pornit.</translation>
+        </message>
+        <message>
+            <source>The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.</source>
+            <translation>Certificatul %1 nu este valid, așa că nu este sigur că este serverul corect. Cine îl administrează poate rezolva problema.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https, so others on the same network could read your files and your sign-in.</source>
+            <translation>%1 nu folosește https, așa că alte persoane din aceeași rețea v-ar putea citi fișierele și datele de conectare.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use https and isn't on your local network, so Files won't sign in to it.</source>
+            <translation>%1 nu folosește https și nu se află în rețeaua locală, așa că nu se va face conectarea.</translation>
+        </message>
+        <message>
+            <source>%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.</source>
+            <translation>%1 a dat o pagină de conectare de pe alt server, așa că procesul s-a oprit. Cine îl administrează ar trebui să verifice setările de adresă.</translation>
+        </message>
+        <message>
+            <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
+            <translation>Serverul a deconectat acest PC de la %1. Eliminați unitatea, apoi adăugați-o din nou.</translation>
         </message>
     </context>
     <context>
@@ -2061,6 +2129,10 @@
             <source>This folder (%1)</source>
             <translation>Acest dosar (%1)</translation>
         </message>
+        <message>
+            <source>Show cloud drives</source>
+            <translation>Afișați unitățile în cloud</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2871,6 +2943,18 @@
         <message>
             <source>Name (optional)</source>
             <translation>Nume (opțional)</translation>
+        </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Numele de utilizator sau parola nu sunt corecte. Verificați-le și încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Used to see its shared folders, and kept for the one you map.</source>
+            <translation>Se folosesc pentru a vedea folderele partajate și se păstrează pentru cel pe care îl conectați.</translation>
+        </message>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
         </message>
     </context>
     <context>
@@ -4031,6 +4115,41 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nu a putut fi adăugat. Este posibil să fie deschis în altă aplicație sau să nu aveți permisiunea de a-l citi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Foldere partajate pe %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>În rețeaua dvs.</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Căutare din nou</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nu partajează niciun folder.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nu s-a găsit nimic. Puteți scrie adresa mai sus.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Se caută foldere partajate…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Se caută computere și dispozitive NAS…</translation>
         </message>
     </context>
 </TS>

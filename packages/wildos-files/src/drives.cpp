@@ -766,6 +766,8 @@ QVariantMap Drives::checkNetworkAddress(const QString &text)
         while (address.startsWith(QLatin1Char('/'))) {
             address.remove(0, 1);
         }
+        // A share's name can have one, which would end an address.
+        address.replace(QLatin1Char('#'), QLatin1String("%23"));
         url = QUrl(QStringLiteral("smb://") + address);
     }
     static const QStringList schemes{QStringLiteral("smb"), QStringLiteral("sftp"), QStringLiteral("webdav"), QStringLiteral("webdavs"),
@@ -805,7 +807,7 @@ QVariantMap Drives::checkNetworkAddress(const QString &text)
     return result;
 }
 
-QUrl Drives::mapNetworkDrive(const QString &text)
+QUrl Drives::mapNetworkDrive(const QString &text, const QString &user, const QString &password)
 {
     const QVariantMap check = checkNetworkAddress(text);
     if (!check.value(QStringLiteral("ok")).toBool()) {
@@ -824,7 +826,7 @@ QUrl Drives::mapNetworkDrive(const QString &text)
         // Asked for now, so its result is told even if Files was already
         // trying it quietly.
         m_quiet.remove(url);
-        connectShare(url);
+        connectShare(url, user, password);
         return url;
     }
     QList<QUrl> urls = networkDrives();

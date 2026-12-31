@@ -3,6 +3,7 @@
 #include "settings.h"
 
 #include <QCoreApplication>
+#include <QDesktopServices>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
@@ -24,6 +25,31 @@
 namespace
 {
 const QString helper = QStringLiteral("/usr/libexec/wildos/cloud-drive");
+const QString nextcloud = QStringLiteral("nextcloud");
+
+// Why a Nextcloud can't be signed in to, for the helper's exit codes of its
+// own, or empty for the ones every service has.
+QString serverProblem(int code, const QString &server)
+{
+    switch (code) {
+    case 17:
+        return QCoreApplication::translate("CloudDrives", "Type an address such as cloud.example.com.");
+    case 18:
+        return QCoreApplication::translate("CloudDrives", "There's no Nextcloud at %1. Check the address, with any folder after it, such as cloud.example.com/nextcloud.").arg(server);
+    case 19:
+        return QCoreApplication::translate("CloudDrives", "%1 can't be reached. Check the address, and that the server is on.").arg(server);
+    case 20:
+        return QCoreApplication::translate("CloudDrives", "The certificate of %1 isn't valid, so Files can't be sure it's the right server. Whoever runs it can fix this.").arg(server);
+    case 21:
+        return QCoreApplication::translate("CloudDrives", "%1 doesn't use https, so others on the same network could read your files and your sign-in.").arg(server);
+    case 22:
+        return QCoreApplication::translate("CloudDrives", "%1 doesn't use https and isn't on your local network, so Files won't sign in to it.").arg(server);
+    case 23:
+        return QCoreApplication::translate("CloudDrives", "%1 gave a sign-in page on another server, so Files stopped. Whoever runs it should check its address settings.").arg(server);
+    default:
+        return {};
+    }
+}
 
 // The words of the page the browser ends on, which the helper fills in.
 QString pageWords(const QString &kind)
@@ -108,6 +134,7 @@ QString logoPath(const QString &kind)
     const QString file = kind == QLatin1String("onedrive") ? QStringLiteral("onedrive")
         : kind == QLatin1String("drive") ? QStringLiteral("google-drive")
         : kind == QLatin1String("dropbox") ? QStringLiteral("dropbox")
+        : kind == QLatin1String("nextcloud") ? QStringLiteral("nextcloud")
         : QString();
     return file.isEmpty() ? QString() : QStringLiteral(WILDOS_FILES_LOGOS "/") + file + QStringLiteral(".png");
 }
@@ -232,6 +259,7 @@ QString CloudDrives::serviceName(const QString &kind) const
     return kind == QLatin1String("onedrive") ? QStringLiteral("OneDrive")
         : kind == QLatin1String("drive") ? QStringLiteral("Google Drive")
         : kind == QLatin1String("dropbox") ? QStringLiteral("Dropbox")
+        : kind == QLatin1String("nextcloud") ? QStringLiteral("Nextcloud")
         : QString();
 }
 
@@ -326,7 +354,8 @@ QProcess *CloudDrives::runHelper(const QStringList &args)
             Q_EMIT failed(QCoreApplication::translate("CloudDrives", "Cloud drives can't be used on this PC right now. Restart it and try again."));
         }
     });
-    if (args.value(0) == QLatin1String("add")) {
+    // Nextcloud's own page says how signing in went.
+    if (args.value(0) == QLatin1String("add") && args.value(1) != nextcloud) {
         QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
         environment.insert(QStringLiteral("WILDOS_CLOUD_PAGE"), pageWords(args.value(1)));
         p->setProcessEnvironment(environment);
@@ -335,24 +364,44 @@ QProcess *CloudDrives::runHelper(const QStringList &args)
     return p;
 }
 
-void CloudDrives::add(const QString &kind)
+void CloudDrives::add(const QString &kind, const QString &address, bool insecure)
 {
-    static const QStringList kinds{QStringLiteral("onedrive"), QStringLiteral("drive"), QStringLiteral("dropbox")};
+    static const QStringList kinds{QStringLiteral("onedrive"), QStringLiteral("drive"), QStringLiteral("dropbox"), nextcloud};
     if (m_add || !kinds.contains(kind)) {
         return;
     }
     m_addFolder.clear();
-    m_add = runHelper({QStringLiteral("add"), kind});
+    m_addServer.clear();
+    QStringList args{QStringLiteral("add"), kind};
+    if (kind == nextcloud) {
+        const QString typed = address.trimmed();
+        m_addServer = typed.mid(typed.contains(QLatin1String("://")) ? typed.indexOf(QLatin1String("://")) + 3 : 0);
+        while (m_addServer.endsWith(QLatin1Char('/'))) {
+            m_addServer.chop(1);
+        }
+        args.append(typed);
+        if (insecure) {
+            args.append(QStringLiteral("--plain"));
+        }
+    }
+    m_add = runHelper(args);
     QProcess *p = m_add;
     Q_EMIT addingChanged();
-    connect(p, &QProcess::readyReadStandardOutput, this, [this, p] {
+    connect(p, &QProcess::readyReadStandardOutput, this, [this, p, kind] {
         while (p->canReadLine()) {
             const QJsonObject o = QJsonDocument::fromJson(p->readLine()).object();
             const QString step = o.value(QStringLiteral("step")).toString();
             if (step == QLatin1String("browser")) {
                 const QUrl url(o.value(QStringLiteral("url")).toString());
-                // Only rclone's own sign-in page on this PC is passed on.
-                if (url.scheme() == QLatin1String("http") && url.host() == QLatin1String("127.0.0.1")) {
+                if (kind == nextcloud) {
+                    // The page is on the server that was typed, which the
+                    // helper has checked; rclone opens its own for the rest.
+                    if (url.isValid() && (url.scheme() == QLatin1String("https") || url.scheme() == QLatin1String("http"))) {
+                        QDesktopServices::openUrl(url);
+                        Q_EMIT addProgress(step, url, QString(), QUrl());
+                    }
+                    // Only rclone's own sign-in page on this PC is passed on.
+                } else if (url.scheme() == QLatin1String("http") && url.host() == QLatin1String("127.0.0.1")) {
                     Q_EMIT addProgress(step, url, QString(), QUrl());
                 }
             } else if (step == QLatin1String("connecting")) {
@@ -381,7 +430,11 @@ void CloudDrives::add(const QString &kind)
             Q_EMIT addProgress(QStringLiteral("done"), QUrl(), QString(), QUrl::fromLocalFile(m_addFolder));
             return;
         }
-        QString message;
+        QString message = status == QProcess::NormalExit ? serverProblem(code, m_addServer) : QString();
+        if (!message.isEmpty()) {
+            Q_EMIT addProgress(code == 21 ? QStringLiteral("insecure") : QStringLiteral("failed"), QUrl(), message, QUrl());
+            return;
+        }
         switch (status == QProcess::NormalExit ? code : -1) {
         case 3:
             message = QCoreApplication::translate("CloudDrives", "Cloud drives need rclone, which is not installed on this PC.");
@@ -455,6 +508,8 @@ void CloudDrives::connectDrive(const QString &remote)
             Q_EMIT mounted(udi(remote), d->folder);
         } else if (status == QProcess::NormalExit && code == 13) {
             Q_EMIT failed(QCoreApplication::translate("CloudDrives", "%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.").arg(name));
+        } else if (status == QProcess::NormalExit && code == 10) {
+            Q_EMIT failed(QCoreApplication::translate("CloudDrives", "The server has signed this PC out of %1. Remove it, then add it again.").arg(name));
         } else {
             Q_EMIT failed(QCoreApplication::translate("CloudDrives", "%1 couldn't connect. Check that you're online and try again.").arg(name));
         }
