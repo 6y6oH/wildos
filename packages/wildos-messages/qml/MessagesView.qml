@@ -16,7 +16,7 @@ Item {
     property real corner: UI.Style.windowRadius
     readonly property bool wide: windowed && targetWidth >= 700
 
-    // "chat", "new" or "settings", and whether it is in front of the list.
+    // "chat", "new", "settings" or "service", and whether it is in front of the list.
     property string pane: "chat"
     property bool inside: false
     property bool details: false
@@ -53,17 +53,20 @@ Item {
         Qt.callLater(chat.focusField);
     }
     function leave(): void {
+        account.end();
         chat.keepDraft();
         chat.closeEmoji();
         viewer.close();
     }
     function back(): void {
+        account.end();
         chat.keepDraft();
         details = false;
         inside = false;
         list.focusSearch();
     }
     function openPane(name: string): void {
+        account.end();
         chat.keepDraft();
         details = false;
         pane = name;
@@ -95,6 +98,14 @@ Item {
         }
         function onSaid(what, about) {
             toast.show(what === "deleted" ? qsTr("Deleted from this PC")
+                : what === "deleted-there" ? qsTr("Deleted")
+                : what === "refused" ? qsTr("Could not send it")
+                : what === "not-fetched" ? qsTr("Could not get it. Check your internet connection")
+                : what === "refused-edit" ? qsTr("This message can no longer be edited")
+                : what === "refused-reaction" ? qsTr("That reaction is not allowed here")
+                : what === "no-microphone" ? qsTr("No microphone was found")
+                : what === "not-recorded" ? qsTr("The recording did not work. Try again")
+                : what === "not-installed" ? qsTr("Could not install it. Try again in a moment")
                 : what === "code" ? qsTr("Copied. It clears in 30 seconds")
                 : what === "copied" ? qsTr("Copied")
                 : what === "unreachable" ? qsTr("Your phone is out of reach")
@@ -109,8 +120,8 @@ Item {
     Keys.onEscapePressed: event => {
         if (viewer.open) {
             viewer.close();
-        } else if (chat.emojiOpen) {
-            chat.closeEmoji();
+        } else if (chat.cancel()) {
+            // The emoji, an answer or an edit went first.
         } else if (view.details) {
             view.details = false;
         } else if (!view.windowed && view.inside) {
@@ -253,10 +264,26 @@ Item {
                     Phone.writeTo(number, name);
                     Qt.callLater(chat.focusField);
                 }
+                onPersonPicked: (service, person, name) => {
+                    list.clearSearch();
+                    view.pane = "chat";
+                    Phone.writeToPerson(service, person, name);
+                    Qt.callLater(chat.focusField);
+                }
+            }
+            ServicePane {
+                id: account
+                anchors.fill: parent
+                visible: view.pane === "service"
+                onBack: view.pane = "settings"
             }
             SettingsPane {
                 anchors.fill: parent
                 visible: view.pane === "settings"
+                onServiceWanted: service => {
+                    account.begin(service);
+                    view.pane = "service";
+                }
                 slim: !view.wide
                 waiting: Phone.unread
                 onBack: view.back()

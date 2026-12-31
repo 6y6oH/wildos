@@ -11,6 +11,7 @@ find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Qml Quick QuickCo
 find_package(KF6DBusAddons REQUIRED)
 find_package(KF6WindowSystem REQUIRED)
 find_package(LayerShellQt REQUIRED)
+find_package(packagekitqt6 REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(ECAL REQUIRED IMPORTED_TARGET libecal-2.0)
 
@@ -32,17 +33,29 @@ qt_add_qml_module(wildos-messages
     SOURCES
         src/calendar.cpp src/calendar.h
         src/datefinder.cpp src/datefinder.h
+        src/emoji.cpp src/emoji.h
+        src/installer.cpp src/installer.h
         src/items.cpp src/items.h
         src/phone.cpp src/phone.h
         src/pictures.cpp src/pictures.h
         src/shell.cpp src/shell.h
+        src/source.h
 )
 
 target_include_directories(wildos-messages PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildos-messages PRIVATE
     Qt6::Widgets Qt6::Gui Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2
-    KF6::DBusAddons KF6::WindowSystem LayerShellQt::Interface PkgConfig::ECAL
+    KF6::DBusAddons KF6::WindowSystem LayerShellQt::Interface PkgConfig::ECAL PK::packagekitqt6
 )
+
+# The messengers someone has connected, kept signed in while the app is closed.
+qt_add_executable(wildos-messages-accounts
+    accounts/main.cpp
+    accounts/accounts.cpp accounts/accounts.h
+    accounts/messenger.cpp accounts/messenger.h
+)
+target_compile_definitions(wildos-messages-accounts PRIVATE QT_NO_KEYWORDS)
+target_link_libraries(wildos-messages-accounts PRIVATE Qt6::Core Qt6::DBus)
 
 if(WILDOS_MESSAGES_TESTS)
     qt_add_executable(messages-datefinder tests/datefinder.cpp src/datefinder.cpp)
@@ -51,8 +64,10 @@ if(WILDOS_MESSAGES_TESTS)
 endif()
 
 install(TARGETS wildos-messages RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+install(TARGETS wildos-messages-accounts RUNTIME DESTINATION libexec/wildos)
 install(FILES data/org.wildos.messages.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
-install(FILES data/org.wildos.messages.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
+install(FILES data/org.wildos.messages.service data/org.wildos.Messages.Accounts.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
+install(FILES data/wildos-messages-accounts.service DESTINATION lib/systemd/user)
 install(FILES data/org.wildos.messages.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 # Also in the Wild OS icon theme (wildos-branding); here too so Messages has
 # its icon under any theme.

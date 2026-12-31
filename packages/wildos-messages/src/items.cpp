@@ -41,6 +41,10 @@ void Items::set(const QList<QVariantMap> &items)
             endRemoveRows();
         }
     }
+    QSet<QString> here;
+    for (const QVariantMap &item : std::as_const(m_items)) {
+        here.insert(idOf(item));
+    }
     for (int i = 0; i < items.size(); ++i) {
         const QString id = idOf(items.at(i));
         if (i < count() && idOf(m_items.at(i)) == id) {
@@ -50,7 +54,7 @@ void Items::set(const QList<QVariantMap> &items)
             }
             continue;
         }
-        const int from = rowOf(id);
+        const int from = here.contains(id) ? rowOf(id) : -1;
         if (from > i) {
             beginMoveRows({}, from, from, {}, i);
             m_items.move(from, i);

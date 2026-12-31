@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="es">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Notas para ti</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Cuenta eliminada</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagen</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Mensaje de voz</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Sticker</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Sticker</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Ubicación</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contacto</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Encuesta</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Llamada</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Archivo</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Mensaje nuevo</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Tu código de inicio de sesión está oculto</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostrar</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Copiar código</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Marcar como leído</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Responder</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Responder a %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Enviar</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mensajes</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>Tu mensaje no se envió</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Reintentar</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>no enviado</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>leído</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>no enviado, no hay conexión</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>no enviado, espera un poco e inténtalo de nuevo</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Más</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Reenviado de %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Reproducir vídeo</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, editado</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Obteniéndola de tu teléfono</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>Tu teléfono no ha respondido. Haz clic para intentarlo de nuevo.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Ya no está en tu teléfono</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Solo en tu teléfono. Haz clic para obtenerlo.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Eliminar</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>En este canal solo escriben los administradores</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>No puedes escribir aquí</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Reaccionar con %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Responder</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Editar</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Guardar</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Eliminar para todos</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Eliminar para mí</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Enviar</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Mensaje de Telegram</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Mensaje de Signal</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Editar mensaje</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emojis, GIF y stickers</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Eliminar grabación</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Grabando, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Grabar un mensaje de voz</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Configuración</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Todo</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>SMS</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Los mensajes aparecerán aquí a medida que lleguen.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Archivados</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Volver a todas las conversaciones</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Desarchivar</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Archivar</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -264,6 +515,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Silenciar</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Activar sonido</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -292,6 +554,130 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Sticker</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Sticker</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Mensaje de voz</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Ubicación</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Contacto: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contacto</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Encuesta: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Encuesta</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Llamada</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Un mensaje que esta aplicación aún no puede mostrar</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Tú</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Alguien</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>Se ha unido: %1</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>Ha salido: %1</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Se ha unido a Telegram</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>Mensaje fijado (%1)</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>Grupo modificado (%1)</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln suscriptor</numerusform>
+                <numerusform>%Ln suscriptores</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Canal</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln miembro</numerusform>
+                <numerusform>%Ln miembros</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Escribiendo</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 está escribiendo</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln persona está escribiendo</numerusform>
+                <numerusform>%Ln personas están escribiendo</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>En línea</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Última vez %1</translation>
         </message>
     </context>
     <context>
@@ -340,6 +726,38 @@
             <source>Could not add it to your calendar</source>
             <translation>No se pudo añadir a tu calendario</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Eliminado</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>No se pudo enviar</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>No se pudo obtener. Comprueba tu conexión a Internet</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>No se pudo instalar. Inténtalo de nuevo en un momento</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Este mensaje ya no se puede editar</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Esa reacción no está permitida aquí</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>No se encontró ningún micrófono</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>No se pudo grabar. Inténtalo de nuevo</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -385,16 +803,294 @@
             <source>File</source>
             <translation>Archivo</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Qué añadir</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emojis</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Stickers</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>Buscar GIF</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Buscar emojis</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Sticker</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>No se pudo obtener. Comprueba tu conexión a Internet</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>No se encontró nada</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Los paquetes de stickers que añadas en Telegram aparecen aquí</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Usados recientemente</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Tú</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Mensaje eliminado</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Eso no parece un número de teléfono. Empieza con + y el código de país.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>No hay ninguna cuenta de %1 con ese número. Crea una primero en la aplicación de tu teléfono.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 ha bloqueado ese número.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>El código no es correcto.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Ese código es demasiado antiguo. Pide uno nuevo.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>La contraseña no es correcta.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Demasiados intentos. %1 te pide que esperes un poco.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>Sin conexión con %1. Comprueba tu conexión a Internet.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 no lo ha aceptado. Inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 en Mensajes</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Escanea esto con tu teléfono</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Tu número de teléfono</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Escribe el código</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Tu contraseña</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 está conectado</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Termina esto en tu teléfono</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Sesión cerrada</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 no funciona en este momento</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>Conectando con %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>Tus chats de %1, junto a tus SMS. Llegan directamente de %1, así que no hace falta que tu teléfono esté cerca.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>Obteniendo lo necesario</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>En Telegram, abre Ajustes, Dispositivos y luego Vincular dispositivo de escritorio.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>En Signal, abre Ajustes, Dispositivos vinculados y luego vincula un dispositivo nuevo.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>El de tu cuenta de %1, con el código de país.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram lo ha enviado a la aplicación en tus otros dispositivos.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram está llamando al %1 para decírtelo.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram lo ha enviado al %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>Tu cuenta tiene una segunda contraseña. Pista: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>Tu cuenta tiene una segunda contraseña.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Tus chats ya están llegando.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>%1 pide algo que esta aplicación no puede hacer. Ábrelo en tu teléfono e inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Tus chats ya no están en este equipo. Siguen en tu teléfono.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Inténtalo de nuevo después de la próxima actualización.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Código para escanear con tu teléfono</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Código</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contraseña</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Número de teléfono</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Un momento</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Siguiente</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Instalar</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Volver a conectar</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Usar mi número de teléfono</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Escanear un código</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Enviar otro código</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Sí, desconectar</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Desconectar</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Se cerrará la sesión aquí y se eliminarán los chats de este equipo. Seguirán en tu teléfono.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Mensajes es una aplicación no oficial que usa la API de Telegram. Para las llamadas hace falta la aplicación de Telegram.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Mensajes no es un producto de Signal. Para las llamadas hace falta la aplicación de Signal.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>Tu teléfono está preparando tus chats. Mantén Signal abierto en él hasta que empiecen a llegar.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Los mensajes nuevos aparecen aquí. Los antiguos no se han transferido. Para intentarlo de nuevo, desconecta y vuelve a conectar.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Los mensajes nuevos aparecen aquí. Para tener los antiguos, desconecta, vuelve a conectar y elige en el teléfono transferir tus mensajes.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Si el teléfono te pregunta por tus mensajes, elige transferirlos.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Tus chats ya están aquí. Las imágenes más antiguas llegan de tu teléfono cuando las miras.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Configuración</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Teléfono</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -476,6 +1172,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>Para los SMS anteriores hace falta el Wild OS Link más reciente en el teléfono, con permiso para leerlos.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Cuentas</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>No conectado</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Conectando</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Sesión iniciada</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>Esperando a Internet</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Administrar</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Conectar</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Patrocinado</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reproducir</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Posición</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Activar sonido</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Silenciar</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volumen</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -521,6 +1283,33 @@
         <message>
             <source>Close</source>
             <translation>Cerrar</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>No se pudo obtener esta imagen</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Obteniendo</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>No se pudo obtener este vídeo</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Guardar</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Reproducir mensaje de voz</translation>
         </message>
     </context>
 </TS>

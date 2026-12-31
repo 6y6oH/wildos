@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hu">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Jegyzetek magamnak</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Törölt fiók</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kép</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Videó</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Hangüzenet</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Matrica</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Matrica</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Hely</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Névjegy</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Szavazás</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Hívás</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fájl</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Új üzenet</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>A bejelentkezési kód rejtve van</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Megjelenítés</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kód másolása</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Megjelölés olvasottként</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Válasz</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Válasz neki: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Küldés</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Üzenetek</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>Az üzenet nem lett elküldve</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Újra</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>nincs elküldve</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>elolvasva</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>nincs elküldve, nincs kapcsolat</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>nincs elküldve, várjon egy kicsit, és próbálja újra</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Továbbiak</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Továbbítva innen: %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Videó lejátszása</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, szerkesztve</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Lekérés a telefonról</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>A telefonja nem válaszolt. Kattintson az újrapróbáláshoz.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Már nincs a telefonján</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Csak a telefonján. Kattintson a lekéréshez.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Törlés</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>Ebbe a csatornába csak az adminisztrátorai írhatnak</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Ide nem írhat</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Reagálás: %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Válasz</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Szerkesztés</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Mentés</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Törlés mindenkinél</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Törlés nálam</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Küldés</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Telegram-üzenet</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Signal-üzenet</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Üzenet szerkesztése</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emodzsik, GIF-ek és matricák</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Felvétel törlése</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Felvétel, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Hangüzenet felvétele</translation>
         </message>
     </context>
     <context>
@@ -225,13 +448,40 @@
             <source>Settings</source>
             <translation>Beállítások</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Mind</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>SMS-ek</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Az üzenetek érkezésükkor itt jelennek meg.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Archivált</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Vissza az összes beszélgetéshez</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Kivétel az archívumból</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Archiválás</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
         <message numerus="yes">
             <source>%n unread</source>
             <translation>
-                <numerusform>%n olvasatlan</numerusform>
                 <numerusform>%n olvasatlan</numerusform>
             </translation>
         </message>
@@ -264,6 +514,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Némítás</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Némítás feloldása</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -292,6 +553,127 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Matrica</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Matrica</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Videó</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Hangüzenet</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Hely</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Névjegy: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Névjegy</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Szavazás: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Szavazás</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Hívás</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Ezt az üzenetet az alkalmazás még nem tudja megjeleníteni</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Ön</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Valaki</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>%1 csatlakozott</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>%1 kilépett</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Csatlakozott a Telegramhoz</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>%1 kitűzött egy üzenetet</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>%1 módosította a csoportot</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln feliratkozó</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Csatorna</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln tag</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Éppen ír</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 éppen ír</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln személy éppen ír</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>Elérhető</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Utoljára elérhető: %1</translation>
         </message>
     </context>
     <context>
@@ -340,6 +722,38 @@
             <source>Could not add it to your calendar</source>
             <translation>Nem sikerült hozzáadni a naptárhoz</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Törölve</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>Nem sikerült elküldeni</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Nem sikerült lekérni. Ellenőrizze az internetkapcsolatot</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>Nem sikerült telepíteni. Próbálja újra egy kis idő múlva</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Ez az üzenet már nem szerkeszthető</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Ez a reakció itt nem engedélyezett</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>Nem található mikrofon</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>A felvétel nem sikerült. Próbálja újra</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -385,16 +799,294 @@
             <source>File</source>
             <translation>Fájl</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Videó</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Mit szeretne hozzáadni</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emodzsik</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF-ek</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Matricák</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>GIF-ek keresése</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Emodzsik keresése</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Matrica</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Nem sikerült lekérni. Ellenőrizze az internetkapcsolatot</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nincs találat</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>A Telegramban hozzáadott matricacsomagok itt jelennek meg</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Legutóbb használt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Ön</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Törölt üzenet</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Ez nem tűnik telefonszámnak. Kezdje a + jellel és az országkóddal.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>Ezzel a számmal nincs %1-fiók. Először hozzon létre egyet a telefonján lévő alkalmazásban.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>A %1 letiltotta ezt a számot.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>Ez nem a helyes kód.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Ez a kód már lejárt. Kérjen újat.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>Ez nem a helyes jelszó.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Túl sok próbálkozás. A %1 azt kéri, várjon egy kicsit.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>Nincs kapcsolat a következővel: %1. Ellenőrizze az internetkapcsolatot.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>A %1 ezt nem fogadta el. Próbálja újra.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 az Üzenetek alkalmazásban</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Olvassa be ezt a telefonjával</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Telefonszám</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Adja meg a kódot</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Jelszó</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>A %1 csatlakoztatva van</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Fejezze be a telefonján</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Kijelentkezve</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>A %1 most nem működik</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>Csatlakozás: %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>A %1-csevegései az SMS-ek mellett. Közvetlenül a %1 szolgáltatásból érkeznek, ezért a telefonnak nem kell a közelben lennie.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>A szükséges összetevők letöltése</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>A Telegramban nyissa meg a Beállítások, Eszközök, majd az Asztali eszköz társítása lehetőséget.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>A Signalban nyissa meg a Beállítások, Társított eszközök lehetőséget, majd társítson egy új eszközt.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>A %1-fiókjához tartozó szám, országkóddal.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>A Telegram a többi eszközén lévő alkalmazásba küldte el.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>A Telegram hívja ezt a számot, és bemondja a kódot: %1.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>A Telegram erre a számra küldte: %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>A fióknak van egy második jelszava. Tipp: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>A fióknak van egy második jelszava.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>A csevegései most érkeznek.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>A %1 olyasmit kér, amire ez az alkalmazás nem képes. Nyissa meg a telefonján, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>A csevegései törlődtek erről a számítógépről. A telefonján továbbra is megvannak.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Próbálja újra a következő frissítés után.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>A telefonnal beolvasandó kód</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Kód</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Jelszó</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Telefonszám</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Egy pillanat</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Tovább</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Telepítés</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Újracsatlakozás</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Inkább a telefonszámomat használom</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Inkább kódot olvasok be</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Másik kód küldése</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Igen, leválasztás</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Leválasztás</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Ez itt kijelentkezteti, és törli a csevegéseket erről a számítógépről. A telefonján megmaradnak.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Az Üzenetek egy nem hivatalos alkalmazás, amely a Telegram API-t használja. A hívásokhoz a Telegram saját alkalmazása kell.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Az Üzenetek alkalmazást nem a Signal készíti. A hívásokhoz a Signal saját alkalmazása kell.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>A telefon előkészíti a csevegéseket. Hagyja rajta nyitva a Signalt, amíg el nem kezdenek megérkezni.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Az új üzenetek itt jelennek meg. A régebbiek nem jöttek át. Az újrapróbáláshoz bontsa a kapcsolatot, és csatlakozzon újra.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Az új üzenetek itt jelennek meg. A régebbiekhez bontsa a kapcsolatot, csatlakozzon újra, és a telefonon válassza az üzenetek átvitelét.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Ha a telefon az üzeneteiről kérdez, válassza az átvitelüket.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>A csevegései itt vannak. A régebbi képek a telefonjáról érkeznek, amikor megnézi őket.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Beállítások</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Telefon</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -476,6 +1168,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>A korábbi SMS-ekhez a legújabb Wild OS Link kell a telefonon, olvasási engedéllyel.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Fiókok</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nincs csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Csatlakozás</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Bejelentkezve</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>Várakozás az internetre</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Kezelés</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Csatlakoztatás</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Szponzorált</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Szüneteltetés</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Lejátszás</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Pozíció</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Némítás feloldása</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Némítás</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Hangerő</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -521,6 +1279,33 @@
         <message>
             <source>Close</source>
             <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>Nem sikerült lekérni ezt a képet</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Lekérés</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>Nem sikerült lekérni ezt a videót</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Mentés</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Szüneteltetés</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Hangüzenet lejátszása</translation>
         </message>
     </context>
 </TS>

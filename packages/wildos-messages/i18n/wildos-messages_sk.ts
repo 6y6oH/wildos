@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sk">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Poznámky pre seba</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Odstránený účet</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obrázok</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Hlasová správa</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Nálepka</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Nálepka</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Poloha</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Anketa</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Hovor</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Súbor</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nová správa</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Váš prihlasovací kód je skrytý</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Zobraziť</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopírovať kód</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Označiť ako prečítané</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Odpovedať</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Odpovedať: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Odoslať</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Správy</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>Vaša správa sa neodoslala</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Skúsiť znova</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>neodoslané</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>prečítané</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>neodoslané, chýba pripojenie</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>neodoslané, chvíľu počkajte a skúste to znova</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Viac</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Preposlané od %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Prehrať video</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, upravené</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Získava sa z telefónu</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>Telefón neodpovedal. Kliknutím to skúsite znova.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Už nie je vo vašom telefóne</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Len vo vašom telefóne. Kliknutím získate.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Odstrániť</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>Do tohto kanála píšu iba správcovia</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Sem nemôžete písať</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Reagovať s %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Odpovedať</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Upraviť</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložiť</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Odstrániť pre všetkých</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Odstrániť pre mňa</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Odoslať</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Správa z Telegramu</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Správa zo Signalu</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Úprava správy</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emoji, GIFy a nálepky</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Odstrániť nahrávku</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Nahrávanie, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Nahrať hlasovú správu</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Nastavenia</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Všetky</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>SMS</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Správy sa tu zobrazia, keď prídu.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Archivované</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Späť na všetky konverzácie</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Vrátiť z archívu</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Archivovať</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -265,6 +516,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Stlmiť</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Zrušiť stlmenie</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -293,6 +555,133 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Nálepka</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Nálepka</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Hlasová správa</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Poloha</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Kontakt: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Anketa: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Anketa</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Hovor</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Správa, ktorú táto aplikácia zatiaľ nevie zobraziť</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Vy</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Niekto</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>%1: vstup do skupiny</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>%1: odchod zo skupiny</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Už je v Telegrame</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>%1: pripnutie správy</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>%1: zmena v skupine</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln odberateľ</numerusform>
+                <numerusform>%Ln odberatelia</numerusform>
+                <numerusform>%Ln odberateľov</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Kanál</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln člen</numerusform>
+                <numerusform>%Ln členovia</numerusform>
+                <numerusform>%Ln členov</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Píše</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 píše</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln osoba píše</numerusform>
+                <numerusform>%Ln osoby píšu</numerusform>
+                <numerusform>%Ln osôb píše</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>Online</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Naposledy online %1</translation>
         </message>
     </context>
     <context>
@@ -341,6 +730,38 @@
             <source>Could not add it to your calendar</source>
             <translation>Nepodarilo sa pridať do kalendára</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Odstránené</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>Nepodarilo sa odoslať</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Nepodarilo sa získať. Skontrolujte internetové pripojenie</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>Nepodarilo sa nainštalovať. Skúste to znova o chvíľu</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Túto správu už nemožno upraviť</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Táto reakcia tu nie je povolená</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>Nenašiel sa žiadny mikrofón</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>Nahrávanie sa nepodarilo. Skúste to znova</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -386,16 +807,294 @@
             <source>File</source>
             <translation>Súbor</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Čo pridať</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emoji</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIFy</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Nálepky</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>Hľadať GIFy</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Hľadať emoji</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Nálepka</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Nepodarilo sa získať. Skontrolujte internetové pripojenie</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Nič sa nenašlo</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Tu sa zobrazujú balíky nálepiek, ktoré pridáte v Telegrame</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Naposledy použité</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Vy</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Odstránená správa</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Toto nevyzerá ako telefónne číslo. Začnite znakom + a predvoľbou krajiny.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>S týmto číslom neexistuje účet %1. Najprv si ho vytvorte v aplikácii v telefóne.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 toto číslo blokuje.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>Kód nie je správny.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Tento kód je príliš starý. Vyžiadajte si nový.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>Heslo nie je správne.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Príliš veľa pokusov. %1 žiada, aby ste chvíľu počkali.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>Chýba pripojenie k službe %1. Skontrolujte internet.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 to neprijal. Skúste to znova.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 v Správach</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Naskenujte telefónom</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Vaše telefónne číslo</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Zadajte kód</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Vaše heslo</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 je pripojený</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Dokončite to v telefóne</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Odhlásené</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 momentálne nefunguje</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>Pripája sa k službe %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>Vaše čety zo služby %1 vedľa vašich SMS. Prichádzajú priamo zo služby %1, takže telefón nemusí byť nablízku.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>Získava sa, čo je potrebné</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>V Telegrame otvorte Nastavenia, Zariadenia a potom prepojte počítač.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>V Signali otvorte Nastavenia, Pripojené zariadenia a potom prepojte nové zariadenie.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>Číslo vášho účtu %1 aj s predvoľbou krajiny.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram poslal kód do aplikácie vo vašich ostatných zariadeniach.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram volá na číslo %1, aby vám oznámil kód.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram poslal kód na číslo %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>Váš účet má druhé heslo. Pomôcka: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>Váš účet má druhé heslo.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Vaše čety práve prichádzajú.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>%1 vyžaduje niečo, čo táto aplikácia nedokáže. Otvorte ho v telefóne a potom to skúste znova.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Vaše čety už v tomto počítači nie sú. V telefóne zostali.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Skúste to znova po ďalšej aktualizácii.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Kód na naskenovanie telefónom</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Kód</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Heslo</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Telefónne číslo</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Okamih</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Ďalej</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Inštalovať</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Znova pripojiť</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Použiť radšej telefónne číslo</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Naskenovať radšej kód</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Poslať iný kód</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Áno, odpojiť</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Odpojiť</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Týmto sa tu odhlásite a čety sa odstránia z tohto počítača. V telefóne zostanú.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Správy sú neoficiálna aplikácia, ktorá používa rozhranie API Telegramu. Na hovory je potrebná vlastná aplikácia Telegramu.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Aplikáciu Správy nevytvoril Signal. Na hovory je potrebná vlastná aplikácia Signalu.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>Telefón pripravuje vaše čety. Nechajte na ňom Signal otvorený, kým nezačnú prichádzať.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Nové správy sa zobrazujú tu. Staršie sa nepreniesli. Ak to chcete skúsiť znova, odpojte sa a znova sa pripojte.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Nové správy sa zobrazujú tu. Ak chcete aj staršie, odpojte sa, znova sa pripojte a v telefóne vyberte prenos správ.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Ak sa telefón opýta na vaše správy, vyberte ich prenos.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Vaše čety sú tu. Staršie obrázky prichádzajú z telefónu, keď si ich prezeráte.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Nastavenia</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Telefón</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -477,6 +1176,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>Staršie SMS vyžadujú najnovší Wild OS Link v telefóne s povolením na ich čítanie.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Účty</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nepripojené</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Pripája sa</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Prihlásené</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>Čaká sa na internet</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Spravovať</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pripojiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Sponzorované</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastaviť</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Prehrať</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Pozícia</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Zrušiť stlmenie</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Stlmiť</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Hlasitosť</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -522,6 +1287,33 @@
         <message>
             <source>Close</source>
             <translation>Zavrieť</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>Tento obrázok sa nepodarilo získať</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Získava sa</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>Toto video sa nepodarilo získať</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastaviť</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Prehrať hlasovú správu</translation>
         </message>
     </context>
 </TS>

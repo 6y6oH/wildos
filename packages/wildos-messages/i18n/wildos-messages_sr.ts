@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sr">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Белешке за себе</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Избрисан налог</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Слика</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Видео</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Гласовна порука</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Налепница</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Налепница</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Локација</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Контакт</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Анкета</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Позив</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Датотека</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Нова порука</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Ваш код за пријаву је сакривен</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Отвори</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Прикажи</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Копирај код</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Означи као прочитано</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Одговори</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Одговор за: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Пошаљи</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Поруке</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>Ваша порука није послата</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Покушај поново</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>није послато</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>прочитано</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>није послато, нема везе</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>није послато, сачекајте мало и покушајте поново</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Још</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Прослеђено од: %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Пусти видео</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, измењено</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Преузимање са телефона</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>Телефон није одговорио. Кликните да покушате поново.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Више није на вашем телефону</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Само на вашем телефону. Кликните за преузимање.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Избриши</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>На овом каналу пишу само администратори</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Не можете да пишете овде</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Реагуј са %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Одговори</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Уреди</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сачувај</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Избриши за све</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Избриши за мене</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Пошаљи</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Telegram порука</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Signal порука</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Уређивање поруке</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Емоџији, GIF-ови и налепнице</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Избриши снимак</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Снимање, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Сними гласовну поруку</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Подешавања</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Све</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>SMS</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Појављују се овде како стижу.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Архивирано</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Назад на све разговоре</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Врати из архиве</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Архивирај</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -265,6 +516,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Искључи звук</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Укључи звук</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -293,6 +555,133 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Налепница</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Налепница</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Видео</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Гласовна порука</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Локација</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Контакт: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Контакт</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Анкета: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Анкета</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Позив</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Порука коју ова апликација још не може да прикаже</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Ви</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Неко</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>Нови члан групе: %1</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>Напуштање групе: %1</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Сада користи Telegram</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>%1: порука је закачена</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>%1: група је измењена</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln пратилац</numerusform>
+                <numerusform>%Ln пратиоца</numerusform>
+                <numerusform>%Ln пратилаца</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Канал</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln члан</numerusform>
+                <numerusform>%Ln члана</numerusform>
+                <numerusform>%Ln чланова</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Пише</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 пише</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln особа пише</numerusform>
+                <numerusform>%Ln особе пишу</numerusform>
+                <numerusform>%Ln особа пише</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>На мрежи</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Последњи пут на мрежи: %1</translation>
         </message>
     </context>
     <context>
@@ -341,6 +730,38 @@
             <source>Could not add it to your calendar</source>
             <translation>Додавање у календар није успело</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Избрисано</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>Слање није успело</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Преузимање није успело. Проверите интернет везу</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>Инсталирање није успело. Покушајте поново за који тренутак</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Ова порука више не може да се уређује</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Та реакција овде није дозвољена</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>Није пронађен ниједан микрофон</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>Снимање није успело. Покушајте поново</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -386,16 +807,294 @@
             <source>File</source>
             <translation>Датотека</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Видео</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Шта желите да додате</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Емоџији</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF-ови</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Налепнице</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>Претражи GIF-ове</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Претражи емоџије</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Налепница</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Преузимање није успело. Проверите интернет везу</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Ништа није пронађено</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Овде се приказују пакети налепница које додате у апликацији Telegram</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Недавно коришћено</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Ви</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Избрисана порука</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Ово не изгледа као број телефона. Почните знаком + и позивним бројем земље.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>Не постоји %1 налог са тим бројем. Прво га отворите у апликацији на телефону.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 је блокирао тај број.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>То није исправан код.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Тај код је застарео. Затражите нови.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>То није исправна лозинка.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Превише покушаја. %1 тражи да сачекате неко време.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>Нема везе са услугом %1. Проверите интернет.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 то није прихватио. Покушајте поново.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 у апликацији Поруке</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Скенирајте ово телефоном</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Ваш број телефона</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Унесите код</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Ваша лозинка</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 је повезан</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Довршите ово на телефону</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Одјављени сте</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 тренутно не ради</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>Повезивање са услугом %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>Ваша %1 ћаскања, поред SMS порука. Стижу директно са услуге %1, па телефон не мора да буде у близини.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>Преузимање потребних делова</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>У апликацији Telegram отворите Подешавања, Уређаји, па додирните Повежи рачунар.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>У апликацији Signal отворите Подешавања, Повезани уређаји, па повежите нови уређај.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>Број вашег %1 налога, са позивним бројем земље.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram га је послао у апликацију на вашим другим уређајима.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram зове %1 да вам га саопшти.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram га је послао на %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>Ваш налог има другу лозинку. Подсетник: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>Ваш налог има другу лозинку.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Ваша ћаскања управо стижу.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>Тражи се нешто што ова апликација не може да уради. Отворите %1 на телефону, па покушајте поново.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Ваша ћаскања су уклоњена са овог рачунара. И даље су на телефону.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Покушајте поново после следећег ажурирања.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Код за скенирање телефоном</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Код</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Лозинка</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Број телефона</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Само тренутак</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Даље</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Инсталирај</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Повежи поново</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Користи број телефона</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Скенирај код</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Пошаљи други код</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Да, прекини везу</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Прекини везу</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Ово вас одјављује овде и брише ћаскања са овог рачунара. Она остају на телефону.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Поруке су незванична апликација која користи Telegram API. За позиве је потребна званична апликација Telegram.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Апликацију Поруке није направио Signal. За позиве је потребна званична апликација Signal.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>Телефон припрема ваша ћаскања. Држите Signal отворен на њему док не почну да стижу.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Нове поруке се појављују овде. Старије нису пренете. Да бисте покушали поново, прекините везу и повежите се поново.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Нове поруке се појављују овде. За старије прекините везу, повежите се поново и на телефону изаберите пренос порука.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Ако телефон пита за ваше поруке, изаберите њихов пренос.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Ваша ћаскања су овде. Старије слике стижу са телефона док их гледате.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Подешавања</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Телефон</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -477,6 +1176,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>За старије SMS поруке потребан је најновији Wild OS Link на телефону са дозволом да их чита.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Налози</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Није повезано</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Повезивање</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Пријављени сте</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>Чека се интернет</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Управљај</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Повежи</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Спонзорисано</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Отвори</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Паузирај</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Пусти</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Позиција</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Укључи звук</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Искључи звук</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Јачина звука</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -522,6 +1287,33 @@
         <message>
             <source>Close</source>
             <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>Преузимање ове слике није успело</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Преузимање</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>Преузимање овог видео снимка није успело</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Сачувај</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Паузирај</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Пусти гласовну поруку</translation>
         </message>
     </context>
 </TS>

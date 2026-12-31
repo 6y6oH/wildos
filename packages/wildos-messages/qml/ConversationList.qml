@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Controls.Basic
+import QtQuick.Templates as T
 import WildOS.UI as UI
 
 // Search, the conversations, and the phone they are on.
@@ -45,11 +46,10 @@ Item {
             hits = found;
         });
         const some = [];
-        for (let i = 0; i < Phone.conversations.count; ++i) {
-            const c = Phone.conversations.at(i);
+        for (const c of Phone.everyConversation()) {
             const numbers = (c.numbers ?? []).join(", ");
             if (c.name.toLowerCase().includes(words.toLowerCase()) || numbers.replace(/ /g, "").includes(words.replace(/ /g, ""))) {
-                some.push({ conversation: c.id, name: c.name, detail: numbers, group: c.group, person: true });
+                some.push({ conversation: c.id, name: c.name, detail: numbers, group: c.group, person: true, service: c.service });
             }
         }
         people = some;
@@ -101,6 +101,68 @@ Item {
         }
     }
 
+    // Which of them to show, once there is more than the phone's texts.
+    Row {
+        id: filters
+        readonly property bool shown: Phone.mixed
+        anchors.top: top.bottom
+        x: 12
+        height: shown ? 40 : 0
+        visible: shown
+        spacing: 2
+        Repeater {
+            model: [{ id: "all", title: qsTr("All") }, { id: "sms", title: qsTr("Texts") }].concat(Phone.services.filter(s => s.connected))
+            delegate: T.AbstractButton {
+                id: choice
+                required property var modelData
+                readonly property bool on: Phone.filter === modelData.id
+                height: 32
+                width: Math.max(38, modelData.id === "all" ? word.implicitWidth + 26 : 38)
+                hoverEnabled: true
+                Accessible.role: Accessible.RadioButton
+                Accessible.name: modelData.title
+                Accessible.checked: on
+                onClicked: {
+                    Phone.filter = modelData.id;
+                    list.toTop();
+                    list.look();
+                }
+                background: Rectangle {
+                    radius: 8
+                    color: choice.on ? UI.Style.surfaceSelected : choice.down ? UI.Style.surfaceSubtlePressed : choice.hovered ? UI.Style.surfaceSubtleHover : UI.Style.surfaceSubtleHoverClear
+                    Behavior on color { ColorAnimation { duration: UI.Style.rowHoverDuration } }
+                    UI.FocusRing { visible: choice.visualFocus }
+                }
+                contentItem: Item {
+                    UI.Label {
+                        id: word
+                        visible: choice.modelData.id === "all"
+                        anchors.centerIn: parent
+                        text: choice.modelData.title
+                        size: 13
+                        color: choice.on ? UI.Style.ink : UI.Style.inkMuted
+                    }
+                    UI.Icon {
+                        visible: choice.modelData.id === "sms"
+                        anchors.centerIn: parent
+                        name: "phone"
+                        size: 16
+                        strokeWidth: 1.7
+                        color: choice.on ? UI.Style.ink : UI.Style.inkMuted
+                    }
+                    ServiceLogo {
+                        anchors.centerIn: parent
+                        service: choice.modelData.id
+                    }
+                }
+                UI.LazyTooltip {
+                    shown: choice.hovered && text.length > 0
+                    text: choice.modelData.id === "all" ? "" : choice.modelData.title
+                }
+            }
+        }
+    }
+
     component Empty: Column {
         id: empty
         property string title
@@ -139,7 +201,7 @@ Item {
     ListView {
         id: rows
         visible: !list.searching
-        anchors.top: top.bottom
+        anchors.top: filters.bottom
         anchors.bottom: foot.top
         x: 8
         width: parent.width - 16
@@ -149,6 +211,58 @@ Item {
         keyNavigationEnabled: true
         activeFocusOnTab: true
         reuseItems: true
+        // The way to the archived ones, and back.
+        header: T.AbstractButton {
+            id: archive
+            readonly property int count: Phone.archive.count ?? 0
+            width: rows.width
+            height: visible ? 44 : 0
+            visible: count > 0
+            leftPadding: 10
+            rightPadding: 10
+            hoverEnabled: true
+            // A click must not hand the first row the focus.
+            focusPolicy: Qt.TabFocus
+            text: qsTr("Archived")
+            Accessible.name: Phone.inArchive ? qsTr("Back to all conversations") : text + ", " + count
+            onClicked: {
+                Phone.inArchive = !Phone.inArchive;
+                list.toTop();
+            }
+            Keys.onReturnPressed: clicked()
+            Keys.onEnterPressed: clicked()
+            background: Rectangle {
+                radius: 10
+                color: archive.down ? UI.Style.surfaceSubtlePressed : archive.hovered ? UI.Style.surfaceSubtleHover : UI.Style.surfaceSubtleHoverClear
+                Behavior on color { ColorAnimation { duration: UI.Style.rowHoverDuration } }
+                UI.FocusRing { visible: archive.visualFocus }
+            }
+            contentItem: Item {
+                UI.Icon {
+                    x: 12
+                    anchors.verticalCenter: parent.verticalCenter
+                    name: Phone.inArchive ? "back" : "box"
+                    size: 18
+                    strokeWidth: 1.7
+                    color: UI.Style.inkMuted
+                }
+                UI.Label {
+                    x: 54
+                    width: parent.width - x - 40
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: archive.text
+                    font.weight: Phone.inArchive ? UI.Style.weightSemiBold : UI.Style.weightMedium
+                }
+                UI.Label {
+                    anchors.right: parent.right
+                    anchors.verticalCenter: parent.verticalCenter
+                    visible: !Phone.inArchive
+                    text: archive.count
+                    size: 12
+                    color: Look.sub
+                }
+            }
+        }
         ScrollBar.vertical: UI.ScrollBar {}
         // A conversation with something new glides up to its place.
         move: Transition {
@@ -165,9 +279,12 @@ Item {
             required property var entry
             width: rows.width
             name: entry.name
-            detail: entry.draft && !(current && list.wide) ? qsTr("Draft: %1").arg(entry.draft.replace(/\s+/g, " ")) : Look.preview(entry.last)
+            busy: (entry.typing ?? []).length > 0
+            photo: entry.photo ?? ""
+            detail: busy ? Look.writing(entry) : entry.draft && !(current && list.wide) ? qsTr("Draft: %1").arg(entry.draft.replace(/\s+/g, " ")) : Look.preview(entry.last)
             time: Look.shortTime(entry.time)
             group: entry.group === true
+            service: entry.service ?? ""
             pinned: entry.pinned === true
             muted: entry.muted === true
             unread: entry.unread ?? 0
@@ -183,10 +300,10 @@ Item {
             visible: Phone.ready && rows.count === 0
             readonly property bool linked: Phone.phones.length > 0
             readonly property bool off: linked && Phone.phone.on !== true
-            title: !linked ? qsTr("Link your phone to see its texts here") : off ? qsTr("Texts are off for %1").arg(Phone.phone.name ?? "") : qsTr("No messages yet")
-            words: !linked ? qsTr("You can read and answer them from this PC.") : off ? qsTr("Turn on Texts for it here and in Wild OS Link on the phone.")
+            title: Phone.mixed ? qsTr("No messages yet") : !linked ? qsTr("Link your phone to see its texts here") : off ? qsTr("Texts are off for %1").arg(Phone.phone.name ?? "") : qsTr("No messages yet")
+            words: Phone.mixed ? qsTr("They show up here as they come.") : !linked ? qsTr("You can read and answer them from this PC.") : off ? qsTr("Turn on Texts for it here and in Wild OS Link on the phone.")
                  : Phone.phone.connected ? qsTr("Texts on your phone show up here.") : qsTr("They come when your phone is in reach.")
-            button: !linked || off
+            button: !Phone.mixed && (!linked || off)
         }
     }
 
@@ -257,6 +374,8 @@ Item {
                     words: entry.person ? "" : list.sought
                     time: entry.person ? "" : Look.shortTime(entry.time)
                     group: entry.group === true
+                    service: entry.service ?? ""
+                    photo: Phone.conversations.at(Phone.conversations.rowOf(entry.conversation ?? ""))?.photo ?? ""
                     onClicked: entry.person ? list.picked(entry.conversation) : list.hitPicked(entry.conversation, entry.id)
                 }
             }
@@ -270,9 +389,14 @@ Item {
             entries = [
                 { text: entry.pinned ? qsTr("Take off the top") : qsTr("Keep at the top"), icon: entry.pinned ? "unpin" : "pin", run: () => Phone.setPinned(entry.id, !entry.pinned) },
                 { text: entry.muted ? qsTr("Unmute") : qsTr("Mute"), icon: entry.muted ? "bell" : "bell-off", run: () => Phone.setMuted(entry.id, !entry.muted) },
-                { text: entry.unread > 0 ? qsTr("Mark as read") : qsTr("Mark as unread"), icon: entry.unread > 0 ? "mail-open" : "mail", run: () => Phone.markRead(entry.id, entry.unread > 0) },
-                { text: qsTr("Delete"), icon: "trash", danger: true, run: () => Phone.removeConversation(entry.id) }
+                { text: entry.unread > 0 ? qsTr("Mark as read") : qsTr("Mark as unread"), icon: entry.unread > 0 ? "mail-open" : "mail", run: () => Phone.markRead(entry.id, entry.unread > 0) }
             ];
+            // A messenger's would go from the account, not just from here.
+            if (entry.service) {
+                entries = entries.concat([{ text: entry.archived ? qsTr("Unarchive") : qsTr("Archive"), icon: "box", run: () => Phone.setArchived(entry.id, !entry.archived) }]);
+            } else {
+                entries = entries.concat([{ text: qsTr("Delete"), icon: "trash", danger: true, run: () => Phone.removeConversation(entry.id) }]);
+            }
             popup(row, x, y);
         }
     }

@@ -21,6 +21,9 @@ class Notifications : public QObject
 public:
     Notifications(Service *service, Clipboard *clipboard);
 
+    // Apps connected on this PC, which shows their messages itself.
+    void setQuiet(const QStringList &apps) { m_quiet = QSet<QString>(apps.cbegin(), apps.cend()); }
+
 private Q_SLOTS:
     void onPacket(const QString &type, const QString &deviceId, const QString &body);
     void onActionInvoked(uint id, const QString &key);
@@ -47,4 +50,5 @@ private:
     // Notifications this side closed itself, so their NotificationClosed is
     // not sent back to the phone as a dismissal.
     QSet<uint> m_closingHere;
+    QSet<QString> m_quiet;
 };

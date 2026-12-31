@@ -15,7 +15,7 @@ Item {
         for (let i = 0; i < Phone.messages.count && all.length < 60; ++i) {
             const m = Phone.messages.at(i);
             for (const part of m.parts ?? []) {
-                if ((part.mime ?? "").startsWith("image/")) {
+                if ((part.mime ?? "").startsWith("image/") && !part.gone) {
                     all.push({ message: m, part: part });
                 }
             }
@@ -96,6 +96,9 @@ Item {
                 size: 76
                 name: pane.conversation.name ?? ""
                 group: pane.conversation.group === true
+                service: pane.conversation.service ?? ""
+                badge: false
+                photo: pane.conversation.photo ?? ""
             }
             UI.Label {
                 width: parent.width
@@ -112,8 +115,7 @@ Item {
                 horizontalAlignment: Text.AlignHCenter
                 wrapMode: Text.Wrap
                 text: {
-                    const numbers = (pane.conversation.numbers ?? []).join(", ");
-                    return numbers === pane.conversation.name ? "" : numbers;
+                    return Look.under(pane.conversation);
                 }
                 size: 13
                 color: Look.sub

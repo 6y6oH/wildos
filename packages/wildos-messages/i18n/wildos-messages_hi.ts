@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hi">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>खुद के लिए नोट्स</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>हटाया गया खाता</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>चित्र</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>वीडियो</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>वॉइस संदेश</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>स्टिकर</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 स्टिकर</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>स्थान</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>संपर्क</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>पोल</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>कॉल</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>फ़ाइल</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>नया संदेश</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>आपका साइन-इन कोड छिपा हुआ है</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>खोलें</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>कोड कॉपी करें</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>पढ़ा हुआ चिह्नित करें</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>उत्तर दें</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>%1 को उत्तर दें</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>भेजें</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>संदेश</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>आपका संदेश नहीं भेजा गया</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>दोबारा कोशिश करें</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>नहीं भेजा गया</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>पढ़ा गया</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>नहीं भेजा गया, कोई कनेक्शन नहीं है</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>नहीं भेजा गया, थोड़ी देर रुककर दोबारा कोशिश करें</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>और</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>%1 से अग्रेषित</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>वीडियो चलाएँ</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, संपादित</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>आपके फ़ोन से लाया जा रहा है</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>आपके फ़ोन ने जवाब नहीं दिया। फिर कोशिश करने के लिए क्लिक करें।</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>अब आपके फ़ोन पर नहीं है</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>सिर्फ़ आपके फ़ोन पर। लाने के लिए क्लिक करें।</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>हटाएँ</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>इस चैनल में केवल इसके एडमिन लिख सकते हैं</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>आप यहाँ नहीं लिख सकते</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>%1 से प्रतिक्रिया दें</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>उत्तर दें</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>संपादित करें</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>सहेजें</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>सभी के लिए हटाएँ</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>मेरे लिए हटाएँ</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>भेजें</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Telegram संदेश</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Signal संदेश</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>संदेश का संपादन</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>इमोजी, GIF और स्टिकर</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>रिकॉर्डिंग हटाएँ</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>रिकॉर्डिंग, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>वॉइस संदेश रिकॉर्ड करें</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>सेटिंग</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>सभी</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>टेक्स्ट संदेश</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>संदेश आते ही यहाँ दिखेंगे।</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>संग्रहीत</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>सभी बातचीत पर वापस जाएँ</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>संग्रह से निकालें</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>संग्रहित करें</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -264,6 +515,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>म्यूट करें</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>म्यूट हटाएँ</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -292,6 +554,130 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 स्टिकर</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>स्टिकर</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>वीडियो</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>वॉइस संदेश</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>स्थान</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>संपर्क: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>संपर्क</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>पोल: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>पोल</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>कॉल</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>ऐसा संदेश जिसे यह ऐप अभी नहीं दिखा सकता</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>आप</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>अज्ञात व्यक्ति</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>%1 शामिल हुए</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>%1 ने ग्रुप छोड़ दिया</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Telegram से जुड़े</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>%1 ने एक संदेश पिन किया</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>%1 ने ग्रुप में बदलाव किया</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln सब्सक्राइबर</numerusform>
+                <numerusform>%Ln सब्सक्राइबर</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>चैनल</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln सदस्य</numerusform>
+                <numerusform>%Ln सदस्य</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>टाइप कर रहे हैं</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 टाइप कर रहे हैं</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln व्यक्ति टाइप कर रहे हैं</numerusform>
+                <numerusform>%Ln लोग टाइप कर रहे हैं</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>ऑनलाइन</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>पिछली बार देखा गया: %1</translation>
         </message>
     </context>
     <context>
@@ -340,6 +726,38 @@
             <source>Could not add it to your calendar</source>
             <translation>इसे आपके कैलेंडर में नहीं जोड़ा जा सका</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>हटाया गया</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>इसे भेजा नहीं जा सका</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>इसे लाया नहीं जा सका। अपना इंटरनेट कनेक्शन जाँचें</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>इसे इंस्टॉल नहीं किया जा सका। थोड़ी देर में दोबारा कोशिश करें</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>इस संदेश को अब संपादित नहीं किया जा सकता</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>यहाँ इस प्रतिक्रिया की अनुमति नहीं है</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>कोई माइक्रोफ़ोन नहीं मिला</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>रिकॉर्डिंग नहीं हो सकी। दोबारा कोशिश करें</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -385,16 +803,294 @@
             <source>File</source>
             <translation>फ़ाइल</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>वीडियो</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>क्या जोड़ना है</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>इमोजी</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>स्टिकर</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>GIF खोजें</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>इमोजी खोजें</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 स्टिकर</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>इसे लाया नहीं जा सका। अपना इंटरनेट कनेक्शन जाँचें</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>कुछ नहीं मिला</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Telegram में जोड़े गए आपके स्टिकर पैक यहाँ दिखते हैं</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>हाल ही में उपयोग किए गए</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>आप</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>हटाया गया संदेश</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>यह फ़ोन नंबर नहीं लगता। + और देश कोड से शुरू करें।</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>इस नंबर से कोई %1 खाता नहीं है। पहले अपने फ़ोन के ऐप में खाता बनाएँ।</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 ने इस नंबर को ब्लॉक कर दिया है।</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>यह कोड सही नहीं है।</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>यह कोड पुराना हो चुका है। नया कोड मँगाएँ।</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>यह पासवर्ड सही नहीं है।</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>बहुत ज़्यादा कोशिशें हो गईं। %1 ने थोड़ी देर रुकने को कहा है।</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>%1 से कनेक्शन नहीं है। अपना इंटरनेट जाँचें।</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 ने इसे स्वीकार नहीं किया। दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>संदेश ऐप में %1</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>इसे अपने फ़ोन से स्कैन करें</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>आपका फ़ोन नंबर</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>कोड डालें</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>आपका पासवर्ड</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 कनेक्ट हो गया है</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>इसे अपने फ़ोन पर पूरा करें</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>साइन आउट हो गया</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 अभी काम नहीं कर रहा है</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>%1 से कनेक्ट हो रहा है</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>आपकी %1 चैट, आपके टेक्स्ट संदेशों के साथ। ये सीधे %1 से आती हैं, इसलिए आपके फ़ोन का पास होना ज़रूरी नहीं है।</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>ज़रूरी चीज़ें लाई जा रही हैं</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>Telegram में सेटिंग, डिवाइस, फिर डेस्कटॉप डिवाइस लिंक करें खोलें।</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>Signal में सेटिंग, लिंक डिवाइस खोलें, फिर नया डिवाइस लिंक करें।</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>वही नंबर जो आपके %1 खाते में है, देश कोड के साथ।</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram ने इसे आपके दूसरे डिवाइस के ऐप पर भेजा है।</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram कोड बताने के लिए %1 पर कॉल कर रहा है।</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram ने इसे %1 पर भेजा है।</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>आपके खाते में दूसरा पासवर्ड भी है। संकेत: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>आपके खाते में दूसरा पासवर्ड भी है।</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>आपकी चैट अब आ रही हैं।</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>%1 को कुछ ऐसा चाहिए जो यह ऐप नहीं कर सकता। उसे अपने फ़ोन पर खोलें, फिर दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>आपकी चैट इस PC से हटा दी गई हैं। वे अब भी आपके फ़ोन पर हैं।</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>अगले अपडेट के बाद दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>फ़ोन से स्कैन करने का कोड</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>कोड</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>फ़ोन नंबर</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>एक पल रुकें</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>आगे</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>इंस्टॉल करें</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>फिर से कनेक्ट करें</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>इसके बजाय मेरा फ़ोन नंबर उपयोग करें</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>इसके बजाय कोड स्कैन करें</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>दूसरा कोड भेजें</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>हाँ, डिस्कनेक्ट करें</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>डिस्कनेक्ट करें</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>इससे यहाँ साइन आउट हो जाएगा और चैट इस PC से हट जाएँगी। वे आपके फ़ोन पर बनी रहेंगी।</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>संदेश एक अनौपचारिक ऐप है जो Telegram API का उपयोग करता है। कॉल के लिए Telegram का अपना ऐप चाहिए।</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>संदेश ऐप को Signal ने नहीं बनाया है। कॉल के लिए Signal का अपना ऐप चाहिए।</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>आपका फ़ोन आपकी चैट तैयार कर रहा है। जब तक वे आने न लगें, उस पर Signal खुला रखें।</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>नए संदेश यहाँ दिखते हैं। आपके पुराने संदेश नहीं आए। फिर कोशिश करने के लिए डिस्कनेक्ट करके दोबारा कनेक्ट करें।</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>नए संदेश यहाँ दिखते हैं। पुराने संदेशों के लिए डिस्कनेक्ट करके दोबारा कनेक्ट करें और फ़ोन पर अपने संदेश ट्रांसफ़र करना चुनें।</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>अगर फ़ोन आपके संदेशों के बारे में पूछे, तो उन्हें ट्रांसफ़र करना चुनें।</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>आपकी चैट यहाँ हैं। पुरानी तस्वीरें देखते समय आपके फ़ोन से आती हैं।</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>सेटिंग</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>फ़ोन</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -476,6 +1172,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>पुराने टेक्स्ट संदेशों के लिए फ़ोन पर Wild OS Link का सबसे नया वर्शन और उन्हें पढ़ने की अनुमति चाहिए।</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>खाते</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>कनेक्ट नहीं है</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>कनेक्ट हो रहा है</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>साइन इन है</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>इंटरनेट की प्रतीक्षा में</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>प्रबंधित करें</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>कनेक्ट करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>प्रायोजित</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>खोलें</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>रोकें</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>चलाएँ</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>स्थिति</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>म्यूट हटाएँ</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>म्यूट करें</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>वॉल्यूम</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -521,6 +1283,33 @@
         <message>
             <source>Close</source>
             <translation>बंद करें</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>यह चित्र लाया नहीं जा सका</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>लाया जा रहा है</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>यह वीडियो लाया नहीं जा सका</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>सहेजें</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>रोकें</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>वॉइस संदेश चलाएँ</translation>
         </message>
     </context>
 </TS>

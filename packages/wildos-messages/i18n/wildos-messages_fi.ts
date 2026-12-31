@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fi">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Muistiinpanot itselle</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Poistettu tili</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kuva</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Ääniviesti</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Tarra</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Tarra</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Sijainti</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Yhteystieto</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Kysely</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Puhelu</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Tiedosto</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Uusi viesti</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Kirjautumiskoodisi on piilotettu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Avaa</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Näytä</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopioi koodi</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Merkitse luetuksi</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Vastaa</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Vastaa: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Lähetä</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Viestit</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>Viestiäsi ei lähetetty</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yritä uudelleen</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>ei lähetetty</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>luettu</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>ei lähetetty, ei yhteyttä</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>ei lähetetty, odota hetki ja yritä uudelleen</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Lisää</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Välitetty, lähde: %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Toista video</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, muokattu</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Haetaan puhelimestasi</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>Puhelimesi ei vastannut. Yritä uudelleen napsauttamalla.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Ei enää puhelimessasi</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Vain puhelimessasi. Hae napsauttamalla.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>Vain ylläpitäjät voivat kirjoittaa tälle kanavalle</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Et voi kirjoittaa tänne</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Reagoi: %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Vastaa</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Muokkaa</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Tallenna</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Poista kaikilta</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Poista minulta</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Lähetä</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Telegram-viesti</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Signal-viesti</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Viestin muokkaus</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emojit, GIFit ja tarrat</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Poista tallenne</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Tallennetaan, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Tallenna ääniviesti</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Asetukset</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Kaikki</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>Tekstiviestit</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Viestit näkyvät täällä sitä mukaa kuin niitä tulee.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Arkistoidut</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Takaisin kaikkiin keskusteluihin</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Palauta arkistosta</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Arkistoi</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -264,6 +515,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Mykistä</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Poista mykistys</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -292,6 +554,130 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Tarra</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Tarra</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Ääniviesti</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Sijainti</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Yhteystieto: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Yhteystieto</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Kysely: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Kysely</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Puhelu</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Viesti, jota tämä sovellus ei osaa vielä näyttää</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Sinä</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Joku</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>%1: liittynyt ryhmään</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>%1: poistunut ryhmästä</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Liittyi Telegramiin</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>%1: viesti kiinnitetty</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>%1: ryhmää muutettu</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln tilaaja</numerusform>
+                <numerusform>%Ln tilaajaa</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Kanava</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln jäsen</numerusform>
+                <numerusform>%Ln jäsentä</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Kirjoittaa</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 kirjoittaa</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln henkilö kirjoittaa</numerusform>
+                <numerusform>%Ln henkilöä kirjoittaa</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>Paikalla</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Viimeksi paikalla %1</translation>
         </message>
     </context>
     <context>
@@ -340,6 +726,38 @@
             <source>Could not add it to your calendar</source>
             <translation>Lisääminen kalenteriin ei onnistunut</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Poistettu</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>Lähetys ei onnistunut</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Haku ei onnistunut. Tarkista internetyhteys</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>Asennus ei onnistunut. Yritä hetken kuluttua uudelleen</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Tätä viestiä ei voi enää muokata</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Tämä reaktio ei ole sallittu täällä</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>Mikrofonia ei löytynyt</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>Tallennus ei onnistunut. Yritä uudelleen</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -385,16 +803,294 @@
             <source>File</source>
             <translation>Tiedosto</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Mitä lisätään</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emojit</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIFit</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Tarrat</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>Hae GIFejä</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Hae emojeja</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Tarra</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Haku ei onnistunut. Tarkista internetyhteys</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Mitään ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Telegramissa lisätyt tarrapaketit näkyvät täällä</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Viimeksi käytetyt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Sinä</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Poistettu viesti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Tämä ei näytä puhelinnumerolta. Aloita +-merkillä ja maakoodilla.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>Tällä numerolla ei ole %1-tiliä. Luo tili ensin puhelimesi sovelluksessa.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 on estänyt tämän numeron.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>Koodi ei ole oikea.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Koodi on vanhentunut. Pyydä uusi.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>Salasana ei ole oikea.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Liian monta yritystä. %1 pyytää odottamaan hetken.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>Ei yhteyttä palveluun %1. Tarkista internetyhteys.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 ei hyväksynyt tätä. Yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 Viestit-sovelluksessa</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Skannaa tämä puhelimellasi</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Puhelinnumerosi</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Anna koodi</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Salasanasi</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 on yhdistetty</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Viimeistele puhelimessasi</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Kirjauduttu ulos</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 ei toimi juuri nyt</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>Yhdistetään palveluun %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>%1-keskustelusi tekstiviestiesi rinnalla. Ne tulevat suoraan palvelusta %1, joten puhelimen ei tarvitse olla lähellä.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>Haetaan tarvittavia osia</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>Avaa Telegramissa Asetukset, Laitteet ja valitse Yhdistä työpöytälaite.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>Avaa Signalissa Asetukset, Yhdistetyt laitteet ja yhdistä uusi laite.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>Numero, joka on %1-tililläsi, maakoodin kanssa.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram lähetti sen muiden laitteidesi sovellukseen.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram soittaa numeroon %1 ja kertoo koodin.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram lähetti sen numeroon %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>Tililläsi on toinen salasana. Vihje: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>Tililläsi on toinen salasana.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Keskustelujasi haetaan parhaillaan.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>%1 pyytää jotain, mihin tämä sovellus ei pysty. Avaa se puhelimessasi ja yritä sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Keskustelusi on poistettu tältä tietokoneelta. Ne ovat yhä puhelimessasi.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Yritä uudelleen seuraavan päivityksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Puhelimella skannattava koodi</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Koodi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Salasana</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Puhelinnumero</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Hetkinen</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Seuraava</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Asenna</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Yhdistä uudelleen</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Käytä puhelinnumeroa</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Skannaa koodi</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Lähetä uusi koodi</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Kyllä, katkaise yhteys</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Katkaise yhteys</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Tämä kirjaa sinut ulos täällä ja poistaa keskustelut tältä tietokoneelta. Ne säilyvät puhelimessasi.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Viestit on epävirallinen sovellus, joka käyttää Telegramin APIa. Puheluihin tarvitaan Telegramin oma sovellus.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Viestit ei ole Signalin tekemä. Puheluihin tarvitaan Signalin oma sovellus.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>Puhelimesi valmistelee keskustelujasi. Pidä Signal siinä avoinna, kunnes ne alkavat saapua.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Uudet viestit näkyvät täällä. Vanhemmat eivät siirtyneet. Yritä uudelleen katkaisemalla yhteys ja yhdistämällä uudelleen.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Uudet viestit näkyvät täällä. Jos haluat vanhemmat, katkaise yhteys, yhdistä uudelleen ja valitse puhelimessa viestien siirtäminen.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Jos puhelin kysyy viesteistäsi, valitse niiden siirtäminen.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Keskustelusi ovat täällä. Vanhemmat kuvat tulevat puhelimestasi, kun katsot niitä.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Asetukset</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Puhelin</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -476,6 +1172,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>Vanhemmat tekstiviestit vaativat puhelimeen uusimman Wild OS Linkin ja luvan lukea ne.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Tilit</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ei yhdistetty</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Yhdistetään</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Kirjauduttu sisään</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>Odotetaan internetyhteyttä</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Hallitse</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Yhdistä</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Sponsoroitu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Avaa</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Keskeytä</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Toista</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Kohta</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Poista mykistys</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Mykistä</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Äänenvoimakkuus</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -521,6 +1283,33 @@
         <message>
             <source>Close</source>
             <translation>Sulje</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>Kuvan haku ei onnistunut</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Haetaan</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>Videon haku ei onnistunut</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Tallenna</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Keskeytä</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Toista ääniviesti</translation>
         </message>
     </context>
 </TS>

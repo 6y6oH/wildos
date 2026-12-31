@@ -217,3 +217,16 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libsdl3-dev libzip-dev \
     && rm -rf /var/lib/apt/lists/*
+
+# Messages' Telegram and Signal engines (wildos-messages-telegram and
+# wildos-messages-signal). TDLib makes tables with gperf; libsignal needs
+# protoc, clang and a newer Rust than trixie has, which stays in a folder of
+# its own. Last, so no layer above is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends clang curl gperf libclang-dev libssl-dev protobuf-compiler xz-utils zlib1g-dev \
+    && rm -rf /var/lib/apt/lists/* \
+    && curl -fsSLo /tmp/rust.tar.xz https://static.rust-lang.org/dist/rust-1.100.0-x86_64-unknown-linux-gnu.tar.xz \
+    && echo "98ee6bec240e1cfe944f17e7092412dc5ef6e008484bb668c6936d35a7d15acd  /tmp/rust.tar.xz" | sha256sum -c - \
+    && mkdir /tmp/rust && tar -xJf /tmp/rust.tar.xz -C /tmp/rust --strip-components=1 \
+    && /tmp/rust/install.sh --prefix=/opt/rust-1.100 --components=rustc,cargo,rust-std-x86_64-unknown-linux-gnu --disable-ldconfig >/dev/null \
+    && rm -r /tmp/rust /tmp/rust.tar.xz

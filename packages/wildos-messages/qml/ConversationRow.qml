@@ -10,6 +10,10 @@ T.AbstractButton {
     property string time
     property bool group: false
     property bool adding: false
+    property string service
+    property string photo
+    // Somebody there is writing, which detail says.
+    property bool busy: false
     property bool pinned: false
     property bool muted: false
     property int unread: 0
@@ -55,6 +59,8 @@ T.AbstractButton {
             name: row.name
             group: row.group
             adding: row.adding
+            service: row.service
+            photo: row.photo
         }
 
         Column {
@@ -95,7 +101,7 @@ T.AbstractButton {
                     text: row.detail
                     words: row.words
                     label.size: 13
-                    label.color: row.unread > 0 ? UI.Style.ink : Look.sub
+                    label.color: row.busy ? UI.Style.accentText : row.unread > 0 ? UI.Style.ink : Look.sub
                     label.tipWhenTruncated: false
                 }
                 Row {

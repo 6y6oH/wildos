@@ -1217,6 +1217,21 @@ void Texts::CopyCode(const QString &conversation, const QString &message)
     }
 }
 
+void Texts::CopyHere(const QString &code)
+{
+    if (m_clipboard && !code.isEmpty()) {
+        m_clipboard->copyHere(code, true);
+    }
+}
+
+void Texts::SetMessengers(int unread, const QStringList &quiet)
+{
+    m_messengers = calledFromDBus() ? message().service() : QString();
+    m_messengersUnread = std::max(0, unread);
+    sendCount();
+    Q_EMIT messengersChanged(quiet);
+}
+
 void Texts::SetOpen(const QString &conversation)
 {
     const QString caller = calledFromDBus() ? this->message().service() : QString();
@@ -1590,6 +1605,13 @@ void Texts::openApp(const QString &conversation, const QString &token)
 
 void Texts::onNameOwnerChanged(const QString &name, const QString &, const QString &after)
 {
+    if (!m_messengers.isEmpty() && name == m_messengers) {
+        // Gone, so the phone's own notifications are all there is again.
+        m_messengers.clear();
+        m_messengersUnread = 0;
+        sendCount();
+        Q_EMIT messengersChanged({});
+    }
     if (after.isEmpty()) {
         m_open.remove(name);
     } else if (name == "org.kde.plasmashell"_L1) {
@@ -1606,6 +1628,7 @@ void Texts::sendCount(bool always)
     for (const Conversation &c : std::as_const(m_conversations)) {
         count += c.muted ? 0 : c.unread;
     }
+    count += m_messengersUnread;
     if (!m_onBus || (count == m_count && !always)) {
         return;
     }

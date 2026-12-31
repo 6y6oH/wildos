@@ -82,6 +82,8 @@ Item {
             visible: text.length > 0
             width: parent.width
             text: head.detail
+            // Under the name, whichever way its own words run.
+            horizontalAlignment: Text.AlignLeft
             size: 12
             color: Look.sub
         }

@@ -20,6 +20,12 @@
       an Android phone with the Wild OS Link app, or a phone with Wild OS
       Mobile.
     </p>
+    <p>
+      Connect a Telegram or Signal account to have those chats in the same
+      list. They come straight from the service, so the phone does not have
+      to be near. Messages is an unofficial app that uses the Telegram API,
+      and is not made or endorsed by Signal. Calls need their own apps.
+    </p>
   </description>
   <launchable type="desktop-id">org.wildos.messages.desktop</launchable>
   <icon type="stock">wildos-messages</icon>

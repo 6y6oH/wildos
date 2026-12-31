@@ -12,6 +12,11 @@ Item {
     // Someone not in the contacts yet, in New message.
     property bool adding: false
     property real size: 42
+    // A messenger, whose logo sits in the corner. Not for a text.
+    property string service
+    property bool badge: true
+    // The person's own picture, where the messenger has one.
+    property string photo
     readonly property string letters: group || adding ? "" : Phone.initials(name)
     readonly property var colours: Look.faces[group || adding ? 7 : Phone.colourOf(name)]
 
@@ -53,6 +58,37 @@ Item {
         font.family: UI.Style.fontFamily
         font.weight: UI.Style.weightSemiBold
         font.pixelSize: Math.round(face.size * 0.34)
+    }
+
+    Picture {
+        anchors.fill: parent
+        z: 1
+        visible: status === Image.Ready
+        from: face.photo.length > 0 && face.service.length > 0 ? face.service + ":0" : ""
+        part: face.photo
+        round: true
+        sourceSize: Qt.size(Math.ceil(face.size * Screen.devicePixelRatio), Math.ceil(face.size * Screen.devicePixelRatio))
+    }
+
+    Loader {
+        z: 2
+        active: face.badge && face.service.length > 0 && face.service !== "sms"
+        readonly property bool small: face.size < 40
+        x: face.size - width + (small ? 5 : 4)
+        y: face.size - height + (small ? 4 : 3)
+        sourceComponent: Rectangle {
+            width: logo.size + 3
+            height: width
+            radius: width / 2
+            color: UI.Style.windowOpaque
+            ServiceLogo {
+                id: logo
+                anchors.centerIn: parent
+                round: true
+                service: face.service
+                size: face.size < 40 ? 15 : 19
+            }
+        }
     }
 
     Loader {

@@ -10,6 +10,7 @@ Item {
     property int waiting: 0
     signal back()
     signal picked(string number, string name)
+    signal personPicked(string service, string person, string name)
 
     function begin(): void {
         field.clear();
@@ -23,6 +24,13 @@ Item {
         const digits = words.replace(/[\s().-]/g, "");
         const all = [];
         for (const person of Phone.contacts) {
+            if (person.service) {
+                if (wanted.length === 0 || person.name.toLowerCase().includes(wanted)
+                        || digits.length > 0 && Phone.looksLikeNumber(digits) && (person.number ?? "").includes(digits)) {
+                    all.push(person);
+                }
+                continue;
+            }
             for (const number of person.numbers) {
                 if (wanted.length === 0 || person.name.toLowerCase().includes(wanted)
                         || digits.length > 0 && Phone.looksLikeNumber(digits) && number.replace(/[\s().-]/g, "").includes(digits)) {
@@ -30,12 +38,16 @@ Item {
                 }
             }
         }
-        if (all.length === 0 && Phone.looksLikeNumber(words)) {
+        if (!all.some(p => !p.service) && Phone.looksLikeNumber(words)) {
             all.push({ name: qsTr("Text %1").arg(words), number: words, adding: true });
         }
         return all.slice(0, 200);
     }
     function pick(person: var): void {
+        if (person.service) {
+            pane.personPicked(person.service, person.id, person.name);
+            return;
+        }
         pane.picked(person.number, person.adding ? "" : person.name);
     }
 
@@ -99,7 +111,9 @@ Item {
             width: list.width
             name: modelData.name
             nameWords: modelData.adding ? "" : pane.words
-            detail: modelData.adding ? "" : modelData.number
+            detail: modelData.adding ? "" : modelData.service ? Phone.services.find(s => s.id === modelData.service)?.title ?? "" : modelData.number
+            service: modelData.service ?? ""
+            photo: modelData.photo ?? ""
             adding: modelData.adding === true
             onClicked: pane.pick(modelData)
         }

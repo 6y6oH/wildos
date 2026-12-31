@@ -65,6 +65,12 @@ void Notifications::onPacket(const QString &type, const QString &deviceId, const
     if (object.value(QStringLiteral("silent")).toBool()) {
         return;
     }
+    // A message this PC shows itself. A call has buttons and no reply, and
+    // still comes through.
+    if (m_quiet.contains(object.value(QStringLiteral("appName")).toString())
+        && (object.contains(QStringLiteral("requestReplyId")) || object.value(QStringLiteral("actions")).toArray().isEmpty())) {
+        return;
+    }
     show(deviceId, object);
 }
 

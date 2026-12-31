@@ -11,15 +11,77 @@ Item {
 
     property alias text: field.text
     property var files: []
-    readonly property bool dialogOpen: picker.visible
-    readonly property int most: 3
+    readonly property bool dialogOpen: chooser.visible
+    property string service
+    readonly property int most: service.length > 0 ? 10 : 3
+
+    // The message being answered, or the one of theirs being changed.
+    property var replying: null
+    property var editing: null
+    property string kept
+    // What stays with the chat, which an edit is not.
+    readonly property string draft: editing ? kept : field.text
+    readonly property bool recording: tape.status === Loader.Ready
+    readonly property bool empty: field.text.trim().length === 0 && files.length === 0
 
     signal sent()
 
-    implicitHeight: box.height + (tray.visible ? tray.height + 8 : 0) + 20
+    implicitHeight: box.height + (tray.visible ? tray.height + 8 : 0) + (above.visible ? above.height + 8 : 0) + 20
 
     function focusField(): void {
         field.forceActiveFocus();
+    }
+    function answer(message: var): void {
+        stopEditing();
+        replying = message;
+        focusField();
+    }
+    function amend(message: var): void {
+        if (!editing) {
+            kept = field.text;
+        }
+        replying = null;
+        files = [];
+        editing = message;
+        field.text = message.text;
+        field.cursorPosition = field.text.length;
+        focusField();
+    }
+    function stopEditing(): void {
+        if (editing) {
+            editing = null;
+            field.text = kept;
+            field.cursorPosition = kept.length;
+            kept = "";
+        }
+    }
+    // One thing at a time, the newest first.
+    function cancel(): bool {
+        if (recording) {
+            tape.item.finish(false);
+        } else if (picker.visible) {
+            closeEmoji();
+            focusField();
+        } else if (editing) {
+            stopEditing();
+        } else if (replying) {
+            replying = null;
+        } else {
+            return false;
+        }
+        return true;
+    }
+    function record(): void {
+        closeEmoji();
+        tape.setSource("Recorder.qml", { ending: service === "signal" ? "m4a" : "ogg" });
+        Phone.typing("voice");
+    }
+    function more(extra: var): var {
+        return replying ? Object.assign({ reply: replying.id }, extra) : extra;
+    }
+    function done(): void {
+        replying = null;
+        sent();
     }
     function add(urls: var): void {
         const all = files.slice();
@@ -32,36 +94,101 @@ Item {
         focusField();
     }
     function load(draft: string): void {
+        tape.source = "";
+        editing = null;
+        replying = null;
+        kept = "";
         field.text = draft;
         field.cursorPosition = draft.length;
         files = [];
-        emoji.visible = false;
+        picker.visible = false;
     }
     function send(): void {
         const words = field.text.trim();
+        if (editing) {
+            if (words.length > 0 || editing.parts?.length > 0) {
+                if (words !== editing.text) {
+                    Phone.edit(editing.id, words);
+                }
+                stopEditing();
+                picker.visible = false;
+            }
+            return;
+        }
         if (words.length === 0 && files.length === 0) {
             return;
         }
-        Phone.send(words, files);
+        Phone.send(words, files, more({}));
         field.clear();
         files = [];
-        emoji.visible = false;
+        picker.visible = false;
         focusField();
-        sent();
+        done();
+    }
+
+    Loader {
+        id: tape
+    }
+    Connections {
+        target: tape.item
+        function onDone(file, seconds) {
+            tape.source = "";
+            if (seconds > 0) {
+                Phone.send("", [file], composer.more({ voice: seconds }));
+                composer.done();
+            } else {
+                Phone.typing("");
+            }
+            composer.focusField();
+        }
+        function onFailed(why) {
+            tape.source = "";
+            Phone.typing("");
+            Phone.said(why);
+        }
     }
 
     FileDialog {
-        id: picker
+        id: chooser
         title: qsTr("Add a picture or file")
         fileMode: FileDialog.OpenFiles
         nameFilters: [qsTr("Pictures") + " (*.jpg *.jpeg *.png *.gif *.webp *.heic *.bmp)", qsTr("All files") + " (*)"]
         onAccepted: composer.add(selectedFiles)
     }
 
+    Item {
+        id: above
+        visible: composer.replying !== null || composer.editing !== null
+        x: 12
+        y: 8
+        width: parent.width - 24
+        height: visible ? quote.implicitHeight + 6 : 0
+        Quote {
+            id: quote
+            x: 4
+            y: 3
+            width: parent.width - 44
+            bar: UI.Style.accentText
+            reply: composer.editing ? { out: false, by: qsTr("Editing message"), text: composer.editing.text, kind: composer.editing.kind }
+                : composer.replying && !composer.replying.out && !composer.replying.by ? Object.assign({}, composer.replying, { by: Phone.conversation.name }) : composer.replying
+        }
+        UI.IconButton {
+            anchors.right: parent.right
+            anchors.verticalCenter: parent.verticalCenter
+            compact: true
+            iconName: "close"
+            iconSize: 14
+            stroke: 1.7
+            iconColor: UI.Style.inkMuted
+            tip: qsTr("Cancel")
+            onClicked: composer.cancel()
+        }
+    }
+
     Row {
         id: tray
         x: 12
-        y: 8
+        y: above.visible ? above.y + above.height + 8 : 8
         height: 64
         spacing: 8
         visible: composer.files.length > 0
@@ -134,6 +261,8 @@ Item {
 
         UI.IconButton {
             id: attach
+            visible: !composer.recording
+            enabled: composer.editing === null
             x: 4
             anchors.bottom: parent.bottom
             anchors.bottomMargin: 4
@@ -143,11 +272,12 @@ Item {
             stroke: 1.7
             iconColor: UI.Style.inkMuted
             tip: qsTr("Add a picture or file")
-            onClicked: picker.open()
+            onClicked: chooser.open()
         }
 
         Flickable {
             id: scroll
+            visible: !composer.recording
             anchors.left: attach.right
             anchors.leftMargin: 2
             anchors.right: smile.left
@@ -168,7 +298,7 @@ Item {
                 font.pixelSize: UI.Style.px(14)
                 font.letterSpacing: UI.Style.tracking(UI.Style.px(14))
                 textFormat: TextEdit.PlainText
-                placeholderText: qsTr("Text message")
+                placeholderText: composer.service === "telegram" ? qsTr("Telegram message") : composer.service === "signal" ? qsTr("Signal message") : qsTr("Text message")
                 accessibleName: qsTr("Message")
                 FontMetrics {
                     id: metrics
@@ -192,6 +322,7 @@ Item {
 
         UI.IconButton {
             id: smile
+            visible: !composer.recording
             anchors.right: go.left
             anchors.rightMargin: 2
             anchors.bottom: parent.bottom
@@ -201,21 +332,72 @@ Item {
             iconSize: 18
             stroke: 1.7
             iconColor: UI.Style.inkMuted
-            tip: qsTr("Emoji")
-            onClicked: emoji.visible = !emoji.visible
+            tip: picker.visible ? "" : composer.service === "telegram" ? qsTr("Emoji, GIFs and stickers") : qsTr("Emoji")
+            onClicked: {
+                if (picker.visible) {
+                    composer.closeEmoji();
+                } else {
+                    picker.begin();
+                }
+            }
+        }
+
+        Row {
+            visible: composer.recording
+            x: 4
+            anchors.verticalCenter: parent.verticalCenter
+            spacing: 8
+            UI.IconButton {
+                compact: true
+                iconName: "trash"
+                iconSize: 17
+                iconColor: UI.Style.inkMuted
+                tip: qsTr("Delete recording")
+                onClicked: composer.cancel()
+            }
+            Rectangle {
+                anchors.verticalCenter: parent.verticalCenter
+                width: 9
+                height: 9
+                radius: 4.5
+                color: UI.Style.danger
+                // Once a second, with the time, and nothing in between.
+                opacity: UI.Style.reducedMotion || (tape.item?.seconds ?? 0) % 2 === 0 ? 1 : 0.35
+            }
+            UI.Label {
+                anchors.verticalCenter: parent.verticalCenter
+                text: qsTr("Recording, %1", "how long, 0:05").arg(Look.length(tape.item?.seconds ?? 0))
+                Accessible.role: Accessible.StaticText
+            }
+        }
+        // So the others see it for as long as it lasts.
+        Timer {
+            interval: 4500
+            running: composer.recording
+            repeat: true
+            onTriggered: Phone.typing("voice")
         }
 
         T.AbstractButton {
             id: go
+            readonly property bool speaks: composer.service.length > 0 && composer.empty && composer.editing === null && !composer.recording
             anchors.right: parent.right
             anchors.rightMargin: 4
             anchors.bottom: parent.bottom
             anchors.bottomMargin: 4
             width: 34
             height: 34
-            enabled: field.text.trim().length > 0 || composer.files.length > 0
-            Accessible.name: qsTr("Send")
-            onClicked: composer.send()
+            enabled: !composer.empty || speaks || composer.recording || composer.editing !== null
+            Accessible.name: speaks ? qsTr("Record a voice message") : qsTr("Send")
+            onClicked: {
+                if (composer.recording) {
+                    tape.item.finish(true);
+                } else if (speaks) {
+                    composer.record();
+                } else {
+                    composer.send();
+                }
+            }
             scale: press.value
             UI.Spring {
                 id: press
@@ -224,83 +406,53 @@ Item {
             }
             background: Rectangle {
                 radius: 8
-                color: go.enabled ? (go.hovered ? UI.Style.accentHover : UI.Style.accent) : Qt.alpha(UI.Style.accent, 0)
+                color: go.speaks ? (go.hovered ? UI.Style.surfaceSubtleHover : UI.Style.surfaceSubtleHoverClear) : go.enabled ? (go.hovered ? UI.Style.accentHover : UI.Style.accent) : Qt.alpha(UI.Style.accent, 0)
                 Behavior on color { ColorAnimation { duration: UI.Style.motionFast } }
                 UI.FocusRing { visible: go.visualFocus }
+            }
+            UI.LazyTooltip {
+                text: go.speaks ? go.Accessible.name : ""
+                shown: go.speaks && go.hovered
             }
             contentItem: Item {
                 UI.Icon {
                     anchors.centerIn: parent
-                    name: "up"
+                    name: go.speaks ? "mic" : composer.editing ? "check" : "up"
                     size: 18
                     strokeWidth: 1.8
-                    color: go.enabled ? UI.Style.textOnAccent : Look.sub
+                    color: go.speaks ? UI.Style.inkMuted : go.enabled ? UI.Style.textOnAccent : Look.sub
                 }
             }
         }
     }
 
-    Rectangle {
-        id: emoji
-        visible: false
+    Picker {
+        id: picker
+        service: composer.service
         anchors.right: parent.right
-        anchors.rightMargin: 52
+        anchors.rightMargin: 12
         anchors.bottom: box.top
         anchors.bottomMargin: 6
-        width: 232
-        height: grid.height + 16
-        radius: 12
-        color: Look.panel
-        border.width: 1
-        border.color: UI.Style.borderMenu
-        UI.BoxShadow {
-            z: -1
-            anchors.fill: parent
-            radius: emoji.radius
-            surfaceColor: emoji.color
-            cutOut: true
-            color: UI.Style.shadowPopup
-            verticalOffset: UI.Style.shadowPopupOffset
-            blurMax: UI.Style.shadowPopupBlur
-            ambientColor: UI.Style.shadowAmbient
+        width: Math.min(348, parent.width - 24)
+        onEmojiPicked: emoji => {
+            Phone.usedEmoji(emoji);
+            field.insert(field.cursorPosition, emoji);
         }
-        Grid {
-            id: grid
-            x: 8
-            y: 8
-            columns: 6
-            Repeater {
-                model: ["😀", "😂", "😍", "😎", "🙈", "👍", "👏", "🙏", "🎉", "❤️", "🔥", "☕", "🥐", "🌧️", "☀️", "🚲", "📷", "✅"]
-                delegate: Rectangle {
-                    id: face
-                    required property string modelData
-                    width: 36
-                    height: 36
-                    radius: 8
-                    color: area.containsMouse ? UI.Style.surfaceSubtleHover : UI.Style.surfaceSubtleHoverClear
-                    Accessible.role: Accessible.Button
-                    Accessible.name: modelData
-                    Text {
-                        anchors.centerIn: parent
-                        text: face.modelData
-                        font.family: "Noto Color Emoji"
-                        font.pixelSize: 20
-                    }
-                    MouseArea {
-                        id: area
-                        anchors.fill: parent
-                        hoverEnabled: true
-                        onClicked: {
-                            field.insert(field.cursorPosition, face.modelData);
-                            field.forceActiveFocus();
-                        }
-                    }
-                }
-            }
+        onGifPicked: gif => {
+            const part = gif.part;
+            Phone.send("", [], composer.more({ gif: { query: gif.query, id: gif.id, part: part.id, seconds: part.seconds, width: part.width, height: part.height } }));
+            composer.closeEmoji();
+            composer.done();
         }
+        onStickerPicked: sticker => {
+            Phone.send("", [], composer.more({ sticker: { id: sticker.id, emoji: sticker.emoji, width: sticker.width, height: sticker.height } }));
+            composer.closeEmoji();
+            composer.done();
+        }
+        onCloseWanted: composer.cancel()
     }
-    readonly property bool emojiOpen: emoji.visible
+    readonly property bool emojiOpen: picker.visible
     function closeEmoji(): void {
-        emoji.visible = false;
+        picker.visible = false;
     }
 }

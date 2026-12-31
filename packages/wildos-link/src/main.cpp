@@ -59,10 +59,11 @@ int main(int argc, char *argv[])
         new Media(&service);
         new FindMe(&service);
         new Hotspot(&service);
-        new Notifications(&service, clipboard);
+        auto *notifications = new Notifications(&service, clipboard);
         new Telephony(&service);
-        new Texts(&service, clipboard, directory + QStringLiteral("/messages"),
+        auto *texts = new Texts(&service, clipboard, directory + QStringLiteral("/messages"),
                   QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/wildos/messages.conf"));
+        QObject::connect(texts, &Texts::messengersChanged, notifications, &Notifications::setQuiet);
         new Mirror(&service, Mirror::defaultPaths());
     }
     if (!service.announce()) {

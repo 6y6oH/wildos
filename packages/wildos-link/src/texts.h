@@ -60,6 +60,12 @@ public Q_SLOTS:
     // The bytes of a picture or file, fetched from the phone the first time.
     QByteArray Attachment(const QString &conversation, const QString &message, const QString &part);
     void CopyCode(const QString &conversation, const QString &message);
+    // For the messengers connected on this PC (wildos-messages-accounts).
+    // A code onto the clipboard for half a minute, kept out of its history.
+    void CopyHere(const QString &code);
+    // Their unread messages, for the one number on the taskbar, and the names
+    // of the apps whose notifications from a phone would be doubles.
+    void SetMessengers(int unread, const QStringList &quiet);
     // The conversation on screen, which gets no pop-ups; empty for none.
     // Forgotten when the caller leaves the bus.
     void SetOpen(const QString &conversation);
@@ -73,6 +79,7 @@ Q_SIGNALS:
     // A message that just came in, for the one that is on screen.
     void Received(const QString &conversation, const QString &message);
     void SettingsChanged();
+    void messengersChanged(const QStringList &quiet);
 
 private Q_SLOTS:
     void onActionInvoked(uint id, const QString &key);
@@ -174,6 +181,8 @@ private:
 
     Service *m_service;
     Clipboard *m_clipboard;
+    QString m_messengers;
+    int m_messengersUnread = 0;
     QString m_directory;
     QString m_settingsFile;
     QMap<QString, Conversation> m_conversations;

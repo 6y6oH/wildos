@@ -9,6 +9,7 @@ Item {
     property bool slim: false
     property int waiting: 0
     signal back()
+    signal serviceWanted(string service)
 
     component Heading: UI.Label {
         leftPadding: 2
@@ -23,6 +24,7 @@ Item {
         property string title
         property string detail
         property string iconName
+        property string service
         default property alias control: slot.data
         // The control goes under the words where there is no room beside.
         readonly property bool tight: width < 240 + slot.childrenRect.width
@@ -42,9 +44,15 @@ Item {
             strokeWidth: 1.7
             color: UI.Style.inkMuted
         }
+        ServiceLogo {
+            id: logo
+            x: 12
+            y: words.y + (words.height - height) / 2
+            service: card.service
+        }
         Column {
             id: words
-            x: icon.visible ? 44 : 14
+            x: icon.visible || logo.visible ? 44 : 14
             y: card.tight ? 12 : (card.height - height) / 2
             width: card.width - x - 14 - (card.tight ? 0 : slot.childrenRect.width + 12)
             UI.Label {
@@ -123,7 +131,7 @@ Item {
             width: parent.width - 32
             spacing: 4
 
-            Heading { text: qsTr("Phone") }
+            Heading { text: qsTr("Accounts") }
             Card {
                 readonly property bool linked: Phone.phones.length > 0
                 iconName: "phone"
@@ -146,6 +154,23 @@ Item {
                 text: Phone.phone.connected && !Phone.phone.history
                     ? qsTr("Earlier texts need the newest Wild OS Link on the phone, with permission to read them.")
                     : qsTr("RCS chats in Google Messages stay on the phone, as Android keeps them from other apps. You can still answer them from their notification.")
+            }
+            Repeater {
+                model: Phone.services
+                delegate: Card {
+                    id: account
+                    required property var modelData
+                    service: modelData.id
+                    title: modelData.title
+                    detail: !modelData.connected ? qsTr("Not connected") : modelData.state !== "ready" ? qsTr("Connecting")
+                        : modelData.online ? qsTr("Signed in") : qsTr("Waiting for the internet")
+                    UI.Button {
+                        size: "small"
+                        text: account.modelData.connected ? qsTr("Manage") : qsTr("Connect")
+                        Accessible.name: text + " " + account.modelData.title
+                        onClicked: pane.serviceWanted(account.modelData.id)
+                    }
+                }
             }
 
             Heading { text: qsTr("Notifications") }

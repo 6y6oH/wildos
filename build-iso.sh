@@ -116,11 +116,19 @@ cores=$(nproc)
 ) &
 watcher=$!
 trap 'kill "$watcher" 2>/dev/null || true' EXIT
+# What tells Telegram which app Messages is. It is kept off this repository;
+# a build without it makes a package that says Telegram is unavailable.
+if [ -z "${WILD_CHAT_API_ID:-}" ] && [ -r "$HOME/.secrets/wildos-telegram.env" ]; then
+    set -a; . "$HOME/.secrets/wildos-telegram.env"; set +a
+fi
+export WILD_CHAT_API_ID WILD_CHAT_API_HASH
 docker run --rm --name "$name" ${rights[@]+"${rights[@]}"} \
     --memory "${WILDOS_BUILD_MEMORY:-10g}" --memory-swap "${WILDOS_BUILD_MEMORY:-10g}" \
     -e WILDOS_REVISION="${WILDOS_REVISION:-}" \
     -e WILDOS_PATCH_COUNTS="$patch_counts" \
     -e WILDOS_ONLY \
+    -e WILD_CHAT_API_ID \
+    -e WILD_CHAT_API_HASH \
     -e WILDOS_PUBLISH \
     -e WILDOS_PACKAGES_FROM \
     -e WILDOS_PACKAGES_CHANNEL \

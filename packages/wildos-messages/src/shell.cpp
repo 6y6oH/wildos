@@ -8,6 +8,7 @@
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
+#include <QFile>
 #include <QSettings>
 
 using namespace Qt::StringLiterals;
@@ -27,9 +28,8 @@ Shell::Shell(QObject *parent)
     // Long enough that opening it again soon is instant, short enough that
     // it does not sit in memory all day: wildos-link brings the texts.
     m_end.setSingleShot(true);
-    m_end.setInterval(std::chrono::minutes(2));
     connect(&m_end, &QTimer::timeout, qApp, &QCoreApplication::quit);
-    m_end.start();
+    m_end.start(std::chrono::minutes(2));
 }
 
 Shell *Shell::instance()
@@ -62,7 +62,10 @@ void Shell::setShown(bool shown)
     if (shown) {
         m_end.stop();
     } else {
-        m_end.start();
+        // An update put another version in place: opening it again has to
+        // bring that one and not this. The moment is for the panel to leave.
+        const bool replaced = QFile::symLinkTarget(u"/proc/self/exe"_s).endsWith(" (deleted)"_L1);
+        m_end.start(replaced ? std::chrono::seconds(1) : std::chrono::minutes(2));
     }
     Q_EMIT shownChanged();
 }

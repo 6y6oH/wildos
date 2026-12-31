@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="da">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Noter til dig selv</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Slettet konto</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Billede</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Talebesked</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Klistermærke</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Klistermærke</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Placering</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Afstemning</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Opkald</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fil</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Ny besked</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Din logonkode er skjult</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åbn</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Vis</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kopiér kode</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Markér som læst</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Svar</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Svar %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Send</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Beskeder</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>Din besked blev ikke sendt</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Prøv igen</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>ikke sendt</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>læst</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>ikke sendt, der er ingen forbindelse</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>ikke sendt, vent lidt, og prøv igen</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Mere</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Videresendt fra %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Afspil video</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, redigeret</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Henter det fra din telefon</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>Din telefon svarede ikke. Klik for at prøve igen.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Ikke længere på din telefon</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Kun på din telefon. Klik for at hente.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Slet</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>Kun administratorerne skriver i denne kanal</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Du kan ikke skrive her</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Reager med %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Svar</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Rediger</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Gem</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Slet for alle</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Slet for mig</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Send</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Telegram-besked</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Signal-besked</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Redigerer besked</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emojis, GIF'er og klistermærker</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Slet optagelse</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Optager, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Optag en talebesked</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Indstillinger</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Alle</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>Sms'er</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Beskederne vises her, når de kommer.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Arkiverede</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Tilbage til alle samtaler</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Fjern fra arkivet</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Arkivér</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -264,6 +515,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Slå lyden fra</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Slå lyden til</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -292,6 +554,130 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Klistermærke</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Klistermærke</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Talebesked</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Placering</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Kontakt: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Afstemning: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Afstemning</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Opkald</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>En besked, som denne app ikke kan vise endnu</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Du</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Nogen</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>%1 er kommet med</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>%1 har forladt gruppen</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Er kommet på Telegram</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>%1 har fastgjort en besked</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>%1 har ændret gruppen</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln abonnent</numerusform>
+                <numerusform>%Ln abonnenter</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Kanal</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln medlem</numerusform>
+                <numerusform>%Ln medlemmer</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Skriver</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 skriver</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln person skriver</numerusform>
+                <numerusform>%Ln personer skriver</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>Online</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Sidst set %1</translation>
         </message>
     </context>
     <context>
@@ -340,6 +726,38 @@
             <source>Could not add it to your calendar</source>
             <translation>Kunne ikke føje det til din kalender</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Slettet</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>Kunne ikke sendes</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Kunne ikke hentes. Tjek din internetforbindelse</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>Kunne ikke installeres. Prøv igen om lidt</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Denne besked kan ikke længere redigeres</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Den reaktion er ikke tilladt her</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>Der blev ikke fundet nogen mikrofon</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>Optagelsen mislykkedes. Prøv igen</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -385,16 +803,294 @@
             <source>File</source>
             <translation>Fil</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Hvad skal tilføjes</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emojis</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF'er</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Klistermærker</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>Søg efter GIF'er</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Søg efter emojis</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Klistermærke</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Kunne ikke hentes. Tjek din internetforbindelse</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Intet fundet</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Klistermærkepakker, du tilføjer i Telegram, vises her</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Brugt for nylig</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Du</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Slettet besked</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Det ligner ikke et telefonnummer. Start med + og landekoden.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>Der er ingen %1-konto med det nummer. Opret først en i appen på din telefon.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 har blokeret det nummer.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>Koden er ikke rigtig.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Koden er for gammel. Bed om en ny.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>Adgangskoden er ikke rigtig.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>For mange forsøg. %1 beder dig vente lidt.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>Ingen forbindelse til %1. Tjek din internetforbindelse.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 godtog det ikke. Prøv igen.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 i Beskeder</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Scan dette med din telefon</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Dit telefonnummer</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Indtast koden</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Din adgangskode</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 er forbundet</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Gør det færdigt på din telefon</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Logget af</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 virker ikke lige nu</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>Opretter forbindelse til %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>Dine %1-chats ved siden af dine sms'er. De kommer direkte fra %1, så din telefon behøver ikke at være i nærheden.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>Henter det nødvendige</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>Åbn Indstillinger i Telegram, derefter Enheder og så Tilknyt computer.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>Åbn Indstillinger i Signal, derefter Forbundne enheder, og forbind en ny enhed.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>Det nummer, din %1-konto har, med landekode.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram har sendt den til appen på dine andre enheder.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram ringer til %1 med koden.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram har sendt den til %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>Din konto har en ekstra adgangskode. Tip: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>Din konto har en ekstra adgangskode.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Dine chats er på vej ind.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>%1 beder om noget, som denne app ikke kan. Åbn det på din telefon, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Dine chats er væk fra denne pc. De er stadig på din telefon.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Prøv igen efter næste opdatering.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Kode, du kan scanne med din telefon</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Kode</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Adgangskode</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Telefonnummer</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Et øjeblik</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Næste</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Installer</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Opret forbindelse igen</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Brug mit telefonnummer i stedet</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Scan en kode i stedet</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Send en ny kode</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Ja, afbryd</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Afbryd forbindelsen</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Du bliver logget af her, og dine chats slettes fra denne pc. De bliver på din telefon.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Beskeder er en uofficiel app, der bruger Telegrams API. Opkald kræver Telegrams egen app.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Beskeder er ikke lavet af Signal. Opkald kræver Signals egen app.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>Din telefon gør dine chats klar. Hold Signal åben på den, indtil de begynder at komme ind.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Nye beskeder vises her. Dine ældre kom ikke med over. Afbryd og opret forbindelse igen for at prøve igen.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Nye beskeder vises her. Vil du have de ældre, så afbryd, opret forbindelse igen og vælg på telefonen at overføre dine beskeder.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Hvis din telefon spørger om dine beskeder, så vælg at overføre dem.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Dine chats er her. Ældre billeder kommer fra din telefon, når du ser på dem.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Indstillinger</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Telefon</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -476,6 +1172,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>Tidligere sms'er kræver den nyeste Wild OS Link på telefonen med tilladelse til at læse dem.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Konti</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ikke forbundet</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Opretter forbindelse</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Logget på</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>Venter på internettet</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Administrer</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Opret forbindelse</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Sponsoreret</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åbn</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Pause</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Afspil</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Position</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Slå lyden til</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Slå lyden fra</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Lydstyrke</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -521,6 +1283,33 @@
         <message>
             <source>Close</source>
             <translation>Luk</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>Billedet kunne ikke hentes</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Henter</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>Videoen kunne ikke hentes</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Gem</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Pause</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Afspil talebesked</translation>
         </message>
     </context>
 </TS>

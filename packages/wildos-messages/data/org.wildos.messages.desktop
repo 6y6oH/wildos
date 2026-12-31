@@ -96,4 +96,4 @@ StartupWMClass=wildos-messages
 DBusActivatable=true
 X-KDE-Shortcuts=Meta+Shift+T
 Categories=Qt;Network;InstantMessaging;
-Keywords=sms;text;texts;texting;imessage;phone link;mms;chat;
+Keywords=sms;text;texts;texting;imessage;phone link;mms;chat;telegram;signal;messenger;

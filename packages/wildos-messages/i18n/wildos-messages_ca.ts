@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ca">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Notes per a tu</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Compte suprimit</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imatge</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Missatge de veu</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Adhesiu</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Adhesiu</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Ubicació</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contacte</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Enquesta</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Trucada</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fitxer</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Missatge nou</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>El codi d'inici de sessió està amagat</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostra</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Copia el codi</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Marca com a llegit</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Respon</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Respon a %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Envia</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Missatges</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>El teu missatge no s'ha enviat</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Torna-ho a provar</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>no enviat</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>llegit</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>no enviat, no hi ha connexió</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>no enviat, espera una estona i torna-ho a provar</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Més</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>Reenviat de %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Reprodueix el vídeo</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, editat</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>S'està obtenint del telèfon</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>El telèfon no ha respost. Fes clic per tornar-ho a provar.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Ja no és al telèfon</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Només al telèfon. Fes clic per obtenir-ho.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Suprimeix</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>En aquest canal només hi escriuen els administradors</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Aquí no hi pots escriure</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>Reacciona amb %1</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Respon</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Edita</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Desa</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Suprimeix per a tothom</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Suprimeix per a mi</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Envia</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Missatge de Telegram</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Missatge de Signal</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>Edició del missatge</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emojis, GIF i adhesius</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Suprimeix l'enregistrament</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Enregistrant, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Enregistra un missatge de veu</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Configuració</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Tot</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>SMS</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>Els missatges es mostraran aquí a mesura que arribin.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Arxivats</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Torna a totes les converses</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Desarxiva</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Arxiva</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -264,6 +515,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Silencia</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Deixa de silenciar</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -292,6 +554,130 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Adhesiu</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Adhesiu</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Missatge de veu</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Ubicació</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Contacte: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contacte</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Enquesta: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Enquesta</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Trucada</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Un missatge que aquesta aplicació encara no pot mostrar</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Tu</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Algú</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>S'hi ha unit: %1</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>Ha sortit: %1</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>S'ha unit a Telegram</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>Missatge fixat (%1)</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>Grup modificat (%1)</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln subscriptor</numerusform>
+                <numerusform>%Ln subscriptors</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Canal</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln membre</numerusform>
+                <numerusform>%Ln membres</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Escrivint</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 escriu</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln persona escriu</numerusform>
+                <numerusform>%Ln persones escriuen</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>En línia</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Última connexió %1</translation>
         </message>
     </context>
     <context>
@@ -340,6 +726,38 @@
             <source>Could not add it to your calendar</source>
             <translation>No s'ha pogut afegir al calendari</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>S'ha suprimit</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>No s'ha pogut enviar</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>No s'ha pogut obtenir. Comprova la connexió a Internet</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>No s'ha pogut instal·lar. Torna-ho a provar d'aquí a un moment</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Aquest missatge ja no es pot editar</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Aquesta reacció no es permet aquí</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>No s'ha trobat cap micròfon</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>No s'ha pogut enregistrar. Torna-ho a provar</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -385,16 +803,294 @@
             <source>File</source>
             <translation>Fitxer</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Què vols afegir</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emojis</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Adhesius</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>Cerca GIF</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Cerca emojis</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Adhesiu</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>No s'ha pogut obtenir. Comprova la connexió a Internet</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>No s'ha trobat res</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Els paquets d'adhesius que afegeixis al Telegram apareixen aquí</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Usats recentment</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Tu</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Missatge suprimit</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Això no sembla un número de telèfon. Comença amb + i el codi del país.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>No hi ha cap compte de %1 amb aquest número. Primer crea'n un a l'aplicació del telèfon.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 ha blocat aquest número.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>El codi no és correcte.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>El codi és massa antic. Demana'n un de nou.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>La contrasenya no és correcta.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Massa intents. %1 et demana que esperis una estona.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>No hi ha connexió amb %1. Comprova la connexió a Internet.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 no ho ha acceptat. Torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>%1 a Missatges</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Escaneja això amb el telèfon</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>El teu número de telèfon</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Introdueix el codi</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>La teva contrasenya</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 està connectat</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Acaba-ho al telèfon</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>S'ha tancat la sessió</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 no funciona ara mateix</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>S'està connectant a %1</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>Els teus xats de %1, al costat dels SMS. Arriben directament de %1, així que no cal que tinguis el telèfon a prop.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>S'està baixant el que cal</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>A Telegram, obre Configuració, Dispositius i després Enllaça un dispositiu d'escriptori.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>A Signal, obre Configuració, Dispositius enllaçats i després enllaça un dispositiu nou.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>El del teu compte de %1, amb el codi del país.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram l'ha enviat a l'aplicació dels teus altres dispositius.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram està trucant al %1 per dir-te'l.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram l'ha enviat al %1.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>El teu compte té una segona contrasenya. Pista: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>El teu compte té una segona contrasenya.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Els teus xats ja estan arribant.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>%1 demana una cosa que aquesta aplicació no pot fer. Obre'l al telèfon i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Els teus xats ja no són en aquest PC. Encara són al telèfon.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Torna-ho a provar després de la propera actualització.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Codi per escanejar amb el telèfon</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Codi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contrasenya</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Número de telèfon</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Un moment</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>Següent</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Instal·la</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Torna a connectar</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Utilitza el meu número de telèfon</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Escaneja un codi</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Envia un altre codi</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Sí, desconnecta</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Desconnecta</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Es tancarà la sessió aquí i se suprimiran els xats d'aquest PC. Es conservaran al telèfon.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Missatges és una aplicació no oficial que utilitza l'API de Telegram. Per a les trucades cal l'aplicació de Telegram.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Missatges no és un producte de Signal. Per a les trucades cal l'aplicació de Signal.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>El telèfon està preparant els xats. Mantén-hi Signal obert fins que comencin a arribar.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Els missatges nous apareixen aquí. Els antics no s'han transferit. Per tornar-ho a provar, desconnecta i torna a connectar.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Els missatges nous apareixen aquí. Per tenir els antics, desconnecta, torna a connectar i tria al telèfon transferir els missatges.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Si el telèfon et pregunta pels missatges, tria transferir-los.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Els teus xats ja són aquí. Les imatges més antigues arriben del telèfon quan les mires.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Configuració</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Telèfon</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -476,6 +1172,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>Per als SMS anteriors cal el Wild OS Link més nou al telèfon, amb permís per llegir-los.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Comptes</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>No connectat</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>S'està connectant</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Sessió iniciada</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>S'està esperant Internet</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Gestiona</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecta</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Patrocinat</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Posa en pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reprodueix</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Posició</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Deixa de silenciar</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Silencia</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Volum</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -521,6 +1283,33 @@
         <message>
             <source>Close</source>
             <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>No s'ha pogut obtenir aquesta imatge</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>S'està obtenint</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>No s'ha pogut obtenir aquest vídeo</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Desa</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Posa en pausa</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Reprodueix el missatge de veu</translation>
         </message>
     </context>
 </TS>

@@ -2,6 +2,115 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="tr">
     <context>
+        <name>Accounts</name>
+        <message>
+            <source>Notes to yourself</source>
+            <translation>Kendinize notlar</translation>
+        </message>
+        <message>
+            <source>Deleted account</source>
+            <translation>Silinmiş hesap</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Resim</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Sesli ileti</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Çıkartma</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Çıkartma</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Konum</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kişi</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Anket</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Arama</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Dosya</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Yeni ileti</translation>
+        </message>
+        <message>
+            <source>%1: %2</source>
+            <comment>who wrote it in a group, and the message</comment>
+            <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>Your sign-in code is hidden</source>
+            <translation>Oturum açma kodunuz gizlendi</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Göster</translation>
+        </message>
+        <message>
+            <source>Copy code</source>
+            <translation>Kodu kopyala</translation>
+        </message>
+        <message>
+            <source>Mark as read</source>
+            <translation>Okundu olarak işaretle</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Yanıtla</translation>
+        </message>
+        <message>
+            <source>Reply to %1</source>
+            <translation>Yanıtla: %1</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Gönder</translation>
+        </message>
+        <message>
+            <source>Messages</source>
+            <translation>Mesajlar</translation>
+        </message>
+        <message>
+            <source>Your message was not sent</source>
+            <translation>İletiniz gönderilmedi</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Yeniden dene</translation>
+        </message>
+    </context>
+    <context>
         <name>Bubble</name>
         <message>
             <source>Open picture</source>
@@ -72,6 +181,55 @@
             <source>not sent</source>
             <translation>gönderilmedi</translation>
         </message>
+        <message>
+            <source>read</source>
+            <translation>okundu</translation>
+        </message>
+        <message>
+            <source>not sent, there is no connection</source>
+            <translation>gönderilmedi, bağlantı yok</translation>
+        </message>
+        <message>
+            <source>not sent, wait a while and try again</source>
+            <translation>gönderilmedi, biraz bekleyip yeniden deneyin</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>Diğer</translation>
+        </message>
+        <message>
+            <source>Forwarded from %1</source>
+            <translation>İletildiği yer: %1</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Play video</source>
+            <translation>Videoyu oynat</translation>
+        </message>
+        <message>
+            <source>%1, edited</source>
+            <comment>a time</comment>
+            <translation>%1, düzenlendi</translation>
+        </message>
+        <message>
+            <source>Getting it from your phone</source>
+            <translation>Telefonunuzdan alınıyor</translation>
+        </message>
+        <message>
+            <source>Your phone did not answer. Click to try again.</source>
+            <translation>Telefonunuz yanıt vermedi. Yeniden denemek için tıklayın.</translation>
+        </message>
+        <message>
+            <source>No longer on your phone</source>
+            <translation>Artık telefonunuzda değil</translation>
+        </message>
+        <message>
+            <source>Only on your phone. Click to get it.</source>
+            <translation>Yalnızca telefonunuzda. Almak için tıklayın.</translation>
+        </message>
     </context>
     <context>
         <name>Chat</name>
@@ -90,6 +248,38 @@
         <message>
             <source>Delete</source>
             <translation>Sil</translation>
+        </message>
+        <message>
+            <source>Only its admins write in this channel</source>
+            <translation>Bu kanalda yalnızca yöneticiler yazabilir</translation>
+        </message>
+        <message>
+            <source>You cannot write here</source>
+            <translation>Buraya yazamazsınız</translation>
+        </message>
+        <message>
+            <source>React with %1</source>
+            <translation>%1 ile ifade bırak</translation>
+        </message>
+        <message>
+            <source>Reply</source>
+            <translation>Yanıtla</translation>
+        </message>
+        <message>
+            <source>Edit</source>
+            <translation>Düzenle</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
+        </message>
+        <message>
+            <source>Delete for everyone</source>
+            <translation>Herkesten sil</translation>
+        </message>
+        <message>
+            <source>Delete for me</source>
+            <translation>Benden sil</translation>
         </message>
     </context>
     <context>
@@ -125,6 +315,39 @@
         <message>
             <source>Send</source>
             <translation>Gönder</translation>
+        </message>
+        <message>
+            <source>Telegram message</source>
+            <translation>Telegram iletisi</translation>
+        </message>
+        <message>
+            <source>Signal message</source>
+            <translation>Signal iletisi</translation>
+        </message>
+        <message>
+            <source>Editing message</source>
+            <translation>İleti düzenleniyor</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Emoji, GIFs and stickers</source>
+            <translation>Emojiler, GIF'ler ve çıkartmalar</translation>
+        </message>
+        <message>
+            <source>Delete recording</source>
+            <translation>Kaydı sil</translation>
+        </message>
+        <message>
+            <source>Recording, %1</source>
+            <comment>how long, 0:05</comment>
+            <translation>Kaydediliyor, %1</translation>
+        </message>
+        <message>
+            <source>Record a voice message</source>
+            <translation>Sesli ileti kaydet</translation>
         </message>
     </context>
     <context>
@@ -225,6 +448,34 @@
             <source>Settings</source>
             <translation>Ayarlar</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Tümü</translation>
+        </message>
+        <message>
+            <source>Texts</source>
+            <translation>SMS</translation>
+        </message>
+        <message>
+            <source>They show up here as they come.</source>
+            <translation>İletiler geldikçe burada görünür.</translation>
+        </message>
+        <message>
+            <source>Archived</source>
+            <translation>Arşivlenenler</translation>
+        </message>
+        <message>
+            <source>Back to all conversations</source>
+            <translation>Tüm konuşmalara dön</translation>
+        </message>
+        <message>
+            <source>Unarchive</source>
+            <translation>Arşivden çıkar</translation>
+        </message>
+        <message>
+            <source>Archive</source>
+            <translation>Arşivle</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -263,6 +514,17 @@
         </message>
     </context>
     <context>
+        <name>Film</name>
+        <message>
+            <source>Mute</source>
+            <translation>Sesi kapat</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Sesi aç</translation>
+        </message>
+    </context>
+    <context>
         <name>Look</name>
         <message>
             <source>Yesterday</source>
@@ -291,6 +553,127 @@
         <message>
             <source>%1: %2</source>
             <translation>%1: %2</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Çıkartma</translation>
+        </message>
+        <message>
+            <source>Sticker</source>
+            <translation>Çıkartma</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>GIF</source>
+            <translation>GIF</translation>
+        </message>
+        <message>
+            <source>Voice message</source>
+            <translation>Sesli ileti</translation>
+        </message>
+        <message>
+            <source>Location</source>
+            <translation>Konum</translation>
+        </message>
+        <message>
+            <source>Contact: %1</source>
+            <translation>Kişi: %1</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kişi</translation>
+        </message>
+        <message>
+            <source>Poll: %1</source>
+            <translation>Anket: %1</translation>
+        </message>
+        <message>
+            <source>Poll</source>
+            <translation>Anket</translation>
+        </message>
+        <message>
+            <source>Call</source>
+            <translation>Arama</translation>
+        </message>
+        <message>
+            <source>A message this app cannot show yet</source>
+            <translation>Bu uygulamanın henüz gösteremediği bir ileti</translation>
+        </message>
+        <message>
+            <source>You</source>
+            <translation>Siz</translation>
+        </message>
+        <message>
+            <source>Someone</source>
+            <translation>Biri</translation>
+        </message>
+        <message>
+            <source>%1 joined</source>
+            <translation>Gruba katılan: %1</translation>
+        </message>
+        <message>
+            <source>%1 left</source>
+            <translation>Gruptan ayrılan: %1</translation>
+        </message>
+        <message>
+            <source>Joined Telegram</source>
+            <translation>Telegram'a katıldı</translation>
+        </message>
+        <message>
+            <source>%1 pinned a message</source>
+            <translation>İletiyi sabitleyen: %1</translation>
+        </message>
+        <message>
+            <source>%1 changed the group</source>
+            <translation>Grubu değiştiren: %1</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln subscribers</source>
+            <translation>
+                <numerusform>%Ln abone</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Channel</source>
+            <translation>Kanal</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln members</source>
+            <translation>
+                <numerusform>%Ln üye</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <comment>Telegram, then a number or how many members</comment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Writing</source>
+            <translation>Yazıyor</translation>
+        </message>
+        <message>
+            <source>%1 is writing</source>
+            <translation>%1 yazıyor</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln people are writing</source>
+            <translation>
+                <numerusform>%Ln kişi yazıyor</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Online</source>
+            <translation>Çevrimiçi</translation>
+        </message>
+        <message>
+            <source>Last seen %1</source>
+            <comment>a time, a weekday or a date</comment>
+            <translation>Son görülme: %1</translation>
         </message>
     </context>
     <context>
@@ -339,6 +722,38 @@
             <source>Could not add it to your calendar</source>
             <translation>Takviminize eklenemedi</translation>
         </message>
+        <message>
+            <source>Deleted</source>
+            <translation>Silindi</translation>
+        </message>
+        <message>
+            <source>Could not send it</source>
+            <translation>Gönderilemedi</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Alınamadı. İnternet bağlantınızı denetleyin</translation>
+        </message>
+        <message>
+            <source>Could not install it. Try again in a moment</source>
+            <translation>Yüklenemedi. Birazdan yeniden deneyin</translation>
+        </message>
+        <message>
+            <source>This message can no longer be edited</source>
+            <translation>Bu ileti artık düzenlenemez</translation>
+        </message>
+        <message>
+            <source>That reaction is not allowed here</source>
+            <translation>Bu ifadeye burada izin verilmiyor</translation>
+        </message>
+        <message>
+            <source>No microphone was found</source>
+            <translation>Mikrofon bulunamadı</translation>
+        </message>
+        <message>
+            <source>The recording did not work. Try again</source>
+            <translation>Kayıt yapılamadı. Yeniden deneyin</translation>
+        </message>
     </context>
     <context>
         <name>NewMessage</name>
@@ -384,16 +799,294 @@
             <source>File</source>
             <translation>Dosya</translation>
         </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+    </context>
+    <context>
+        <name>Picker</name>
+        <message>
+            <source>What to add</source>
+            <translation>Ne eklenecek</translation>
+        </message>
+        <message>
+            <source>Emoji</source>
+            <translation>Emojiler</translation>
+        </message>
+        <message>
+            <source>GIFs</source>
+            <translation>GIF'ler</translation>
+        </message>
+        <message>
+            <source>Stickers</source>
+            <translation>Çıkartmalar</translation>
+        </message>
+        <message>
+            <source>Search GIFs</source>
+            <translation>GIF ara</translation>
+        </message>
+        <message>
+            <source>Search emoji</source>
+            <translation>Emoji ara</translation>
+        </message>
+        <message>
+            <source>%1 Sticker</source>
+            <comment>an emoji, then the word</comment>
+            <translation>%1 Çıkartma</translation>
+        </message>
+        <message>
+            <source>Could not get it. Check your internet connection</source>
+            <translation>Alınamadı. İnternet bağlantınızı denetleyin</translation>
+        </message>
+        <message>
+            <source>Nothing found</source>
+            <translation>Hiçbir şey bulunamadı</translation>
+        </message>
+        <message>
+            <source>Sticker packs you add in Telegram show up here</source>
+            <translation>Telegram'da eklediğiniz çıkartma paketleri burada görünür</translation>
+        </message>
+        <message>
+            <source>Recently used</source>
+            <translation>Son kullanılanlar</translation>
+        </message>
+    </context>
+    <context>
+        <name>Quote</name>
+        <message>
+            <source>You</source>
+            <translation>Siz</translation>
+        </message>
+        <message>
+            <source>Deleted message</source>
+            <translation>Silinmiş ileti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ServicePane</name>
+        <message>
+            <source>That does not look like a phone number. Start with + and the country code.</source>
+            <translation>Bu bir telefon numarasına benzemiyor. + ve ülke koduyla başlayın.</translation>
+        </message>
+        <message>
+            <source>There is no %1 account with that number. Make one in the app on your phone first.</source>
+            <translation>Bu numaraya ait bir %1 hesabı yok. Önce telefonunuzdaki uygulamada bir hesap oluşturun.</translation>
+        </message>
+        <message>
+            <source>%1 has blocked that number.</source>
+            <translation>%1 bu numarayı engelledi.</translation>
+        </message>
+        <message>
+            <source>That is not the right code.</source>
+            <translation>Kod doğru değil.</translation>
+        </message>
+        <message>
+            <source>That code is too old. Ask for a new one.</source>
+            <translation>Bu kodun süresi doldu. Yeni bir kod isteyin.</translation>
+        </message>
+        <message>
+            <source>That is not the right password.</source>
+            <translation>Parola doğru değil.</translation>
+        </message>
+        <message>
+            <source>Too many tries. %1 asks you to wait a while.</source>
+            <translation>Çok fazla deneme yapıldı. %1 bir süre beklemenizi istiyor.</translation>
+        </message>
+        <message>
+            <source>No connection to %1. Check your internet.</source>
+            <translation>%1 bağlantısı yok. İnternetinizi denetleyin.</translation>
+        </message>
+        <message>
+            <source>%1 did not accept that. Try again.</source>
+            <translation>%1 bunu kabul etmedi. Yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 in Messages</source>
+            <translation>Mesajlar uygulamasında %1</translation>
+        </message>
+        <message>
+            <source>Scan this with your phone</source>
+            <translation>Bunu telefonunuzla tarayın</translation>
+        </message>
+        <message>
+            <source>Your phone number</source>
+            <translation>Telefon numaranız</translation>
+        </message>
+        <message>
+            <source>Enter the code</source>
+            <translation>Kodu girin</translation>
+        </message>
+        <message>
+            <source>Your password</source>
+            <translation>Parolanız</translation>
+        </message>
+        <message>
+            <source>%1 is connected</source>
+            <translation>%1 bağlandı</translation>
+        </message>
+        <message>
+            <source>Finish this on your phone</source>
+            <translation>Bunu telefonunuzda tamamlayın</translation>
+        </message>
+        <message>
+            <source>Signed out</source>
+            <translation>Oturum kapatıldı</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 şu anda çalışmıyor</translation>
+        </message>
+        <message>
+            <source>Connecting to %1</source>
+            <translation>%1 bağlantısı kuruluyor</translation>
+        </message>
+        <message>
+            <source>Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.</source>
+            <translation>%1 sohbetleriniz, SMS'lerinizin yanında. Doğrudan %1 üzerinden gelirler, bu yüzden telefonunuzun yakında olması gerekmez.</translation>
+        </message>
+        <message>
+            <source>Getting what it needs</source>
+            <translation>Gerekenler alınıyor</translation>
+        </message>
+        <message>
+            <source>In Telegram, open Settings, Devices, then Link Desktop Device.</source>
+            <translation>Telegram'da Ayarlar, Cihazlar bölümünü açın, ardından Masaüstü Cihazı Bağla'ya dokunun.</translation>
+        </message>
+        <message>
+            <source>In Signal, open Settings, Linked devices, then link a new device.</source>
+            <translation>Signal'de Ayarlar, Bağlı cihazlar bölümünü açın, ardından yeni bir cihaz bağlayın.</translation>
+        </message>
+        <message>
+            <source>The one your %1 account has, with the country code.</source>
+            <translation>%1 hesabınızdaki numara, ülke koduyla birlikte.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to the app on your other devices.</source>
+            <translation>Telegram kodu diğer cihazlarınızdaki uygulamaya gönderdi.</translation>
+        </message>
+        <message>
+            <source>Telegram is calling %1 with it.</source>
+            <translation>Telegram kodu bildirmek için %1 numarasını arıyor.</translation>
+        </message>
+        <message>
+            <source>Telegram sent it to %1.</source>
+            <translation>Telegram kodu %1 numarasına gönderdi.</translation>
+        </message>
+        <message>
+            <source>Your account has a second password. Hint: %1</source>
+            <translation>Hesabınızın ikinci bir parolası var. İpucu: %1</translation>
+        </message>
+        <message>
+            <source>Your account has a second password.</source>
+            <translation>Hesabınızın ikinci bir parolası var.</translation>
+        </message>
+        <message>
+            <source>Your chats are coming in now.</source>
+            <translation>Sohbetleriniz şimdi geliyor.</translation>
+        </message>
+        <message>
+            <source>%1 wants something this app cannot do. Open it on your phone, then try again.</source>
+            <translation>Bu uygulamanın yapamadığı bir işlem gerekiyor. Telefonunuzda %1 uygulamasını açın, ardından yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Your chats are gone from this PC. They are still on your phone.</source>
+            <translation>Sohbetleriniz bu bilgisayardan kaldırıldı. Telefonunuzda duruyorlar.</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Bir sonraki güncelleştirmeden sonra yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Code to scan with your phone</source>
+            <translation>Telefonunuzla taranacak kod</translation>
+        </message>
+        <message>
+            <source>Code</source>
+            <translation>Kod</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parola</translation>
+        </message>
+        <message>
+            <source>Phone number</source>
+            <translation>Telefon numarası</translation>
+        </message>
+        <message>
+            <source>One moment</source>
+            <translation>Bir dakika</translation>
+        </message>
+        <message>
+            <source>Next</source>
+            <translation>İleri</translation>
+        </message>
+        <message>
+            <source>Install</source>
+            <translation>Yükle</translation>
+        </message>
+        <message>
+            <source>Connect again</source>
+            <translation>Yeniden bağlan</translation>
+        </message>
+        <message>
+            <source>Use my phone number instead</source>
+            <translation>Bunun yerine telefon numaramı kullan</translation>
+        </message>
+        <message>
+            <source>Scan a code instead</source>
+            <translation>Bunun yerine kod tara</translation>
+        </message>
+        <message>
+            <source>Send another code</source>
+            <translation>Başka bir kod gönder</translation>
+        </message>
+        <message>
+            <source>Yes, disconnect</source>
+            <translation>Evet, bağlantıyı kes</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Bağlantıyı kes</translation>
+        </message>
+        <message>
+            <source>This signs out here and deletes the chats from this PC. They stay on your phone.</source>
+            <translation>Bu işlem buradaki oturumu kapatır ve sohbetleri bu bilgisayardan siler. Sohbetler telefonunuzda kalır.</translation>
+        </message>
+        <message>
+            <source>Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.</source>
+            <translation>Mesajlar, Telegram API'sini kullanan resmî olmayan bir uygulamadır. Aramalar için Telegram'ın kendi uygulaması gerekir.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by Signal. Calls need Signal's own app.</source>
+            <translation>Mesajlar, Signal tarafından yapılmamıştır. Aramalar için Signal'in kendi uygulaması gerekir.</translation>
+        </message>
+        <message>
+            <source>Your phone is getting your chats ready. Keep Signal open on it until they start to come in.</source>
+            <translation>Telefonunuz sohbetlerinizi hazırlıyor. Gelmeye başlayana kadar telefonda Signal'i açık tutun.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. Your older ones did not come over. To try again, disconnect and connect again.</source>
+            <translation>Yeni mesajlar burada görünür. Eski mesajlarınız aktarılmadı. Yeniden denemek için bağlantıyı kesip tekrar bağlanın.</translation>
+        </message>
+        <message>
+            <source>New messages show up here. For older ones, disconnect and connect again, and choose on your phone to transfer your messages.</source>
+            <translation>Yeni mesajlar burada görünür. Eskiler için bağlantıyı kesip tekrar bağlanın ve telefonda mesajlarınızı aktarmayı seçin.</translation>
+        </message>
+        <message>
+            <source>If your phone asks about your messages, choose to transfer them.</source>
+            <translation>Telefonunuz mesajlarınızı sorarsa aktarmayı seçin.</translation>
+        </message>
+        <message>
+            <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
+            <translation>Sohbetleriniz burada. Eski resimler siz baktıkça telefonunuzdan gelir.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
         <message>
             <source>Settings</source>
             <translation>Ayarlar</translation>
-        </message>
-        <message>
-            <source>Phone</source>
-            <translation>Telefon</translation>
         </message>
         <message>
             <source>No phone linked</source>
@@ -475,6 +1168,72 @@
             <source>Earlier texts need the newest Wild OS Link on the phone, with permission to read them.</source>
             <translation>Daha eski SMS'ler için telefonda en yeni Wild OS Link ve bunları okuma izni gerekir.</translation>
         </message>
+        <message>
+            <source>Accounts</source>
+            <translation>Hesaplar</translation>
+        </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Bağlı değil</translation>
+        </message>
+        <message>
+            <source>Connecting</source>
+            <translation>Bağlanıyor</translation>
+        </message>
+        <message>
+            <source>Signed in</source>
+            <translation>Oturum açıldı</translation>
+        </message>
+        <message>
+            <source>Waiting for the internet</source>
+            <translation>İnternet bekleniyor</translation>
+        </message>
+        <message>
+            <source>Manage</source>
+            <translation>Yönet</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Bağlan</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sponsored</name>
+        <message>
+            <source>Sponsored</source>
+            <translation>Sponsorlu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+    </context>
+    <context>
+        <name>Theatre</name>
+        <message>
+            <source>Pause</source>
+            <translation>Duraklat</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Oynat</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Konum</translation>
+        </message>
+        <message>
+            <source>Unmute</source>
+            <translation>Sesi aç</translation>
+        </message>
+        <message>
+            <source>Mute</source>
+            <translation>Sesi kapat</translation>
+        </message>
+        <message>
+            <source>Volume</source>
+            <translation>Ses</translation>
+        </message>
     </context>
     <context>
         <name>TitleStrip</name>
@@ -520,6 +1279,33 @@
         <message>
             <source>Close</source>
             <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>Could not get this picture</source>
+            <translation>Bu resim alınamadı</translation>
+        </message>
+        <message>
+            <source>Getting it</source>
+            <translation>Alınıyor</translation>
+        </message>
+        <message>
+            <source>Could not get this video</source>
+            <translation>Bu video alınamadı</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
+        </message>
+    </context>
+    <context>
+        <name>Voice</name>
+        <message>
+            <source>Pause</source>
+            <translation>Duraklat</translation>
+        </message>
+        <message>
+            <source>Play voice message</source>
+            <translation>Sesli iletiyi oynat</translation>
         </message>
     </context>
 </TS>
