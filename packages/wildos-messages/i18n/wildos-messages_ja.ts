@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>未読 %1 件</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未接続</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>チャットが届きました。古い画像は、表示するときにスマートフォンから届きます。</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp の公式ページを「メッセージ」に合わせて表示します。スマートフォンでのサインインは一度だけです。</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp を実行したままにする</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>新しいメッセージ</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>「メッセージ」は WhatsApp が提供するアプリではありません。WhatsApp は、自社製以外のアプリで使われているアカウントを制限することがあります。</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 は現在利用できません</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>次の更新後にもう一度お試しください。</translation>
         </message>
     </context>
 </TS>

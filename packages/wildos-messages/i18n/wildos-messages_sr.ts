@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Непрочитано: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Није повезано</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1094,10 +1098,6 @@
             <translation>Ваша ћаскања су овде. Старије слике стижу са телефона док их гледате.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Сопствена страница апликације WhatsApp, прилагођена Порукама. Пријављујете се телефоном, само једном.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Нека WhatsApp остане покренут</translation>
         </message>
@@ -1381,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Нова порука</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Апликацију Поруке није направио WhatsApp, који може да ограничи налоге који се користе у апликацијама које није направио.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 тренутно не ради</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Покушајте поново после следећег ажурирања.</translation>
         </message>
     </context>
 </TS>

@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 olvasatlan</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nincs csatlakoztatva</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>A csevegései itt vannak. A régebbi képek a telefonjáról érkeznek, amikor megnézi őket.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>A WhatsApp saját oldala, az Üzenetekhez igazítva. A telefonjával kell bejelentkeznie, egyszer.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>A WhatsApp fusson folyamatosan</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>Új üzenet</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Az Üzenetek alkalmazást nem a WhatsApp készíti, és a WhatsApp korlátozhatja azokat a fiókokat, amelyeket nem általa készített alkalmazásokban használnak.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>A %1 most nem működik</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Próbálja újra a következő frissítés után.</translation>
         </message>
     </context>
 </TS>

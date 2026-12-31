@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Непрочетени: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Няма връзка</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1090,10 +1094,6 @@
             <translation>Чатовете ви са тук. По-старите снимки идват от телефона ви, докато ги разглеждате.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Страницата на самия WhatsApp, пригодена за Съобщения. Влизате с телефона си само веднъж.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp да продължава да работи</translation>
         </message>
@@ -1377,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Ново съобщение</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Съобщения не е създадено от WhatsApp, а WhatsApp може да ограничава акаунти, които се използват в приложения, които не са негови.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 не работи в момента</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Опитайте отново след следващата актуализация.</translation>
         </message>
     </context>
 </TS>

@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 sense llegir</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>No connectat</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1090,10 +1094,6 @@
             <translation>Els teus xats ja són aquí. Les imatges més antigues arriben del telèfon quan les mires.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>La pàgina del mateix WhatsApp, adaptada a Missatges. Inicies la sessió amb el telèfon, només una vegada.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Mantén WhatsApp en marxa</translation>
         </message>
@@ -1377,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Missatge nou</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Missatges no és un producte de WhatsApp, que pot limitar els comptes que es fan servir en aplicacions que no són seves.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 no funciona ara mateix</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Torna-ho a provar després de la propera actualització.</translation>
         </message>
     </context>
 </TS>

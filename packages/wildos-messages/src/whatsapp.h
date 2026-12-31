@@ -4,8 +4,8 @@
 #include <QQmlEngine>
 #include <QUrl>
 
-// WhatsApp, which shows as its own web page in a tab. The page comes with
-// wildos-messages-whatsapp; what is here is all that is kept about it.
+// WhatsApp, which shows as its own web page in a tab. The page itself is in
+// web/; what is here is all that is kept about it.
 class WhatsApp : public QObject
 {
     Q_OBJECT
@@ -23,7 +23,6 @@ public:
     static WhatsApp *create(QQmlEngine *, QJSEngine *);
     static WhatsApp *instance();
 
-    static bool installed();
     bool connected() const;
     void setConnected(bool on);
     bool keep() const;

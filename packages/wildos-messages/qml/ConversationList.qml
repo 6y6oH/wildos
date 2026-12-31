@@ -12,6 +12,8 @@ Item {
     // A messenger's page covers all but the row of filters.
     property bool web: false
     property int webUnread: 0
+    // The messenger that is being set up beside the list.
+    property string settingUp
     readonly property bool searching: search.text.trim().length > 0
     property var people: []
     property var hits: []
@@ -22,6 +24,7 @@ Item {
     signal hitPicked(string conversation, string message)
     signal composeWanted()
     signal settingsWanted()
+    signal serviceWanted(string service)
     signal filterPicked()
 
     function clearSearch(): void {
@@ -106,28 +109,34 @@ Item {
         }
     }
 
-    // Which of them to show, once there is more than the phone's texts.
+    // Which of them to show. One that is not connected is there too, and
+    // sets it up.
     Row {
         id: filters
-        readonly property bool shown: Phone.mixed
+        readonly property bool shown: Phone.services.length > 0
         anchors.top: top.bottom
         x: 12
         height: shown ? 40 : 0
         visible: shown
         spacing: 2
         Repeater {
-            model: [{ id: "all", title: qsTr("All") }, { id: "sms", title: qsTr("Texts") }].concat(Phone.services.filter(s => s.connected))
+            model: [{ id: "all", title: qsTr("All") }, { id: "sms", title: qsTr("Texts") }].concat(Phone.services)
             delegate: T.AbstractButton {
                 id: choice
                 required property var modelData
-                readonly property bool on: Phone.filter === modelData.id
+                readonly property bool unset: modelData.connected === false
+                readonly property bool on: list.settingUp.length > 0 ? list.settingUp === modelData.id : Phone.filter === modelData.id
                 height: 32
                 width: Math.max(38, modelData.id === "all" ? word.implicitWidth + 26 : 38)
                 hoverEnabled: true
                 Accessible.role: Accessible.RadioButton
-                Accessible.name: modelData.web === true && list.webUnread > 0 ? modelData.title + ", " + qsTr("%1 unread").arg(list.webUnread) : modelData.title
+                Accessible.name: unset ? modelData.title + ", " + qsTr("Not connected") : modelData.web === true && list.webUnread > 0 ? modelData.title + ", " + qsTr("%1 unread").arg(list.webUnread) : modelData.title
                 Accessible.checked: on
                 onClicked: {
+                    if (unset) {
+                        list.serviceWanted(modelData.id);
+                        return;
+                    }
                     Phone.filter = modelData.id;
                     list.toTop();
                     list.look();
@@ -159,6 +168,7 @@ Item {
                     ServiceLogo {
                         anchors.centerIn: parent
                         service: choice.modelData.id
+                        opacity: choice.unset && !choice.hovered && !choice.on ? 0.45 : 1
                     }
                     Rectangle {
                         visible: choice.modelData.web === true && list.webUnread > 0

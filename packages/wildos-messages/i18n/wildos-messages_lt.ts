@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Neskaitytų: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neprijungta</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1094,10 +1098,6 @@
             <translation>Jūsų pokalbiai čia. Senesni paveikslėliai ateina iš telefono, kai į juos žiūrite.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Pačios „WhatsApp“ puslapis, pritaikytas programai Žinutės. Prisijungiate telefonu, vieną kartą.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Laikyti „WhatsApp“ paleistą</translation>
         </message>
@@ -1381,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Nauja žinutė</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Programą Žinutės sukūrė ne „WhatsApp“, o ji gali apriboti paskyras, naudojamas ne jos sukurtose programose.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>„%1“ šiuo metu neveikia</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Bandykite dar kartą po kito naujinimo.</translation>
         </message>
     </context>
 </TS>

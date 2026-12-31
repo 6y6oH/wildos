@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Непрочитаних: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Не підключено</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1094,10 +1098,6 @@
             <translation>Ваші чати тут. Старіші зображення надходять із телефона, коли ви їх переглядаєте.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Власна сторінка WhatsApp, вбудована в «Повідомлення». Ви входите за допомогою телефона, один раз.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Не закривати WhatsApp</translation>
         </message>
@@ -1381,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Нове повідомлення</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Програму «Повідомлення» створено не WhatsApp, а WhatsApp може обмежувати облікові записи, які використовуються в чужих програмах.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 зараз не працює</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Спробуйте ще раз після наступного оновлення.</translation>
         </message>
     </context>
 </TS>

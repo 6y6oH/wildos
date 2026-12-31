@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 okunmamış</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Bağlı değil</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>Sohbetleriniz burada. Eski resimler siz baktıkça telefonunuzdan gelir.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp'ın Mesajlar'a uyarlanmış kendi sayfası. Telefonunuzla yalnızca bir kez oturum açarsınız.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp'ı çalışır durumda tut</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>Yeni ileti</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Mesajlar, WhatsApp tarafından yapılmamıştır. WhatsApp, kendi yapmadığı uygulamalarda kullanılan hesapları kısıtlayabilir.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 şu anda çalışmıyor</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Bir sonraki güncelleştirmeden sonra yeniden deneyin.</translation>
         </message>
     </context>
 </TS>

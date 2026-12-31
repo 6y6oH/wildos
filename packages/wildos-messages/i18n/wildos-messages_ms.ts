@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 belum dibaca</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Tidak disambungkan</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>Sembang anda ada di sini. Gambar lama datang daripada telefon apabila anda melihatnya.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Halaman WhatsApp sendiri, disesuaikan dengan apl Mesej. Anda daftar masuk dengan telefon anda, sekali sahaja.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Pastikan WhatsApp terus berjalan</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>Mesej baharu</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Apl Mesej bukan buatan WhatsApp, dan WhatsApp boleh mengehadkan akaun yang digunakan dalam apl yang bukan buatannya.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 tidak berfungsi sekarang</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Cuba lagi selepas kemas kini seterusnya.</translation>
         </message>
     </context>
 </TS>

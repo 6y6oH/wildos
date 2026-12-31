@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Nepřečtené: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nepřipojeno</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1094,10 +1098,6 @@
             <translation>Vaše chaty jsou tady. Starší obrázky přicházejí z telefonu, když si je prohlížíte.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Vlastní stránka WhatsAppu přizpůsobená aplikaci Zprávy. Přihlásíte se telefonem, jen jednou.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Nechat WhatsApp spuštěný</translation>
         </message>
@@ -1381,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Nová zpráva</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Zprávy nejsou od WhatsAppu, který může omezit účty používané v aplikacích, které nevytvořil.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 teď nefunguje</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Zkuste to znovu po příští aktualizaci.</translation>
         </message>
     </context>
 </TS>

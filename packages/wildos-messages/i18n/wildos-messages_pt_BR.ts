@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 não lidas</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Não conectado</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1090,10 +1094,6 @@
             <translation>Suas conversas estão aqui. As imagens mais antigas vêm do seu telefone quando você as vê.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>A página do próprio WhatsApp, adaptada ao Mensagens. Você entra com o telefone, uma única vez.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Manter o WhatsApp em execução</translation>
         </message>
@@ -1377,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Nova mensagem</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>O Mensagens não é feito pelo WhatsApp, que pode limitar contas usadas em aplicativos que não são dele.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>O %1 não está funcionando no momento</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Tente novamente após a próxima atualização.</translation>
         </message>
     </context>
 </TS>

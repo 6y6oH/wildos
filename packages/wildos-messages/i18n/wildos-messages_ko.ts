@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>읽지 않음 %1개</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>연결되지 않음</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>채팅을 모두 가져왔습니다. 오래된 사진은 볼 때 휴대폰에서 가져옵니다.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp 자체 페이지를 메시지 앱에 맞춘 것입니다. 휴대폰으로 한 번만 로그인하면 됩니다.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp 계속 실행</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>새 메시지</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>메시지는 WhatsApp에서 만든 앱이 아닙니다. WhatsApp은 자사가 만들지 않은 앱에서 사용되는 계정을 제한할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1이 지금 작동하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>다음 업데이트 후에 다시 시도하세요.</translation>
         </message>
     </context>
 </TS>

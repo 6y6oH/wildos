@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 条未读</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未连接</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>你的聊天已在这里。查看较早的图片时，会从你的手机传来。</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp 自己的网页，已适配“信息”。只需用手机登录一次。</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>让 WhatsApp 保持运行</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>新信息</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>“信息”不是由 WhatsApp 开发的，WhatsApp 可能会限制在非其开发的应用中使用的账号。</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 目前无法使用</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>请在下次更新后重试。</translation>
         </message>
     </context>
 </TS>

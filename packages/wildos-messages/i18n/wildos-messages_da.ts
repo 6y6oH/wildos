@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 ulæste</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ikke forbundet</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1090,10 +1094,6 @@
             <translation>Dine chats er her. Ældre billeder kommer fra din telefon, når du ser på dem.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApps egen side, tilpasset Beskeder. Du logger på med din telefon, kun én gang.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Hold WhatsApp kørende</translation>
         </message>
@@ -1377,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Ny besked</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Beskeder er ikke lavet af WhatsApp, som kan begrænse konti, der bruges i apps, de ikke selv har lavet.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 virker ikke lige nu</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Prøv igen efter næste opdatering.</translation>
         </message>
     </context>
 </TS>

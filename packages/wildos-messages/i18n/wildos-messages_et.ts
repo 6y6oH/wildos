@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 lugemata</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ühendamata</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1090,10 +1094,6 @@
             <translation>Su vestlused on siin. Vanemad pildid tulevad telefonist, kui neid vaatad.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsAppi enda leht, kohandatud rakendusele Sõnumid. Logid telefoniga sisse vaid ühe korra.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Hoia WhatsApp töös</translation>
         </message>
@@ -1377,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Uus sõnum</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Sõnumid ei ole WhatsAppi tehtud. WhatsApp võib piirata kontosid, mida kasutatakse rakendustes, mis pole tema tehtud.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 praegu ei tööta</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Proovi uuesti pärast järgmist värskendust.</translation>
         </message>
     </context>
 </TS>

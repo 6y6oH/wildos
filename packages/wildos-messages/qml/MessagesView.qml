@@ -20,7 +20,9 @@ Item {
     property string pane: "chat"
     property bool inside: false
     property bool details: false
-    readonly property bool holding: chat.holding || web.holding
+    // Installing asks for the password in a window of its own, which takes
+    // the keyboard.
+    readonly property bool holding: chat.holding || web.holding || Phone.installing.length > 0
     readonly property bool webShown: Phone.filter === "whatsapp" && pane === "chat" && !(inside && !wide)
     readonly property bool menuOpen: Window.window?.contentItem !== undefined && T.Overlay.overlay?.visibleChildren.length > 0
     readonly property bool readingChat: pane === "chat" && Phone.filter !== "whatsapp" && Phone.open.length > 0 && (wide || inside)
@@ -61,6 +63,23 @@ Item {
         inside = false;
         Phone.filter = "whatsapp";
         Qt.callLater(focusList);
+    }
+    // From its tab, or from its row in Settings, where Back then goes.
+    property bool fromSettings: false
+    function setUp(service: string, settings: bool): void {
+        // Its page does the signing in.
+        if (service === "whatsapp" && !WhatsApp.connected) {
+            Phone.connectService(service);
+            openWeb();
+            return;
+        }
+        account.end();
+        chat.keepDraft();
+        details = false;
+        fromSettings = settings;
+        account.begin(service);
+        pane = "service";
+        inside = true;
     }
     function focusList(): void {
         if (webShown) {
@@ -229,6 +248,8 @@ Item {
             onSettingsWanted: view.openPane("settings")
             web: Phone.filter === "whatsapp"
             webUnread: web.unread
+            settingUp: view.wide && view.pane === "service" ? account.service : ""
+            onServiceWanted: service => view.setUp(service, false)
             onFilterPicked: {
                 view.pane = "chat";
                 view.focusList();
@@ -287,7 +308,7 @@ Item {
             Chat {
                 id: chat
                 anchors.fill: parent
-                visible: front.visible && view.pane === "chat" && Phone.open.length > 0
+                visible: front.visible && view.pane === "chat" && Phone.open.length > 0 && !(view.wide && view.webShown)
                 slim: !view.wide
                 detailsOpen: view.details
                 waiting: Phone.unread
@@ -319,16 +340,21 @@ Item {
                 id: account
                 anchors.fill: parent
                 visible: view.pane === "service"
-                onBack: view.pane = "settings"
-                onPageWanted: view.openWeb()
+                onBack: {
+                    if (view.fromSettings) {
+                        view.pane = "settings";
+                    } else if (view.wide) {
+                        view.pane = "chat";
+                        view.fillWide();
+                    } else {
+                        view.back();
+                    }
+                }
             }
             SettingsPane {
                 anchors.fill: parent
                 visible: view.pane === "settings"
-                onServiceWanted: service => {
-                    account.begin(service);
-                    view.pane = "service";
-                }
+                onServiceWanted: service => view.setUp(service, true)
                 slim: !view.wide
                 waiting: Phone.unread
                 onBack: view.back()

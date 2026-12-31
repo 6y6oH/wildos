@@ -20,6 +20,9 @@ Item {
     readonly property int unread: Number(/^\((\d+)/.exec(web.title)?.[1] ?? 0)
     property string wanted
     property bool failed: false
+    // Before the update that brings the newer web engine, with the security
+    // fixes that strangers' files and links need.
+    readonly property bool old: Number(/Chrome\/(\d+)/.exec(profile.httpUserAgent)?.[1] ?? 0) < 134
 
     signal popUp(string title, string body, string picture)
     signal saved(bool ok)
@@ -58,7 +61,9 @@ Item {
         // one it takes. The version stays the true one.
         Component.onCompleted: {
             httpUserAgent = httpUserAgent.replace(/QtWebEngine\/\S+ /, "");
-            web.url = page.address;
+            if (!page.old) {
+                web.url = page.address;
+            }
         }
         onPresentNotification: notification => {
             page.last = notification;
@@ -132,7 +137,7 @@ Item {
         }
     }
     Timer {
-        running: page.visible && !page.failed
+        running: page.visible && !page.failed && !page.old
         repeat: true
         interval: 300
         triggeredOnStart: true
@@ -154,7 +159,7 @@ Item {
 
     Rectangle {
         anchors.fill: parent
-        visible: page.failed
+        visible: page.failed || page.old
         color: UI.Style.windowOpaque
         Column {
             anchors.centerIn: parent
@@ -164,10 +169,11 @@ Item {
                 width: parent.width
                 horizontalAlignment: Text.AlignHCenter
                 wrapMode: Text.Wrap
-                text: page.words.failed
+                text: page.old ? page.words.old : page.words.failed
             }
             UI.Button {
                 anchors.horizontalCenter: parent.horizontalCenter
+                visible: !page.old
                 text: page.words.again
                 onClicked: web.reload()
             }

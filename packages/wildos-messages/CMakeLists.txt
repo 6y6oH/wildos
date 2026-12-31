@@ -74,6 +74,9 @@ install(FILES data/org.wildos.messages.metainfo.xml DESTINATION ${CMAKE_INSTALL_
 # its icon under any theme.
 install(FILES data/wildos-messages.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
+# WhatsApp's page, made when its tab is opened: the web engine is only read then.
+install(FILES web/WhatsApp.qml web/fit.js DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/messages/web)
+
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.
 find_package(Qt6 REQUIRED COMPONENTS LinguistTools)

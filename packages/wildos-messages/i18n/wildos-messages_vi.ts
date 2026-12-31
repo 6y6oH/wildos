@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 tin chưa đọc</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Chưa kết nối</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1086,10 +1090,6 @@
             <translation>Các cuộc trò chuyện của bạn đã ở đây. Ảnh cũ hơn đến từ điện thoại khi bạn xem chúng.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Trang của chính WhatsApp, được điều chỉnh cho vừa với Tin nhắn. Bạn đăng nhập bằng điện thoại, chỉ một lần.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Giữ WhatsApp luôn chạy</translation>
         </message>
@@ -1373,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>Tin nhắn mới</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Ứng dụng Tin nhắn không phải do WhatsApp làm ra. WhatsApp có thể hạn chế các tài khoản được dùng trong ứng dụng không phải của họ.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 hiện không hoạt động</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Hãy thử lại sau bản cập nhật tiếp theo.</translation>
         </message>
     </context>
 </TS>

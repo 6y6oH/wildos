@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1টি না পড়া</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>সংযুক্ত নেই</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1090,10 +1094,6 @@
             <translation>আপনার চ্যাটগুলো এখানে আছে। পুরোনো ছবি দেখার সময় আপনার ফোন থেকে আসে।</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp-এর নিজস্ব পেজ, বার্তা অ্যাপের সঙ্গে মানানসই করা। ফোন দিয়ে একবারই সাইন ইন করতে হয়।</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp চালু রাখুন</translation>
         </message>
@@ -1377,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>নতুন বার্তা</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>বার্তা অ্যাপটি WhatsApp-এর তৈরি নয়। নিজের তৈরি নয় এমন অ্যাপে ব্যবহার করা অ্যাকাউন্ট WhatsApp সীমিত করতে পারে।</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 এই মুহূর্তে কাজ করছে না</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>পরের আপডেটের পরে আবার চেষ্টা করুন।</translation>
         </message>
     </context>
 </TS>

@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Necitite: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neconectat</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1094,10 +1098,6 @@
             <translation>Conversațiile dvs. sunt aici. Imaginile mai vechi vin de pe telefon când le priviți.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Pagina proprie a WhatsApp, adaptată la Mesaje. Vă conectați cu telefonul, o singură dată.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Menține WhatsApp în funcțiune</translation>
         </message>
@@ -1381,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Mesaj nou</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Aplicația Mesaje nu este făcută de WhatsApp, care poate limita conturile folosite în aplicații pe care nu le-a făcut.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 nu funcționează momentan</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Încercați din nou după următoarea actualizare.</translation>
         </message>
     </context>
 </TS>
