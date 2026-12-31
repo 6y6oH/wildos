@@ -1,3 +1,10 @@
+wildos-branding (0.1.371) trixie; urgency=medium
+
+  * Windows app packages (.msix, .appx and the bundles of them) open in
+    App Bridge instead of Archive (#829).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:27:05 -0000
+
 wildos-branding (0.1.370) trixie; urgency=medium
 
   * The boxes on the power screen are solid and stand out on any wallpaper
@@ -838,6 +845,7 @@ wildos-branding (0.1.263) trixie; urgency=medium
     as the default when another one is plugged back in (#355).
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:34:49 +0000
+
 wildos-branding (0.1.262) trixie; urgency=medium
 
   * DVD, CD and Blu-ray drives are found again, and DVD and Blu-ray discs
@@ -847,6 +855,7 @@ wildos-branding (0.1.262) trixie; urgency=medium
     every app, up to 50 MB each (#354).
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 20 Dec 2026 10:27:02 +0000
+
 wildos-branding (0.1.261) trixie; urgency=medium
 
   * Settings pages opened from the clock, Arrange, Phone, the camera and
@@ -1481,6 +1490,7 @@ wildos-branding (0.1.191) trixie; urgency=medium
     language in Settings > Accessibility > Voice.
 
  -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 17:20:00 +0000
+
 wildos-branding (0.1.189) trixie; urgency=medium
 
   * Translations for the new wording in every language.
@@ -1554,6 +1564,7 @@ wildos-branding (0.1.180) trixie; urgency=medium
     other parts of the desktop are no longer moved either.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+
 wildos-branding (0.1.179) trixie; urgency=medium
 
   * A taskbar on every display, with Start, Task view, the apps and the

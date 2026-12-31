@@ -1257,6 +1257,50 @@ class CredentialsOnce(unittest.TestCase):
         self.assertEqual(k.memory.setdefault("wild", "older"), "newer")
 
 
+class NewCertificate(unittest.TestCase):
+    """Windows' own word on a Remote Desktop certificate that changed (#839)."""
+    OWN = "3F" * 32
+    LISTED = "sha256 " + "-".join(["3F"] * 32) + "\r\nsha256 " + "-".join(["A1"] * 32) + "\r\n"
+
+    def ask(self, sha256, answer=None, claim=None):
+        from unittest import mock
+        from winmode import system
+        svc = system.Service.__new__(system.Service)
+        svc.domain, svc.claim = "wildos-windows", lambda sender: claim
+        d = Defer()
+        d.error = lambda message: d.out.append(("error", message))
+
+        def in_thread(fn, *args, done=None):
+            try:
+                done(fn(*args))
+            except Exception as e:
+                done(e)
+        with mock.patch.object(system.qga, "powershell", side_effect=answer or (lambda *a: (0, self.LISTED, ""))) as ran, \
+                mock.patch.object(system.dbusutil, "in_thread", in_thread), mock.patch.object(system, "log"):
+            now = svc.m_knows_certificate(":1.1", sha256, d)
+        return (d.out[0] if now is d else now), ran.call_count
+
+    def test_the_one_windows_has_is_its_own_however_it_is_written(self):
+        for text in (self.OWN, self.OWN.lower(), ":".join(["3f"] * 32), ":".join(["A1"] * 32)):
+            self.assertEqual(self.ask(text), ("yes", 1))
+
+    def test_one_windows_does_not_have_is_refused(self):
+        self.assertEqual(self.ask("3f" * 31 + "40"), ("no", 1))
+
+    def test_what_is_no_fingerprint_never_reaches_windows(self):
+        for text in ("", "3f", "sha256", "3f" * 33, "zz" * 32, "3f" * 31 + "'\n", "3f" * 20):
+            self.assertEqual(self.ask(text), ("no", 0))
+
+    def test_no_answer_from_windows_is_a_no(self):
+        def boom(*a):
+            raise RuntimeError("no agent")
+        for answer in (boom, lambda *a: (1, "", "error"), lambda *a: (0, "sha256 \r\nsha256 zz\r\n", "")):
+            self.assertEqual(self.ask(self.OWN, answer), ("no", 1))
+
+    def test_only_the_person_windows_mode_belongs_to_may_ask(self):
+        self.assertEqual(self.ask(self.OWN, claim="set up for somebody else"), (("error", "set up for somebody else"), 0))
+
+
 class ActivationRecord(unittest.TestCase):
     def test_activation_found_later_is_recorded(self):
         from types import SimpleNamespace
@@ -1424,6 +1468,50 @@ class Router(unittest.TestCase):
         with open(p, "wb") as f:
             f.write(pe_with_version(product, company))
         return p
+
+    def package(self, name, manifest, inner=None):
+        import zipfile
+        p = os.path.join(self.dir, name)
+        with zipfile.ZipFile(p, "w") as z:
+            if inner:
+                z.write(inner, "x64/" + os.path.basename(inner))
+                z.writestr("AppxMetadata/AppxBundleManifest.xml", manifest)
+            else:
+                z.writestr("AppxManifest.xml", manifest)
+        return p
+
+    MANIFEST = ('<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10">'
+                '<Identity Name="Acme.InvoiceMaker" Publisher="CN=Acme Ltd, O=Acme Ltd, C=GB" Version="2.4.0.0"/>'
+                '<Properties><DisplayName>%s</DisplayName></Properties></Package>')
+    BUNDLE = ('<Bundle xmlns="http://schemas.microsoft.com/appx/2013/bundle">'
+              '<Identity Name="Acme.InvoiceMaker" Publisher="CN=Acme Ltd, O=Acme Ltd, C=GB" Version="2024.1.0.0"/>'
+              '<Packages><Package Type="resource" FileName="x64\\fr.msix"/><Package Type="application" FileName="%s"/></Packages></Bundle>')
+
+    def test_app_packages_and_bundles_say_what_they_are(self):
+        ready = {"memory": 16 * 1024 ** 3, "installed": True, "state": "ready"}
+        for ending in ("msix", "appx"):
+            one = self.package("InvoiceMaker." + ending, self.MANIFEST % "Invoice Maker")
+            both = self.package("InvoiceMaker.%sBundle" % ending, self.BUNDLE % ("x64\\InvoiceMaker." + ending), one)
+            for path, version in ((one, "2.4.0.0"), (both, "2024.1.0.0")):
+                info = compat.identify(path)
+                self.assertEqual((info["kind"], info["product"], info["company"], info["version"]),
+                                 ("msix", "Invoice Maker", "Acme Ltd", version))
+                self.assertEqual(compat.decide(info, None, ready)["action"], "windows-mode")
+
+    def test_a_package_with_a_translated_name_goes_by_its_file(self):
+        info = compat.identify(self.package("Invoices.msix", self.MANIFEST % "ms-resource:AppName"))
+        self.assertEqual((info["product"], info["description"]), ("", "Acme.InvoiceMaker"))
+        self.assertEqual(compat.decide(info, None, {})["name"], "Invoices.msix")
+
+    def test_a_damaged_bundle_still_goes_to_windows(self):
+        info = compat.identify(self.package("a.msixbundle", self.BUNDLE % "missing.msix", self.package("b.msix", "<not xml")))
+        self.assertEqual((info["kind"], info["product"], info["company"]), ("msix", "", "Acme Ltd"))
+
+    def test_every_package_type_opens_with_wild_run(self):
+        with open(os.path.join(DATA, "org.wildos.run.desktop")) as f:
+            types = [line for line in f if line.startswith("MimeType=")][0][9:].strip().split(";")
+        for name in ("appx", "msix", "appxbundle", "msixbundle"):
+            self.assertIn("application/" + name, types)
 
     def test_version_information(self):
         info = compat.identify(self.program("x.exe", "Invoice Maker", "Acme Ltd"), check_signature=False)

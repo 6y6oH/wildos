@@ -88,6 +88,7 @@ target_link_libraries(wildos-files PRIVATE ${WILDOS_FILES_LIBRARIES})
 # The safe box: a small program of its own, so the box outlives the Files
 # window it was opened from.
 add_executable(wildos-safebox src/safebox/main.cpp src/safeboxplan.cpp src/programs.cpp)
+target_compile_definitions(wildos-safebox PRIVATE WILDOS_SAFEBOX_BUS="${CMAKE_INSTALL_FULL_DATADIR}/wildos-files/safebox-bus.conf")
 target_include_directories(wildos-safebox PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildos-safebox PRIVATE Qt6::Core Qt6::DBus KF6::KIOCore KF6::Service PkgConfig::SECCOMP)
 
@@ -162,7 +163,7 @@ install(FILES data/org.wildos.Files.service data/org.wildos.files.FileManager1.s
 install(FILES data/fm-shim-wildos-files.conf DESTINATION lib/systemd/user/fm-shim.service.d RENAME 50-wildos-files.conf)
 # OneDrive's, Google Drive's and Dropbox's own logos, as they publish them.
 # The page the browser ends on after signing in to one, filled in by the helper.
-install(FILES data/signed-in.html DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files)
+install(FILES data/signed-in.html data/safebox-bus.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files)
 install(FILES logos/onedrive.png logos/google-drive.png logos/dropbox.png DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-files/logos)
 install(FILES data/kcmcddbrc DESTINATION /etc/xdg)
 

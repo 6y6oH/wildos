@@ -136,6 +136,10 @@ application/x-ms-dos-executable=org.wildos.run.desktop
 application/x-msi=org.wildos.run.desktop
 application/x-msdownload=org.wildos.run.desktop
 application/vnd.microsoft.portable-executable=org.wildos.run.desktop
+application/msix=org.wildos.run.desktop
+application/msixbundle=org.wildos.run.desktop
+application/appx=org.wildos.run.desktop
+application/appxbundle=org.wildos.run.desktop
 # Shortcuts Windows apps put on the shared Desktop open in Windows mode.
 application/x-ms-shortcut=org.wildos.winmode.shortcut.desktop
 

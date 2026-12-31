@@ -1,3 +1,10 @@
+wildos-rdp (0.1.57) trixie; urgency=medium
+
+  * A certificate that changed is checked with Windows itself instead of
+    closing the connection (#839).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:24:31 -0000
+
 wildos-rdp (0.1.56) trixie; urgency=medium
 
   * The Windows desktop window has a Full screen button and can start full

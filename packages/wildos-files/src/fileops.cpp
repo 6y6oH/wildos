@@ -511,8 +511,7 @@ void FileOps::open(const QList<QUrl> &urls)
         // refuses it outright when executables may not run, rather than
         // passing it to the app registered for it.
         const QMimeType type = QMimeDatabase().mimeTypeForUrl(url);
-        if (type.inherits(QStringLiteral("application/x-ms-dos-executable")) || type.inherits(QStringLiteral("application/x-msi"))
-            || type.inherits(QStringLiteral("application/x-msdownload")) || type.inherits(QStringLiteral("application/vnd.microsoft.portable-executable"))) {
+        if (isWindowsProgram(type)) {
             if (const KService::Ptr runner = KApplicationTrader::preferredService(type.name())) {
                 auto job = new KIO::ApplicationLauncherJob(runner);
                 job->setUrls({url});

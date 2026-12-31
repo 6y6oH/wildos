@@ -28,3 +28,7 @@ bool isLinuxProgram(const QUrl &url, const QMimeType &type);
 
 // A shell script or an installer made from one (.sh, .run).
 bool isScript(const QUrl &url, const QMimeType &type);
+
+// A Windows program or installer, app packages (.msix, .appx and the bundles
+// of them) included.
+bool isWindowsProgram(const QMimeType &type);

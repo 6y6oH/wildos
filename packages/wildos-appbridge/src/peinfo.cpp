@@ -3,6 +3,7 @@
 #include <QBuffer>
 #include <QByteArray>
 #include <QFile>
+#include <QFileInfo>
 #include <QHash>
 #include <QList>
 
@@ -307,6 +308,13 @@ PeInfo PeInfo::read(const QString &path)
     // Windows Installer packages are OLE compound files.
     if (f.has(0, 8) && std::memcmp(mapped, "\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1", 8) == 0) {
         info.kind = Msi;
+        file.unmap(mapped);
+        return info;
+    }
+    // App packages are zip files with a name of their own.
+    static const QStringList packages{QStringLiteral("msix"), QStringLiteral("appx"), QStringLiteral("msixbundle"), QStringLiteral("appxbundle")};
+    if (std::memcmp(mapped, "PK\x03\x04", 4) == 0 && packages.contains(QFileInfo(path).suffix().toLower())) {
+        info.kind = Package;
         file.unmap(mapped);
         return info;
     }

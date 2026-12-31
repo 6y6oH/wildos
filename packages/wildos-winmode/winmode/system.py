@@ -95,6 +95,10 @@ XML = """
       <arg name="seconds" type="u" direction="in"/>
     </method>
     <method name="Credentials"><arg type="s" direction="out"/></method>
+    <method name="KnowsCertificate">
+      <arg name="sha256" type="s" direction="in"/>
+      <arg type="s" direction="out"/>
+    </method>
     <method name="InstallGuestHelper"><arg type="s" direction="out"/></method>
     <method name="SetupStart">
       <arg name="request" type="s" direction="in"/>
@@ -267,6 +271,32 @@ def keep_start_choice(state):
     a later change to what happens when no app is open leaves it be."""
     if "start_windows" not in state and state.get("when_idle") in ("save", "shutdown"):
         state["start_windows"] = "app"
+
+
+# The certificates Windows' Remote Desktop has for itself, as SHA-256 in hex:
+# the one it made (Windows makes another every six months, and after the PC
+# in Windows is renamed), and one an organisation gave it instead.
+RDP_CERTIFICATES_PS = r"""
+$ErrorActionPreference = 'SilentlyContinue'
+$own = @(Get-ChildItem 'Cert:\LocalMachine\Remote Desktop')
+$used = (Get-CimInstance -Namespace root/cimv2/TerminalServices -ClassName Win32_TSGeneralSetting -Filter "TerminalName='RDP-tcp'").SSLCertificateSHA1Hash
+if ($used -match '^[0-9A-Fa-f]{40}$') { $own += @(Get-Item "Cert:\LocalMachine\My\$used") }
+$sha = [Security.Cryptography.SHA256]::Create()
+foreach ($c in $own) { if ($c) { 'sha256 ' + [BitConverter]::ToString($sha.ComputeHash($c.RawData)) } }
+"""
+
+
+def certificate_hash(text):
+    """A SHA-256 fingerprint as 64 lower case hex digits, however it was
+    written (AA:BB, AA-BB), or None for anything else."""
+    digits = re.sub(r"[:\- ]", "", str(text)).lower()
+    return digits if re.fullmatch(r"[0-9a-f]{64}", digits) else None
+
+
+def listed_certificates(out):
+    """What RDP_CERTIFICATES_PS printed, as certificate_hash() writes them."""
+    found = (certificate_hash(line[7:]) for line in out.splitlines() if line.startswith("sha256 "))
+    return {h for h in found if h}
 
 
 def end_program_script(pid, image):
@@ -519,6 +549,7 @@ class Service:
             "KeepRunning": (self.m_keep_running, None, True),
             "DesktopOpen": (self.m_desktop_open, None, True),
             "Credentials": (self.m_credentials, "s", True),
+            "KnowsCertificate": (self.m_knows_certificate, "s", True),
             "InstallGuestHelper": (self.m_install_guest, "s", True),
             "GuestRequest": (self.m_guest_request, "s", True),
             "EndProgram": (self.m_end_program, "s", True),
@@ -2825,6 +2856,35 @@ class Service:
             else:
                 defer.done(json.dumps({"account": account, "password": result,
                                        "domain": self.cfg["computer_name"] or self.state.get("computer_name", "")}))
+
+        dbusutil.in_thread(work, done=finished)
+        return defer
+
+    def m_knows_certificate(self, sender, sha256, defer):
+        """Whether Windows itself says a certificate is its Remote Desktop's:
+        "yes" or "no". wildos-rdp asks when the one it is shown isn't the one
+        it remembers. Windows is asked through the guest agent, the virtual
+        PC's own channel, so nothing on the network can answer for it. No
+        answer from Windows is a no."""
+        why = self.claim(sender)
+        if why:
+            defer.error(why)
+            return defer
+        wanted = certificate_hash(sha256)
+        if not wanted:
+            return "no"
+
+        def work():
+            _, out, _ = qga.powershell(self.domain, RDP_CERTIFICATES_PS, 40)
+            return wanted in listed_certificates(out)
+
+        def finished(result):
+            if isinstance(result, Exception):
+                log("Windows couldn't be asked about its new certificate:", result)
+            else:
+                log("Windows has a new certificate, and says it is its own" if result else
+                    "a certificate Windows doesn't know was shown for it")
+            defer.done("yes" if result is True else "no")
 
         dbusutil.in_thread(work, done=finished)
         return defer

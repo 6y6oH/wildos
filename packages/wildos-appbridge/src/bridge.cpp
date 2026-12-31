@@ -160,6 +160,12 @@ void Bridge::readDecision()
     if (m_windowsAction == QLatin1String("cannot")) {
         m_windowsReason = d.value(QStringLiteral("reason")).toString();
     }
+    if (m_info.kind == PeInfo::Package) {
+        const QJsonObject program = d.value(QStringLiteral("program")).toObject();
+        m_info.productName = program.value(QStringLiteral("product")).toString();
+        m_info.companyName = program.value(QStringLiteral("company")).toString();
+        m_info.productVersion = program.value(QStringLiteral("version")).toString();
+    }
     const QString name = d.value(QStringLiteral("name")).toString();
     if (!d.value(QStringLiteral("entry")).toString().isEmpty() && !name.isEmpty()) {
         m_catalogueName = name;

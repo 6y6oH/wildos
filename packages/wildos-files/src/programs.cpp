@@ -2,7 +2,10 @@
 
 #include <QFile>
 #include <QMimeType>
+#include <QStringList>
 #include <QUrl>
+
+#include <algorithm>
 
 // Whether an ELF file asks for a program loader (PT_INTERP). Programs
 // built as position independent executables, which is most of them now,
@@ -75,4 +78,16 @@ bool isLinuxProgram(const QUrl &url, const QMimeType &type)
 bool isScript(const QUrl &url, const QMimeType &type)
 {
     return url.isLocalFile() && type.inherits(QStringLiteral("application/x-shellscript"));
+}
+
+bool isWindowsProgram(const QMimeType &type)
+{
+    static const QStringList kinds{
+        QStringLiteral("application/x-ms-dos-executable"), QStringLiteral("application/x-msi"), QStringLiteral("application/x-msdownload"),
+        QStringLiteral("application/vnd.microsoft.portable-executable"), QStringLiteral("application/msix"), QStringLiteral("application/msixbundle"),
+        QStringLiteral("application/appx"), QStringLiteral("application/appxbundle"),
+    };
+    return std::any_of(kinds.cbegin(), kinds.cend(), [&type](const QString &kind) {
+        return type.inherits(kind);
+    });
 }

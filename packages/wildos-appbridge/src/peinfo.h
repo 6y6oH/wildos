@@ -8,7 +8,9 @@
 // signature, and what kind of file it is. Reads the PE format directly;
 // nothing here executes the file.
 struct PeInfo {
-    enum Kind { NotWindows, Exe, Msi };
+    // Package: an app package or a bundle of them (.msix, .appx), whose
+    // names wild-run reads.
+    enum Kind { NotWindows, Exe, Msi, Package };
 
     Kind kind = NotWindows;
     bool is64Bit = false;

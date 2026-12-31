@@ -1,4 +1,5 @@
 #include "client.h"
+#include "certificate.h"
 #include "clipboard.h"
 #include "keymap.h"
 
@@ -303,11 +304,13 @@ struct ClientCallbacks {
         return 0;
     }
 
-    static DWORD verifyChangedCertificate(freerdp *, const char *host, UINT16, const char *, const char *, const char *, const char *,
-                                          const char *, const char *, const char *, DWORD)
+    static DWORD verifyChangedCertificate(freerdp *instance, const char *host, UINT16, const char *, const char *, const char *,
+                                          const char *fingerprint, const char *, const char *, const char *, DWORD)
     {
-        qWarning("wildos-rdp: %s presented a different certificate from the one it had; refused", host);
-        return 0;
+        qInfo("wildos-rdp: %s presented a different certificate from the one it had; asking Windows about it", host);
+        rdpContext *context = instance->context;
+        // 1 has FreeRDP remember it in place of the old one.
+        return certificate::waitForOwn(fingerprint, [context] { return freerdp_shall_disconnect_context(context) == TRUE; }) ? 1 : 0;
     }
 
     static int logonErrorInfo(freerdp *, UINT32 data, UINT32 type)

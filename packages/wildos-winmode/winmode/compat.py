@@ -123,19 +123,55 @@ def _strings(block):
     return out
 
 
+# A Windows app package, and a bundle: a package for each kind of processor
+# and language in one file.
+APP_PACKAGES = (".msix", ".appx", ".msixbundle", ".appxbundle")
+BUNDLE_MANIFEST = "AppxMetadata/AppxBundleManifest.xml"
+MANIFEST_LIMIT = 4 * 1024 * 1024
+
+
+def is_app_package(path):
+    return path.lower().endswith(APP_PACKAGES)
+
+
+def _manifest(z, name):
+    if z.getinfo(name).file_size > MANIFEST_LIMIT:
+        raise KeyError(name)
+    return ET.fromstring(z.read(name))
+
+
 def msix_info(path):
+    """What a package says about itself, under version_info()'s names. A
+    bundle's own manifest has no name for people, so that comes from the
+    first app package inside it."""
     try:
         with zipfile.ZipFile(path) as z:
-            root = ET.fromstring(z.read("AppxManifest.xml"))
-    except (OSError, KeyError, zipfile.BadZipFile, ET.ParseError):
+            if BUNDLE_MANIFEST not in z.namelist():
+                return _package_info(_manifest(z, "AppxManifest.xml"))
+            bundle = _manifest(z, BUNDLE_MANIFEST)
+            out = _package_info(bundle)
+            for el in bundle.iter():
+                if el.tag.split("}")[-1] == "Package" and el.get("Type", "").lower() == "application":
+                    try:
+                        with z.open(el.get("FileName", "").replace("\\", "/")) as f, zipfile.ZipFile(f) as inner:
+                            return {**_package_info(_manifest(inner, "AppxManifest.xml")), "ProductVersion": out.get("ProductVersion", "")}
+                    except (KeyError, zipfile.BadZipFile, ET.ParseError):
+                        break
+            return out
+    except (OSError, KeyError, RuntimeError, NotImplementedError, zipfile.BadZipFile, ET.ParseError):
         return {}
+
+
+def _package_info(root):
     out = {}
     for el in root.iter():
         tag = el.tag.split("}")[-1]
-        if tag == "Identity":
+        if tag == "Identity" and "ProductVersion" not in out:
             out["CompanyName"] = re.sub(r"^CN=([^,]+).*$", r"\1", el.get("Publisher", ""))
             out["ProductVersion"] = el.get("Version", "")
-        elif tag == "DisplayName" and el.text and "ProductName" not in out:
+            out["FileDescription"] = el.get("Name", "")
+        # "ms-resource:AppName" points into the package's own translations.
+        elif tag == "DisplayName" and el.text and "ProductName" not in out and not el.text.strip().lower().startswith("ms-resource:"):
             out["ProductName"] = el.text.strip()
     return out
 
@@ -174,8 +210,7 @@ def identify(path, check_signature=True):
         except ValueError:
             data = b""
     info = {"file": os.path.basename(path), "sha256": hashlib.sha256(data).hexdigest(), "kind": "unknown"}
-    lower = path.lower()
-    if lower.endswith((".msix", ".appx", ".msixbundle", ".appxbundle")):
+    if is_app_package(path):
         info["kind"] = "msix"
         names = msix_info(path)
     elif data[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":

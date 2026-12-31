@@ -105,7 +105,7 @@ namespace WildOS.Guest
             }
         }
 
-        static Dictionary<string, object> Message(string type, params object[] pairs)
+        internal static Dictionary<string, object> Message(string type, params object[] pairs)
         {
             var m = new Dictionary<string, object>();
             m["type"] = type;
@@ -637,7 +637,7 @@ namespace WildOS.Guest
         }
 
         // "ticks pid": when, and the process it started (0 when unknown).
-        static void Started(string path, uint pid)
+        internal static void Started(string path, uint pid)
         {
             try { File.WriteAllText(StartedFile(path), DateTime.UtcNow.Ticks.ToString() + " " + ((long)pid).ToString()); }
             catch (Exception) { }
@@ -891,6 +891,10 @@ namespace WildOS.Guest
             {
                 count = Packages.Running(app, since);
             }
+            else if (AppPackageFile.Is(path))
+            {
+                count = AppPackageFile.Running();
+            }
             else if (stem.Length > 0)
             {
                 foreach (var p in Process.GetProcessesByName(stem))
@@ -950,6 +954,7 @@ namespace WildOS.Guest
             string program = Paths.Local(path);
             if (program == null && !Paths.BareName(path))
                 return Message("error", "error", "not a program Windows mode starts");
+            if (program != null && AppPackageFile.Is(program)) return AppPackageFile.Open(path, program);
             string cwd = Json.Str(m, "cwd");
             if (cwd != null && (cwd = Paths.Local(cwd)) == null) return Message("error", "error", "not a folder Windows mode starts programs in");
             string target = program ?? Consoles.Resolve(path);

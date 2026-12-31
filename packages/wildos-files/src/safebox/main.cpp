@@ -5,10 +5,11 @@
 // Inside the box: the system read-only, an empty Home in memory holding only
 // the file, no network (its own empty network namespace), no other
 // processes, a /dev with no hardware in it, and of the person's session only
-// the Wayland socket, so it can show a window. No D-Bus, no X11, no sound,
-// no camera. A seccomp filter turns down the system calls that only serve to
-// reach the kernel's less exposed corners, and new user namespaces are
-// refused, so nothing inside can build a sandbox of its own to escape from.
+// the Wayland socket, so it can show a window. None of the session's D-Bus
+// (the box has an empty bus of its own), no X11, no sound, no camera. A
+// seccomp filter turns down the system calls that only serve to reach the
+// kernel's less exposed corners, and new user namespaces are refused, so
+// nothing inside can build a sandbox of its own to escape from.
 //
 // What it can't stop: a flaw in the Linux kernel or in KWin could still be
 // used to get out, and a window in front can read what was copied.
@@ -305,12 +306,18 @@ int main(int argc, char *argv[])
     setenv(QStringLiteral("SAL_USE_VCLPLUGIN"), QStringLiteral("qt6"));
     // The same for Electron apps, AppImages included.
     setenv(QStringLiteral("ELECTRON_DISABLE_SANDBOX"), QStringLiteral("1"));
-    // The accessibility bus is D-Bus, which the box has none of.
+    // The accessibility bus isn't on the box's own D-Bus.
     setenv(QStringLiteral("NO_AT_BRIDGE"), QStringLiteral("1"));
 
     args << QStringLiteral("--seccomp") << QString::number(seccomp);
     args << QStringLiteral("--json-status-fd") << QString::number(status[1]);
-    args << QStringLiteral("--") << QStringLiteral("/usr/bin/wildos-safebox") << QStringLiteral("--reap") << QStringLiteral("--") << command;
+    args << QStringLiteral("--");
+    // A bus of the box's own, with nothing on it, for the apps that quit
+    // without one. It lasts until everything started in the box has ended.
+    if (QFileInfo(QStringLiteral("/usr/bin/dbus-run-session")).isExecutable() && QFileInfo::exists(QStringLiteral(WILDOS_SAFEBOX_BUS))) {
+        args << QStringLiteral("/usr/bin/dbus-run-session") << QStringLiteral("--config-file=" WILDOS_SAFEBOX_BUS) << QStringLiteral("--");
+    }
+    args << QStringLiteral("/usr/bin/wildos-safebox") << QStringLiteral("--reap") << QStringLiteral("--") << command;
 
     QList<QByteArray> encoded;
     encoded << QByteArrayLiteral("bwrap");

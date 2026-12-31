@@ -22,7 +22,7 @@ import time
 
 from gi.repository import Gio, GLib
 
-from . import config, dbusutil, documents, launchers, launchlog, msdl, paths, problems, rdp, reach, theme, xsmp
+from . import compat, config, dbusutil, documents, launchers, launchlog, msdl, paths, problems, rdp, reach, theme, xsmp
 
 XML = """
 <node>
@@ -2712,7 +2712,9 @@ class Agent:
                 return "The installer couldn't be copied to Downloads. Check there's space on this PC."
             guest = [paths.to_guest(copy, mapping, self.host.get("drive", "Z"))]
         name = os.path.basename(host_path)
-        self.installers["msiexec" if name.lower().endswith(".msi") else launchers.exe_stem(name)] = False
+        # App Installer opens packages, and its window is the one that closes.
+        self.installers["msiexec" if name.lower().endswith(".msi") else "appinstaller" if compat.is_app_package(name)
+                        else launchers.exe_stem(name)] = False
         self.installed_since_refresh = True
         if name.lower().endswith(".msi"):
             self.launch(r"C:\Windows\System32\msiexec.exe", ["/i", guest[0]], name, "installer", defer.done)

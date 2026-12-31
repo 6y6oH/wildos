@@ -106,7 +106,9 @@ def arguments(host, port, account, domain, name, path, args, cwd=None, drive=Non
         out.append(f"/d:{plain(domain)}")
     out += [
         # The guest's certificate is self-signed and only reached on the
-        # isolated network: trust it the first time, refuse it if it changes.
+        # isolated network: trust it the first time. When it changes, wildos-rdp
+        # asks the service (KnowsCertificate) whether Windows says the new one
+        # is its own, and refuses it otherwise.
         "/cert:tofu",
         "/sec:nla",
         # Kerberos cannot work without a domain controller; trying it first

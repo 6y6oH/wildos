@@ -49,7 +49,8 @@ Signatures::~Signatures()
 bool Signatures::signable(const QUrl &url)
 {
     static const QStringList kinds{QStringLiteral("exe"), QStringLiteral("dll"), QStringLiteral("sys"), QStringLiteral("ocx"), QStringLiteral("msi"),
-                                   QStringLiteral("cab"), QStringLiteral("cat"), QStringLiteral("appx"), QStringLiteral("msix")};
+                                   QStringLiteral("cab"), QStringLiteral("cat"), QStringLiteral("appx"), QStringLiteral("msix"),
+                                   QStringLiteral("appxbundle"), QStringLiteral("msixbundle")};
     return url.isLocalFile() && kinds.contains(QFileInfo(url.toLocalFile()).suffix().toLower());
 }
 

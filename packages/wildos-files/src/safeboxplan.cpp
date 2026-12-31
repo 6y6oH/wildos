@@ -40,8 +40,7 @@ SafeBoxPlan safeBoxPlan(const QString &path)
         return plan;
     }
     const QMimeType type = QMimeDatabase().mimeTypeForFile(info);
-    if (type.inherits(QStringLiteral("application/x-ms-dos-executable")) || type.inherits(QStringLiteral("application/x-msi"))
-        || type.inherits(QStringLiteral("application/x-msdownload")) || type.inherits(QStringLiteral("application/vnd.microsoft.portable-executable"))) {
+    if (isWindowsProgram(type)) {
         plan.message = QCoreApplication::translate("SafeBoxPlan", "Windows programs can't run in the safe box.");
         return plan;
     }

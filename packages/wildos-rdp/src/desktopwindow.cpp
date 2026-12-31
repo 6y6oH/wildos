@@ -1,5 +1,6 @@
 #include "desktopwindow.h"
 
+#include "certificate.h"
 #include "client.h"
 #include "desktop.h"
 #include "input.h"
@@ -7,6 +8,7 @@
 
 #include <QCoreApplication>
 #include <QCursor>
+#include <QDBusPendingCallWatcher>
 #include <QFontMetricsF>
 #include <QGuiApplication>
 #include <QPainterPath>
@@ -52,8 +54,17 @@ DesktopWindow::DesktopWindow(const QString &title)
         requestUpdate();
     });
 
-    connect(m_session, &DesktopSession::certificateNeeded, this, [this](const QVariantMap &, bool changed) {
-        m_session->answerCertificate(!changed, true);
+    connect(m_session, &DesktopSession::certificateNeeded, this, [this](const QVariantMap &info, bool changed) {
+        if (!changed) {
+            m_session->answerCertificate(true, true);
+            return;
+        }
+        qInfo("wildos-rdp: Windows presented a different certificate from the one it had; asking Windows about it");
+        auto *answer = new QDBusPendingCallWatcher(certificate::ask(info.value(QStringLiteral("fingerprint")).toString().toLatin1()), this);
+        connect(answer, &QDBusPendingCallWatcher::finished, this, [this, answer] {
+            answer->deleteLater();
+            m_session->answerCertificate(certificate::isWindowsOwn(*answer), true);
+        });
     });
     connect(m_session, &DesktopSession::credentialsNeeded, this, [this](const QString &, const QString &, const QString &) {
         // The password comes with the arguments; asked for again means

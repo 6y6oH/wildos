@@ -1,4 +1,4 @@
-"""wild-run: the default handler for .exe, .msi and .msix files (brief
+"""wild-run: the default handler for .exe, .msi, .msix and .appx files (brief
 section 7). It decides where a Windows program runs; App Bridge's dialog
 shows that decision and acts on it.
 

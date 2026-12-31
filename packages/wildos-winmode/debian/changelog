@@ -1,3 +1,20 @@
+wildos-winmode (0.3.96) trixie; urgency=medium
+
+  * App packages and bundles (.msix, .appx, .msixbundle, .appxbundle) open
+    with App Installer inside Windows, from a copy on Windows' own disk,
+    and the window shows the app's name (#829).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:27:05 -0000
+
+wildos-winmode (0.3.95) trixie; urgency=medium
+
+  * Windows makes itself a new certificate about twice a year and after a
+    rename. Its apps and desktop then closed as soon as they opened; now
+    Windows is asked through its own channel whether the new one is its
+    own (#839).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:24:31 -0000
+
 wildos-winmode (0.3.94) trixie; urgency=medium
 
   * Setup: a PC with 6 GB of memory can have Windows mode, with a warning
