@@ -745,6 +745,12 @@ Arrange::Strip Tiling::shownStrip(const Area &a, QList<KWin::Window *> *windows)
             }
         }
     }
+    // One column alone has the whole screen, as in Main and side. Its own
+    // width is kept for when another opens beside it (D819).
+    if (shown.widths.size() == 1) {
+        shown.widths[0] = 1;
+        shown.offset = 0;
+    }
     return shown;
 }
 

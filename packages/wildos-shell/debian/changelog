@@ -1,3 +1,10 @@
+wildos-shell (0.1.152) trixie; urgency=medium
+
+  * A window on its own in the scrolling strip fills the screen. Its own width
+    comes back when a second one opens beside it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:46:43 +0000
+
 wildos-shell (0.1.151) trixie; urgency=medium
 
   * Hover labels of the clock, network and other taskbar items draw again
