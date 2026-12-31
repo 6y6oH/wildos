@@ -1267,8 +1267,40 @@
             <translation>அடுத்த தொடக்கத்தில் உங்கள் வட்டுக் கடவுச்சொல் கேட்கப்படும்</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>அதற்குப் பதிலாக PIN ஐப் பயன்படுத்த, இந்தப் பக்கத்தின் மேலே “அமை” என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
+            <source>Start-up PIN</source>
+            <translation>தொடக்க PIN</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>இந்த PC தொடங்கும்போது வட்டின் கடவுச்சொல்லுக்குப் பதிலாக ஒரு சிறிய PIN ஐத் தட்டச்சு செய்யுங்கள். இது இந்த PC யில் மட்டுமே வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>PIN ஐ மாற்று</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>PIN ஐ அமை</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>அதற்குப் பதிலாக PIN ஐப் பயன்படுத்த, “தொடக்க PIN” என்பதன் கீழ் “PIN ஐ அமை” என்பதைத் தேர்ந்தெடுங்கள்.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 முதல் 20 இலக்கங்கள். எழுத்துகளும் ஏற்கப்படும். இது நீங்கள் உள்நுழையும் PIN இலிருந்து வேறானது.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>கடவுச்சொல் இல்லாமல் வட்டு இனி திறக்காது.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>புதிய பின்</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>மீண்டும் தட்டச்சு செய்யவும்</translation>
         </message>
     </context>
     <context>

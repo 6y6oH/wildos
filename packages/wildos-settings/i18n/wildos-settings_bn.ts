@@ -1267,8 +1267,40 @@
             <translation>পরের বার চালু হলে আপনার ডিস্ক পাসওয়ার্ড চাওয়া হবে</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>এর বদলে পিন ব্যবহার করতে এই পৃষ্ঠার উপরে “সেট আপ করুন” বেছে নিন।</translation>
+            <source>Start-up PIN</source>
+            <translation>স্টার্ট-আপ পিন</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>এই পিসি চালু হওয়ার সময় ডিস্কের পাসওয়ার্ডের বদলে একটি ছোট পিন টাইপ করুন। এটি শুধু এই পিসিতেই কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>পিন বদলান</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>পিন সেট করুন</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>এর বদলে পিন ব্যবহার করতে “স্টার্ট-আপ পিন”-এর নিচে “পিন সেট করুন” বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>৬ থেকে ২০টি সংখ্যা। অক্ষরও চলবে। সাইন ইন করার পিন থেকে এটি আলাদা।</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>পাসওয়ার্ড ছাড়া ডিস্ক আর খুলবে না।</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>নতুন পিন</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>আবার টাইপ করুন</translation>
         </message>
     </context>
     <context>

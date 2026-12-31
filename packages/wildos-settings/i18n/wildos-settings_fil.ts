@@ -1267,8 +1267,40 @@
             <translation>Hihingin ng susunod na start-up ang password ng disk mo</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Para gumamit na lang ng PIN, piliin ang "I-set up" sa itaas ng page na ito.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN sa start-up</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Mag-type ng maikling PIN kapag nagsisimula ang PC na ito, sa halip na ang password ng disk. Gumagana lang ito sa PC na ito.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Palitan ang PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Itakda ang PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Para gumamit ng PIN, piliin ang Itakda ang PIN sa ilalim ng PIN sa start-up.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 hanggang 20 numero. Puwede rin ang mga titik. Hiwalay ito sa PIN na ginagamit mo sa pag-sign in.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Hindi na magbubukas ang disk nang walang password.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Bagong PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>I-type ulit</translation>
         </message>
     </context>
     <context>

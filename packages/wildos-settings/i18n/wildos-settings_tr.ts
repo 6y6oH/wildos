@@ -1267,8 +1267,40 @@
             <translation>Bir sonraki başlangıçta disk parolanız istenecek</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Bunun yerine PIN kullanmak için bu sayfanın üst kısmındaki "Kur" düğmesini seçin.</translation>
+            <source>Start-up PIN</source>
+            <translation>Başlangıç PIN'i</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Bu bilgisayar başlarken disk parolanız yerine kısa bir PIN yazın. Yalnızca bu bilgisayarda çalışır.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>PIN'i değiştir</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>PIN belirle</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Bunun yerine PIN kullanmak için “Başlangıç PIN'i” altında “PIN belirle” seçeneğini seçin.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 ila 20 rakam. Harf de kullanılabilir. Oturum açtığınız PIN’den ayrıdır.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Disk artık parolasız açılmaz.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Yeni PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Yeniden yazın</translation>
         </message>
     </context>
     <context>

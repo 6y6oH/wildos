@@ -1267,8 +1267,40 @@
             <translation>Příští spuštění se zeptá na heslo k disku</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Chcete-li místo toho používat PIN, zvolte „Nastavit“ v horní části této stránky.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN pro spuštění</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Při spuštění tohoto počítače zadáte krátký PIN místo hesla disku. Funguje jen na tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Změnit PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Nastavit PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Chcete-li místo toho PIN, zvolte Nastavit PIN v části PIN pro spuštění.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 až 20 číslic. Písmena jsou také povolena. Je oddělený od PINu, kterým se přihlašujete.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Disk se přestane otevírat bez hesla.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Nový PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Zadejte ho znovu</translation>
         </message>
     </context>
     <context>

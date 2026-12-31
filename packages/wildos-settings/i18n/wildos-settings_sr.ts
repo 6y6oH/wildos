@@ -1267,8 +1267,40 @@
             <translation>Следеће покретање ће тражити лозинку диска</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Ако уместо тога желите да користите PIN, изаберите „Подеси“ на врху ове странице.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN за покретање</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Уносите кратак ПИН при покретању овог рачунара уместо лозинке диска. Ради само на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Промени PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Постави PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Ако желите да користите ПИН, изаберите „Постави PIN“ у одељку „PIN за покретање“.</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>Од 6 до 20 цифара. Дозвољена су и слова. Одвојен је од ПИН-а којим се пријављујете.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Диск се више неће отварати без лозинке.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Нови ПИН</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Унесите је поново</translation>
         </message>
     </context>
     <context>

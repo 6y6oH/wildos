@@ -1267,8 +1267,40 @@
             <translation>下次启动时会要求输入磁盘密码</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>如果想改用 PIN，请选择本页顶部的“设置”。</translation>
+            <source>Start-up PIN</source>
+            <translation>启动 PIN</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>在这台电脑启动时输入简短的 PIN，代替磁盘密码。它只在这台电脑上有效。</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>更改 PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>设置 PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>要改用 PIN，请在“启动 PIN”下选择“设置 PIN”。</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 到 20 位数字，也可以使用字母。它与您登录时使用的 PIN 不同。</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>磁盘将不再无需密码就打开。</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>新 PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>再次输入</translation>
         </message>
     </context>
     <context>

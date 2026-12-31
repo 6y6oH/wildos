@@ -1754,7 +1754,10 @@ void FolderModel::applyName(Entry &e) const
     }
     // Shortcuts show the name of what they open, as they do on Windows.
     if (e.mime == QStringLiteral("application/x-desktop") && e.url.isLocalFile()) {
-        const QString name = KDesktopFile(e.url.toLocalFile()).readName();
+        QString name = Format::linkName(e.url.toLocalFile());
+        if (name.isEmpty()) {
+            name = KDesktopFile(e.url.toLocalFile()).readName();
+        }
         if (!name.isEmpty()) {
             e.name = name;
             return;

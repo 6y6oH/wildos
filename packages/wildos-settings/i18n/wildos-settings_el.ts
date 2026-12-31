@@ -1267,8 +1267,40 @@
             <translation>Η επόμενη εκκίνηση θα ζητήσει τον κωδικό πρόσβασης του δίσκου σας</translation>
         </message>
         <message>
-            <source>To use a PIN instead, choose Set up at the top of this page.</source>
-            <translation>Για να χρησιμοποιήσετε PIN, επιλέξτε «Ρύθμιση» στο επάνω μέρος αυτής της σελίδας.</translation>
+            <source>Start-up PIN</source>
+            <translation>PIN εκκίνησης</translation>
+        </message>
+        <message>
+            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
+            <translation>Πληκτρολογήστε ένα σύντομο PIN όταν ξεκινά αυτός ο υπολογιστής, αντί για τον κωδικό του δίσκου. Λειτουργεί μόνο σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Change PIN</source>
+            <translation>Αλλαγή PIN</translation>
+        </message>
+        <message>
+            <source>Set PIN</source>
+            <translation>Ορισμός PIN</translation>
+        </message>
+        <message>
+            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
+            <translation>Για να χρησιμοποιήσετε PIN, επιλέξτε «Ορισμός PIN» στην ενότητα «PIN εκκίνησης».</translation>
+        </message>
+        <message>
+            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
+            <translation>6 έως 20 ψηφία. Επιτρέπονται και γράμματα. Είναι ξεχωριστό από το PIN με το οποίο συνδέεστε.</translation>
+        </message>
+        <message>
+            <source>The disk stops opening without a password.</source>
+            <translation>Ο δίσκος σταματά να ανοίγει χωρίς κωδικό.</translation>
+        </message>
+        <message>
+            <source>New PIN</source>
+            <translation>Νέο PIN</translation>
+        </message>
+        <message>
+            <source>Type it again</source>
+            <translation>Πληκτρολογήστε τον ξανά</translation>
         </message>
     </context>
     <context>
