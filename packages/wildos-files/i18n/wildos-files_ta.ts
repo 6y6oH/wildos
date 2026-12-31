@@ -82,10 +82,6 @@
             <translation>Microsoft கணக்கு, தனிப்பட்ட அல்லது பணி அல்லது பள்ளிக் கணக்கு</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google கணக்கு</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox கணக்கு</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>நீங்கள் திறக்கும் வரை கோப்புகள் ஆன்லைனிலேயே இருக்கும்.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>அணுகல் தடுக்கப்பட்டுள்ளது அல்லது வரம்பு எட்டப்பட்டது என்று Google கூறினால், அது தற்போது உள்நுழைவுகளைக் கட்டுப்படுத்துகிறது. உங்கள் கணக்கில் எந்தச் சிக்கலும் இல்லை. பின்னர் மீண்டும் முயலவும்.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>இந்த இணைப்பு பாதுகாப்பானது அல்ல</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>இணை</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive க்கு உங்கள் சொந்த விசை தேவை</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>உங்கள் Google விசையை உருவாக்குங்கள்</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>இந்த டிரைவ் பலர் பகிரும் ஒரு விசையைப் பயன்படுத்துகிறது, அதை 1 ஏப்ரல் 2027 முதல் Google கட்டுப்படுத்துகிறது. அதன் பிறகு டிரைவ் மெதுவாகலாம் அல்லது உங்கள் கோப்புகளைத் திறக்காமல் போகலாம். நீங்களே உருவாக்கும் விசை இருந்தால் அது தொடர்ந்து இயங்கும். இது இலவசம், ஒருமுறை சில நிமிடங்கள் மட்டுமே ஆகும்.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>விசை இருந்தால் மட்டுமே உங்கள் Drive ஐத் திறக்க பயன்பாடுகளை Google அனுமதிக்கிறது. Wild OS பயன்படுத்தும் அனைவருக்கும் ஒரே விசை என்றால், இலவச அமைப்பால் தாங்க முடியாத அளவு செலவாகலாம். அதனால் நீங்களே உருவாக்கும் விசையுடன் Google Drive இயங்குகிறது. இது இலவசம், ஒருமுறை சில நிமிடங்கள் மட்டுமே ஆகும்.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>எந்த Google கணக்கின் Drive இங்கே வேண்டுமோ, அந்தக் கணக்கைப் பயன்படுத்துங்கள். விசை அந்தக் கணக்கிற்கு மட்டுமே வேலை செய்யும், இந்த PC இலேயே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google கணக்கு, ஒருமுறை மட்டும் நீங்கள் உருவாக்கும் இலவச விசையுடன்</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>“Create a new project”, “Desktop app” ஆகியவற்றைத் தேர்ந்தெடுத்து, விதிமுறைகளை ஏற்று, பிறகு “Continue” என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>அந்தச் சாளரத்தை மூடும் முன் கிளையன்ட் ஐடியையும் கிளையன்ட் ரகசியத்தையும் கீழே உள்ள பெட்டிகளில் நகலெடுக்கவும். Google ரகசியத்தை ஒருமுறை மட்டுமே காட்டும்.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>விசைக்கு Google Drive ஐ இயக்க “Enable” என்பதைத் தேர்ந்தெடுக்கவும். பக்கத்தின் மேலே உள்ள பெயர் “personal-mode-app” என்று இருக்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>பக்கத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>கிளையன்ட் ஐடி (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>கிளையன்ட் ரகசியம் (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>விசையை உருவாக்கிய அதே Google கணக்கில் உள்நுழையவும். மற்ற கணக்குகளை Google ஏற்காது.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>உலாவியில் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>விசையை உருவாக்கு</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>சேவையகம் இந்தக் கணினியை %1 இலிருந்து வெளியேற்றியது. அதை அகற்றி, மீண்டும் சேர்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google க்கு இந்த விசை தெரியவில்லை. கிளையன்ட் ஐடியையும் கிளையன்ட் ரகசியத்தையும் மீண்டும் முழுமையாக நகலெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>இந்த விசைக்கு Google Drive இன்னும் இயக்கப்படவில்லை. கடைசிப் படியைச் செய்து, ஒரு நிமிடம் காத்திருந்து, பிறகு மீண்டும் இணைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>சில கோப்புகள் இன்னும் பதிவேற்றப்படுகின்றன. அவை முடிந்ததும் மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>கிளவுட் டிரைவ்களைக் காட்டு</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>உங்கள் சொந்த Google விசையைப் பயன்படுத்து…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>இந்த டிரைவ் பயன்படுத்தும் விசையை 1 ஏப்ரல் 2027 முதல் Google கட்டுப்படுத்துகிறது. டிரைவ் தொடர்ந்து இயங்க, உங்களுக்கென ஓர் இலவச விசையை உருவாக்குங்கள்.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>விசையை உருவாக்கு</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>பின்னர்</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>பின்</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 இல் பகிரப்பட்ட கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>உங்கள் நெட்வொர்க்கில்</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>மீண்டும் தேடு</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 எந்தக் கோப்புறையையும் பகிரவில்லை.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>எதுவும் கிடைக்கவில்லை. அதற்குப் பதிலாக மேலே முகவரியைத் தட்டச்சு செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>பகிரப்பட்ட கோப்புறைகளைத் தேடுகிறது…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>கணினிகளையும் NAS சாதனங்களையும் தேடுகிறது…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 ஐச் சேர்க்க முடியவில்லை. அது வேறொரு பயன்பாட்டில் திறந்திருக்கலாம் அல்லது அதைப் படிக்க உங்களுக்கு அனுமதி இல்லாமல் இருக்கலாம்.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>பின்</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1 இல் பகிரப்பட்ட கோப்புறைகள்</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>உங்கள் நெட்வொர்க்கில்</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>மீண்டும் தேடு</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 எந்தக் கோப்புறையையும் பகிரவில்லை.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>எதுவும் கிடைக்கவில்லை. அதற்குப் பதிலாக மேலே முகவரியைத் தட்டச்சு செய்யலாம்.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>பகிரப்பட்ட கோப்புறைகளைத் தேடுகிறது…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>கணினிகளையும் NAS சாதனங்களையும் தேடுகிறது…</translation>
         </message>
     </context>
 </TS>

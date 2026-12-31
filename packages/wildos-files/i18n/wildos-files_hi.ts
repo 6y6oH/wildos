@@ -82,10 +82,6 @@
             <translation>Microsoft खाता, व्यक्तिगत या कार्यस्थल या विद्यालय का</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google खाता</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox खाता</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>फ़ाइलें तब तक ऑनलाइन रहती हैं जब तक आप उन्हें खोलते नहीं।</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>अगर Google कहता है कि एक्सेस ब्लॉक है या कोई सीमा पूरी हो गई है, तो वह फ़िलहाल साइन-इन सीमित कर रहा है। आपके खाते में कोई समस्या नहीं है। बाद में फिर कोशिश करें।</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>यह कनेक्शन सुरक्षित नहीं है</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>कनेक्ट करें</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive के लिए आपकी अपनी कुंजी चाहिए</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>अपनी Google कुंजी बनाएँ</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>यह ड्राइव ऐसी कुंजी का इस्तेमाल करती है जिसे बहुत से लोग साझा करते हैं, और Google 1 अप्रैल 2027 से उसे सीमित कर रहा है। उसके बाद ड्राइव धीमी हो सकती है या आपकी फ़ाइलें खोलना बंद कर सकती है। अपनी बनाई कुंजी से यह चलती रहेगी। यह मुफ़्त है और इसमें कुछ ही मिनट लगते हैं, बस एक बार।</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google ऐप्स को आपका Drive सिर्फ़ कुंजी के साथ खोलने देता है। Wild OS के सभी लोगों की एक साझा कुंजी का खर्च एक मुफ़्त सिस्टम के बस से बाहर हो सकता है, इसलिए Google Drive आपकी अपनी बनाई कुंजी से चलता है। यह मुफ़्त है और इसमें कुछ ही मिनट लगते हैं, बस एक बार।</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>वही Google खाता इस्तेमाल करें जिसका Drive आप यहाँ चाहते हैं। कुंजी सिर्फ़ उसी खाते के लिए काम करती है, और इसी PC पर रहती है।</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>एक Google खाता, साथ में एक मुफ़्त कुंजी जो आप एक ही बार बनाते हैं</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>“Create a new project” और “Desktop app” चुनें, शर्तों से सहमत हों, फिर “Continue” चुनें।</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>वह विंडो बंद करने से पहले क्लाइंट आईडी और क्लाइंट सीक्रेट को नीचे दिए बॉक्स में कॉपी करें। Google सीक्रेट सिर्फ़ एक बार दिखाता है।</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>कुंजी के लिए Google Drive चालू करने के लिए “Enable” चुनें। पेज के सबसे ऊपर “personal-mode-app” नाम होना चाहिए।</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>पेज खोलें</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>क्लाइंट आईडी (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>क्लाइंट सीक्रेट (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>उसी Google खाते से साइन इन करें जिससे आपने कुंजी बनाई थी। Google दूसरे खातों को स्वीकार नहीं करता।</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>ब्राउज़र में इस्तेमाल करें</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>कुंजी बनाएँ</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>सर्वर ने इस पीसी को %1 से साइन आउट कर दिया है। इसे हटाएँ, फिर दोबारा जोड़ें।</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google इस कुंजी को नहीं पहचानता। क्लाइंट आईडी और क्लाइंट सीक्रेट, दोनों को फिर से पूरा कॉपी करें।</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>इस कुंजी के लिए Google Drive अभी चालू नहीं है। आख़िरी चरण पूरा करें, एक मिनट रुकें, फिर दोबारा कनेक्ट करें।</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>कुछ फ़ाइलें अभी भी अपलोड हो रही हैं। उनके पूरा होने पर फिर से प्रयास करें।</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>क्लाउड ड्राइव दिखाएँ</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>अपनी Google कुंजी इस्तेमाल करें…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>यह ड्राइव जिस कुंजी का इस्तेमाल करती है, Google उसे 1 अप्रैल 2027 से सीमित कर रहा है। इसे चालू रखने के लिए अपनी मुफ़्त कुंजी बनाएँ।</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>कुंजी बनाएँ</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>बाद में</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>रद्द करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>वापस</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 पर साझा फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>आपके नेटवर्क पर</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>फिर से खोजें</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 कोई फ़ोल्डर साझा नहीं कर रहा है।</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>कुछ नहीं मिला। इसके बजाय आप ऊपर पता टाइप कर सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>साझा फ़ोल्डर खोजे जा रहे हैं…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>कंप्यूटर और NAS डिवाइस खोजे जा रहे हैं…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 जोड़ा नहीं जा सका। हो सकता है वह किसी दूसरे ऐप में खुला हो या आपको उसे पढ़ने की अनुमति न हो।</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>वापस</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1 पर साझा फ़ोल्डर</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>आपके नेटवर्क पर</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>फिर से खोजें</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 कोई फ़ोल्डर साझा नहीं कर रहा है।</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>कुछ नहीं मिला। इसके बजाय आप ऊपर पता टाइप कर सकते हैं।</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>साझा फ़ोल्डर खोजे जा रहे हैं…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>कंप्यूटर और NAS डिवाइस खोजे जा रहे हैं…</translation>
         </message>
     </context>
 </TS>

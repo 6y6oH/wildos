@@ -947,6 +947,9 @@ Item {
     // A cloud drive's own commands: Disconnect stops it and keeps the
     // account, so opening it connects it again; Remove forgets the account.
     function cloudDriveEntries(entries, udi) {
+        if (CloudDrives.usesSharedKey(udi)) {
+            entries.push({ text: qsTr("Use your own Google key…"), icon: "key", run: () => cloudDriveDialog.renew(udi) });
+        }
         if (CloudDrives.isConnected(udi)) {
             entries.push({ text: qsTr("Disconnect"), icon: "eject", run: () => CloudDrives.disconnectDrive(udi) });
         } else {
@@ -1835,6 +1838,43 @@ Item {
             onBackToNow: root.stopRewind()
         }
 
+        // In a Google Drive that still uses rclone's shared key.
+        Loader {
+            id: keyNote
+            readonly property string udi: root.folder && CloudDrives.revision >= 0 ? CloudDrives.sharedKeyAt(root.folder.url) : ""
+            width: parent.width
+            height: active && item ? item.implicitHeight : 0
+            active: udi.length > 0 && Settings.googleKeyNote
+            sourceComponent: Item {
+                implicitHeight: keyRow.implicitHeight + 16
+
+                RowLayout {
+                    id: keyRow
+                    anchors.left: parent.left
+                    anchors.leftMargin: (sidebar.visible ? sidebar.width : 0) + 22
+                    anchors.right: parent.right
+                    anchors.rightMargin: 22
+                    anchors.verticalCenter: parent.verticalCenter
+                    spacing: 12
+
+                    UI.Note {
+                        Layout.fillWidth: true
+                        text: qsTr("Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.")
+                    }
+
+                    UI.LinkButton {
+                        text: qsTr("Make a key")
+                        onClicked: cloudDriveDialog.renew(keyNote.udi)
+                    }
+
+                    UI.LinkButton {
+                        text: qsTr("Later")
+                        onClicked: Settings.snoozeGoogleKeyNote()
+                    }
+                }
+            }
+        }
+
         // Network, on a network the firewall treats as public: why no other
         // PC or NAS shows up here.
         Loader {
@@ -1862,7 +1902,7 @@ Item {
         Item {
             width: parent.width
             height: parent.height - titleBar.height - nav.height - Metrics.commandHeight - (status.visible ? status.height : 0)
-                    - (root.rewinding ? rewindBar.height + rewindDock.height : 0) - publicNote.height
+                    - (root.rewinding ? rewindBar.height + rewindDock.height : 0) - publicNote.height - keyNote.height
 
             Sidebar {
                 id: sidebar

@@ -1,6 +1,7 @@
 #pragma once
 
 #include <KSharedConfig>
+#include <QDate>
 #include <QSize>
 #include <QObject>
 #include <QQmlEngine>
@@ -32,6 +33,9 @@ class Settings : public QObject
     Q_PROPERTY(QString startPlaceName READ startPlaceName NOTIFY startPlaceChanged)
     Q_PROPERTY(bool itemCheckBoxes READ itemCheckBoxes WRITE setItemCheckBoxes NOTIFY itemCheckBoxesChanged)
     // The Cloud drives row and section, offered until one is added.
+    // Whether to say that a Google Drive needs a key of its own; Later puts
+    // it off for a month.
+    Q_PROPERTY(bool googleKeyNote READ googleKeyNote NOTIFY googleKeyNoteChanged)
     Q_PROPERTY(bool hideCloudDrives READ hideCloudDrives WRITE setHideCloudDrives NOTIFY hideCloudDrivesChanged)
     // Click items as follows, from Windows' Folder Options: one click opens
     // and pointing selects, or a double click opens (the default).
@@ -86,6 +90,8 @@ public:
     bool itemCheckBoxes() const { return m_itemCheckBoxes; }
     void setItemCheckBoxes(bool on);
     bool hideCloudDrives() const { return m_hideCloudDrives; }
+    bool googleKeyNote() const { return !m_googleKeyNoteFrom.isValid() || m_googleKeyNoteFrom <= QDate::currentDate(); }
+    Q_INVOKABLE void snoozeGoogleKeyNote();
     void setHideCloudDrives(bool on);
     // KDE's own switch (kdeglobals [KDE] SingleClick), so the desktop,
     // file dialogs and KDE apps open items the same way. Settings > Mouse
@@ -172,6 +178,7 @@ Q_SIGNALS:
     void startPlaceChanged();
     void itemCheckBoxesChanged();
     void hideCloudDrivesChanged();
+    void googleKeyNoteChanged();
     void clickModeChanged();
     void viewsChanged();
 
@@ -198,6 +205,7 @@ private:
     QString m_startPlaceName;
     bool m_itemCheckBoxes = false;
     bool m_hideCloudDrives = false;
+    QDate m_googleKeyNoteFrom;
     bool m_singleClick = false;
     QString m_underlineTitles = QStringLiteral("hover");
     bool m_tabsTaken = false;

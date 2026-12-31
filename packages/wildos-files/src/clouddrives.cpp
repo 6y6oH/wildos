@@ -27,6 +27,11 @@ namespace
 const QString helper = QStringLiteral("/usr/libexec/wildos/cloud-drive");
 const QString nextcloud = QStringLiteral("nextcloud");
 
+QByteArray keyInput(const QString &id, const QString &secret)
+{
+    return QJsonDocument(QJsonObject{{QStringLiteral("client_id"), id.trimmed()}, {QStringLiteral("client_secret"), secret.trimmed()}}).toJson(QJsonDocument::Compact);
+}
+
 // Why a Nextcloud can't be signed in to, for the helper's exit codes of its
 // own, or empty for the ones every service has.
 QString serverProblem(int code, const QString &server)
@@ -222,6 +227,7 @@ void CloudDrives::load()
             for (const QJsonValue &pin : o.value(QStringLiteral("pins")).toArray()) {
                 d.pins.append(pin.toString());
             }
+            d.sharedKey = d.kind == QLatin1String("drive") && !o.value(QStringLiteral("ownKey")).toBool() && !o.value(QStringLiteral("own")).toBool();
             if (d.remote.isEmpty() || !QDir::isAbsolutePath(d.folder) || d.folder == QStringLiteral("/")) {
                 continue;
             }
@@ -355,9 +361,10 @@ QProcess *CloudDrives::runHelper(const QStringList &args)
         }
     });
     // Nextcloud's own page says how signing in went.
-    if (args.value(0) == QLatin1String("add") && args.value(1) != nextcloud) {
+    const bool rekey = args.value(0) == QLatin1String("rekey");
+    if (rekey || (args.value(0) == QLatin1String("add") && args.value(1) != nextcloud)) {
         QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
-        environment.insert(QStringLiteral("WILDOS_CLOUD_PAGE"), pageWords(args.value(1)));
+        environment.insert(QStringLiteral("WILDOS_CLOUD_PAGE"), pageWords(rekey ? QStringLiteral("drive") : args.value(1)));
         p->setProcessEnvironment(environment);
     }
     p->start(helper, args);
@@ -370,7 +377,6 @@ void CloudDrives::add(const QString &kind, const QString &address, bool insecure
     if (m_add || !kinds.contains(kind)) {
         return;
     }
-    m_addFolder.clear();
     m_addServer.clear();
     QStringList args{QStringLiteral("add"), kind};
     if (kind == nextcloud) {
@@ -384,8 +390,53 @@ void CloudDrives::add(const QString &kind, const QString &address, bool insecure
             args.append(QStringLiteral("--plain"));
         }
     }
+    startAdd(kind, args);
+}
+
+void CloudDrives::addWithKey(const QString &id, const QString &secret)
+{
+    if (!m_add) {
+        m_addServer.clear();
+        startAdd(QStringLiteral("drive"), {QStringLiteral("add"), QStringLiteral("drive"), QStringLiteral("--key")}, keyInput(id, secret));
+    }
+}
+
+void CloudDrives::rekey(const QString &udi, const QString &id, const QString &secret)
+{
+    const CloudDrive *drive = byUdi(udi);
+    if (drive && !m_add) {
+        m_addServer.clear();
+        startAdd(drive->kind, {QStringLiteral("rekey"), drive->remote}, keyInput(id, secret));
+    }
+}
+
+bool CloudDrives::usesSharedKey(const QString &udi) const
+{
+    const CloudDrive *drive = byUdi(udi);
+    return drive && drive->sharedKey;
+}
+
+QString CloudDrives::sharedKeyAt(const QUrl &url) const
+{
+    const QString path = url.isLocalFile() ? QDir::cleanPath(url.toLocalFile()) + QLatin1Char('/') : QString();
+    for (const CloudDrive &drive : m_drives) {
+        if (drive.sharedKey && path.startsWith(drive.folder + QLatin1Char('/'))) {
+            return udi(drive.remote);
+        }
+    }
+    return {};
+}
+
+void CloudDrives::startAdd(const QString &kind, const QStringList &args, const QByteArray &input)
+{
+    m_addFolder.clear();
     m_add = runHelper(args);
     QProcess *p = m_add;
+    if (!input.isEmpty()) {
+        // Never as an argument, which every program could read.
+        p->write(input);
+        p->closeWriteChannel();
+    }
     Q_EMIT addingChanged();
     connect(p, &QProcess::readyReadStandardOutput, this, [this, p, kind] {
         while (p->canReadLine()) {
@@ -436,6 +487,18 @@ void CloudDrives::add(const QString &kind, const QString &address, bool insecure
             return;
         }
         switch (status == QProcess::NormalExit ? code : -1) {
+        case 24:
+            Q_EMIT addProgress(QStringLiteral("key"), QUrl(), QString(), QUrl());
+            return;
+        case 25:
+            Q_EMIT addProgress(QStringLiteral("key"), QUrl(), QCoreApplication::translate("CloudDrives", "Google doesn't know this key. Copy the client ID and the client secret again, both in full."), QUrl());
+            return;
+        case 26:
+            Q_EMIT addProgress(QStringLiteral("key"), QUrl(), QCoreApplication::translate("CloudDrives", "Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again."), QUrl());
+            return;
+        case 12:
+            message = QCoreApplication::translate("CloudDrives", "Some files are still uploading. Try again when they're done.");
+            break;
         case 3:
             message = QCoreApplication::translate("CloudDrives", "Cloud drives need rclone, which is not installed on this PC.");
             break;

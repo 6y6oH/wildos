@@ -82,10 +82,6 @@
             <translation>Microsoft 계정(개인 계정 또는 회사나 학교 계정)</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google 계정</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox 계정</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>파일은 열기 전까지 온라인에 유지됩니다.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Google에서 액세스가 차단되었거나 한도에 도달했다고 표시되면 지금 Google이 로그인을 제한하고 있는 것입니다. 계정에는 문제가 없습니다. 나중에 다시 시도하세요.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>이 연결은 안전하지 않습니다</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>연결</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive를 사용하려면 나만의 키가 필요합니다</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>내 Google 키 만들기</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>이 드라이브는 여러 사람이 함께 쓰는 키를 사용하며, Google은 2027년 4월 1일부터 이 키를 제한합니다. 그 후에는 느려지거나 파일이 열리지 않을 수 있습니다. 직접 만든 키를 사용하면 계속 쓸 수 있습니다. 무료이며 몇 분만 들여 한 번만 하면 됩니다.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google은 키가 있는 앱만 Drive를 열 수 있게 합니다. Wild OS 사용자 모두가 키 하나를 함께 쓰면 무료 시스템이 감당하기 어려운 비용이 들 수 있으므로, Google Drive는 직접 만든 키로 작동합니다. 무료이며 몇 분만 들여 한 번만 하면 됩니다.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>여기에서 사용할 Drive의 Google 계정을 이용하세요. 키는 그 계정에서만 작동하며 이 PC에만 보관됩니다.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google 계정과 한 번만 만들면 되는 무료 키로 연결</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>“Create a new project”와 “Desktop app”을 선택하고 약관에 동의한 다음 “Continue”를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>그 창을 닫기 전에 클라이언트 ID와 클라이언트 보안 비밀번호를 아래 상자에 복사하세요. Google은 보안 비밀번호를 한 번만 보여 줍니다.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>“Enable”을 선택하여 이 키에 Google Drive를 켜세요. 페이지 맨 위의 이름이 “personal-mode-app”이어야 합니다.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>페이지 열기</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>클라이언트 ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>클라이언트 보안 비밀번호 (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>키를 만들 때 쓴 Google 계정으로 로그인하세요. 다른 계정은 Google에서 거부합니다.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>브라우저에서 사용</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>키 만들기</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>서버가 이 PC를 %1에서 로그아웃했습니다. 제거한 다음 다시 추가하세요.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google이 이 키를 인식하지 못합니다. 클라이언트 ID와 클라이언트 보안 비밀번호를 둘 다 빠짐없이 다시 복사하세요.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>이 키에 아직 Google Drive가 켜져 있지 않습니다. 마지막 단계를 완료하고 1분 정도 기다린 다음 다시 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>아직 업로드 중인 파일이 있습니다. 업로드가 끝나면 다시 시도하세요.</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>클라우드 드라이브 표시</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>내 Google 키 사용…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google은 2027년 4월 1일부터 이 드라이브가 사용하는 키를 제한합니다. 계속 사용하려면 나만의 무료 키를 만드세요.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>키 만들기</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>나중에</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>뒤로</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1의 공유 폴더</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>내 네트워크에서</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>다시 검색</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1에서 공유 중인 폴더가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>찾은 항목이 없습니다. 위에 주소를 직접 입력해도 됩니다.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>공유 폴더를 찾는 중…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>컴퓨터와 NAS를 찾는 중…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1을(를) 추가할 수 없었습니다. 다른 앱에서 열려 있거나 읽을 권한이 없을 수 있습니다.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>뒤로</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1의 공유 폴더</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>내 네트워크에서</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>다시 검색</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1에서 공유 중인 폴더가 없습니다.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>찾은 항목이 없습니다. 위에 주소를 직접 입력해도 됩니다.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>공유 폴더를 찾는 중…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>컴퓨터와 NAS를 찾는 중…</translation>
         </message>
     </context>
 </TS>

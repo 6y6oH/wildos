@@ -82,10 +82,6 @@
             <translation>Akun Microsoft, pribadi atau dari kantor atau sekolah</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Akun Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Akun Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Berkas tetap online sampai Anda membukanya.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Jika Google mengatakan akses diblokir atau batas telah tercapai, Google sedang membatasi proses masuk untuk saat ini. Tidak ada masalah dengan akun Anda. Coba lagi nanti.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Koneksi ini tidak aman</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Sambungkan</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive memerlukan kunci Anda sendiri</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Buat kunci Google Anda</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Drive ini memakai kunci yang dipakai bersama banyak orang, dan Google membatasinya mulai 1 April 2027. Setelah itu, drive ini bisa menjadi lambat atau tidak lagi membuka file Anda. Dengan kunci buatan Anda sendiri, drive ini tetap berfungsi. Gratis dan hanya perlu beberapa menit, sekali saja.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google hanya mengizinkan aplikasi membuka Drive Anda dengan kunci. Satu kunci untuk semua pengguna Wild OS bisa memakan biaya lebih besar daripada yang sanggup dibayar sistem gratis, jadi Google Drive bekerja dengan kunci yang Anda buat sendiri. Gratis dan hanya perlu beberapa menit, sekali saja.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Gunakan akun Google yang Drive-nya ingin Anda buka di sini. Kunci ini hanya berfungsi untuk akun tersebut dan tetap tersimpan di PC ini.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Akun Google, dengan kunci gratis yang cukup dibuat sekali</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Pilih “Create a new project” dan “Desktop app”, setujui persyaratannya, lalu pilih “Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Salin ID klien dan rahasia klien ke kotak di bawah sebelum Anda menutup jendela itu. Google hanya menampilkan rahasia klien satu kali.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Pilih “Enable” untuk mengaktifkan Google Drive bagi kunci ini. Nama di bagian atas halaman seharusnya “personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Buka halaman</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID klien (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Rahasia klien (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Masuk dengan akun Google yang Anda pakai untuk membuat kunci. Google menolak akun lain.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Gunakan di browser</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Buat kunci</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Server telah mengeluarkan PC ini dari %1. Hapus, lalu tambahkan lagi.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google tidak mengenali kunci ini. Salin lagi ID klien dan rahasia klien, keduanya secara lengkap.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive belum diaktifkan untuk kunci ini. Lakukan langkah terakhir, tunggu sebentar, lalu hubungkan lagi.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Beberapa file masih diunggah. Coba lagi setelah selesai.</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>Tampilkan drive cloud</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Gunakan kunci Google Anda sendiri…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google membatasi kunci yang dipakai drive ini mulai 1 April 2027. Buat kunci gratis Anda sendiri agar drive ini tetap berfungsi.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Buat kunci</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Nanti</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Kembali</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Folder bersama di %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Di jaringan Anda</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Cari lagi</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 tidak membagikan folder apa pun.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Tidak ada yang ditemukan. Anda bisa mengetik alamatnya di atas.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Mencari folder bersama…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Mencari komputer dan perangkat NAS…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 tidak dapat ditambahkan. Mungkin sedang dibuka di aplikasi lain atau Anda tidak diizinkan membacanya.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Kembali</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Folder bersama di %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Di jaringan Anda</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Cari lagi</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 tidak membagikan folder apa pun.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Tidak ada yang ditemukan. Anda bisa mengetik alamatnya di atas.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Mencari folder bersama…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Mencari komputer dan perangkat NAS…</translation>
         </message>
     </context>
 </TS>

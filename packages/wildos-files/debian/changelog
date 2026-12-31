@@ -1,3 +1,16 @@
+wildos-files (0.1.114) trixie; urgency=medium
+
+  * Google Drive connects with a free Google key of the person's own, with
+    the steps and links on the page. rclone's shared key isn't used for new
+    sign-ins, as Google limits it heavily from 1 April 2027.
+  * A Google Drive that is connected already stays connected. Its folder says
+    what is coming, Later puts that off for a month, and the drive can be
+    given a key without adding it again.
+  * Files says when Google doesn't know the key, or when Google Drive isn't
+    turned on for it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 11:30:47 +0000
+
 wildos-files (0.1.113) trixie; urgency=medium
 
   * Map network drive lists the computers and NAS boxes on your network and

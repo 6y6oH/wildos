@@ -82,10 +82,6 @@
             <translation>„Microsoft“ paskyra, asmeninė arba darbo ar mokymo įstaigos</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>„Google“ paskyra</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>„Dropbox“ paskyra</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Failai lieka internete, kol juos atidarote.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Jei „Google“ praneša, kad prieiga užblokuota arba pasiekta riba, šiuo metu ji riboja prisijungimus. Jūsų paskyrai nieko nenutiko. Bandykite dar kartą vėliau.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Šis ryšys nesaugus</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Prijungti</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive reikia jūsų pačių rakto</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Susikurkite savo Google raktą</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Šis diskas naudoja raktą, kuriuo dalijasi daug žmonių, o Google jį ribos nuo 2027 m. balandžio 1 d. Po to diskas gali veikti lėtai arba nebeatidaryti jūsų failų. Su jūsų pačių sukurtu raktu jis veiks ir toliau. Tai nemokama ir užtrunka kelias minutes, tik vieną kartą.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google leidžia programoms atidaryti jūsų Drive tik su raktu. Vienas raktas visiems Wild OS naudotojams galėtų kainuoti daugiau, nei gali sumokėti nemokama sistema, todėl Google Drive veikia su raktu, kurį susikuriate patys. Tai nemokama ir užtrunka kelias minutes, tik vieną kartą.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Naudokite tą Google paskyrą, kurios Drive norite matyti čia. Raktas veikia tik su ta paskyra ir lieka šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google paskyra ir nemokamas raktas, kurį susikuriate vieną kartą</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Pasirinkite „Create a new project“ ir „Desktop app“, sutikite su sąlygomis, tada pasirinkite „Continue“.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Prieš uždarydami tą langą, nukopijuokite kliento ID ir kliento paslaptį į toliau esančius laukus. Google paslaptį parodo tik vieną kartą.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Pasirinkite „Enable“, kad raktui įjungtumėte Google Drive. Puslapio viršuje turėtų būti pavadinimas „personal-mode-app“.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Atidaryti puslapį</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Kliento ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Kliento paslaptis (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Prisijunkite su ta Google paskyra, su kuria sukūrėte raktą. Kitų paskyrų Google nepriima.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Naudoti naršyklėje</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Sukurti raktą</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Serveris atjungė šį kompiuterį nuo %1. Pašalinkite diską ir pridėkite jį iš naujo.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google neatpažįsta šio rakto. Dar kartą nukopijuokite visą kliento ID ir visą kliento paslaptį.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive šiam raktui dar neįjungtas. Atlikite paskutinį veiksmą, palaukite minutę ir prisijunkite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Kai kurie failai dar įkeliami. Bandykite dar kartą, kai jie bus įkelti.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Rodyti debesies diskus</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Naudoti savo Google raktą…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Nuo 2027 m. balandžio 1 d. Google ribos šio disko naudojamą raktą. Susikurkite nemokamą savo raktą, kad diskas veiktų ir toliau.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Sukurti raktą</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vėliau</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Atgal</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Bendrinami aplankai: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Jūsų tinkle</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Ieškoti dar kartą</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nebendrina jokių aplankų.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nieko nerasta. Galite įvesti adresą aukščiau.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Ieškoma bendrinamų aplankų…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Ieškoma kompiuterių ir NAS įrenginių…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nepavyko pridėti. Jis gali būti atidarytas kitoje programoje arba galite neturėti leidimo jį skaityti.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Atgal</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Bendrinami aplankai: %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Jūsų tinkle</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Ieškoti dar kartą</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 nebendrina jokių aplankų.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Nieko nerasta. Galite įvesti adresą aukščiau.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Ieškoma bendrinamų aplankų…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Ieškoma kompiuterių ir NAS įrenginių…</translation>
         </message>
     </context>
 </TS>

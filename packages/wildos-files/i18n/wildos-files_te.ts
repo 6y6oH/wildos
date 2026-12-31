@@ -82,10 +82,6 @@
             <translation>Microsoft ఖాతా, వ్యక్తిగతమైనది లేదా ఆఫీసు లేదా పాఠశాలది</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google ఖాతా</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox ఖాతా</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>మీరు తెరిచే వరకు ఫైల్‌లు ఆన్‌లైన్‌లోనే ఉంటాయి.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>యాక్సెస్ బ్లాక్ చేయబడిందని లేదా పరిమితి చేరుకుందని Google చెబితే, అది ప్రస్తుతానికి సైన్-ఇన్‌లను పరిమితం చేస్తోంది. మీ ఖాతాలో ఎలాంటి సమస్య లేదు. తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>ఈ కనెక్షన్ సురక్షితం కాదు</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>కనెక్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Driveకు మీ సొంత కీ అవసరం</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>మీ Google కీని సృష్టించండి</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>ఈ డ్రైవ్ చాలా మంది పంచుకునే కీని ఉపయోగిస్తోంది, దాన్ని Google 1 ఏప్రిల్ 2027 నుండి పరిమితం చేస్తుంది. ఆ తర్వాత డ్రైవ్ నెమ్మదించవచ్చు లేదా మీ ఫైల్‌లను తెరవడం ఆగిపోవచ్చు. మీరే సృష్టించుకున్న కీతో అది పని చేస్తూనే ఉంటుంది. ఇది ఉచితం, ఒక్కసారి కొన్ని నిమిషాలు పడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>కీ ఉంటేనే మీ Driveను తెరవడానికి యాప్‌లను Google అనుమతిస్తుంది. Wild OS వాడే అందరికీ ఒకే కీ అయితే, ఉచిత సిస్టమ్ భరించలేనంత ఖర్చు కావచ్చు, అందుకే Google Drive మీరే సృష్టించుకునే కీతో పని చేస్తుంది. ఇది ఉచితం, ఒక్కసారి కొన్ని నిమిషాలు పడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>ఏ Google ఖాతా Drive ఇక్కడ కావాలో ఆ ఖాతానే ఉపయోగించండి. కీ ఆ ఖాతాకు మాత్రమే పని చేస్తుంది, ఈ PCలోనే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google ఖాతా, మీరు ఒక్కసారి సృష్టించే ఉచిత కీతో</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>“Create a new project”, “Desktop app” ఎంచుకుని, నిబంధనలను అంగీకరించి, ఆపై “Continue” ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>ఆ విండోను మూసే ముందు క్లయింట్ IDని, క్లయింట్ రహస్యాన్ని కింది పెట్టెల్లోకి కాపీ చేయండి. Google రహస్యాన్ని ఒక్కసారి మాత్రమే చూపుతుంది.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>కీ కోసం Google Driveను ఆన్ చేయడానికి “Enable” ఎంచుకోండి. పేజీ పైభాగంలో ఉన్న పేరు “personal-mode-app” అయి ఉండాలి.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>పేజీని తెరువు</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>క్లయింట్ ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>క్లయింట్ రహస్యం (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>మీరు కీని సృష్టించిన Google ఖాతాతోనే సైన్ ఇన్ చేయండి. ఇతర ఖాతాలను Google అనుమతించదు.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>బ్రౌజర్‌లో ఉపయోగించు</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>కీని సృష్టించు</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>సర్వర్ ఈ PCని %1 నుండి సైన్ అవుట్ చేసింది. దాన్ని తీసివేసి, మళ్లీ జోడించండి.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google ఈ కీని గుర్తించలేదు. క్లయింట్ IDని, క్లయింట్ రహస్యాన్ని మళ్లీ పూర్తిగా కాపీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>ఈ కీ కోసం Google Drive ఇంకా ఆన్ కాలేదు. చివరి దశను పూర్తి చేసి, ఒక నిమిషం ఆగి, ఆపై మళ్లీ కనెక్ట్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>కొన్ని ఫైల్‌లు ఇంకా అప్‌లోడ్ అవుతున్నాయి. అవి పూర్తయ్యాక మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>క్లౌడ్ డ్రైవ్‌లను చూపు</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>మీ సొంత Google కీని ఉపయోగించు…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>ఈ డ్రైవ్ ఉపయోగించే కీని Google 1 ఏప్రిల్ 2027 నుండి పరిమితం చేస్తుంది. డ్రైవ్ పని చేస్తూనే ఉండటానికి మీ సొంత ఉచిత కీని సృష్టించుకోండి.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>కీని సృష్టించు</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>తర్వాత</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>వెనుకకు</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1లో షేర్ చేసిన ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>మీ నెట్‌వర్క్‌లో</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>మళ్లీ శోధించు</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ఏ ఫోల్డర్‌లనూ షేర్ చేయడం లేదు.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>ఏమీ కనబడలేదు. బదులుగా మీరు పైన చిరునామాను టైప్ చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>షేర్ చేసిన ఫోల్డర్‌ల కోసం వెతుకుతోంది…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>కంప్యూటర్‌లు, NAS పరికరాల కోసం వెతుకుతోంది…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1ను జోడించడం సాధ్యం కాలేదు. అది మరొక యాప్‌లో తెరిచి ఉండవచ్చు లేదా దాన్ని చదవడానికి మీకు అనుమతి లేకపోవచ్చు.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>వెనుకకు</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1లో షేర్ చేసిన ఫోల్డర్‌లు</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>మీ నెట్‌వర్క్‌లో</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>మళ్లీ శోధించు</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 ఏ ఫోల్డర్‌లనూ షేర్ చేయడం లేదు.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>ఏమీ కనబడలేదు. బదులుగా మీరు పైన చిరునామాను టైప్ చేయవచ్చు.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>షేర్ చేసిన ఫోల్డర్‌ల కోసం వెతుకుతోంది…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>కంప్యూటర్‌లు, NAS పరికరాల కోసం వెతుకుతోంది…</translation>
         </message>
     </context>
 </TS>

@@ -64,6 +64,7 @@ Settings::Settings(QObject *parent)
     m_startPlaceName = group.readEntry("StartPlaceName", QString());
     m_itemCheckBoxes = group.readEntry("ItemCheckBoxes", false);
     m_hideCloudDrives = group.readEntry("HideCloudDrives", false);
+    m_googleKeyNoteFrom = QDate::fromString(group.readEntry("GoogleKeyNoteFrom", QString()), Qt::ISODate);
 
     readClickMode();
     pinStandardFolders();
@@ -216,6 +217,13 @@ void Settings::setHideCloudDrives(bool on)
         write("HideCloudDrives", on);
         Q_EMIT hideCloudDrivesChanged();
     }
+}
+
+void Settings::snoozeGoogleKeyNote()
+{
+    m_googleKeyNoteFrom = QDate::currentDate().addMonths(1);
+    write("GoogleKeyNoteFrom", m_googleKeyNoteFrom.toString(Qt::ISODate));
+    Q_EMIT googleKeyNoteChanged();
 }
 
 void Settings::setSidebarWidth(int width)

@@ -82,10 +82,6 @@
             <translation>Microsoft-tili, henkilökohtainen tai työ- tai koulutili</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google-tili</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox-tili</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Tiedostot pysyvät verkossa, kunnes avaat ne.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Jos Google sanoo, että käyttö on estetty tai raja on tullut vastaan, se rajoittaa kirjautumisia juuri nyt. Tilissäsi ei ole mitään vikaa. Yritä myöhemmin uudelleen.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Tämä yhteys ei ole suojattu</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Yhdistä</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive tarvitsee oman avaimesi</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Luo oma Google-avain</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Tämä asema käyttää avainta, joka on monen ihmisen yhteinen, ja Google rajoittaa sitä 1. huhtikuuta 2027 alkaen. Sen jälkeen asema voi olla hidas tai lakata avaamasta tiedostojasi. Itse luomallasi avaimella se toimii jatkossakin. Se on maksutonta ja vie muutaman minuutin, vain kerran.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google antaa sovellusten avata Drivesi vain avaimella. Yksi kaikkien Wild OS:n käyttäjien yhteinen avain voisi maksaa enemmän kuin maksuttomalla järjestelmällä on varaa, joten Google Drive toimii avaimella, jonka luot itse. Se on maksutonta ja vie muutaman minuutin, vain kerran.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Käytä sitä Google-tiliä, jonka Driven haluat tänne. Avain toimii vain sillä tilillä ja pysyy tässä tietokoneessa.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google-tili ja maksuton avain, jonka luot kerran</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Valitse ”Create a new project” ja ”Desktop app”, hyväksy ehdot ja valitse sitten ”Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Kopioi asiakastunnus ja asiakassalaisuus alla oleviin kenttiin ennen kuin suljet sen ikkunan. Google näyttää salaisuuden vain kerran.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Ota Google Drive käyttöön avaimelle valitsemalla ”Enable”. Sivun yläreunassa pitäisi olla nimi ”personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Avaa sivu</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Asiakastunnus (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Asiakassalaisuus (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Kirjaudu sisään sillä Google-tilillä, jolla loit avaimen. Google ei hyväksy muita tilejä.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Käytä selaimessa</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Luo avain</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Palvelin on kirjannut tämän tietokoneen ulos: %1. Poista se ja lisää se uudelleen.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google ei tunnista tätä avainta. Kopioi asiakastunnus ja asiakassalaisuus uudelleen, molemmat kokonaan.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drivea ei ole vielä otettu käyttöön tälle avaimelle. Tee viimeinen vaihe, odota minuutti ja yhdistä sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Osa tiedostoista latautuu vielä pilveen. Yritä uudelleen, kun ne ovat valmiita.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Näytä pilviasemat</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Käytä omaa Google-avainta…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google rajoittaa tämän aseman käyttämää avainta 1. huhtikuuta 2027 alkaen. Luo oma maksuton avain, niin asema toimii jatkossakin.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Luo avain</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Myöhemmin</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Takaisin</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Jaetut kansiot: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Verkossasi</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Hae uudelleen</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ei jaa kansioita.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Mitään ei löytynyt. Voit kirjoittaa osoitteen yllä olevaan kenttään.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Etsitään jaettuja kansioita…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Etsitään tietokoneita ja NAS-laitteita…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Kohdetta %1 ei voitu lisätä. Se voi olla auki toisessa sovelluksessa tai sinulla ei ole lukuoikeutta siihen.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Takaisin</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Jaetut kansiot: %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Verkossasi</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Hae uudelleen</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 ei jaa kansioita.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Mitään ei löytynyt. Voit kirjoittaa osoitteen yllä olevaan kenttään.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Etsitään jaettuja kansioita…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Etsitään tietokoneita ja NAS-laitteita…</translation>
         </message>
     </context>
 </TS>

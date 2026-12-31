@@ -82,10 +82,6 @@
             <translation>Microsoft アカウント (個人用、または職場や学校のアカウント)</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google アカウント</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox アカウント</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>ファイルは開くまでオンラインのままです。</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>アクセスがブロックされた、または上限に達したと Google に表示される場合は、Google が現在サインインを制限しています。お使いのアカウントに問題はありません。後でもう一度お試しください。</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>この接続は安全ではありません</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>接続</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive には自分専用のキーが必要です</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Google キーを作成</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>このドライブは多くの人が共有するキーを使っており、2027 年 4 月 1 日から Google によって制限されます。それ以降は、動作が遅くなったり、ファイルを開けなくなったりすることがあります。自分で作成したキーを使えば、引き続き利用できます。無料で、数分の作業を一度行うだけです。</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google は、キーを持つアプリにだけ Drive へのアクセスを許可しています。Wild OS の全員で 1 つのキーを共有すると、無料のシステムでは負担しきれない費用がかかるおそれがあるため、Google Drive には自分で作成したキーを使います。無料で、数分の作業を一度行うだけです。</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>ここで使いたい Drive の Google アカウントを使用してください。キーはそのアカウントでのみ機能し、この PC の外には出ません。</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google アカウントと、一度だけ作成する無料のキーを使います</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>「Create a new project」と「Desktop app」を選び、規約に同意してから「Continue」を選んでください。</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>そのウィンドウを閉じる前に、クライアント ID とクライアント シークレットを下のボックスにコピーしてください。シークレットは一度しか表示されません。</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>「Enable」を選んで、このキーで Google Drive を有効にしてください。ページ上部の名前が「personal-mode-app」になっていることを確認してください。</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>ページを開く</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>クライアント ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>クライアント シークレット (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>キーの作成に使った Google アカウントでサインインしてください。ほかのアカウントは Google に拒否されます。</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>ブラウザーで使う</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>キーを作成</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>サーバーがこの PC を %1 からサインアウトさせました。削除してから、もう一度追加してください。</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google がこのキーを認識できません。クライアント ID とクライアント シークレットを、どちらも省略せずにもう一度コピーしてください。</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>このキーでは Google Drive がまだ有効になっていません。最後の手順を行い、1 分ほど待ってから、もう一度接続してください。</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>まだアップロード中のファイルがあります。完了してからもう一度お試しください。</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>クラウド ドライブを表示</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>自分の Google キーを使う…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>このドライブが使うキーは、2027 年 4 月 1 日から Google によって制限されます。引き続き利用するには、自分用の無料のキーを作成してください。</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>キーを作成</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>後で</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>戻る</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 の共有フォルダー</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>ネットワーク上</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>再検索</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 が共有しているフォルダーはありません。</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>何も見つかりませんでした。上にアドレスを入力することもできます。</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>共有フォルダーを探しています…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>コンピューターと NAS を探しています…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 を追加できませんでした。他のアプリで開かれているか、読み取りが許可されていない可能性があります。</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>戻る</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1 の共有フォルダー</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>ネットワーク上</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>再検索</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 が共有しているフォルダーはありません。</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>何も見つかりませんでした。上にアドレスを入力することもできます。</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>共有フォルダーを探しています…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>コンピューターと NAS を探しています…</translation>
         </message>
     </context>
 </TS>

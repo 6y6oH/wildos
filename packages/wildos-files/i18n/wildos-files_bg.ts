@@ -82,10 +82,6 @@
             <translation>Акаунт в Microsoft, личен или служебен или учебен</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Акаунт в Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Акаунт в Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Файловете остават онлайн, докато не ги отворите.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Ако Google съобщи, че достъпът е блокиран или е достигнато ограничение, в момента той ограничава влизанията. С акаунта ви всичко е наред. Опитайте отново по-късно.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Тази връзка не е защитена</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Свързване</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive се нуждае от ваш собствен ключ</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Създайте своя ключ за Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Това устройство използва ключ, който се споделя от много хора, и Google го ограничава от 1 април 2027 г. След това то може да работи бавно или да спре да отваря файловете ви. С ключ, който сами създадете, ще продължи да работи. Безплатно е и отнема няколко минути, само веднъж.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google позволява на приложенията да отварят вашия Drive само с ключ. Един общ ключ за всички с Wild OS може да струва повече, отколкото една безплатна система може да плати, затова Google Drive работи с ключ, който създавате сами. Безплатно е и отнема няколко минути, само веднъж.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Използвайте акаунта в Google, чийто Drive искате да виждате тук. Ключът работи само за този акаунт и остава на този компютър.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Акаунт в Google с безплатен ключ, който създавате веднъж</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Изберете „Create a new project“ и „Desktop app“, приемете условията и след това изберете „Continue“.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Копирайте клиентския ИД и клиентската тайна в полетата по-долу, преди да затворите онзи прозорец. Google показва тайната само веднъж.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Изберете „Enable“, за да включите Google Drive за ключа. Името в горната част на страницата трябва да е „personal-mode-app“.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Отваряне на страницата</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Клиентски ИД (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Клиентска тайна (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Влезте с акаунта в Google, с който създадохте ключа. Google отказва достъп на други акаунти.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Използване в браузъра</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Създаване на ключ</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Сървърът е излязъл от %1 на този компютър. Премахнете го и го добавете отново.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google не разпознава този ключ. Копирайте отново клиентския ИД и клиентската тайна, и двете изцяло.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive още не е включен за този ключ. Изпълнете последната стъпка, изчакайте една минута и се свържете отново.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Някои файлове все още се качват. Опитайте отново, когато приключат.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Показване на устройствата в облака</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Използване на собствен ключ за Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google ограничава ключа, който това устройство използва, от 1 април 2027 г. Създайте си безплатен собствен ключ, за да продължи да работи.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Създаване на ключ</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>По-късно</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Отказ</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Споделени папки на %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>във вашата мрежа</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Търсене отново</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 не споделя папки.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Няма намерени. Вместо това можете да въведете адреса по-горе.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Търсене на споделени папки…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Търсене на компютри и NAS устройства…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 не можа да се добави. Може да е отворено в друго приложение или да нямате право да го четете.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Назад</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Споделени папки на %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>във вашата мрежа</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Търсене отново</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 не споделя папки.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Няма намерени. Вместо това можете да въведете адреса по-горе.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Търсене на споделени папки…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Търсене на компютри и NAS устройства…</translation>
         </message>
     </context>
 </TS>

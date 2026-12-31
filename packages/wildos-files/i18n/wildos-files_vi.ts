@@ -82,10 +82,6 @@
             <translation>Tài khoản Microsoft, cá nhân hoặc của cơ quan hay trường học</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Tài khoản Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Tài khoản Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Tệp vẫn ở trực tuyến cho đến khi bạn mở chúng.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Nếu Google báo rằng quyền truy cập bị chặn hoặc đã đạt đến giới hạn thì hiện Google đang hạn chế đăng nhập. Tài khoản của bạn không có vấn đề gì. Hãy thử lại sau.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Kết nối này không an toàn</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Kết nối</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive cần khóa của riêng bạn</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Tạo khóa Google của bạn</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Ổ đĩa này dùng một khóa chung cho nhiều người và Google sẽ giới hạn khóa đó từ ngày 1 tháng 4 năm 2027. Sau đó, ổ đĩa có thể chậm hoặc không mở được tệp của bạn nữa. Với khóa do chính bạn tạo, ổ đĩa sẽ tiếp tục hoạt động. Việc này miễn phí, chỉ mất vài phút và chỉ cần làm một lần.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google chỉ cho ứng dụng mở Drive của bạn khi có khóa. Một khóa chung cho tất cả người dùng Wild OS có thể tốn kém hơn mức một hệ thống miễn phí chi trả được, nên Google Drive hoạt động với khóa do chính bạn tạo. Việc này miễn phí, chỉ mất vài phút và chỉ cần làm một lần.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Hãy dùng tài khoản Google có Drive mà bạn muốn mở ở đây. Khóa chỉ dùng được cho tài khoản đó và luôn nằm trên PC này.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Một tài khoản Google, cùng một khóa miễn phí bạn chỉ cần tạo một lần</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Chọn “Create a new project” và “Desktop app”, đồng ý với các điều khoản, rồi chọn “Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Sao chép ID ứng dụng khách và mật khẩu ứng dụng khách vào các ô bên dưới trước khi đóng cửa sổ đó. Google chỉ hiển thị mật khẩu này một lần.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Chọn “Enable” để bật Google Drive cho khóa. Tên ở đầu trang phải là “personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Mở trang</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID ứng dụng khách (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Mật khẩu ứng dụng khách (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Đăng nhập bằng tài khoản Google bạn đã dùng để tạo khóa. Google sẽ từ chối các tài khoản khác.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Dùng trong trình duyệt</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Tạo khóa</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Máy chủ đã đăng xuất PC này khỏi %1. Hãy xóa rồi thêm lại.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google không nhận ra khóa này. Hãy sao chép lại đầy đủ cả ID ứng dụng khách và mật khẩu ứng dụng khách.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive chưa được bật cho khóa này. Hãy làm bước cuối cùng, chờ một phút rồi kết nối lại.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Một số tệp vẫn đang tải lên. Hãy thử lại khi tải xong.</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>Hiện ổ đĩa đám mây</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Dùng khóa Google của riêng bạn…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google sẽ giới hạn khóa mà ổ đĩa này đang dùng từ ngày 1 tháng 4 năm 2027. Hãy tạo khóa miễn phí của riêng bạn để ổ đĩa tiếp tục hoạt động.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Tạo khóa</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Để sau</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Quay lại</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Thư mục được chia sẻ trên %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Trên mạng của bạn</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Tìm lại</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 không chia sẻ thư mục nào.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Không tìm thấy gì. Bạn có thể nhập địa chỉ ở trên.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Đang tìm thư mục được chia sẻ…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Đang tìm máy tính và thiết bị NAS…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Không thể thêm %1. Tệp có thể đang mở trong ứng dụng khác hoặc bạn không được phép đọc.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Quay lại</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Thư mục được chia sẻ trên %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Trên mạng của bạn</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Tìm lại</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 không chia sẻ thư mục nào.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Không tìm thấy gì. Bạn có thể nhập địa chỉ ở trên.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Đang tìm thư mục được chia sẻ…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Đang tìm máy tính và thiết bị NAS…</translation>
         </message>
     </context>
 </TS>

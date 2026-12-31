@@ -82,10 +82,6 @@
             <translation>En Microsoft-konto, personlig eller fra arbejde eller skole</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>En Google-konto</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>En Dropbox-konto</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Filerne forbliver online, indtil du åbner dem.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Hvis Google siger, at adgangen er blokeret, eller at en grænse er nået, begrænser Google logon lige nu. Der er ikke noget galt med din konto. Prøv igen senere.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Forbindelsen er ikke sikker</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Tilslut</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive kræver din egen nøgle</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Opret din Google-nøgle</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Dette drev bruger en nøgle, som mange mennesker deles om, og Google begrænser den fra 1. april 2027. Derefter kan drevet blive langsomt eller holde op med at åbne dine filer. Med en nøgle, du selv opretter, bliver det ved med at virke. Det er gratis og tager et par minutter, kun én gang.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google lader kun apps åbne dit Drive med en nøgle. Én nøgle, som alle på Wild OS deles om, kan koste mere, end et gratis system har råd til, så Google Drive fungerer med en nøgle, du selv opretter. Det er gratis og tager et par minutter, kun én gang.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Brug den Google-konto, hvis Drive du vil have her. Nøglen virker kun til den konto, og den bliver på denne pc.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>En Google-konto med en gratis nøgle, som du opretter én gang</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Vælg »Create a new project« og »Desktop app«, acceptér vilkårene, og vælg derefter »Continue«.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Kopiér klient-id'et og klienthemmeligheden til felterne nedenfor, før du lukker det vindue. Google viser kun hemmeligheden én gang.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Vælg »Enable« for at slå Google Drive til for nøglen. Navnet øverst på siden skal være »personal-mode-app«.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Åbn siden</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Klient-id (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Klienthemmelighed (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Log på med den Google-konto, du oprettede nøglen med. Google afviser andre konti.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Brug det i browseren</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Opret en nøgle</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Serveren har logget denne pc af %1. Fjern drevet, og tilføj det igen.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google kender ikke denne nøgle. Kopiér klient-id'et og klienthemmeligheden igen, begge i fuld længde.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive er ikke slået til for denne nøgle endnu. Udfør det sidste trin, vent et minut, og opret forbindelse igen.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Nogle filer overføres stadig. Prøv igen, når de er færdige.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Vis clouddrev</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Brug din egen Google-nøgle…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google begrænser den nøgle, dette drev bruger, fra 1. april 2027. Opret din egen gratis nøgle, så drevet bliver ved med at virke.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Opret en nøgle</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Senere</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Annuller</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Tilbage</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Delte mapper på %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>På dit netværk</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Søg igen</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 deler ingen mapper.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Intet fundet. Du kan skrive adressen ovenfor i stedet.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Søger efter delte mapper…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Søger efter computere og NAS-enheder…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 kunne ikke tilføjes. Den kan være åben i en anden app, eller du må ikke læse den.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Tilbage</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Delte mapper på %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>På dit netværk</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Søg igen</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 deler ingen mapper.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Intet fundet. Du kan skrive adressen ovenfor i stedet.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Søger efter delte mapper…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Søger efter computere og NAS-enheder…</translation>
         </message>
     </context>
 </TS>

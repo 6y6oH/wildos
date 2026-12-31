@@ -82,10 +82,6 @@
             <translation>Un compte Microsoft, personal o de la feina o l'escola</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Un compte de Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Un compte de Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Els fitxers es queden en línia fins que els obres.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Si Google diu que l’accés està blocat o que s’ha arribat a un límit, és que ara limita els inicis de sessió. El teu compte està bé. Torna-ho a provar més tard.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Aquesta connexió no és segura</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Connecta</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive necessita una clau pròpia</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Crea la teva clau de Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Aquesta unitat fa servir una clau que comparteix molta gent, i Google la limitarà a partir de l'1 d'abril de 2027. Després, la unitat pot anar lenta o deixar d'obrir els teus fitxers. Amb una clau creada per tu continuarà funcionant. És gratuït i només et caldran uns minuts, una sola vegada.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google només deixa que les aplicacions obrin el teu Drive amb una clau. Una sola clau compartida per tothom qui fa servir Wild OS podria costar més del que pot pagar un sistema gratuït, i per això Google Drive funciona amb una clau que crees tu. És gratuït i només et caldran uns minuts, una sola vegada.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Fes servir el compte de Google del Drive que vols tenir aquí. La clau només funciona amb aquest compte i es queda en aquest PC.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Un compte de Google, amb una clau gratuïta que crees una sola vegada</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Tria «Create a new project» i «Desktop app», accepta les condicions i després tria «Continue».</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Copia l'ID de client i el secret de client als quadres de sota abans de tancar aquella finestra. Google només mostra el secret una vegada.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Tria «Enable» per activar Google Drive per a la clau. El nom de la part superior de la pàgina ha de ser «personal-mode-app».</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Obre la pàgina</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID de client (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Secret de client (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Inicia la sessió amb el compte de Google amb què vas crear la clau. Google rebutja els altres comptes.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Fes-lo servir al navegador</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Crea una clau</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>El servidor ha tancat la sessió de %1 en aquest PC. Elimina'l i torna'l a afegir.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google no reconeix aquesta clau. Torna a copiar l'ID de client i el secret de client, tots dos sencers.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive encara no està activat per a aquesta clau. Fes l'últim pas, espera un minut i torna a connectar.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Alguns fitxers encara s'estan carregant. Torna-ho a provar quan acabin.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Mostra les unitats al núvol</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Fes servir la teva clau de Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google limitarà la clau que fa servir aquesta unitat a partir de l'1 d'abril de 2027. Crea una clau pròpia gratuïta perquè continuï funcionant.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Crea una clau</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Més tard</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Enrere</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Carpetes compartides a %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>A la teva xarxa</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Torna a cercar</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 no comparteix cap carpeta.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>No s'ha trobat res. També pots escriure l'adreça a dalt.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>S'estan cercant carpetes compartides…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>S'estan cercant ordinadors i dispositius NAS…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>No s'ha pogut afegir %1. Pot ser que estigui obert en una altra aplicació o que no tinguis permís per llegir-lo.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Enrere</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Carpetes compartides a %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>A la teva xarxa</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Torna a cercar</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 no comparteix cap carpeta.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>No s'ha trobat res. També pots escriure l'adreça a dalt.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>S'estan cercant carpetes compartides…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>S'estan cercant ordinadors i dispositius NAS…</translation>
         </message>
     </context>
 </TS>

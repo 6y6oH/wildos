@@ -82,10 +82,6 @@
             <translation>একটি Microsoft অ্যাকাউন্ট, ব্যক্তিগত বা কর্মস্থল বা স্কুলের</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>একটি Google অ্যাকাউন্ট</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>একটি Dropbox অ্যাকাউন্ট</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>আপনি না খোলা পর্যন্ত ফাইলগুলো অনলাইনে থাকে।</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Google যদি বলে যে অ্যাক্সেস ব্লক করা হয়েছে বা কোনো সীমা পূর্ণ হয়েছে, তাহলে এটি আপাতত সাইন-ইন সীমিত করছে। আপনার অ্যাকাউন্টে কোনো সমস্যা নেই। পরে আবার চেষ্টা করুন।</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>এই সংযোগটি নিরাপদ নয়</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive-এর জন্য আপনার নিজের একটি কী প্রয়োজন</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>আপনার Google কী তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>এই ড্রাইভ এমন একটি কী ব্যবহার করে যা অনেকে মিলে ব্যবহার করেন, আর Google ১ এপ্রিল ২০২৭ থেকে সেটি সীমিত করছে। এরপর ড্রাইভটি ধীর হয়ে যেতে পারে বা আপনার ফাইল খোলা বন্ধ করে দিতে পারে। নিজের তৈরি করা কী থাকলে এটি চালু থাকবে। এটি বিনামূল্যের, আর কয়েক মিনিটের কাজ, মাত্র একবার।</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google শুধু কী থাকলেই অ্যাপকে আপনার Drive খুলতে দেয়। Wild OS-এর সবাই মিলে একটি কী ব্যবহার করলে তার খরচ একটি বিনামূল্যের সিস্টেমের সাধ্যের বাইরে চলে যেতে পারে, তাই Google Drive আপনার নিজের তৈরি করা কী দিয়ে কাজ করে। এটি বিনামূল্যের, আর কয়েক মিনিটের কাজ, মাত্র একবার।</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>যে Google অ্যাকাউন্টের Drive এখানে চান সেটি ব্যবহার করুন। কী-টি শুধু সেই অ্যাকাউন্টেই কাজ করে এবং এই PC-তেই থাকে।</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>একটি Google অ্যাকাউন্ট, সঙ্গে একবার তৈরি করে নেওয়া একটি বিনামূল্যের কী</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>“Create a new project” ও “Desktop app” বেছে নিন, শর্তাবলিতে সম্মতি দিন, তারপর “Continue” বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>ওই উইন্ডোটি বন্ধ করার আগে ক্লায়েন্ট আইডি ও ক্লায়েন্ট সিক্রেট নিচের ঘরগুলোতে কপি করুন। Google সিক্রেটটি মাত্র একবার দেখায়।</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>কী-টির জন্য Google Drive চালু করতে “Enable” বেছে নিন। পৃষ্ঠার উপরে “personal-mode-app” নামটি থাকার কথা।</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>পৃষ্ঠা খুলুন</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ক্লায়েন্ট আইডি (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>ক্লায়েন্ট সিক্রেট (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>যে Google অ্যাকাউন্ট দিয়ে কী তৈরি করেছেন সেটি দিয়ে সাইন ইন করুন। Google অন্য অ্যাকাউন্ট ফিরিয়ে দেয়।</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>ব্রাউজারে ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>কী তৈরি করুন</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>সার্ভার এই পিসিকে %1 থেকে সাইন আউট করেছে। এটি সরিয়ে আবার যোগ করুন।</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google এই কী চিনতে পারছে না। ক্লায়েন্ট আইডি ও ক্লায়েন্ট সিক্রেট দুটিই সম্পূর্ণভাবে আবার কপি করুন।</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>এই কী-র জন্য Google Drive এখনও চালু করা হয়নি। শেষ ধাপটি করুন, এক মিনিট অপেক্ষা করুন, তারপর আবার সংযুক্ত করুন।</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>কিছু ফাইল এখনও আপলোড হচ্ছে। শেষ হলে আবার চেষ্টা করুন।</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>ক্লাউড ড্রাইভ দেখান</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>আপনার নিজের Google কী ব্যবহার করুন…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>এই ড্রাইভ যে কী ব্যবহার করে, Google ১ এপ্রিল ২০২৭ থেকে সেটি সীমিত করছে। এটি চালু রাখতে বিনামূল্যে নিজের একটি কী তৈরি করুন।</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>কী তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>পরে</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>বাতিল করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>পিছনে</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1-এ শেয়ার করা ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>আপনার নেটওয়ার্কে</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>আবার অনুসন্ধান করুন</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 কোনো ফোল্ডার শেয়ার করছে না।</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>কিছু পাওয়া যায়নি। এর বদলে আপনি উপরে ঠিকানাটি লিখতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>শেয়ার করা ফোল্ডার খোঁজা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>কম্পিউটার ও NAS ডিভাইস খোঁজা হচ্ছে…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 যোগ করা যায়নি। এটি অন্য অ্যাপে খোলা থাকতে পারে বা পড়ার অনুমতি আপনার নেই।</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>পিছনে</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1-এ শেয়ার করা ফোল্ডার</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>আপনার নেটওয়ার্কে</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>আবার অনুসন্ধান করুন</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 কোনো ফোল্ডার শেয়ার করছে না।</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>কিছু পাওয়া যায়নি। এর বদলে আপনি উপরে ঠিকানাটি লিখতে পারেন।</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>শেয়ার করা ফোল্ডার খোঁজা হচ্ছে…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>কম্পিউটার ও NAS ডিভাইস খোঁজা হচ্ছে…</translation>
         </message>
     </context>
 </TS>

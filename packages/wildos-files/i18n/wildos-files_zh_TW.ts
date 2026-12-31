@@ -82,10 +82,6 @@
             <translation>Microsoft 帳戶，個人或公司/學校帳戶皆可</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google 帳戶</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox 帳戶</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>檔案在開啟之前會保留在線上。</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>如果 Google 表示存取遭到封鎖或已達上限，代表它目前正在限制登入。您的帳戶沒有問題。請稍後再試。</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>此連線不安全</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>連線</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive 需要您自己的金鑰</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>建立您的 Google 金鑰</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>這個雲端硬碟使用的是許多人共用的金鑰，Google 將從 2027 年 4 月 1 日起加以限制。之後雲端硬碟可能會變慢，或無法再開啟您的檔案。改用您自己建立的金鑰，就能繼續正常使用。完全免費，只需幾分鐘，做一次就好。</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google 只允許應用程式憑金鑰開啟您的 Drive。如果所有 Wild OS 使用者共用一組金鑰，費用可能會超出免費系統所能負擔，因此 Google Drive 需要使用您自己建立的金鑰。完全免費，只需幾分鐘，做一次就好。</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>想在這裡使用哪個 Google 帳戶的 Drive，就用哪個帳戶。金鑰只對該帳戶有效，而且只會留在這部電腦上。</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google 帳戶，加上一組只需建立一次的免費金鑰</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>選擇「Create a new project」和「Desktop app」，同意條款，然後選擇「Continue」。</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>關閉那個視窗之前，請將用戶端 ID 和用戶端密碼複製到下方的方塊中。Google 只會顯示一次密碼。</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>選擇「Enable」，為這組金鑰開啟 Google Drive。頁面頂端的名稱應為「personal-mode-app」。</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>開啟頁面</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>用戶端 ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>用戶端密碼 (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>請使用建立金鑰時所用的 Google 帳戶登入。Google 會拒絕其他帳戶。</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>在瀏覽器中使用</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>建立金鑰</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>伺服器已將這部電腦從 %1 登出。請將它移除，然後重新加入。</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google 無法辨識這組金鑰。請重新完整複製用戶端 ID 和用戶端密碼。</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>尚未為這組金鑰開啟 Google Drive。請完成最後一個步驟，等待一分鐘，然後重新連線。</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>部分檔案仍在上傳。請在上傳完成後再試一次。</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>顯示雲端硬碟</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>使用您自己的 Google 金鑰…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google 將從 2027 年 4 月 1 日起限制這個雲端硬碟使用的金鑰。建立一組您自己的免費金鑰，即可繼續正常使用。</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>建立金鑰</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>稍後再說</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>返回</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 上的共用資料夾</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>在您的網路上</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>再次搜尋</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 沒有共用任何資料夾。</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>找不到任何項目。你可以改在上方輸入位址。</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>正在尋找共用資料夾…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>正在尋找電腦和 NAS…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>無法新增 %1。它可能已在另一個應用程式中開啟，或您沒有讀取它的權限。</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>返回</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1 上的共用資料夾</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>在您的網路上</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>再次搜尋</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 沒有共用任何資料夾。</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>找不到任何項目。你可以改在上方輸入位址。</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>正在尋找共用資料夾…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>正在尋找電腦和 NAS…</translation>
         </message>
     </context>
 </TS>

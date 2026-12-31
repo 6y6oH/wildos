@@ -82,10 +82,6 @@
             <translation>Un compte Microsoft, personnel, professionnel ou scolaire</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Un compte Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Un compte Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Les fichiers restent en ligne jusqu'à ce que vous les ouvriez.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Si Google indique que l’accès est bloqué ou qu’une limite est atteinte, c’est qu’il limite les connexions pour le moment. Votre compte n’a aucun problème. Réessayez plus tard.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Cette connexion n'est pas sécurisée</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Connecter</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive a besoin de votre propre clé</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Créez votre clé Google</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Un compte Google, avec une clé gratuite à créer une seule fois</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Ouvrir la page</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID client (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Code secret du client (Client secret)</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>L'utiliser dans le navigateur</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Créer une clé</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Ce lecteur utilise une clé partagée par de nombreuses personnes, et Google la limitera à partir du 1er avril 2027. Il pourra ensuite être lent ou ne plus ouvrir vos fichiers. Avec une clé que vous créez vous-même, il continuera de fonctionner. C'est gratuit et cela prend quelques minutes, une seule fois.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google ne laisse les applications ouvrir votre Drive qu'avec une clé. Une seule clé partagée par tous les utilisateurs de Wild OS pourrait coûter plus que ce qu'un système gratuit peut payer. Google Drive fonctionne donc avec une clé que vous créez vous-même. C'est gratuit et cela prend quelques minutes, une seule fois.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Utilisez le compte Google dont vous voulez voir le Drive ici. La clé ne fonctionne que pour ce compte, et elle reste sur ce PC.</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Choisissez « Create a new project » et « Desktop app », acceptez les conditions, puis choisissez « Continue ».</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Copiez l'ID client et le code secret du client dans les champs ci-dessous avant de fermer cette fenêtre. Google n'affiche le code secret qu'une seule fois.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Choisissez « Enable » pour activer Google Drive pour la clé. Le nom en haut de la page doit être « personal-mode-app ».</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Connectez-vous avec le compte Google qui vous a servi à créer la clé. Google refuse les autres comptes.</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Le serveur a déconnecté ce PC de %1. Supprimez ce lecteur, puis ajoutez-le de nouveau.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google ne reconnaît pas cette clé. Copiez à nouveau l'ID client et le code secret du client, tous deux en entier.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Certains fichiers sont encore en cours de chargement. Réessayez une fois le chargement terminé.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive n'est pas encore activé pour cette clé. Effectuez la dernière étape, attendez une minute, puis reconnectez-vous.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Afficher les lecteurs cloud</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Utiliser votre propre clé Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google limitera la clé utilisée par ce lecteur à partir du 1er avril 2027. Créez gratuitement votre propre clé pour qu'il continue de fonctionner.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Créer une clé</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Plus tard</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Annuler</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Retour</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Dossiers partagés sur %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Sur votre réseau</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Rechercher à nouveau</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ne partage aucun dossier.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Rien trouvé. Vous pouvez saisir l'adresse ci-dessus.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Recherche de dossiers partagés…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Recherche d'ordinateurs et de NAS…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 n'a pas pu être ajouté. Il est peut-être ouvert dans une autre application, ou vous n'avez pas l'autorisation de le lire.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Retour</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Dossiers partagés sur %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Sur votre réseau</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Rechercher à nouveau</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 ne partage aucun dossier.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Rien trouvé. Vous pouvez saisir l'adresse ci-dessus.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Recherche de dossiers partagés…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Recherche d'ordinateurs et de NAS…</translation>
         </message>
     </context>
 </TS>

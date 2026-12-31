@@ -11,6 +11,13 @@
 #                      then {"step": "done", "remote": .., "folder": ..}.
 #                      An account of theirs already in rclone, signed in with
 #                      their own client ID, is used as it is instead.
+#   add drive --key    the same for Google Drive, with the person's own Google
+#                      key on standard input: {"client_id": .., "client_secret": ..}.
+#                      Without one it only goes on when rclone has an account
+#                      with their own key already. A key is usually only good
+#                      for the Google account that made it.
+#   rekey <remote>     signs a Google Drive that uses rclone's shared key in
+#                      again with the person's own, read the same way
 #   add nextcloud <address> [--plain]
 #                      the same, signing in on the person's own server, which
 #                      gives this PC a password of its own. --plain goes on
@@ -38,7 +45,9 @@
 # address, 18 no Nextcloud there, 19 the server can't be reached, 20 its
 # certificate is not valid, 21 it is on the local network and has no https
 # (ask, then use --plain), 22 it has no https and is not on the local network,
-# 23 it gave a sign-in page on some other server.
+# 23 it gave a sign-in page on some other server. For Google Drive: 24 it needs
+# the person's own key, 25 that is not a key, or Google doesn't know it,
+# 26 Google Drive isn't turned on for the key.
 
 import base64
 import calendar
@@ -65,6 +74,7 @@ import urllib.request
 
 OK, BAD, NO_RCLONE, SIGN_IN, NO_CONNECT, UPLOADING, IN_THE_WAY, LIMITED, OTHER = 0, 2, 3, 10, 11, 12, 13, 14, 16
 NO_ADDRESS, NO_NEXTCLOUD, NO_SERVER, BAD_CERTIFICATE, ONLY_PLAIN, NOT_SECURE, OTHER_SERVER = 17, 18, 19, 20, 21, 22, 23
+NEEDS_KEY, BAD_KEY, API_OFF = 24, 25, 26
 
 HOME = os.path.realpath(os.path.expanduser("~"))
 CONFIG = os.environ.get("XDG_CONFIG_HOME") or os.path.join(HOME, ".config")
@@ -441,8 +451,21 @@ def accounts(config=None):
     return {k: v for k, v in found.items() if isinstance(v, dict)} if isinstance(found, dict) else {}
 
 
+def without(text, remote):
+    """rclone's config without one account."""
+    kept, inside = [], False
+    for line in text.splitlines(keepends=True):
+        head = re.match(r"\s*\[(.*)\]\s*$", line)
+        if head:
+            inside = head.group(1).strip() == remote
+        if not inside:
+            kept.append(line)
+    return "".join(kept)
+
+
 def store(signin):
-    """Adds the new account to the person's rclone.conf, after what is there."""
+    """Adds the new account to the person's rclone.conf, after what is there,
+    or in place of the one with its name."""
     where = subprocess.run([rclone(), "config", "file"], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
                            stderr=subprocess.DEVNULL, text=True).stdout.strip().split("\n")[-1]
     if not os.path.isabs(where):
@@ -459,6 +482,7 @@ def store(signin):
         os.makedirs(os.path.dirname(path), mode=0o700, exist_ok=True)
     if "RCLONE_ENCRYPT_V" in old:
         raise Failure(OTHER, "rclone's config has a password")
+    old = without(old, signin.remote)
     if old.strip():
         section = old.rstrip("\n") + "\n\n" + section
     fd, new = tempfile.mkstemp(prefix=".rclone.conf-", dir=os.path.dirname(path))
@@ -524,10 +548,44 @@ def display_name(kind, config):
     return spec["folder"], spec["folder"]
 
 
-def ask(signin, exe, spec):
+def write_account(signin, values):
+    """An account in the config signing in has to itself, for what must not
+    be on a command line."""
+    with open(signin.config, "w", encoding="utf-8", opener=lambda path, flags: os.open(path, flags, 0o600)) as f:
+        f.write("[%s]\n" % signin.remote)
+        f.writelines("%s = %s\n" % item for item in values.items())
+    # A name that would mean something else in that file comes back different.
+    if accounts(signin.config) != {signin.remote: values}:
+        raise Failure(OTHER, "rclone reads something else")
+
+
+# Google Drive only opens for a program with a key (an OAuth client ID), and
+# has limits for each. rclone's shared one is far over them and Google limits
+# it heavily from 1 April 2027, so everyone brings a free one of their own.
+
+CLIENT_ID = re.compile(r"[0-9]{5,20}(-[a-z0-9]{10,64})?\.apps\.googleusercontent\.com")
+CLIENT_SECRET = re.compile(r"[A-Za-z0-9_-]{10,100}")
+
+
+def read_key():
+    try:
+        key = json.loads(sys.stdin.read(4096))
+        key = {name: str(key[name]).strip() for name in ("client_id", "client_secret")}
+    except (ValueError, KeyError, TypeError):
+        raise Failure(BAD_KEY, "no key")
+    if not CLIENT_ID.fullmatch(key["client_id"]) or not CLIENT_SECRET.fullmatch(key["client_secret"]):
+        raise Failure(BAD_KEY, "not a key")
+    return key
+
+
+def ask(signin, exe, spec, key=None):
     remote = signin.remote
-    answer = signin.run([exe, "config", "create", remote, spec["type"], *spec["params"],
-                         "config_is_local=true", "--non-interactive"])
+    if key:
+        write_account(signin, {"type": spec["type"], **key})
+        start = ["update", remote]
+    else:
+        start = ["create", remote, spec["type"]]
+    answer = signin.run([exe, "config", *start, *spec["params"], "config_is_local=true", "--non-interactive"])
     for _ in range(12):
         if answer.get("Error") or not answer.get("State"):
             break
@@ -833,12 +891,7 @@ def write_login(signin, user):
         "user": signin.login[0],
         "pass": scrambled(signin.login[1]),
     }
-    with open(signin.config, "w", encoding="utf-8", opener=lambda path, flags: os.open(path, flags, 0o600)) as f:
-        f.write("[%s]\n" % signin.remote)
-        f.writelines("%s = %s\n" % item for item in values.items())
-    # A name that would mean something else in that file comes back different.
-    if accounts(signin.config) != {signin.remote: values}:
-        raise Failure(OTHER, "rclone reads something else")
+    write_account(signin, values)
     return values
 
 
@@ -885,38 +938,93 @@ def add_nextcloud(address, plain):
         signin.close()
 
 
-def add(kind):
-    if kind not in KINDS or kind == "nextcloud":
+def sign_in(signin, kind, key):
+    """Signs in through the browser and returns the new account."""
+    signin.page = write_page(kind)
+    say(step="signin", remote=signin.remote)
+    answer = ask(signin, rclone(), KINDS[kind], key)
+    config = accounts(signin.config).get(signin.remote) or {}
+    if answer.get("Error") or answer.get("State") or not config.get("token"):
+        why = str(answer.get("Error") or "not signed in")
+        if key and re.search(r"invalid_client|unauthorized_client|deleted_client", why):
+            raise Failure(BAD_KEY, why)
+        raise Failure(LIMITED if LIMIT.search(why) else SIGN_IN, why)
+    if key:
+        # Signing in works without Google Drive turned on for the key; only
+        # the first question to Drive says so. Any other trouble here is not
+        # the key's.
+        tried = signin.run([rclone(), "about", signin.remote + ":", "--json", "--retries", "1",
+                            "--low-level-retries", "1", "--contimeout", "10s", "--timeout", "20s"])
+        if re.search(r"accessNotConfigured|SERVICE_DISABLED|has not been used in project", str(tried.get("Error", ""))):
+            raise Failure(API_OFF, "Google Drive is off for this key")
+    return config
+
+
+def add(kind, with_key=False):
+    if kind not in KINDS or kind == "nextcloud" or (with_key and kind != "drive"):
         raise Failure(BAD, "kind")
-    spec = KINDS[kind]
-    exe = rclone()
+    key = read_key() if with_key else None
+    rclone()
     end_with_parent()
     os.makedirs(os.path.dirname(LIST), mode=0o700, exist_ok=True)
     listed = {d["remote"] for d in read_list()}
     forget_leftovers(kind, listed)
-    remote, config = own_account(kind, listed)
+    remote, config = own_account(kind, listed) if not key else (None, None)
     if remote:
         settle(kind, remote, config, own=True)
         return
-    remote = free_remote_name(spec["remote"], set(accounts()) | listed)
+    if kind == "drive" and not key:
+        raise Failure(NEEDS_KEY, "Google Drive needs a key")
+    remote = free_remote_name(KINDS[kind]["remote"], set(accounts()) | listed)
 
     signin = SignIn(remote)
     signal.signal(signal.SIGTERM, signin.cancel)
     signal.signal(signal.SIGINT, signin.cancel)
     try:
-        signin.page = write_page(kind)
-        say(step="signin", remote=remote)
-        answer = ask(signin, exe, spec)
-        config = accounts(signin.config).get(remote) or {}
-        if answer.get("Error") or answer.get("State") or not config.get("token"):
-            why = str(answer.get("Error") or "not signed in")
-            raise Failure(LIMITED if LIMIT.search(why) else SIGN_IN, why)
+        config = sign_in(signin, kind, key)
         # From here to the list is one step: nobody can cancel half of it.
         signal.signal(signal.SIGTERM, signal.SIG_IGN)
         signal.signal(signal.SIGINT, signal.SIG_IGN)
         settle(kind, remote, config, signin=signin)
     finally:
         signin.close()
+
+
+def rekey(remote):
+    drive = find(remote)
+    old = accounts().get(remote) or {}
+    if drive.get("kind") != "drive" or drive.get("own") or old.get("client_id"):
+        raise Failure(BAD, "has its own key")
+    key = read_key()
+    end_with_parent()
+    signin = SignIn(remote)
+    signal.signal(signal.SIGTERM, signin.cancel)
+    signal.signal(signal.SIGINT, signin.cancel)
+    try:
+        config = sign_in(signin, "drive", key)
+        # From here on nobody can cancel half of it.
+        signal.signal(signal.SIGTERM, signal.SIG_IGN)
+        signal.signal(signal.SIGINT, signal.SIG_IGN)
+        say(step="connecting", remote=remote, folder=drive.get("folder", ""), name=drive.get("name", remote))
+        # What isn't uploaded yet goes up with the old sign-in: the new one
+        # might be for another account.
+        if dirty_count(remote):
+            raise Failure(UPLOADING, "files are still uploading")
+        disconnect(remote)
+        try:
+            if dirty_count(remote):
+                raise Failure(UPLOADING, "files are still uploading")
+            # A shared drive or folder they chose in rclone stays chosen.
+            write_account(signin, {**old, **{name: config[name] for name in ("client_id", "client_secret", "token")}})
+            store(signin)
+        except Exception:
+            connect(remote)
+            raise
+        update(remote, lambda d: d.update(ownKey=True))
+        connect(remote)
+    finally:
+        signin.close()
+    say(step="done", remote=remote, folder=drive.get("folder", ""), name=drive.get("name", remote))
 
 
 def settle(kind, remote, config, signin=None, own=False):
@@ -931,6 +1039,8 @@ def settle(kind, remote, config, signin=None, own=False):
         drive = {"remote": remote, "kind": kind, "name": name, "folder": folder, "connected": True, "pins": []}
         if own:
             drive["own"] = True
+        if config.get("client_id"):
+            drive["ownKey"] = True
         write_list(read_list() + [drive])
     signal.signal(signal.SIGTERM, signal.SIG_DFL)
     signal.signal(signal.SIGINT, signal.SIG_DFL)
@@ -1095,6 +1205,9 @@ def mount(remote):
     if os.path.islink(folder) or os.listdir(folder):
         print("%s is not empty, so %s cannot be connected there" % (folder, drive.get("name", remote)), file=sys.stderr)
         raise Failure(IN_THE_WAY, "folder in the way")
+    # One the person gave a key in rclone, which the list doesn't know about.
+    if drive.get("kind") == "drive" and not drive.get("ownKey") and (accounts().get(remote) or {}).get("client_id"):
+        update(remote, lambda d: d.update(ownKey=True))
     # The other services say when something changes online; a Nextcloud has to
     # be asked, so a folder opened again after a minute is read again.
     fresh = "1h"
@@ -1159,10 +1272,12 @@ def main(argv):
         raise Failure(BAD, "runs as the person, not as root")
     command, args = argv[1], argv[2:]
     one = {"add": add, "connect": connect, "disconnect": disconnect, "remove": remove,
-           "mount": mount, "unmounted": unmounted, "keep": keep}
+           "mount": mount, "unmounted": unmounted, "keep": keep, "rekey": rekey}
     many = {"pin": pin, "unpin": unpin, "free": free}
     if command == "add" and args[:1] == ["nextcloud"] and (len(args) == 2 or args[2:] == ["--plain"]):
         add_nextcloud(args[1], len(args) == 3)
+    elif command == "add" and args == ["drive", "--key"]:
+        add("drive", with_key=True)
     elif command in one and len(args) == 1:
         one[command](args[0])
     elif command in many and args:

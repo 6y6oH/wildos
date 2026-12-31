@@ -82,10 +82,6 @@
             <translation>Konto Microsoft, osobné alebo pracovné či školské</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Konto Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Konto Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Súbory zostávajú online, kým ich neotvoríte.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Ak Google hlási, že prístup je zablokovaný alebo že sa dosiahol limit, práve obmedzuje prihlasovanie. S vaším kontom je všetko v poriadku. Skúste to znova neskôr.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Toto pripojenie nie je zabezpečené</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Pripojiť</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive potrebuje váš vlastný kľúč</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Vytvorte si kľúč Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Táto jednotka používa kľúč, ktorý zdieľa veľa ľudí, a Google ho od 1. apríla 2027 obmedzí. Potom môže byť pomalá alebo prestane otvárať vaše súbory. S kľúčom, ktorý si vytvoríte sami, bude fungovať ďalej. Je to zadarmo a zaberie to pár minút, iba raz.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google dovoľuje aplikáciám otvoriť váš Drive iba s kľúčom. Jeden spoločný kľúč pre všetkých používateľov Wild OS by mohol stáť viac, než si bezplatný systém môže dovoliť, preto Google Drive funguje s kľúčom, ktorý si vytvoríte sami. Je to zadarmo a zaberie to pár minút, iba raz.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Použite konto Google, ktorého Drive tu chcete mať. Kľúč funguje iba pre toto konto a zostáva v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Konto Google s bezplatným kľúčom, ktorý si vytvoríte raz</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Vyberte „Create a new project“ a „Desktop app“, vyjadrite súhlas s podmienkami a potom vyberte „Continue“.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Skôr než to okno zatvoríte, skopírujte ID klienta a tajný kód klienta do polí nižšie. Google zobrazí tajný kód iba raz.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Výberom „Enable“ zapnete Google Drive pre tento kľúč. Názov v hornej časti stránky má byť „personal-mode-app“.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Otvoriť stránku</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID klienta (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Tajný kód klienta (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Prihláste sa kontom Google, s ktorým ste kľúč vytvorili. Iné kontá Google odmietne.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Použiť v prehliadači</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Vytvoriť kľúč</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Server odhlásil tento počítač z %1. Odstráňte jednotku a pridajte ju znova.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google tento kľúč nepozná. Skopírujte znova ID klienta aj tajný kód klienta, oboje celé.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive ešte nie je pre tento kľúč zapnutý. Urobte posledný krok, počkajte minútu a potom sa pripojte znova.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Niektoré súbory sa ešte nahrávajú. Skúste to znova, keď sa nahrajú.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Zobraziť cloudové jednotky</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Použiť vlastný kľúč Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google od 1. apríla 2027 obmedzí kľúč, ktorý táto jednotka používa. Vytvorte si vlastný bezplatný kľúč, aby fungovala ďalej.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Vytvoriť kľúč</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Neskôr</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Zrušiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Späť</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Zdieľané priečinky na %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>vo vašej sieti</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Hľadať znova</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nezdieľa žiadne priečinky.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nič sa nenašlo. Adresu môžete napísať vyššie.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Hľadajú sa zdieľané priečinky…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Hľadajú sa počítače a zariadenia NAS…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 sa nepodarilo pridať. Môže byť otvorený v inej aplikácii alebo nemáte povolenie ho čítať.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Späť</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Zdieľané priečinky na %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>vo vašej sieti</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Hľadať znova</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 nezdieľa žiadne priečinky.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Nič sa nenašlo. Adresu môžete napísať vyššie.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Hľadajú sa zdieľané priečinky…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Hľadajú sa počítače a zariadenia NAS…</translation>
         </message>
     </context>
 </TS>

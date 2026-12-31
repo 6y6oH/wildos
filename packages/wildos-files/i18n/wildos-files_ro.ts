@@ -82,10 +82,6 @@
             <translation>Un cont Microsoft, personal sau de la locul de muncă ori de la școală</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Un cont Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Un cont Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Fișierele rămân online până când le deschideți.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Dacă Google spune că accesul este blocat sau că s-a atins o limită, înseamnă că limitează conectările pentru moment. Contul dvs. nu are nicio problemă. Încercați din nou mai târziu.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Această conexiune nu este sigură</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Conectare</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive are nevoie de o cheie proprie</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Creați-vă cheia Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Această unitate folosește o cheie comună multor persoane, iar Google o limitează de la 1 aprilie 2027. După aceea, unitatea poate deveni lentă sau poate să nu vă mai deschidă fișierele. Cu o cheie creată de dvs., va funcționa în continuare. Este gratuit și durează câteva minute, o singură dată.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google permite aplicațiilor să vă deschidă Drive doar cu o cheie. O singură cheie pentru toți utilizatorii Wild OS ar putea costa mai mult decât își permite un sistem gratuit, așa că Google Drive funcționează cu o cheie creată de dvs. Este gratuit și durează câteva minute, o singură dată.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Folosiți contul Google al cărui Drive îl doriți aici. Cheia funcționează doar pentru acel cont și rămâne pe acest PC.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Un cont Google, cu o cheie gratuită pe care o creați o singură dată</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Alegeți „Create a new project” și „Desktop app”, acceptați termenii, apoi alegeți „Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Copiați ID-ul de client și secretul de client în casetele de mai jos înainte de a închide acea fereastră. Google afișează secretul o singură dată.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Alegeți „Enable” pentru a activa Google Drive pentru cheie. Numele din partea de sus a paginii trebuie să fie „personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Deschidere pagină</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID client (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Secret client (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Conectați-vă cu contul Google cu care ați creat cheia. Google refuză alte conturi.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Utilizare în browser</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Creare cheie</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Serverul a deconectat acest PC de la %1. Eliminați unitatea, apoi adăugați-o din nou.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google nu recunoaște această cheie. Copiați din nou ID-ul de client și secretul de client, ambele în întregime.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive nu este încă activat pentru această cheie. Parcurgeți ultimul pas, așteptați un minut, apoi conectați-vă din nou.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Unele fișiere încă se încarcă. Încercați din nou după ce se termină.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Afișați unitățile în cloud</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Folosiți propria cheie Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google limitează de la 1 aprilie 2027 cheia folosită de această unitate. Creați-vă o cheie gratuită proprie pentru ca unitatea să funcționeze în continuare.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Creare cheie</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mai târziu</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Înapoi</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Foldere partajate pe %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>În rețeaua dvs.</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Căutare din nou</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nu partajează niciun folder.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nu s-a găsit nimic. Puteți scrie adresa mai sus.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Se caută foldere partajate…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Se caută computere și dispozitive NAS…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nu a putut fi adăugat. Este posibil să fie deschis în altă aplicație sau să nu aveți permisiunea de a-l citi.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Înapoi</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Foldere partajate pe %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>În rețeaua dvs.</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Căutare din nou</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 nu partajează niciun folder.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Nu s-a găsit nimic. Puteți scrie adresa mai sus.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Se caută foldere partajate…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Se caută computere și dispozitive NAS…</translation>
         </message>
     </context>
 </TS>

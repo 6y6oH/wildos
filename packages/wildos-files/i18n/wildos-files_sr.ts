@@ -82,10 +82,6 @@
             <translation>Microsoft налог, лични или пословни односно школски</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google налог</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox налог</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Датотеке остају на мрежи док их не отворите.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Ако Google каже да је приступ блокиран или да је достигнуто ограничење, тренутно ограничава пријављивања. Са вашим налогом је све у реду. Покушајте поново касније.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Ова веза није безбедна</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Повежи</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>За Google Drive је потребан ваш сопствени кључ</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Направите свој Google кључ</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Овај диск користи кључ који дели много људи, а Google га ограничава од 1. априла 2027. После тога диск може да буде спор или да престане да отвара ваше датотеке. Са кључем који сами направите наставиће да ради. Бесплатно је и траје неколико минута, само једном.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google дозвољава апликацијама да отворе ваш Drive само помоћу кључа. Један заједнички кључ за све кориснике система Wild OS могао би да кошта више него што бесплатан систем може да плати, па Google Drive ради са кључем који сами направите. Бесплатно је и траје неколико минута, само једном.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Користите Google налог чији Drive желите овде. Кључ ради само за тај налог и остаје на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google налог, уз бесплатан кључ који правите једном</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Изаберите „Create a new project“ и „Desktop app“, прихватите услове, па изаберите „Continue“.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Копирајте ИД клијента и тајну клијента у поља испод пре него што затворите тај прозор. Google приказује тајну само једном.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Изаберите „Enable“ да укључите Google Drive за овај кључ. Назив на врху странице треба да буде „personal-mode-app“.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Отвори страницу</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ИД клијента (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Тајна клијента (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Пријавите се Google налогом којим сте направили кључ. Друге налоге Google одбија.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Користи у прегледачу</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Направи кључ</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Сервер је одјавио овај рачунар са услуге %1. Уклоните диск, па га поново додајте.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google не препознаје овај кључ. Поново копирајте ИД клијента и тајну клијента, обоје у целости.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive још није укључен за овај кључ. Урадите последњи корак, сачекајте минут, па се поново повежите.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Неке датотеке се још отпремају. Покушајте поново када се отпреме.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Прикажи дискове у облаку</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Користи сопствени Google кључ…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google од 1. априла 2027. ограничава кључ који овај диск користи. Направите сопствени бесплатан кључ да би диск наставио да ради.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Направи кључ</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Касније</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Откажи</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Дељене фасцикле на %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>На вашој мрежи</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Претражи поново</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 не дели ниједну фасциклу.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Ништа није пронађено. Адресу можете да упишете изнад.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Тражење дељених фасцикли…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Тражење рачунара и NAS уређаја…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 није могао да се дода. Можда је отворен у другој апликацији или немате дозволу да га прочитате.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Назад</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Дељене фасцикле на %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>На вашој мрежи</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Претражи поново</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 не дели ниједну фасциклу.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Ништа није пронађено. Адресу можете да упишете изнад.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Тражење дељених фасцикли…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Тражење рачунара и NAS уређаја…</translation>
         </message>
     </context>
 </TS>

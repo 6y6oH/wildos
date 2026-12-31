@@ -82,10 +82,6 @@
             <translation>Ett Microsoft-konto, privat eller från jobbet eller skolan</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Ett Google-konto</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Ett Dropbox-konto</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Filerna stannar online tills du öppnar dem.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Om Google säger att åtkomsten är blockerad eller att en gräns har nåtts begränsar Google inloggningar just nu. Det är inget fel på ditt konto. Försök igen senare.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Den här anslutningen är inte säker</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Anslut</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive behöver en egen nyckel</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Skapa din Google-nyckel</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Den här enheten använder en nyckel som många delar på, och Google begränsar den från och med 1 april 2027. Därefter kan enheten bli långsam eller sluta öppna dina filer. Med en nyckel som du skapar själv fortsätter den att fungera. Det är kostnadsfritt och tar några minuter, en enda gång.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google låter bara appar öppna din Drive med en nyckel. En gemensam nyckel för alla som använder Wild OS skulle kunna kosta mer än ett kostnadsfritt system har råd med, så Google Drive fungerar med en nyckel som du skapar själv. Det är kostnadsfritt och tar några minuter, en enda gång.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Använd det Google-konto vars Drive du vill ha här. Nyckeln fungerar bara för det kontot och stannar på den här datorn.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Ett Google-konto, med en kostnadsfri nyckel som du skapar en gång</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Välj ”Create a new project” och ”Desktop app”, godkänn villkoren och välj sedan ”Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Kopiera klient-ID:t och klienthemligheten till rutorna nedan innan du stänger det fönstret. Google visar hemligheten bara en gång.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Välj ”Enable” för att aktivera Google Drive för nyckeln. Namnet högst upp på sidan ska vara ”personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Öppna sidan</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Klient-ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Klienthemlighet (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Logga in med Google-kontot som du skapade nyckeln med. Google nekar andra konton.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Använd i webbläsaren</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Skapa en nyckel</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Servern har loggat ut den här datorn från %1. Ta bort enheten och lägg sedan till den igen.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google känner inte igen nyckeln. Kopiera klient-ID:t och klienthemligheten igen, båda i sin helhet.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive är inte aktiverat för den här nyckeln än. Gör det sista steget, vänta en minut och anslut sedan igen.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Några filer laddas fortfarande upp. Försök igen när de är klara.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Visa molnenheter</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Använd din egen Google-nyckel…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google begränsar nyckeln som den här enheten använder från och med 1 april 2027. Skapa en egen kostnadsfri nyckel så fortsätter den att fungera.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Skapa en nyckel</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Senare</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Bakåt</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Delade mappar på %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>I ditt nätverk</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Sök igen</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 delar inga mappar.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Inget hittades. Du kan skriva adressen ovan i stället.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Söker efter delade mappar…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Söker efter datorer och NAS-enheter…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 kunde inte läggas till. Den kan vara öppen i en annan app, eller så har du kanske inte behörighet att läsa den.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Bakåt</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Delade mappar på %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>I ditt nätverk</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Sök igen</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 delar inga mappar.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Inget hittades. Du kan skriva adressen ovan i stället.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Söker efter delade mappar…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Söker efter datorer och NAS-enheter…</translation>
         </message>
     </context>
 </TS>

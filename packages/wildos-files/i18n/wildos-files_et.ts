@@ -82,10 +82,6 @@
             <translation>Microsofti konto, isiklik või töö- või koolikonto</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google'i konto</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropboxi konto</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Failid jäävad võrku, kuni need avate.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Kui Google ütleb, et juurdepääs on blokeeritud või piirang on täis, piirab ta praegu sisselogimisi. Teie kontoga on kõik korras. Proovige hiljem uuesti.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>See ühendus pole turvaline</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Ühenda</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive vajab teie enda võtit</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Looge oma Google'i võti</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>See draiv kasutab võtit, mida jagavad paljud inimesed, ja Google piirab seda alates 1. aprillist 2027. Pärast seda võib draiv olla aeglane või lõpetada teie failide avamise. Enda loodud võtmega töötab see edasi. See on tasuta ja võtab mõne minuti, ainult ühe korra.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google lubab rakendustel teie Drive'i avada ainult võtmega. Üks võti kõigi Wild OS-i kasutajate peale võiks maksta rohkem, kui tasuta süsteem jõuab maksta, seega töötab Google Drive võtmega, mille loote ise. See on tasuta ja võtab mõne minuti, ainult ühe korra.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Kasutage Google'i kontot, mille Drive'i soovite siin näha. Võti töötab ainult selle kontoga ja jääb sellesse arvutisse.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google'i konto koos tasuta võtmega, mille loote ühe korra</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Valige „Create a new project“ ja „Desktop app“, nõustuge tingimustega ja valige siis „Continue“.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Kopeerige kliendi ID ja kliendi saladus allolevatesse väljadesse enne, kui selle akna sulgete. Google näitab saladust ainult ühe korra.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Valige „Enable“, et Google Drive võtme jaoks sisse lülitada. Lehe ülaosas peaks olema nimi „personal-mode-app“.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Ava leht</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Kliendi ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Kliendi saladus (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Logige sisse Google'i kontoga, millega võtme lõite. Teisi kontosid Google ei luba.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Kasuta brauseris</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Loo võti</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Server logis selle arvuti teenusest %1 välja. Eemaldage see ja lisage uuesti.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google ei tunne seda võtit. Kopeerige kliendi ID ja kliendi saladus uuesti, mõlemad täielikult.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive pole selle võtme jaoks veel sisse lülitatud. Tehke viimane samm, oodake minut ja ühendage siis uuesti.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Mõnda faili laaditakse veel üles. Proovige uuesti, kui see on lõpetatud.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Näita pilvedraive</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Kasuta oma Google'i võtit…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google piirab selle draivi kasutatavat võtit alates 1. aprillist 2027. Looge endale tasuta võti, et draiv edasi töötaks.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Loo võti</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Hiljem</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Tagasi</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Ühiskaustad: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Sinu võrgus</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Otsi uuesti</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ei jaga ühtegi kausta.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Midagi ei leitud. Võid selle asemel aadressi üles kirjutada.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Ühiskaustade otsimine…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Arvutite ja NAS-seadmete otsimine…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 lisamine ei õnnestunud. See võib olla mõnes teises rakenduses avatud või sul ei pruugi olla õigust seda lugeda.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Tagasi</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Ühiskaustad: %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Sinu võrgus</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Otsi uuesti</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 ei jaga ühtegi kausta.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Midagi ei leitud. Võid selle asemel aadressi üles kirjutada.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Ühiskaustade otsimine…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Arvutite ja NAS-seadmete otsimine…</translation>
         </message>
     </context>
 </TS>

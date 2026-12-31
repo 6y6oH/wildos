@@ -82,10 +82,6 @@
             <translation>Ένας λογαριασμός Microsoft, προσωπικός ή εταιρικός ή σχολικός</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Ένας λογαριασμός Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Ένας λογαριασμός Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Τα αρχεία παραμένουν online μέχρι να τα ανοίξετε.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Αν η Google αναφέρει ότι η πρόσβαση έχει αποκλειστεί ή ότι συμπληρώθηκε κάποιο όριο, προς το παρόν περιορίζει τις συνδέσεις. Δεν υπάρχει πρόβλημα με τον λογαριασμό σας. Δοκιμάστε ξανά αργότερα.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Αυτή η σύνδεση δεν είναι ασφαλής</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Το Google Drive χρειάζεται ένα δικό σας κλειδί</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Δημιουργήστε το δικό σας κλειδί Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Αυτή η μονάδα χρησιμοποιεί ένα κλειδί που μοιράζονται πολλά άτομα και η Google το περιορίζει από την 1η Απριλίου 2027. Μετά, η μονάδα μπορεί να είναι αργή ή να σταματήσει να ανοίγει τα αρχεία σας. Με ένα κλειδί που θα δημιουργήσετε εσείς, θα συνεχίσει να λειτουργεί. Είναι δωρεάν και χρειάζεται λίγα λεπτά, μόνο μία φορά.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Η Google επιτρέπει στις εφαρμογές να ανοίγουν το Drive σας μόνο με κλειδί. Ένα κοινό κλειδί για όλους στο Wild OS θα μπορούσε να κοστίζει περισσότερα από όσα μπορεί να πληρώσει ένα δωρεάν σύστημα, γι' αυτό το Google Drive λειτουργεί με ένα κλειδί που δημιουργείτε εσείς. Είναι δωρεάν και χρειάζεται λίγα λεπτά, μόνο μία φορά.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Χρησιμοποιήστε τον λογαριασμό Google του οποίου το Drive θέλετε εδώ. Το κλειδί λειτουργεί μόνο για αυτόν τον λογαριασμό και παραμένει σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Ένας λογαριασμός Google, με ένα δωρεάν κλειδί που δημιουργείτε μία φορά</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Επιλέξτε «Create a new project» και «Desktop app», αποδεχτείτε τους όρους και, στη συνέχεια, επιλέξτε «Continue».</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Αντιγράψτε το αναγνωριστικό πελάτη και το μυστικό πελάτη στα παρακάτω πλαίσια πριν κλείσετε εκείνο το παράθυρο. Η Google εμφανίζει το μυστικό μόνο μία φορά.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Επιλέξτε «Enable» για να ενεργοποιήσετε το Google Drive για το κλειδί. Το όνομα στο πάνω μέρος της σελίδας πρέπει να είναι «personal-mode-app».</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Άνοιγμα σελίδας</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Αναγνωριστικό πελάτη (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Μυστικό πελάτη (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Συνδεθείτε με τον λογαριασμό Google με τον οποίο δημιουργήσατε το κλειδί. Η Google δεν δέχεται άλλους λογαριασμούς.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Χρήση στο πρόγραμμα περιήγησης</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Δημιουργία κλειδιού</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Ο διακομιστής αποσύνδεσε αυτόν τον υπολογιστή από το %1. Καταργήστε το και προσθέστε το ξανά.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Η Google δεν αναγνωρίζει αυτό το κλειδί. Αντιγράψτε ξανά το αναγνωριστικό πελάτη και το μυστικό πελάτη, και τα δύο ολόκληρα.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Το Google Drive δεν έχει ενεργοποιηθεί ακόμα για αυτό το κλειδί. Κάντε το τελευταίο βήμα, περιμένετε ένα λεπτό και συνδεθείτε ξανά.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Ορισμένα αρχεία αποστέλλονται ακόμα. Δοκιμάστε ξανά όταν ολοκληρωθούν.</translation>
         </message>
     </context>
     <context>
@@ -2131,6 +2195,22 @@
             <source>Show cloud drives</source>
             <translation>Εμφάνιση μονάδων cloud</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Χρήση δικού σας κλειδιού Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Η Google περιορίζει το κλειδί που χρησιμοποιεί αυτή η μονάδα από την 1η Απριλίου 2027. Δημιουργήστε ένα δικό σας δωρεάν κλειδί για να συνεχίσει να λειτουργεί.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Δημιουργία κλειδιού</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Αργότερα</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2999,6 +3079,41 @@
         <message>
             <source>Cancel</source>
             <translation>Ακύρωση</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Πίσω</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Κοινόχρηστοι φάκελοι στο %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Στο δίκτυό σας</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Νέα αναζήτηση</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>Το %1 δεν μοιράζεται φακέλους.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Δεν βρέθηκε τίποτα. Μπορείτε να πληκτρολογήσετε τη διεύθυνση παραπάνω.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Αναζήτηση κοινόχρηστων φακέλων…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Αναζήτηση υπολογιστών και συσκευών NAS…</translation>
         </message>
     </context>
     <context>
@@ -4101,41 +4216,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Το %1 δεν ήταν δυνατό να προστεθεί. Ίσως είναι ανοιχτό σε άλλη εφαρμογή ή ίσως δεν επιτρέπεται να το διαβάσετε.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Πίσω</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Κοινόχρηστοι φάκελοι στο %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Στο δίκτυό σας</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Νέα αναζήτηση</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>Το %1 δεν μοιράζεται φακέλους.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Δεν βρέθηκε τίποτα. Μπορείτε να πληκτρολογήσετε τη διεύθυνση παραπάνω.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Αναζήτηση κοινόχρηστων φακέλων…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Αναζήτηση υπολογιστών και συσκευών NAS…</translation>
         </message>
     </context>
 </TS>

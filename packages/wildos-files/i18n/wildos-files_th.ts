@@ -82,10 +82,6 @@
             <translation>บัญชี Microsoft ส่วนตัว หรือบัญชีที่ทำงานหรือโรงเรียน</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>บัญชี Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>บัญชี Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>ไฟล์จะอยู่บนระบบออนไลน์จนกว่าคุณจะเปิด</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>หาก Google แจ้งว่าการเข้าถึงถูกบล็อกหรือถึงขีดจำกัดแล้ว แสดงว่า Google กำลังจำกัดการลงชื่อเข้าใช้ในขณะนี้ บัญชีของคุณไม่มีปัญหาใดๆ โปรดลองอีกครั้งในภายหลัง</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>การเชื่อมต่อนี้ไม่ปลอดภัย</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive ต้องใช้คีย์ของคุณเอง</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>สร้างคีย์ Google ของคุณ</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>ไดรฟ์นี้ใช้คีย์ที่หลายคนใช้ร่วมกัน และ Google จะจำกัดคีย์นี้ตั้งแต่วันที่ 1 เมษายน 2027 หลังจากนั้นไดรฟ์อาจช้าลงหรือเปิดไฟล์ของคุณไม่ได้ หากใช้คีย์ที่คุณสร้างเอง ไดรฟ์จะใช้งานได้ต่อไป ไม่มีค่าใช้จ่าย ใช้เวลาไม่กี่นาที และทำแค่ครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google ให้แอปเปิด Drive ของคุณได้ก็ต่อเมื่อมีคีย์ หากทุกคนที่ใช้ Wild OS ใช้คีย์เดียวกัน ค่าใช้จ่ายอาจสูงเกินกว่าที่ระบบฟรีจะจ่ายไหว Google Drive จึงทำงานด้วยคีย์ที่คุณสร้างเอง ไม่มีค่าใช้จ่าย ใช้เวลาไม่กี่นาที และทำแค่ครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>ใช้บัญชี Google ที่มี Drive ซึ่งคุณต้องการใช้ที่นี่ คีย์จะใช้ได้กับบัญชีนั้นเท่านั้น และจะอยู่บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>บัญชี Google พร้อมคีย์ฟรีที่คุณสร้างเพียงครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>เลือก “Create a new project” และ “Desktop app” ยอมรับข้อกำหนด แล้วเลือก “Continue”</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>คัดลอกรหัสไคลเอ็นต์และข้อมูลลับไคลเอ็นต์ลงในช่องด้านล่างก่อนปิดหน้าต่างนั้น Google จะแสดงข้อมูลลับเพียงครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>เลือก “Enable” เพื่อเปิดใช้ Google Drive สำหรับคีย์นี้ ชื่อที่ด้านบนของหน้าควรเป็น “personal-mode-app”</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>เปิดหน้า</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>รหัสไคลเอ็นต์ (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>ข้อมูลลับไคลเอ็นต์ (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>ลงชื่อเข้าใช้ด้วยบัญชี Google ที่คุณใช้สร้างคีย์ Google จะไม่รับบัญชีอื่น</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>ใช้ในเบราว์เซอร์</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>สร้างคีย์</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>เซิร์ฟเวอร์ได้นำพีซีนี้ออกจากระบบ %1 แล้ว ให้ลบออกแล้วเพิ่มใหม่อีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google ไม่รู้จักคีย์นี้ โปรดคัดลอกรหัสไคลเอ็นต์และข้อมูลลับไคลเอ็นต์อีกครั้งให้ครบทั้งสองอย่าง</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>ยังไม่ได้เปิดใช้ Google Drive สำหรับคีย์นี้ ทำขั้นตอนสุดท้าย รอหนึ่งนาที แล้วเชื่อมต่ออีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>บางไฟล์ยังอัปโหลดอยู่ โปรดลองอีกครั้งเมื่ออัปโหลดเสร็จ</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>แสดงไดรฟ์ระบบคลาวด์</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>ใช้คีย์ Google ของคุณเอง…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google จะจำกัดคีย์ที่ไดรฟ์นี้ใช้ตั้งแต่วันที่ 1 เมษายน 2027 สร้างคีย์ฟรีของคุณเองเพื่อให้ไดรฟ์ใช้งานได้ต่อไป</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>สร้างคีย์</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>ภายหลัง</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>ย้อนกลับ</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>โฟลเดอร์ที่แชร์บน %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>ในเครือข่ายของคุณ</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>ค้นหาอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ไม่ได้แชร์โฟลเดอร์ใด</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>ไม่พบอะไร คุณพิมพ์ที่อยู่ด้านบนแทนได้</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>กำลังค้นหาโฟลเดอร์ที่แชร์…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>กำลังค้นหาคอมพิวเตอร์และ NAS…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>ไม่สามารถเพิ่ม %1 ได้ ไฟล์อาจเปิดอยู่ในแอปอื่น หรือคุณอาจไม่ได้รับอนุญาตให้อ่าน</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>ย้อนกลับ</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>โฟลเดอร์ที่แชร์บน %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>ในเครือข่ายของคุณ</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>ค้นหาอีกครั้ง</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 ไม่ได้แชร์โฟลเดอร์ใด</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>ไม่พบอะไร คุณพิมพ์ที่อยู่ด้านบนแทนได้</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>กำลังค้นหาโฟลเดอร์ที่แชร์…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>กำลังค้นหาคอมพิวเตอร์และ NAS…</translation>
         </message>
     </context>
 </TS>

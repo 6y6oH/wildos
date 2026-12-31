@@ -82,10 +82,6 @@
             <translation>حساب Microsoft، شخصي أو حساب العمل أو المؤسسة التعليمية</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>حساب Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>حساب Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>تبقى الملفات على الإنترنت إلى أن تفتحها.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>إذا قال Google إن الوصول محظور أو إنه تم بلوغ حد ما، فهو يحد من عمليات تسجيل الدخول في الوقت الحالي. لا توجد مشكلة في حسابك. حاول مرة أخرى لاحقًا.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>هذا الاتصال غير آمن</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>توصيل</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>يحتاج Google Drive إلى مفتاح خاص بك</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>أنشئ مفتاح Google الخاص بك</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>يستخدم محرك الأقراص هذا مفتاحًا يتشاركه أشخاص كثيرون، وستقيّده Google بدءًا من 1 أبريل 2027. بعد ذلك قد يصبح بطيئًا أو يتوقف عن فتح ملفاتك. إذا أنشأت مفتاحًا بنفسك، فسيستمر في العمل. هذا مجاني ويستغرق بضع دقائق، ومرة واحدة فقط.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>لا تسمح Google للتطبيقات بفتح Drive الخاص بك إلا بمفتاح. وقد يكلّف مفتاح واحد يتشاركه كل مستخدمي Wild OS أكثر مما يستطيع نظام مجاني تحمّله، لذلك يعمل Google Drive بمفتاح تنشئه بنفسك. هذا مجاني ويستغرق بضع دقائق، ومرة واحدة فقط.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>استخدم حساب Google الذي تريد ظهور Drive الخاص به هنا. لا يعمل المفتاح إلا مع هذا الحساب، ويبقى على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>حساب Google، مع مفتاح مجاني تنشئه مرة واحدة</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>اختر «Create a new project» و«Desktop app»، ووافق على الشروط، ثم اختر «Continue».</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>انسخ معرّف العميل وسر العميل إلى المربعين أدناه قبل إغلاق تلك النافذة. لا تعرض Google السر إلا مرة واحدة.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>اختر «Enable» لتشغيل Google Drive لهذا المفتاح. يجب أن يكون الاسم في أعلى الصفحة «personal-mode-app».</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>فتح الصفحة</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>معرّف العميل (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>سر العميل (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>سجّل الدخول بحساب Google الذي أنشأت المفتاح به. ترفض Google الحسابات الأخرى.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>استخدام Drive في المستعرض</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>إنشاء مفتاح</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>سجّل الخادم خروج هذا الكمبيوتر من %1. أزله، ثم أضفه مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>لا تتعرّف Google على هذا المفتاح. انسخ معرّف العميل وسر العميل مرة أخرى، كلًّا منهما كاملًا.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>لم يتم تشغيل Google Drive لهذا المفتاح بعد. نفّذ الخطوة الأخيرة، وانتظر دقيقة، ثم أعد التوصيل.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>لا يزال تحميل بعض الملفات جاريًا. حاول مرة أخرى عند اكتماله.</translation>
         </message>
     </context>
     <context>
@@ -2139,6 +2203,22 @@
             <source>Show cloud drives</source>
             <translation>إظهار محركات الأقراص السحابية</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>استخدام مفتاح Google الخاص بك…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>ستقيّد Google المفتاح الذي يستخدمه محرك الأقراص هذا بدءًا من 1 أبريل 2027. أنشئ مفتاحًا مجانيًا خاصًا بك ليستمر في العمل.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>إنشاء مفتاح</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>لاحقًا</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3023,6 +3103,41 @@
         <message>
             <source>Cancel</source>
             <translation>إلغاء</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>رجوع</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>المجلدات المشتركة على %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>على شبكتك</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>البحث مرة أخرى</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>لا يشارك %1 أي مجلدات.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>لم يُعثر على شيء. يمكنك كتابة العنوان أعلاه بدلاً من ذلك.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>جارٍ البحث عن المجلدات المشتركة…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>جارٍ البحث عن أجهزة الكمبيوتر وأجهزة NAS…</translation>
         </message>
     </context>
     <context>
@@ -4157,41 +4272,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>تعذرت إضافة %1. ربما هو مفتوح في تطبيق آخر أو ربما لا يُسمح لك بقراءته.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>رجوع</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>المجلدات المشتركة على %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>على شبكتك</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>البحث مرة أخرى</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>لا يشارك %1 أي مجلدات.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>لم يُعثر على شيء. يمكنك كتابة العنوان أعلاه بدلاً من ذلك.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>جارٍ البحث عن المجلدات المشتركة…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>جارٍ البحث عن أجهزة الكمبيوتر وأجهزة NAS…</translation>
         </message>
     </context>
 </TS>

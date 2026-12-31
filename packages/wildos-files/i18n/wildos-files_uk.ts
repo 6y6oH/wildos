@@ -82,10 +82,6 @@
             <translation>Обліковий запис Microsoft, особистий або робочий чи навчальний</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Обліковий запис Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Обліковий запис Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Файли залишаються в мережі, доки ви їх не відкриєте.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Якщо Google повідомляє, що доступ заблоковано або досягнуто обмеження, зараз він обмежує вхід. З вашим обліковим записом усе гаразд. Спробуйте пізніше.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Це підключення не захищене</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Підключити</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Для Google Drive потрібен ваш власний ключ</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Створіть свій ключ Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Цей диск використовує ключ, спільний для багатьох людей, і з 1 квітня 2027 року Google його обмежить. Після цього диск може працювати повільно або перестати відкривати ваші файли. Із власним ключем він працюватиме й далі. Це безкоштовно й забере кілька хвилин, лише один раз.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google дозволяє програмам відкривати ваш Drive лише з ключем. Один спільний ключ для всіх користувачів Wild OS міг би коштувати більше, ніж може собі дозволити безкоштовна система, тому Google Drive працює з ключем, який ви створюєте самі. Це безкоштовно й забере кілька хвилин, лише один раз.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Скористайтеся тим обліковим записом Google, чий Drive ви хочете бачити тут. Ключ працює лише для нього й залишається на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Обліковий запис Google і безкоштовний ключ, який створюють один раз</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Виберіть «Create a new project» і «Desktop app», прийміть умови, а потім натисніть «Continue».</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Перш ніж закрити те вікно, скопіюйте ідентифікатор клієнта й секрет клієнта в поля нижче. Google показує секрет лише один раз.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Натисніть «Enable», щоб увімкнути Google Drive для ключа. Угорі сторінки має бути назва «personal-mode-app».</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Відкрити сторінку</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Ідентифікатор клієнта (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Секрет клієнта (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Увійдіть з тим обліковим записом Google, у якому ви створили ключ. Інші облікові записи Google не прийме.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Відкрити в браузері</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Створити ключ</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Сервер завершив сеанс %1 на цьому комп'ютері. Вилучіть диск і додайте його знову.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google не впізнає цей ключ. Скопіюйте ідентифікатор клієнта й секрет клієнта ще раз, обидва повністю.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive ще не ввімкнено для цього ключа. Виконайте останній крок, зачекайте хвилину й підключіться знову.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Деякі файли ще вивантажуються. Спробуйте ще раз, коли вивантаження завершиться.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Показати хмарні диски</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Використати власний ключ Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>З 1 квітня 2027 року Google обмежить ключ, який використовує цей диск. Створіть власний безкоштовний ключ, щоб диск працював і далі.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Створити ключ</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Пізніше</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Спільні папки на %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>У вашій мережі</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Шукати знову</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 не має спільних папок.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Нічого не знайдено. Можна ввести адресу вище.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Пошук спільних папок…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Пошук комп'ютерів і пристроїв NAS…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Не вдалося додати %1. Можливо, його відкрито в іншій програмі або вам не дозволено його читати.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Назад</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Спільні папки на %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>У вашій мережі</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Шукати знову</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 не має спільних папок.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Нічого не знайдено. Можна ввести адресу вище.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Пошук спільних папок…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Пошук комп'ютерів і пристроїв NAS…</translation>
         </message>
     </context>
 </TS>

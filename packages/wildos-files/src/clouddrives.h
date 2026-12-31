@@ -29,6 +29,8 @@ struct CloudDrive {
     QString name;
     QString folder;
     bool connected = false;
+    // Google Drive on the key all of rclone's users share.
+    bool sharedKey = false;
     QStringList pins;
 };
 
@@ -76,6 +78,14 @@ public:
     // local network without https is only signed in to when insecure says
     // they know, after addProgress "insecure" asked.
     Q_INVOKABLE void add(const QString &kind, const QString &address = {}, bool insecure = false);
+    // Google Drive needs a key the person made with Google, both parts as
+    // Google shows them. add("drive") says addProgress "key" when there is
+    // none yet. rekey() signs a drive on rclone's shared key in again.
+    Q_INVOKABLE void addWithKey(const QString &id, const QString &secret);
+    Q_INVOKABLE void rekey(const QString &udi, const QString &id, const QString &secret);
+    Q_INVOKABLE bool usesSharedKey(const QString &udi) const;
+    // The udi of the drive a folder is in when it uses the shared key.
+    Q_INVOKABLE QString sharedKeyAt(const QUrl &url) const;
     Q_INVOKABLE void cancelAdd();
     // The name of a service, and its logo's address, empty for anything else.
     Q_INVOKABLE QString serviceName(const QString &kind) const;
@@ -100,8 +110,8 @@ Q_SIGNALS:
     void revisionChanged();
     void addingChanged();
     // step: "browser" (url is the sign-in page, for when the browser did not
-    // open), "insecure" (message), "connecting", "done" (folder opens) or
-    // "failed" (message).
+    // open), "insecure" (message), "key" (message, empty the first time),
+    // "connecting", "done" (folder opens) or "failed" (message).
     void addProgress(const QString &step, const QUrl &url, const QString &message, const QUrl &folder);
     void mounted(const QString &udi, const QString &folder);
     void failed(const QString &message);
@@ -112,6 +122,7 @@ private:
     const CloudDrive *driveAt(const QString &path, QString *rel = nullptr) const;
     const CloudDrive *byUdi(const QString &udi) const;
     QProcess *runHelper(const QStringList &args);
+    void startAdd(const QString &kind, const QStringList &args, const QByteArray &input = {});
     void changedOnDisk();
     void watchMeta(const QString &dir);
     void readEvents();

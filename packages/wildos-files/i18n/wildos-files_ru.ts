@@ -82,10 +82,6 @@
             <translation>Учётная запись Майкрософт, личная или рабочая либо учебная</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Учётная запись Google</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Учётная запись Dropbox</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Файлы остаются в сети, пока вы их не откроете.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Если Google сообщает, что доступ заблокирован или достигнут предел, значит, сейчас он ограничивает вход. С вашей учётной записью всё в порядке. Повторите попытку позже.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Это подключение не защищено</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Подключить</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Для Google Drive нужен ваш собственный ключ</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Создайте свой ключ Google</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Этот диск использует ключ, общий для многих людей, и с 1 апреля 2027 года Google его ограничит. После этого диск может работать медленно или перестать открывать ваши файлы. С собственным ключом он продолжит работать. Это бесплатно и займёт несколько минут, всего один раз.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google разрешает приложениям открывать ваш Drive только с ключом. Один общий ключ для всех пользователей Wild OS мог бы стоить больше, чем может себе позволить бесплатная система, поэтому Google Drive работает с ключом, который вы создаёте сами. Это бесплатно и займёт несколько минут, всего один раз.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Используйте ту учётную запись Google, чей Drive вы хотите видеть здесь. Ключ работает только для неё и остаётся на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Учётная запись Google и бесплатный ключ, который создаётся один раз</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Выберите «Create a new project» и «Desktop app», примите условия, затем нажмите «Continue».</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Прежде чем закрыть то окно, скопируйте идентификатор клиента и секрет клиента в поля ниже. Google показывает секрет только один раз.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Нажмите «Enable», чтобы включить Google Drive для ключа. Вверху страницы должно быть указано имя «personal-mode-app».</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Открыть страницу</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Идентификатор клиента (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Секрет клиента (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Войдите с той учётной записью Google, в которой вы создали ключ. Другие учётные записи Google не примет.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Открыть в браузере</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Создать ключ</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Сервер завершил сеанс %1 на этом компьютере. Удалите диск и добавьте его снова.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google не узнаёт этот ключ. Скопируйте идентификатор клиента и секрет клиента ещё раз, оба полностью.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive ещё не включён для этого ключа. Выполните последний шаг, подождите минуту и подключитесь снова.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Некоторые файлы ещё отправляются. Повторите попытку, когда отправка закончится.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Показать облачные диски</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Использовать свой ключ Google…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>С 1 апреля 2027 года Google ограничит ключ, который использует этот диск. Создайте свой бесплатный ключ, чтобы диск продолжал работать.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Создать ключ</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Позже</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Назад</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Общие папки на %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>В вашей сети</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Повторить поиск</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>На %1 нет общих папок.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Ничего не найдено. Можно ввести адрес выше.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Поиск общих папок…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Поиск компьютеров и устройств NAS…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>Не удалось добавить %1. Возможно, он открыт в другом приложении или у вас нет разрешения на его чтение.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Назад</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Общие папки на %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>В вашей сети</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Повторить поиск</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>На %1 нет общих папок.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Ничего не найдено. Можно ввести адрес выше.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Поиск общих папок…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Поиск компьютеров и устройств NAS…</translation>
         </message>
     </context>
 </TS>

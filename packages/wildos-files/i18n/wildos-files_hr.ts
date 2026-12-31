@@ -82,10 +82,6 @@
             <translation>Microsoftov račun, osobni ili poslovni odnosno školski</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google račun</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox račun</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Datoteke ostaju na mreži dok ih ne otvorite.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Ako Google javi da je pristup blokiran ili da je dosegnuto ograničenje, trenutačno ograničava prijave. S vašim je računom sve u redu. Pokušajte ponovno poslije.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Ova veza nije sigurna</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Poveži</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive treba vaš vlastiti ključ</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Izradite svoj Google ključ</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Ovaj pogon koristi ključ koji dijeli mnogo ljudi, a Google ga ograničava od 1. travnja 2027. Nakon toga može biti spor ili prestati otvarati vaše datoteke. S ključem koji sami izradite nastavit će raditi. Besplatno je i traje nekoliko minuta, samo jednom.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google dopušta aplikacijama da otvore vaš Drive samo s ključem. Jedan ključ za sve korisnike sustava Wild OS mogao bi stajati više nego što besplatan sustav može platiti, pa Google Drive radi s ključem koji sami izradite. Besplatno je i traje nekoliko minuta, samo jednom.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Upotrijebite Google račun čiji Drive želite ovdje. Ključ radi samo za taj račun i ostaje na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google račun i besplatan ključ koji izradite jednom</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Odaberite „Create a new project” i „Desktop app”, prihvatite uvjete, a zatim odaberite „Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Kopirajte ID klijenta i tajnu klijenta u polja ispod prije nego što zatvorite taj prozor. Google tajnu prikazuje samo jednom.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Odaberite „Enable” da biste uključili Google Drive za ključ. Naziv na vrhu stranice trebao bi biti „personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Otvori stranicu</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>ID klijenta (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Tajna klijenta (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Prijavite se Google računom kojim ste izradili ključ. Google odbija druge račune.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Koristi u pregledniku</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Izradi ključ</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Poslužitelj je odjavio ovo računalo s usluge %1. Uklonite pogon, a zatim ga ponovno dodajte.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google ne prepoznaje ovaj ključ. Ponovno kopirajte ID klijenta i tajnu klijenta, oboje u cijelosti.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive još nije uključen za ovaj ključ. Dovršite zadnji korak, pričekajte minutu, a zatim se ponovno povežite.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Neke se datoteke još prenose. Pokušajte ponovno kada prijenos završi.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Prikaži pogone u oblaku</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Koristi vlastiti Google ključ…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google od 1. travnja 2027. ograničava ključ koji ovaj pogon koristi. Izradite besplatan vlastiti ključ da bi pogon nastavio raditi.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Izradi ključ</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Kasnije</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Odustani</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Natrag</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Zajedničke mape na %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Na vašoj mreži</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Traži ponovno</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 ne dijeli nijednu mapu.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Ništa nije pronađeno. Adresu možete upisati iznad.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Traženje zajedničkih mapa…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Traženje računala i NAS uređaja…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nije se mogao dodati. Možda je otvoren u drugoj aplikaciji ili ga nemate dopuštenje čitati.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Natrag</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Zajedničke mape na %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Na vašoj mreži</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Traži ponovno</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 ne dijeli nijednu mapu.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Ništa nije pronađeno. Adresu možete upisati iznad.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Traženje zajedničkih mapa…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Traženje računala i NAS uređaja…</translation>
         </message>
     </context>
 </TS>

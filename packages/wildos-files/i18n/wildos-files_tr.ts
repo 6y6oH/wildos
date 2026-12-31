@@ -82,10 +82,6 @@
             <translation>Kişisel veya iş ya da okul Microsoft hesabı</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google hesabı</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox hesabı</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Dosyalar siz açana kadar çevrimiçi kalır.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Google erişimin engellendiğini veya bir sınıra ulaşıldığını söylüyorsa şu anda oturum açmaları sınırlıyordur. Hesabınızda bir sorun yok. Daha sonra yeniden deneyin.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Bu bağlantı güvenli değil</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Bağlan</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive için kendi anahtarınız gerekiyor</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Google anahtarınızı oluşturun</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Bu sürücü, birçok kişinin paylaştığı bir anahtar kullanıyor ve Google bu anahtarı 1 Nisan 2027'den itibaren sınırlıyor. Bu tarihten sonra sürücü yavaşlayabilir veya dosyalarınızı açamayabilir. Kendi oluşturduğunuz bir anahtarla çalışmaya devam eder. Ücretsizdir ve yalnızca bir kez, birkaç dakikanızı alır.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google, uygulamaların Drive'ınızı yalnızca bir anahtarla açmasına izin verir. Wild OS kullanan herkesin paylaştığı tek bir anahtar, ücretsiz bir sistemin karşılayabileceğinden pahalıya gelebilir. Bu yüzden Google Drive, kendi oluşturduğunuz bir anahtarla çalışır. Ücretsizdir ve yalnızca bir kez, birkaç dakikanızı alır.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Burada hangi Google hesabının Drive'ını istiyorsanız o hesabı kullanın. Anahtar yalnızca o hesapta çalışır ve bu bilgisayarda kalır.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Bir Google hesabı ve bir kez oluşturacağınız ücretsiz bir anahtar</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>“Create a new project” ve “Desktop app” seçeneklerini belirleyin, koşulları kabul edin, ardından “Continue” düğmesini seçin.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>O pencereyi kapatmadan önce istemci kimliğini ve istemci gizli anahtarını aşağıdaki kutulara kopyalayın. Google gizli anahtarı yalnızca bir kez gösterir.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Anahtar için Google Drive'ı açmak üzere “Enable” düğmesini seçin. Sayfanın üstündeki ad “personal-mode-app” olmalıdır.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Sayfayı aç</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>İstemci kimliği (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>İstemci gizli anahtarı (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Anahtarı oluşturduğunuz Google hesabıyla oturum açın. Google diğer hesapları kabul etmez.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Tarayıcıda kullan</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Anahtar oluştur</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Sunucu bu bilgisayarın %1 oturumunu kapattı. Kaldırın, sonra yeniden ekleyin.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google bu anahtarı tanımıyor. İstemci kimliğini ve istemci gizli anahtarını eksiksiz olarak yeniden kopyalayın.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive bu anahtar için henüz açılmamış. Son adımı tamamlayın, bir dakika bekleyin, ardından yeniden bağlanın.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Bazı dosyalar hâlâ yükleniyor. Yükleme bitince yeniden deneyin.</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>Bulut sürücülerini göster</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Kendi Google anahtarınızı kullanın…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>Google, bu sürücünün kullandığı anahtarı 1 Nisan 2027'den itibaren sınırlıyor. Sürücünün çalışmaya devam etmesi için kendi ücretsiz anahtarınızı oluşturun.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Anahtar oluştur</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Daha sonra</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Geri</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>%1 üzerindeki paylaşılan klasörler</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Ağınızda</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Yeniden ara</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 hiçbir klasör paylaşmıyor.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Hiçbir şey bulunamadı. Bunun yerine adresi yukarıya yazabilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Paylaşılan klasörler aranıyor…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Bilgisayarlar ve NAS cihazları aranıyor…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 eklenemedi. Başka bir uygulamada açık olabilir ya da okumanıza izin verilmiyor olabilir.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Geri</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>%1 üzerindeki paylaşılan klasörler</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Ağınızda</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Yeniden ara</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 hiçbir klasör paylaşmıyor.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Hiçbir şey bulunamadı. Bunun yerine adresi yukarıya yazabilirsiniz.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Paylaşılan klasörler aranıyor…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Bilgisayarlar ve NAS cihazları aranıyor…</translation>
         </message>
     </context>
 </TS>

@@ -82,10 +82,6 @@
             <translation>Microsoft konts, personīgais vai darba vai mācību iestādes konts</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google konts</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox konts</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>Faili paliek tiešsaistē, līdz tos atverat.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Ja Google ziņo, ka piekļuve ir bloķēta vai ir sasniegts ierobežojums, tas pašlaik ierobežo pierakstīšanos. Ar jūsu kontu viss ir kārtībā. Vēlāk mēģiniet vēlreiz.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Šis savienojums nav drošs</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Pievienot</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>Google Drive ir vajadzīga jūsu pašu atslēga</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Izveidojiet savu Google atslēgu</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Šis disks izmanto atslēgu, ko kopīgi lieto daudzi cilvēki, un Google to ierobežos no 2027. gada 1. aprīļa. Pēc tam disks var kļūt lēns vai vairs neatvērt jūsu failus. Ar jūsu pašu izveidotu atslēgu tas turpinās darboties. Tas ir bez maksas un aizņem dažas minūtes, tikai vienreiz.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>Google ļauj lietotnēm atvērt jūsu Drive tikai ar atslēgu. Viena kopīga atslēga visiem Wild OS lietotājiem varētu izmaksāt vairāk, nekā bezmaksas sistēma var samaksāt, tāpēc Google Drive darbojas ar atslēgu, ko izveidojat pats. Tas ir bez maksas un aizņem dažas minūtes, tikai vienreiz.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Izmantojiet to Google kontu, kura Drive vēlaties šeit redzēt. Atslēga darbojas tikai ar šo kontu un paliek šajā datorā.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google konts un bezmaksas atslēga, ko izveidojat vienreiz</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Izvēlieties “Create a new project” un “Desktop app”, piekrītiet noteikumiem un pēc tam izvēlieties “Continue”.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Pirms aizverat to logu, iekopējiet klienta ID un klienta noslēpumu tālāk esošajos lodziņos. Google noslēpumu parāda tikai vienreiz.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Izvēlieties “Enable”, lai atslēgai ieslēgtu Google Drive. Nosaukumam lapas augšdaļā jābūt “personal-mode-app”.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Atvērt lapu</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Klienta ID (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Klienta noslēpums (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Pierakstieties ar to Google kontu, ar kuru izveidojāt atslēgu. Citus kontus Google noraida.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Lietot pārlūkprogrammā</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Izveidot atslēgu</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>Serveris šo datoru ir izrakstījis no %1. Noņemiet to un pievienojiet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>Google nepazīst šo atslēgu. Vēlreiz nokopējiet klienta ID un klienta noslēpumu, abus pilnībā.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>Google Drive šai atslēgai vēl nav ieslēgts. Izpildiet pēdējo darbību, uzgaidiet minūti un pēc tam izveidojiet savienojumu vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Daži faili vēl tiek augšupielādēti. Mēģiniet vēlreiz, kad tie būs augšupielādēti.</translation>
         </message>
     </context>
     <context>
@@ -2133,6 +2197,22 @@
             <source>Show cloud drives</source>
             <translation>Rādīt mākoņdiskus</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Izmantot savu Google atslēgu…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>No 2027. gada 1. aprīļa Google ierobežos atslēgu, ko izmanto šis disks. Izveidojiet savu bezmaksas atslēgu, lai tas turpinātu darboties.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Izveidot atslēgu</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vēlāk</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -3005,6 +3085,41 @@
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Atpakaļ</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Koplietotās mapes: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>Jūsu tīklā</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Meklēt vēlreiz</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nekoplieto nevienu mapi.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nekas nav atrasts. Varat ierakstīt adresi augšpusē.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Meklē koplietotas mapes…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Meklē datorus un NAS ierīces…</translation>
         </message>
     </context>
     <context>
@@ -4115,41 +4230,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>%1 nevarēja pievienot. Iespējams, tas ir atvērts citā lietotnē vai jums nav atļaujas to lasīt.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Atpakaļ</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Koplietotās mapes: %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>Jūsu tīklā</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Meklēt vēlreiz</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 nekoplieto nevienu mapi.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Nekas nav atrasts. Varat ierakstīt adresi augšpusē.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Meklē koplietotas mapes…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Meklē datorus un NAS ierīces…</translation>
         </message>
     </context>
 </TS>

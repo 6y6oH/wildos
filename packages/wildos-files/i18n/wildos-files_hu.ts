@@ -82,10 +82,6 @@
             <translation>Microsoft-fiók, személyes vagy munkahelyi, illetve iskolai</translation>
         </message>
         <message>
-            <source>A Google account</source>
-            <translation>Google-fiók</translation>
-        </message>
-        <message>
             <source>A Dropbox account</source>
             <translation>Dropbox-fiók</translation>
         </message>
@@ -122,10 +118,6 @@
             <translation>A fájlok online maradnak, amíg meg nem nyitja őket.</translation>
         </message>
         <message>
-            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
-            <translation>Ha a Google azt írja, hogy a hozzáférés le van tiltva, vagy elért egy korlátot, akkor most korlátozza a bejelentkezéseket. A fiókjával nincs semmi baj. Próbálja újra később.</translation>
-        </message>
-        <message>
             <source>This connection isn't secure</source>
             <translation>Ez a kapcsolat nem biztonságos</translation>
         </message>
@@ -160,6 +152,66 @@
         <message>
             <source>Connect</source>
             <translation>Csatlakozás</translation>
+        </message>
+        <message>
+            <source>Google Drive needs a key of your own</source>
+            <translation>A Google Drive-hoz saját kulcs kell</translation>
+        </message>
+        <message>
+            <source>Make your Google key</source>
+            <translation>Google-kulcs létrehozása</translation>
+        </message>
+        <message>
+            <source>This drive uses a key that many people share, and Google limits it from 1 April 2027. After that it can be slow or stop opening your files. A key you make yourself keeps it working. It's free and takes a few minutes, once.</source>
+            <translation>Ez a meghajtó olyan kulcsot használ, amelyen sokan osztoznak, és a Google 2027. április 1-jétől korlátozza. Ezután lassú lehet, vagy nem nyitja meg többé a fájljait. Egy saját kulccsal továbbra is működni fog. Ingyenes, és csak egyszer kell rászánni néhány percet.</translation>
+        </message>
+        <message>
+            <source>Google only lets apps open your Drive with a key. One key shared by everyone on Wild OS could cost more than a free system can pay, so Google Drive works with a key you make yourself. It's free and takes a few minutes, once.</source>
+            <translation>A Google csak kulccsal engedi, hogy az alkalmazások megnyissák a Drive-ját. Ha a Wild OS minden felhasználója egyetlen kulcson osztozna, az többe kerülhetne, mint amennyit egy ingyenes rendszer ki tud fizetni, ezért a Google Drive az Ön által létrehozott kulccsal működik. Ingyenes, és csak egyszer kell rászánni néhány percet.</translation>
+        </message>
+        <message>
+            <source>Use the Google account whose Drive you want here. The key only works for that account, and it stays on this PC.</source>
+            <translation>Azt a Google-fiókot használja, amelynek a Drive-ját itt szeretné látni. A kulcs csak ahhoz a fiókhoz működik, és ezen a számítógépen marad.</translation>
+        </message>
+        <message>
+            <source>A Google account, with a free key you make once</source>
+            <translation>Google-fiók és egy ingyenes kulcs, amelyet csak egyszer kell létrehozni</translation>
+        </message>
+        <message>
+            <source>Choose “Create a new project” and “Desktop app”, agree to the terms, then choose “Continue”.</source>
+            <translation>Válassza a „Create a new project” és a „Desktop app” lehetőséget, fogadja el a feltételeket, majd válassza a „Continue” gombot.</translation>
+        </message>
+        <message>
+            <source>Copy the client ID and the client secret into the boxes below before you close that window. Google shows the secret only once.</source>
+            <translation>Mielőtt bezárja azt az ablakot, másolja az ügyfél-azonosítót és a titkos ügyfélkulcsot az alábbi mezőkbe. A Google a titkos ügyfélkulcsot csak egyszer mutatja meg.</translation>
+        </message>
+        <message>
+            <source>Choose “Enable” to turn on Google Drive for the key. The name at the top of the page should be “personal-mode-app”.</source>
+            <translation>Az „Enable” gombbal kapcsolja be a Google Drive-ot a kulcshoz. A lap tetején a „personal-mode-app” névnek kell szerepelnie.</translation>
+        </message>
+        <message>
+            <source>Open page</source>
+            <translation>Lap megnyitása</translation>
+        </message>
+        <message>
+            <source>Client ID</source>
+            <translation>Ügyfél-azonosító (Client ID)</translation>
+        </message>
+        <message>
+            <source>Client secret</source>
+            <translation>Titkos ügyfélkulcs (Client secret)</translation>
+        </message>
+        <message>
+            <source>Sign in with the Google account you made the key with. Google turns other accounts away.</source>
+            <translation>Azzal a Google-fiókkal jelentkezzen be, amellyel a kulcsot létrehozta. Más fiókokat a Google elutasít.</translation>
+        </message>
+        <message>
+            <source>Use it in the browser</source>
+            <translation>Használat a böngészőben</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Kulcs létrehozása</translation>
         </message>
     </context>
     <context>
@@ -267,6 +319,18 @@
         <message>
             <source>The server has signed this PC out of %1. Remove it, then add it again.</source>
             <translation>A kiszolgáló kijelentkeztette ezt a számítógépet innen: %1. Távolítsa el, majd adja hozzá újra.</translation>
+        </message>
+        <message>
+            <source>Google doesn't know this key. Copy the client ID and the client secret again, both in full.</source>
+            <translation>A Google nem ismeri ezt a kulcsot. Másolja be újra az ügyfél-azonosítót és a titkos ügyfélkulcsot, mindkettőt teljes egészében.</translation>
+        </message>
+        <message>
+            <source>Google Drive isn't turned on for this key yet. Do the last step, wait a minute, then connect again.</source>
+            <translation>A Google Drive még nincs bekapcsolva ehhez a kulcshoz. Végezze el az utolsó lépést, várjon egy percet, majd csatlakozzon újra.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading. Try again when they're done.</source>
+            <translation>Néhány fájl feltöltése még folyamatban van. Próbálja újra, ha befejeződött.</translation>
         </message>
     </context>
     <context>
@@ -2129,6 +2193,22 @@
             <source>Show cloud drives</source>
             <translation>Felhőmeghajtók megjelenítése</translation>
         </message>
+        <message>
+            <source>Use your own Google key…</source>
+            <translation>Saját Google-kulcs használata…</translation>
+        </message>
+        <message>
+            <source>Google limits the key this drive uses from 1 April 2027. Make a free key of your own to keep it working.</source>
+            <translation>A Google 2027. április 1-jétől korlátozza a meghajtó által használt kulcsot. Hozzon létre egy ingyenes saját kulcsot, hogy továbbra is működjön.</translation>
+        </message>
+        <message>
+            <source>Make a key</source>
+            <translation>Kulcs létrehozása</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Később</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
@@ -2993,6 +3073,41 @@
         <message>
             <source>Cancel</source>
             <translation>Mégse</translation>
+        </message>
+    </context>
+    <context>
+        <name>NetworkBrowser</name>
+        <message>
+            <source>Back</source>
+            <translation>Vissza</translation>
+        </message>
+        <message>
+            <source>Shared folders on %1</source>
+            <translation>Megosztott mappák itt: %1</translation>
+        </message>
+        <message>
+            <source>On your network</source>
+            <translation>A hálózaton</translation>
+        </message>
+        <message>
+            <source>Search again</source>
+            <translation>Keresés újra</translation>
+        </message>
+        <message>
+            <source>%1 isn't sharing any folders.</source>
+            <translation>%1 nem oszt meg mappákat.</translation>
+        </message>
+        <message>
+            <source>Nothing found. You can type the address above instead.</source>
+            <translation>Nincs találat. A címet fent be is írhatja.</translation>
+        </message>
+        <message>
+            <source>Looking for shared folders…</source>
+            <translation>Megosztott mappák keresése…</translation>
+        </message>
+        <message>
+            <source>Looking for computers and NAS boxes…</source>
+            <translation>Számítógépek és NAS-eszközök keresése…</translation>
         </message>
     </context>
     <context>
@@ -4087,41 +4202,6 @@
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>
             <translation>A(z) %1 nem adható hozzá. Lehet, hogy egy másik alkalmazásban nyitva van, vagy nincs engedélye az olvasásához.</translation>
-        </message>
-    </context>
-    <context>
-        <name>NetworkBrowser</name>
-        <message>
-            <source>Back</source>
-            <translation>Vissza</translation>
-        </message>
-        <message>
-            <source>Shared folders on %1</source>
-            <translation>Megosztott mappák itt: %1</translation>
-        </message>
-        <message>
-            <source>On your network</source>
-            <translation>A hálózaton</translation>
-        </message>
-        <message>
-            <source>Search again</source>
-            <translation>Keresés újra</translation>
-        </message>
-        <message>
-            <source>%1 isn't sharing any folders.</source>
-            <translation>%1 nem oszt meg mappákat.</translation>
-        </message>
-        <message>
-            <source>Nothing found. You can type the address above instead.</source>
-            <translation>Nincs találat. A címet fent be is írhatja.</translation>
-        </message>
-        <message>
-            <source>Looking for shared folders…</source>
-            <translation>Megosztott mappák keresése…</translation>
-        </message>
-        <message>
-            <source>Looking for computers and NAS boxes…</source>
-            <translation>Számítógépek és NAS-eszközök keresése…</translation>
         </message>
     </context>
 </TS>
