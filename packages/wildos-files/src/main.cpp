@@ -1,6 +1,8 @@
 #include "app.h"
 #include "imageproviders.h"
 
+#include <KSharedConfig>
+
 #include <QWindow>
 #include <QPointer>
 #include <QApplication>
@@ -15,13 +17,15 @@
 #include <QQuickWindow>
 #include <QTimer>
 
+#include <cstdio>
+#include <cstdlib>
+
 namespace
 {
 const QString serviceName = QStringLiteral("org.wildos.Files");
 const QString objectPath = QStringLiteral("/Files");
-}
 
-int main(int argc, char *argv[])
+int run(int argc, char *argv[])
 {
     // Widgets are only for the few KIO dialogs Files has not replaced yet
     // (choosing an app for an unknown type, passwords for network places).
@@ -140,4 +144,17 @@ int main(int argc, char *argv[])
         delete window.data();
     }
     return result;
+}
+}
+
+int main(int argc, char *argv[])
+{
+    const int result = run(argc, argv);
+    // Everything of Files' own has gone by now. What is left is each
+    // library's clean-up, dozens of them in whatever order they were loaded,
+    // and one of them called something already unloaded (#827). The system
+    // takes back the memory without their help.
+    KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->sync();
+    std::fflush(nullptr);
+    std::_Exit(result);
 }

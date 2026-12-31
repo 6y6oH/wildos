@@ -2,15 +2,18 @@
 // trace Report a problem shows: the functions the app stopped in, never its
 // memory (Wild OS's KCrash, build/patches/kcrash). Plasma, KWin and KDE's
 // apps already have KCrash loaded and set up their own, so they are left as
-// they are.
+// they are. In Files, the Store and others of ours KIO loads KCrash and
+// nobody sets it up, so there it is.
 //
 // KCrash is opened at run time rather than linked: WildOS.UI is a QML
 // plugin that KDE programs load too, and their own KCrash set-up must stay
 // the only one.
 
 #include <QCoreApplication>
+#include <QFileInfo>
 #include <QtGlobal>
 
+#include <csignal>
 #include <dlfcn.h>
 
 namespace {
@@ -23,7 +26,10 @@ void installCrashTrace()
         return;
     if (void *loaded = dlopen(kLibrary, RTLD_NOW | RTLD_NOLOAD)) {
         dlclose(loaded);
-        return;
+        struct sigaction now;
+        if (!QFileInfo(QCoreApplication::applicationFilePath()).fileName().startsWith(QLatin1String("wildos-"))
+            || sigaction(SIGSEGV, nullptr, &now) != 0 || (now.sa_flags & SA_SIGINFO) || now.sa_handler != SIG_DFL)
+            return;
     }
     void *kcrash = dlopen(kLibrary, RTLD_NOW | RTLD_LOCAL);
     if (!kcrash)
