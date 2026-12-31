@@ -1167,6 +1167,18 @@
             <translation>Ja kāds cits to dabūtu savās rokās, kamēr tas ir izslēgts</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Sākt iestatīšanu ar norādījumiem</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Pārbaudīt auksto miegu</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Ko nozīmē katrs līmenis</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Jūsu kontam nav paroles, tāpēc tas aizsargā tikai citu cilvēku kontus.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Atstāt, kā ir</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Iestatīt</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Pārbaudīt miegu</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Uzzināt vairāk</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Vispirms izslēdziet automātisko pierakstīšanos sadaļā Konti, Pierakstīšanās opcijas.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Vispirms iestatiet paroli katram šī datora kontam.</translation>
         </message>
     </context>
     <context>

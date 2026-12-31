@@ -1167,6 +1167,18 @@
             <translation>ఇది ఆఫ్‌లో ఉన్నప్పుడు వేరొకరి చేతికి చిక్కితే</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>గైడెడ్ సెటప్ ప్రారంభించు</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>చల్లబడటాన్ని పరీక్షించు</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>ప్రతి స్థాయి అర్థం ఏమిటి</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>మీ ఖాతాకు పాస్‌వర్డ్ లేదు, కాబట్టి ఇది ఇతరుల ఖాతాలను మాత్రమే రక్షిస్తుంది.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>ఇలాగే ఉంచు</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>సెటప్ చేయి</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>నిద్రను పరీక్షించు</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>మరింత తెలుసుకోండి</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>ముందుగా ఖాతాలు, సైన్-ఇన్ ఎంపికలు కింద ఆటోమేటిక్ సైన్-ఇన్‌ను ఆఫ్ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>ముందుగా ఈ PCలోని ప్రతి ఖాతాకు పాస్‌వర్డ్ పెట్టండి.</translation>
         </message>
     </context>
     <context>

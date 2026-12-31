@@ -1167,6 +1167,18 @@
             <translation>Als iemand anders hem in handen kreeg terwijl hij uit stond</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Begeleide installatie starten</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Koud worden testen</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Wat elk niveau betekent</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Je account heeft geen wachtwoord, dus dit beschermt alleen de accounts van anderen.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Zo laten</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Instellen</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Slaapstand testen</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Meer informatie</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Schakel eerst automatisch aanmelden uit, onder Accounts, Aanmeldopties.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Geef eerst elk account op deze pc een wachtwoord.</translation>
         </message>
     </context>
     <context>

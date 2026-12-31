@@ -1167,6 +1167,18 @@
             <translation>Se outra pessoa pegasse o PC enquanto estivesse desligado</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Iniciar configuração guiada</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Testar o esfriamento</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>O que cada nível significa</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Sua conta não tem senha, então isso só protege as contas de outras pessoas.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Manter como está</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Configurar</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Testar suspensão</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Saiba mais</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Primeiro desative a entrada automática em Contas, Opções de entrada.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Primeiro defina uma senha para cada conta deste PC.</translation>
         </message>
     </context>
     <context>

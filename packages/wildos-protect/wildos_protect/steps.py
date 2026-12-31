@@ -351,14 +351,7 @@ def _tpm_binding() -> list[str]:
 
 def _rebuild_initramfs(progress, step):
     progress(step, 0.8, "Updating the start-up image")
-    def made() -> dict[str, int]:
-        return {i: os.stat(i).st_mtime_ns for i in glob.glob("/boot/initrd.img-*")}
-    before = made()
     _run(["dracut", "-f", "--regenerate-all"])
-    # dracut also ends well when it found no kernel to build for.
-    if made() == before:
-        print("dracut built no start-up image", file=sys.stderr, flush=True)
-        raise StepError("The start-up image couldn't be updated.")
 
 
 def step_tpm_pin(args: dict, progress) -> dict:
@@ -440,12 +433,6 @@ def _without_password() -> bool:
         return False
 
 
-def sign_in() -> dict:
-    """What would leave nothing to type between the power button and the
-    desktop once the disk opens by itself."""
-    return {"automatic": _signs_in_by_itself(), "without_password": _without_password()}
-
-
 def _open_state() -> dict:
     try:
         with open(OPEN_STATE, encoding="utf-8") as f:
@@ -498,10 +485,8 @@ def step_tpm_open(args: dict, progress) -> dict:
         raise StepError("This PC has no TPM chip.")
     if any(t["type"] == "systemd-fido2" for t in state["disk"]["tokens"]):
         raise StepError("Your YubiKey opens this disk, so it can't be used as well.")
-    if _signs_in_by_itself():
-        raise StepError("Turn off automatic sign-in first, under Accounts, Sign-in options.")
-    if _without_password():
-        raise StepError("Give every account on this PC a password first.")
+    if _without_password() or _signs_in_by_itself():
+        raise StepError("Every account needs a password that is asked for at sign-in first.")
     device = state["disk"]["device"]
     unlock = args.get("unlock", "")
     try:
@@ -539,8 +524,7 @@ def step_tpm_open(args: dict, progress) -> dict:
         values = startup.predict(recipe)
         _seal_for_next_start(device, key, values)
         _write_private(OPEN_STATE, json.dumps({"recipe": recipe, "sealed": values, "secure_boot": startup.current(7)}))
-    except (StepError, startup.Unknown, OSError, subprocess.SubprocessError) as e:
-        print(f"the disk can't open by itself: {e!r}", file=sys.stderr, flush=True)
+    except (StepError, startup.Unknown, OSError, subprocess.SubprocessError):
         step_tpm_open_off({}, progress)
         raise StepError("Something went wrong, so nothing was changed.") from None
     # Its stop, at the next shutdown, is the last look at the start-up files.

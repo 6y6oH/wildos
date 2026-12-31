@@ -1167,6 +1167,18 @@
             <translation>Αν κάποιος άλλος τον έπαιρνε στα χέρια του όσο ήταν απενεργοποιημένος</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Έναρξη καθοδηγούμενης ρύθμισης</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Δοκιμή ψυχρής κατάστασης</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Τι σημαίνει κάθε επίπεδο</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ο λογαριασμός σας δεν έχει κωδικό πρόσβασης, οπότε αυτό προστατεύει μόνο τους λογαριασμούς άλλων ατόμων.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Διατήρηση ως έχει</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Ρύθμιση</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Δοκιμή αναστολής</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Μάθετε περισσότερα</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Απενεργοποιήστε πρώτα την αυτόματη είσοδο, στην ενότητα Λογαριασμοί, Επιλογές εισόδου.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Ορίστε πρώτα κωδικό πρόσβασης σε κάθε λογαριασμό αυτού του υπολογιστή.</translation>
         </message>
     </context>
     <context>

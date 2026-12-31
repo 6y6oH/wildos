@@ -1167,6 +1167,18 @@
             <translation>Dacă altcineva ar pune mâna pe el cât timp este oprit</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Pornire configurare ghidată</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Testare somn rece</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Ce înseamnă fiecare nivel</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Contul dvs. nu are parolă, așa că această opțiune protejează doar conturile altor persoane.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Păstrați așa cum este</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Configurare</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Testare repaus</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Aflați mai multe</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Dezactivați mai întâi conectarea automată, în Conturi, Opțiuni de conectare.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Setați mai întâi o parolă pentru fiecare cont de pe acest PC.</translation>
         </message>
     </context>
     <context>

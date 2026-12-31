@@ -22,11 +22,7 @@ Item {
     }
     MediaPlayer {
         id: player
-        audioOutput: AudioOutput {
-            // Follows the default; by itself it stays on the first one.
-            property MediaDevices devices: MediaDevices {}
-            device: devices.defaultAudioOutput
-        }
+        audioOutput: AudioOutput {}
     }
     Component.onCompleted: player.play()
 }

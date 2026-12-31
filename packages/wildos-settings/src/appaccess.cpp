@@ -573,7 +573,7 @@ QVariantList AppAccess::apps(const QString &kind) const
             const bool asked = m_location.contains(app.id);
             const bool bus = busPolicy(meta) == QLatin1String("talk");
             if (asked || bus || app.usesLocation) {
-                bool allowed = !asked || m_location.value(app.id).toStringList().value(0) != QLatin1String("NONE");
+                bool allowed = asked && m_location.value(app.id).toStringList().value(0) != QLatin1String("NONE");
                 if (bus) {
                     GKeyFile *over = loadFile(overridePath(app.id));
                     const QString user = busPolicy(over);

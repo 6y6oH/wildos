@@ -1,8 +1,6 @@
 #pragma once
 
-#include <QAudioDevice>
 #include <QAudioOutput>
-#include <QMediaDevices>
 #include <QMediaPlayer>
 #include <QObject>
 #include <QQmlEngine>
@@ -122,7 +120,6 @@ private:
     void finished();
 
     QMediaPlayer m_player;
-    QMediaDevices m_mediaDevices;
     QAudioOutput m_output;
     QStringList m_queue;
     // The queue's order before shuffling, while shuffle is on.

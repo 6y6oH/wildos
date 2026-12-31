@@ -1167,6 +1167,18 @@
             <translation>電源が切れている間に他人の手に渡った場合</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>ガイド付きセットアップを開始</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>コールド状態をテスト</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>各レベルの意味</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>アカウントにパスワードがありません。そのため、この設定が保護するのは他のユーザーのアカウントだけです。</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>このままにする</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>セットアップ</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>スリープをテスト</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>詳細情報</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>先に、アカウントのサインイン オプションで自動サインインをオフにしてください。</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>先に、この PC のすべてのアカウントにパスワードを設定してください。</translation>
         </message>
     </context>
     <context>

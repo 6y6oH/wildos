@@ -1167,6 +1167,18 @@
             <translation>如果在关机状态下被别人拿到</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>开始引导式设置</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>测试冷状态</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>每个级别的含义</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>你的账户没有密码，因此这只能保护其他人的账户。</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>保持现状</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>设置</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>测试睡眠</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>了解详细信息</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>请先在“账户”的“登录选项”中关闭自动登录。</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>请先为这台电脑上的每个账户设置密码。</translation>
         </message>
     </context>
     <context>

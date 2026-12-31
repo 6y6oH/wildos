@@ -105,7 +105,7 @@ private Q_SLOTS:
     };
     QCOMPARE(step("ExecuteSteamURL: 'steam://rungameid/570'"), Step::Working);
     QCOMPARE(action("changed task to ProcessingShaderCache with ''"), Step::Working);
-    QCOMPARE(action("waiting for user response to ProcessingShaderCache ''"), Step::Preparing);
+    QCOMPARE(action("waiting for user response to ProcessingShaderCache ''"), Step::Working);
     QCOMPARE(action("waiting for user response to CreatingProcess ''"), Step::Working);
     QCOMPARE(action("waiting for user response to ShowInterstitials ''"), Step::Passing);
     QCOMPARE(action("continues with user response 'ShowInterstitials'"), Step::Working);

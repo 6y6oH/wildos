@@ -1167,6 +1167,18 @@
             <translation>Se qualcun altro se ne impossessasse mentre era spento</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Avvia la configurazione guidata</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Prova la sospensione a freddo</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Cosa significa ogni livello</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Il tuo account non ha una password, quindi questa opzione protegge solo gli account delle altre persone.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Lascia così</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Configura</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Prova sospensione</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Altre informazioni</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Prima disattiva l'accesso automatico in Account, Opzioni di accesso.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Prima imposta una password per ogni account di questo PC.</translation>
         </message>
     </context>
     <context>

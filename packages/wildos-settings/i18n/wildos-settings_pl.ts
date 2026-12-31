@@ -1167,6 +1167,18 @@
             <translation>Gdyby ktoś inny go zdobył, gdy był wyłączony</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Rozpocznij konfigurację z przewodnikiem</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Przetestuj przejście w stan zimny</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Co oznacza każdy poziom</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Twoje konto nie ma hasła, więc ta opcja chroni tylko konta innych osób.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Pozostaw bez zmian</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Skonfiguruj</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Testuj uśpienie</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Dowiedz się więcej</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Najpierw wyłącz automatyczne logowanie w sekcji Konta, Opcje logowania.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Najpierw ustaw hasło dla każdego konta na tym komputerze.</translation>
         </message>
     </context>
     <context>

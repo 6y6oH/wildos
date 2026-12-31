@@ -1167,6 +1167,18 @@
             <translation>Hvis en anden fik fat i den, mens den var slukket</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Start guidet opsætning</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Test at gå kold</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Hvad hvert niveau betyder</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Din konto har ingen adgangskode, så dette beskytter kun andres konti.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Behold det, som det er</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Sæt op</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Test slumre</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Få mere at vide</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Slå først automatisk logon fra under Konti, Indstillinger for logon.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Giv først alle konti på denne pc en adgangskode.</translation>
         </message>
     </context>
     <context>

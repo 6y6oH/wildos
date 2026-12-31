@@ -1167,6 +1167,18 @@
             <translation>Falls jemand anderes ihn in ausgeschaltetem Zustand in die Hände bekäme</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Geführte Einrichtung starten</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Auskühlen testen</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Was die einzelnen Stufen bedeuten</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Ihr Konto hat kein Kennwort. Dies schützt daher nur die Konten anderer Personen.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>So lassen</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Einrichten</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Standby testen</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Weitere Informationen</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Schalten Sie zuerst die automatische Anmeldung unter Konten, Anmeldeoptionen aus.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Geben Sie zuerst jedem Konto auf diesem PC ein Kennwort.</translation>
         </message>
     </context>
     <context>

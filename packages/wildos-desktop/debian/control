@@ -2,7 +2,7 @@ Source: wildos-desktop
 Section: metapackages
 Priority: optional
 Maintainer: Wild OS Developers <dev@wildos.io>
-Build-Depends: debhelper-compat (= 13)
+Build-Depends: debhelper-compat (= 13), qt6-l10n-tools
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 

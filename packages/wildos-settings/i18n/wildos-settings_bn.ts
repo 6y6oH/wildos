@@ -1167,6 +1167,18 @@
             <translation>বন্ধ থাকা অবস্থায় অন্য কেউ এটি হাতে পেলে</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>গাইডেড সেট আপ শুরু করুন</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>ঠান্ডা হওয়া পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>প্রতিটি স্তরের মানে</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>আপনার অ্যাকাউন্টে পাসওয়ার্ড নেই, তাই এটি শুধু অন্যদের অ্যাকাউন্ট সুরক্ষিত রাখে।</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>যেমন আছে তেমনই রাখুন</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>সেট আপ করুন</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>স্লিপ পরীক্ষা</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>আরও জানুন</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>আগে অ্যাকাউন্ট, সাইন ইন বিকল্প থেকে স্বয়ংক্রিয় সাইন ইন বন্ধ করুন।</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>আগে এই পিসির প্রতিটি অ্যাকাউন্টে একটি পাসওয়ার্ড দিন।</translation>
         </message>
     </context>
     <context>

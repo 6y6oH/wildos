@@ -1,3 +1,11 @@
+wildos-desktop (0.1.94) trixie; urgency=medium
+
+  * A Store app that goes straight to the location service asks first, as one
+    that goes through the portal does. Until now it got the location without
+    a word while Location services were on.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:35:06 +0000
+
 wildos-desktop (0.1.93) trixie; urgency=medium
 
   * The Magic Trackpad's click strength is set again when the trackpad

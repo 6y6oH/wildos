@@ -1167,6 +1167,18 @@
             <translation>Jos joku muu saisi sen käsiinsä sen ollessa sammutettuna</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Aloita ohjattu määritys</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Testaa kylmeneminen</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Mitä kukin taso tarkoittaa</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Tililläsi ei ole salasanaa, joten tämä suojaa vain muiden tilejä.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Pidä ennallaan</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Määritä</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Testaa lepotila</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Lisätietoja</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Poista ensin automaattinen kirjautuminen käytöstä kohdassa Tilit, Kirjautumisvaihtoehdot.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Aseta ensin salasana jokaiselle tämän tietokoneen tilille.</translation>
         </message>
     </context>
     <context>

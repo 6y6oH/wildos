@@ -1167,6 +1167,18 @@
             <translation>Si algú altre l'aconseguís mentre estava apagat</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Inicia la configuració guiada</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Prova el pas a fred</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Què vol dir cada nivell</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>El vostre compte no té contrasenya, així que això només protegeix els comptes d'altres persones.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Deixa-ho com està</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Configura</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Prova la suspensió</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Més informació</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Primer desactiveu l'inici de sessió automàtic a Comptes, Opcions d'inici de sessió.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Primer poseu una contrasenya a tots els comptes d'aquest PC.</translation>
         </message>
     </context>
     <context>

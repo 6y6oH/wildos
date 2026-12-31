@@ -14,7 +14,8 @@
 # portal goes by for Store apps that ask through it and the one Settings'
 # per-app switch writes. GeoClue only asks the agent about Store apps that
 # reach it directly; apps that come with Wild OS and the portal itself are
-# allowed whenever the switch is on.
+# allowed whenever the switch is on. A Store app nobody has answered for yet
+# gets the same box the portal shows, and waits for the answer.
 #
 # The desktop portal turns Store apps away before GeoClue is asked whenever
 # GNOME's location switch (org.gnome.system.location enabled) is off: the
@@ -31,6 +32,7 @@
 
 import json
 import os
+import subprocess
 import sys
 import time
 
@@ -46,6 +48,17 @@ AGENT_PATH = "/org/freedesktop/GeoClue2/Agent"
 AGENT_ID = "wildos-location"
 STORE = "org.freedesktop.impl.portal.PermissionStore"
 STORE_PATH = "/org/freedesktop/impl/portal/PermissionStore"
+
+# The boxes Plasma draws for the portal, such as the one for the camera.
+PORTAL = "org.freedesktop.impl.portal.desktop.kde"
+PORTAL_PATH = "/org/freedesktop/portal/desktop"
+ACCESS = "org.freedesktop.impl.portal.Access"
+ALLOWED, REFUSED = 0, 1
+# A box can wait for as long as the person is away.
+ASK_SECONDS = 7 * 24 * 60 * 60
+# GeoClue waits this long and then refuses the app. An answer after that is
+# kept for the next time the app asks.
+GEOCLUE_WAITS = 25
 
 EXACT = 8
 # What Settings lists; anything older is dropped.
@@ -84,6 +97,26 @@ def sync_gnome_switch(on):
     if settings.get_boolean("enabled") != on:
         settings.set_boolean("enabled", on)
         Gio.Settings.sync()
+
+
+def say(sentence, *values):
+    """The sentence in the person's language (wildos-text)."""
+    try:
+        done = subprocess.run(["wildos-text", sentence, *values], capture_output=True, text=True, timeout=5, check=True)
+        return done.stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        for n, value in enumerate(values, 1):
+            sentence = sentence.replace(f"%{n}", value)
+        return sentence
+
+
+def about(app):
+    """The app's name, and why it says it wants the location, if it does."""
+    try:
+        info = Gio.DesktopAppInfo.new(app + ".desktop")
+    except TypeError:
+        return app, ""
+    return info.get_name() or app, info.get_locale_string("X-Geoclue-Reason") or ""
 
 
 def activity_path():
@@ -126,6 +159,8 @@ class Agent(dbus.service.Object):
         # Each app's last-use mark in the permission store, so a use is
         # noted once.
         self.marks = {}
+        # Apps with a box open, and the requests waiting for its answer.
+        self.waiting = {}
 
     def refresh(self):
         level = EXACT if enabled() else 0
@@ -174,17 +209,73 @@ class Agent(dbus.service.Object):
             return
         self.marks = {str(app): str(value[1]) if len(value) > 1 else "" for app, value in entries.items()}
 
-    @dbus.service.method(AGENT, in_signature="su", out_signature="bu")
-    def AuthorizeApp(self, desktop_id, accuracy):
+    def keep_answer(self, app, answer):
+        """Writes the app's answer where the portal and Settings read it."""
+        try:
+            store = dbus.Interface(self.session.get_object(STORE, STORE_PATH), STORE)
+            # The second field is the portal's last-used mark.
+            store.SetPermission("location", True, "location", app, [answer, "0"], timeout=5)
+        except dbus.DBusException as e:
+            print(f"Could not keep the answer for {app}: {e}", file=sys.stderr, flush=True)
+
+    def ask(self, app):
+        name, reason = about(app)
+
+        def answered(response, _results):
+            if response in (ALLOWED, REFUSED):
+                self.keep_answer(app, "EXACT" if response == ALLOWED else "NONE")
+            finish(response == ALLOWED)
+
+        # No box means no location, and the app is asked about next time.
+        def failed(e):
+            print(f"Could not ask about {app}: {e}", file=sys.stderr, flush=True)
+            finish(False)
+
+        def finish(allowed):
+            print(f"{app}: {'allowed' if allowed else 'refused'}", flush=True)
+            for reply, accuracy, since in self.waiting.pop(app, []):
+                late = time.monotonic() - since >= GEOCLUE_WAITS
+                reply(*self.decide(app, accuracy, EXACT if allowed and not late else 0))
+
+        try:
+            box = dbus.Interface(self.session.get_object(PORTAL, PORTAL_PATH, introspect=False), ACCESS)
+            box.AccessDialog(
+                dbus.ObjectPath(f"{PORTAL_PATH}/request/wildos/location{time.monotonic_ns()}"), app, "",
+                say("Let %1 use your location?", name),
+                reason or say("%1 wants to know where this computer is.", name),
+                say("You can change this at any time in Settings."),
+                dbus.Dictionary({"modal": True, "icon": "find-location-symbolic", "grant_label": say("Allow"),
+                                 "deny_label": say("Don't allow")}, signature="sv"),
+                signature="osssssa{sv}", timeout=ASK_SECONDS, reply_handler=answered, error_handler=failed)
+        except dbus.DBusException as e:
+            failed(e)
+
+    def decide(self, app, accuracy, allowed):
+        # Location services can be turned off while a box is open.
+        level = min(int(accuracy), allowed, self.level)
+        if level == 0:
+            return False, dbus.UInt32(0)
+        note_use(app)
+        return True, dbus.UInt32(level)
+
+    @dbus.service.method(AGENT, in_signature="su", out_signature="bu", async_callbacks=("reply", "error"))
+    def AuthorizeApp(self, desktop_id, accuracy, reply, error):
+        app = str(desktop_id)
         if self.level == 0:
-            return False, dbus.UInt32(0)
-        answer = self.answer(str(desktop_id))
-        allowed = LEVELS.get(answer, EXACT) if answer is not None else EXACT
-        if allowed == 0:
-            print(f"{desktop_id}: turned off in Settings", flush=True)
-            return False, dbus.UInt32(0)
-        note_use(str(desktop_id))
-        return True, dbus.UInt32(min(int(accuracy), allowed, self.level))
+            reply(False, dbus.UInt32(0))
+            return
+        answer = self.answer(app)
+        if answer is not None:
+            allowed = LEVELS.get(answer, EXACT)
+            if allowed == 0:
+                print(f"{app}: turned off in Settings", flush=True)
+            reply(*self.decide(app, accuracy, allowed))
+            return
+        # An app that asks again while its box is open gets the same answer.
+        asking = app in self.waiting
+        self.waiting.setdefault(app, []).append((reply, accuracy, time.monotonic()))
+        if not asking:
+            self.ask(app)
 
     @dbus.service.method(dbus.PROPERTIES_IFACE, in_signature="ss", out_signature="v")
     def Get(self, interface, name):

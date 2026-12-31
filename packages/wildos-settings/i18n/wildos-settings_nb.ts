@@ -1167,6 +1167,18 @@
             <translation>Hvis noen andre fikk tak i den mens den var slått av</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Start veiledet oppsett</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Test å gå kald</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Hva hvert nivå betyr</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Kontoen din har ikke noe passord, så dette beskytter bare kontoene til andre.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Behold som det er</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Sett opp</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Test hvilemodus</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Finn ut mer</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Slå først av automatisk pålogging under Kontoer, Påloggingsalternativer.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Gi først alle kontoer på denne PC-en et passord.</translation>
         </message>
     </context>
     <context>

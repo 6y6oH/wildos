@@ -93,7 +93,7 @@ class Service(dbus.service.Object):
     @dbus.service.method(IFACE, out_signature="s")
     def Check(self):
         self._touch()
-        return json.dumps(check.check() | {"sign_in": steps.sign_in()})
+        return json.dumps(check.check())
 
     @dbus.service.method(IFACE, out_signature="s")
     def Strength(self):

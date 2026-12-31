@@ -1167,6 +1167,18 @@
             <translation>Nếu người khác có được nó khi đang tắt</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Bắt đầu thiết lập có hướng dẫn</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Thử chế độ nguội</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Ý nghĩa của từng mức</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Tài khoản của bạn không có mật khẩu nên mục này chỉ bảo vệ tài khoản của người khác.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Giữ nguyên</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Thiết lập</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Thử chế độ ngủ</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Tìm hiểu thêm</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Trước tiên hãy tắt tự động đăng nhập, trong Tài khoản, Tùy chọn đăng nhập.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Trước tiên hãy đặt mật khẩu cho mọi tài khoản trên PC này.</translation>
         </message>
     </context>
     <context>

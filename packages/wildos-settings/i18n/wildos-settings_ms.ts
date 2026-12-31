@@ -1167,6 +1167,18 @@
             <translation>Jika orang lain mendapatkannya semasa ia dimatikan</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Mulakan persediaan berpandu</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Uji menjadi sejuk</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Maksud setiap tahap</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Akaun anda tiada kata laluan, jadi ini hanya melindungi akaun orang lain.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Kekalkan seperti sedia ada</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Sediakan</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Uji tidur</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Ketahui lebih lanjut</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Matikan daftar masuk automatik dahulu, di Akaun, Pilihan daftar masuk.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Berikan kata laluan kepada setiap akaun pada PC ini dahulu.</translation>
         </message>
     </context>
     <context>

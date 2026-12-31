@@ -1167,6 +1167,18 @@
             <translation>Keby ho niekto získal, keď bol vypnutý</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Spustiť sprievodcu nastavením</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Vyskúšať studený stav</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Čo znamená každá úroveň</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Vaše konto nemá heslo, takže táto možnosť chráni len kontá iných ľudí.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Ponechať tak, ako je</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Nastaviť</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Otestovať spánok</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Ďalšie informácie</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Najprv vypnite automatické prihlásenie v časti Účty, Možnosti prihlásenia.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Najprv nastavte heslo každému účtu v tomto počítači.</translation>
         </message>
     </context>
     <context>

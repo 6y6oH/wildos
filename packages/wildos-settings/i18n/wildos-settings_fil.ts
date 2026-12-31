@@ -1167,6 +1167,18 @@
             <translation>Kung may ibang nakakuha nito habang nakapatay ito</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Simulan ang may gabay na pag-set up</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Subukan ang paglamig</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Ano ang ibig sabihin ng bawat antas</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Walang password ang account mo, kaya mga account lang ng ibang tao ang pinoprotektahan nito.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Panatilihin kung ano ito</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>I-set up</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Subukan ang sleep</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Matuto pa</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>I-off muna ang awtomatikong pag-sign in, sa Mga Account, Mga opsyon sa pag-sign in.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Lagyan muna ng password ang bawat account sa PC na ito.</translation>
         </message>
     </context>
     <context>

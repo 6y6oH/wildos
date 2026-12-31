@@ -160,10 +160,6 @@ PageScroll {
     ColumnLayout {
         Layout.fillWidth: true
         spacing: 16
-        // Secure Boot, the disk and automatic sign-in may have changed since
-        // Settings opened.
-        Component.onCompleted: ProtectPC.refresh()
-        onVisibleChanged: if (visible) ProtectPC.refresh()
 
         // How strong is this PC? (Protect this PC, board Main): how hard it
         // is to get into for someone holding it while it's off, from
@@ -322,19 +318,16 @@ PageScroll {
                     }
                 }
 
-                // One width for all, so their edges line up, and never less
-                // than the longest label: the words beside them wrap instead.
+                // One width for both, so their edges line up.
                 ColumnLayout {
-                    Layout.fillWidth: false
-                    Layout.minimumWidth: implicitWidth
-                    Layout.alignment: Qt.AlignRight | Qt.AlignVCenter
+                    Layout.alignment: Qt.AlignVCenter
                     spacing: 10
 
                     UI.Button {
                         Layout.fillWidth: true
                         kind: "primary"
                         iconName: "wand"
-                        text: qsTr("Set up")
+                        text: qsTr("Start guided set-up")
                         onClicked: ProtectSetup.open()
                     }
 
@@ -344,7 +337,7 @@ PageScroll {
                         Layout.fillWidth: true
                         visible: ProtectPC.state.disk !== undefined && ProtectPC.state.disk.encrypted === true
                         iconName: "moon"
-                        text: qsTr("Test sleep")
+                        text: qsTr("Test going cold")
                         busy: strengthCard.testing
                         enabled: !strengthCard.testing && !ProtectPC.busy
                         onClicked: {
@@ -356,7 +349,7 @@ PageScroll {
 
                     UI.Button {
                         Layout.fillWidth: true
-                        text: qsTr("Learn more")
+                        text: qsTr("What each level means")
                         onClicked: UI.Help.open("security/protect-this-pc")
                     }
                 }
@@ -384,8 +377,6 @@ PageScroll {
                     readonly property var disk: ProtectPC.state.disk || ({})
                     readonly property var tokens: disk.tokens || []
                     readonly property bool secureBoot: (ProtectPC.state.secure_boot || {}).enabled === true
-                    // Both by themselves would leave nothing to type at all.
-                    readonly property var signIn: ProtectPC.state.sign_in || ({})
                     readonly property bool yubikey: tokens.some(t => t.type === "systemd-fido2")
 
                     readonly property bool offered: ProtectPC.available && disk.encrypted === true && (ProtectPC.state.tpm || {}).present === true
@@ -395,11 +386,8 @@ PageScroll {
                     description: qsTr("This PC's security chip (TPM) opens the disk by itself. Weaker than a password, or a PIN with the chip.")
                     on: tokens.some(t => t.type === "systemd-tpm2" && !t.pin)
                     switchEnabled: !ProtectPC.busy
-                    locked: !on && (!secureBoot || yubikey || signIn.automatic === true || signIn.without_password === true)
-                    lockedReason: yubikey ? qsTr("Your YubiKey opens this disk, so it can't be used as well.")
-                        : !secureBoot ? qsTr("Turn on Secure Boot first.")
-                        : signIn.automatic === true ? qsTr("Turn off automatic sign-in first, under Accounts, Sign-in options.")
-                        : qsTr("Give every account on this PC a password first.")
+                    locked: !on && (!secureBoot || yubikey)
+                    lockedReason: yubikey ? qsTr("Your YubiKey opens this disk, so it can't be used as well.") : qsTr("Turn on Secure Boot first.")
                     onSwitched: on => {
                         if (on) {
                             openDialog.open();

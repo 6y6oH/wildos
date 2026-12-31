@@ -1167,6 +1167,18 @@
             <translation>꺼져 있는 동안 다른 사람이 이 PC를 손에 넣었을 경우</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>단계별 설정 시작</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>콜드 상태 전환 테스트</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>각 수준의 의미</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>계정에 암호가 없습니다. 따라서 이 설정은 다른 사람의 계정만 보호합니다.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>그대로 유지</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>설정</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>절전 테스트</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>자세히 알아보기</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>먼저 계정, 로그인 옵션에서 자동 로그인을 끄세요.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>먼저 이 PC의 모든 계정에 암호를 설정하세요.</translation>
         </message>
     </context>
     <context>

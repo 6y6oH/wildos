@@ -1167,6 +1167,18 @@
             <translation>Ако някой друг се добере до него, докато е изключен</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Стартиране на настройката с указания</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Изпробване на изстиването</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Какво означава всяко ниво</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>Вашият акаунт няма парола, затова това защитава само акаунтите на други хора.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Оставяне както е</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Настройване</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Тест на съня</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Научете повече</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Първо изключете автоматичното влизане в Акаунти, Опции за влизане.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Първо задайте парола за всеки акаунт на този компютър.</translation>
         </message>
     </context>
     <context>

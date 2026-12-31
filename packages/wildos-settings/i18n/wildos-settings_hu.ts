@@ -1167,6 +1167,18 @@
             <translation>Ha valaki más megszerezné, amíg ki van kapcsolva</translation>
         </message>
         <message>
+            <source>Start guided set-up</source>
+            <translation>Irányított beállítás indítása</translation>
+        </message>
+        <message>
+            <source>Test going cold</source>
+            <translation>Lehűlés tesztelése</translation>
+        </message>
+        <message>
+            <source>What each level means</source>
+            <translation>Mit jelentenek az egyes szintek</translation>
+        </message>
+        <message>
             <source>Your account has no password, so this only protects other people's accounts.</source>
             <translation>A fióknak nincs jelszava, ezért ez csak mások fiókját védi.</translation>
         </message>
@@ -1233,26 +1245,6 @@
         <message>
             <source>Keep it as it is</source>
             <translation>Maradjon így</translation>
-        </message>
-        <message>
-            <source>Set up</source>
-            <translation>Beállítás</translation>
-        </message>
-        <message>
-            <source>Test sleep</source>
-            <translation>Alvás tesztelése</translation>
-        </message>
-        <message>
-            <source>Learn more</source>
-            <translation>További információ</translation>
-        </message>
-        <message>
-            <source>Turn off automatic sign-in first, under Accounts, Sign-in options.</source>
-            <translation>Előbb kapcsolja ki az automatikus bejelentkezést a Fiókok, Bejelentkezési lehetőségek oldalon.</translation>
-        </message>
-        <message>
-            <source>Give every account on this PC a password first.</source>
-            <translation>Előbb adjon jelszót a számítógép minden fiókjának.</translation>
         </message>
     </context>
     <context>
