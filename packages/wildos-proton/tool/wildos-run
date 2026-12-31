@@ -316,6 +316,11 @@ def windows_out_of_the_way():
             time.sleep(0.25)
 
 
+def is_graphics_check(args):
+    """Steam's own check of what each Proton can do, run at every start."""
+    return bool(args) and os.path.basename(args[0]).lower().startswith("d3ddriverquery")
+
+
 def main():
     if len(sys.argv) < 2 or not os.path.exists(PROTON):
         sys.stderr.write("wildos-run: Wild OS Proton is not fully installed\n")
@@ -342,6 +347,17 @@ def main():
                 link_profile(prefix, profile)
         windows_out_of_the_way()
         write_log(env.get("SteamAppId") or env.get("SteamGameId") or "game")
+    elif is_graphics_check(args):
+        # Steam checks every Proton in one shared prefix, and each version that
+        # isn't the last one rebuilds it first. With two versions installed that
+        # outlasts Steam's patience: it forgets the shaders it has downloaded and
+        # prepares them again for the next game.
+        own = os.path.join(CACHE, "check")
+        try:
+            os.makedirs(own, exist_ok=True)
+            env["STEAM_COMPAT_DATA_PATH"] = own
+        except OSError:
+            pass
     os.execv(PROTON, [PROTON, verb] + args)
 
 
