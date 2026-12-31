@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>క్లౌడ్ డ్రైవ్‌లను దాచు</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>ఫైళ్లు తెరుచుకునే చోటు</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>హోమ్</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>ఈ కంప్యూటర్</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>ఈ ఫోల్డర్ (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

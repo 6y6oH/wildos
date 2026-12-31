@@ -1,4 +1,5 @@
 #include "settings.h"
+#include "home.h"
 
 #include "standardfolders.h"
 
@@ -59,6 +60,8 @@ Settings::Settings(QObject *parent)
     }
     m_sidebarWidth = std::clamp(group.readEntry("SidebarWidth", 196), 140, 420);
     m_restoreTabs = group.readEntry("RestoreTabs", false);
+    m_startPlace = QUrl(group.readEntry("StartPlace", QString()));
+    m_startPlaceName = group.readEntry("StartPlaceName", QString());
     m_itemCheckBoxes = group.readEntry("ItemCheckBoxes", false);
     m_hideCloudDrives = group.readEntry("HideCloudDrives", false);
 
@@ -143,6 +146,27 @@ void Settings::setRestoreTabs(bool on)
         m_config->sync();
     }
     Q_EMIT restoreTabsChanged();
+}
+
+void Settings::setStartPlace(const QUrl &url, const QString &name)
+{
+    const QUrl place = url == Home::pageUrl() ? QUrl() : url;
+    if (place == m_startPlace) {
+        return;
+    }
+    m_startPlace = place;
+    m_startPlaceName = name;
+    write("StartPlace", place.toString());
+    write("StartPlaceName", name);
+    Q_EMIT startPlaceChanged();
+}
+
+QUrl Settings::startUrl() const
+{
+    if (m_startPlace.isEmpty() || (m_startPlace.isLocalFile() && !QFileInfo(m_startPlace.toLocalFile()).isDir())) {
+        return Home::pageUrl();
+    }
+    return m_startPlace;
 }
 
 QList<QUrl> Settings::takeSavedTabs()

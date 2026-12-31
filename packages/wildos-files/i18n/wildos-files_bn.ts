@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>ক্লাউড ড্রাইভ লুকান</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>ফাইল যেখানে খুলবে</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>হোম</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>এই কম্পিউটার</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>এই ফোল্ডার (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

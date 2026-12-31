@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>Скриване на устройствата в облака</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Отваряне на Файлове на</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Лична папка</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Този компютър</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Тази папка (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

@@ -2041,6 +2041,22 @@
             <source>Hide cloud drives</source>
             <translation>클라우드 드라이브 숨기기</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>파일 앱을 열 위치</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>홈</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>내 PC</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>이 폴더(%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

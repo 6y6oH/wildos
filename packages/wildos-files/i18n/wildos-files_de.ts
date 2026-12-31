@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>Cloudlaufwerke ausblenden</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Dateien startet mit</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Persönlicher Ordner</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Dieser Computer</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Dieser Ordner (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

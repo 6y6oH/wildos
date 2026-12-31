@@ -2041,6 +2041,22 @@
             <source>Hide cloud drives</source>
             <translation>隱藏雲端硬碟</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>「檔案」開啟位置</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>首頁</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>這部電腦</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>此資料夾(%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

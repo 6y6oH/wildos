@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>Cloudschijven verbergen</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Bestanden openen op</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Persoonlijke map</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Deze computer</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Deze map (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

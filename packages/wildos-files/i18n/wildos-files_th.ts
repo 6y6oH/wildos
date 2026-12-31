@@ -2041,6 +2041,22 @@
             <source>Hide cloud drives</source>
             <translation>ซ่อนไดรฟ์ระบบคลาวด์</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>เปิดแอปไฟล์ที่</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>หน้าแรก</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>พีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>โฟลเดอร์นี้ (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

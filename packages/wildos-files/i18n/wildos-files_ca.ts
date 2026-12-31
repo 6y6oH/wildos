@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>Amaga les unitats al núvol</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Obre Fitxers a</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Inici</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Aquest ordinador</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Aquesta carpeta (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

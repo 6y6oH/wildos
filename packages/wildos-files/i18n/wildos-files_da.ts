@@ -2043,6 +2043,22 @@
             <source>Hide cloud drives</source>
             <translation>Skjul clouddrev</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Åbn Filer på</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Hjem</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Denne pc</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Denne mappe (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

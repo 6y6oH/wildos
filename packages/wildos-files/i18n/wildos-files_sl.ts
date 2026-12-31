@@ -2047,6 +2047,22 @@
             <source>Hide cloud drives</source>
             <translation>Skrij pogone v oblaku</translation>
         </message>
+        <message>
+            <source>Open Files on</source>
+            <translation>Odpri Datoteke na</translation>
+        </message>
+        <message>
+            <source>Home</source>
+            <translation>Domov</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Ta računalnik</translation>
+        </message>
+        <message>
+            <source>This folder (%1)</source>
+            <translation>Ta mapa (%1)</translation>
+        </message>
     </context>
     <context>
         <name>FolderLook</name>
