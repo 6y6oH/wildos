@@ -517,7 +517,11 @@ T.Menu {
         }
     }
     onClosed: sliding = false
-    exit: Transition {
+    // A click elsewhere takes a menu's own window away at once. What was left
+    // to fade was then drawn in the corner of the window it belongs to, the
+    // top left of the screen for the desktop's menu (#872).
+    exit: popupType === T.Popup.Window ? null : fadeOut
+    readonly property Transition fadeOut: Transition {
         NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFaster; easing: Style.easeAccelerate }
     }
 }
