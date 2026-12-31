@@ -1211,10 +1211,6 @@
             <translation>Hvis noen bare tar ut disken, er filene dine fortsatt beskyttet. Diskpassordet og gjenopprettingsnøkkelen virker som før.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>PIN-koden for oppstart slutter å virke, fordi brikken ikke trenger den.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Disken åpnes av seg selv fra neste oppstart</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Gi først alle kontoer på denne PC-en et passord.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>PIN-koden for oppstart slutter å virke, fordi brikken ikke trenger den. Skriv inn diskpassordet ditt nedenfor, ikke PIN-koden.</translation>
         </message>
     </context>
     <context>

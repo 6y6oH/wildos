@@ -1211,10 +1211,6 @@
             <translation>யாராவது டிரைவை மட்டும் எடுத்துச் சென்றால், உங்கள் கோப்புகள் இன்னும் பாதுகாப்பாகவே இருக்கும். உங்கள் வட்டுக் கடவுச்சொல்லும் மீட்புச் சாவியும் தொடர்ந்து செயல்படும்.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>சிப்புக்கு அது தேவைப்படாததால், உங்கள் தொடக்க PIN இனி செயல்படாது.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>அடுத்த தொடக்கத்திலிருந்து வட்டு தானாகவே திறக்கும்</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>முதலில் இந்தக் கணினியில் உள்ள ஒவ்வொரு கணக்கிற்கும் கடவுச்சொல் அமைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>சிப்புக்கு அது தேவைப்படாததால், உங்கள் தொடக்க PIN இனி செயல்படாது. கீழே உங்கள் வட்டுக் கடவுச்சொல்லை உள்ளிடவும், PIN ஐ அல்ல.</translation>
         </message>
     </context>
     <context>

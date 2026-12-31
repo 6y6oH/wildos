@@ -1211,10 +1211,6 @@
             <translation>Se alguém retirar apenas a unidade, seus arquivos continuam protegidos. A senha do disco e a chave de recuperação continuam funcionando.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Seu PIN de inicialização deixa de funcionar, porque o chip não vai precisar dele.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>O disco abre sozinho a partir da próxima inicialização</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Primeiro defina uma senha para cada conta deste PC.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Seu PIN de inicialização deixa de funcionar, porque o chip não vai precisar dele. Digite abaixo a senha do seu disco, não o PIN.</translation>
         </message>
     </context>
     <context>

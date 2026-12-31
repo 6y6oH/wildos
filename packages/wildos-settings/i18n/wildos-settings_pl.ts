@@ -1211,10 +1211,6 @@
             <translation>Jeśli ktoś wyjmie sam dysk, Twoje pliki nadal są chronione. Hasło do dysku i klucz odzyskiwania nadal działają.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Twój PIN przy uruchamianiu przestanie działać, bo układ nie będzie go potrzebował.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Od następnego uruchomienia dysk otworzy się sam</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Najpierw ustaw hasło dla każdego konta na tym komputerze.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Twój PIN przy uruchamianiu przestanie działać, bo układ nie będzie go potrzebował. Wpisz poniżej hasło do dysku, a nie PIN.</translation>
         </message>
     </context>
     <context>

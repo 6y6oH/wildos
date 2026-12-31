@@ -1211,10 +1211,6 @@
             <translation>如果有人只把硬盘拆走，你的文件仍然受到保护。你的磁盘密码和恢复密钥仍然有效。</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>你的启动 PIN 将失效，因为芯片不再需要它。</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>从下次启动起，磁盘会自行打开</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>请先为这台电脑上的每个账户设置密码。</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>你的启动 PIN 将失效，因为芯片不再需要它。请在下方输入磁盘密码，而不是 PIN。</translation>
         </message>
     </context>
     <context>

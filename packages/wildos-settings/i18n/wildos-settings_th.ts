@@ -1211,10 +1211,6 @@
             <translation>หากมีคนถอดเอาไปเฉพาะไดรฟ์ ไฟล์ของคุณจะยังได้รับการปกป้อง รหัสผ่านดิสก์และคีย์การกู้คืนของคุณยังใช้ได้ตามเดิม</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>PIN เริ่มเครื่องของคุณจะใช้ไม่ได้อีก เพราะชิปไม่จำเป็นต้องใช้</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>ดิสก์จะเปิดเองตั้งแต่การเริ่มระบบครั้งถัดไป</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>ตั้งรหัสผ่านให้ทุกบัญชีบนพีซีนี้ก่อน</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>PIN เริ่มเครื่องของคุณจะใช้ไม่ได้อีก เพราะชิปไม่จำเป็นต้องใช้ พิมพ์รหัสผ่านดิสก์ของคุณด้านล่าง ไม่ใช่ PIN</translation>
         </message>
     </context>
     <context>

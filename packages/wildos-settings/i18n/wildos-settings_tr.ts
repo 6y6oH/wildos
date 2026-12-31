@@ -1211,10 +1211,6 @@
             <translation>Birisi yalnızca sürücüyü çıkarıp alırsa dosyalarınız yine korunur. Disk parolanız ve kurtarma anahtarınız çalışmaya devam eder.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Yonga ona ihtiyaç duymayacağı için başlangıç PIN'iniz artık çalışmaz.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Disk bir sonraki başlatmadan itibaren kendi kendine açılır</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Önce bu bilgisayardaki her hesaba bir parola verin.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Yonga ona ihtiyaç duymayacağı için başlangıç PIN'iniz artık çalışmaz. Aşağıya PIN'i değil, disk parolanızı yazın.</translation>
         </message>
     </context>
     <context>

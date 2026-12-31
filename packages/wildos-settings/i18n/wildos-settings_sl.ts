@@ -1211,10 +1211,6 @@
             <translation>Če nekdo vzame samo pogon, so vaše datoteke še vedno zaščitene. Geslo diska in obnovitveni ključ delujeta še naprej.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Vaš PIN za zagon bo prenehal delovati, ker ga čip ne bo potreboval.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Od naslednjega zagona se disk odpre sam</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Najprej nastavite geslo za vsak račun v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Vaš PIN za zagon bo prenehal delovati, ker ga čip ne bo potreboval. Spodaj vnesite geslo diska, ne kode PIN.</translation>
         </message>
     </context>
     <context>

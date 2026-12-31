@@ -1,12 +1,15 @@
 import QtQuick
 import org.kde.plasma.plasma5support as P5Support
 import "Pages.js" as PageList
+import "PageOptions.js" as PageOptions
 
 // Start's way into the search of Settings. Start loads this file by address
 // (wildos-branding cannot depend on wildos-settings, which depends on it),
 // so it always searches the pages of the Settings that is installed.
 QtObject {
     id: search
+
+    Component.onCompleted: PageList.useOptions(PageOptions.all)
 
     // Pages this PC has no use for, as Pages.qml's exists() tells Settings.
     property var missing: ["windowsapp"]

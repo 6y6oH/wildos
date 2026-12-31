@@ -1211,10 +1211,6 @@
             <translation>Если кто-то вынет только накопитель, ваши файлы останутся под защитой. Пароль диска и ключ восстановления продолжат работать.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Ваш ПИН-код запуска перестанет действовать, потому что чипу он не понадобится.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Со следующего запуска диск будет открываться сам</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Сначала задайте пароль для каждой учётной записи на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Ваш ПИН-код запуска перестанет действовать, потому что чипу он не понадобится. Введите ниже пароль диска, а не ПИН-код.</translation>
         </message>
     </context>
     <context>

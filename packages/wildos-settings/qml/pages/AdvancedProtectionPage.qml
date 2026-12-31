@@ -423,7 +423,7 @@ PageScroll {
             title: qsTr("Open the disk without a password?")
             text: [qsTr("This is weaker than a password or PIN. You won't be asked for anything when the PC starts, so anyone who has it gets as far as the sign-in screen with the disk already unlocked. An advanced hacker may be able to get past that."),
                 qsTr("If someone takes only the drive out, your files are still protected. Your disk password and recovery key keep working.")]
-                .concat(hasPin ? [qsTr("Your start-up PIN stops working, because the chip won't need it.")] : []).join("\n\n")
+                .concat(hasPin ? [qsTr("Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.")] : []).join("\n\n")
             closePolicy: working ? T.Popup.NoAutoClose : T.Popup.CloseOnEscape
 
             function start() {

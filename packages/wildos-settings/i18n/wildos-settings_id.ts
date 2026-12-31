@@ -1211,10 +1211,6 @@
             <translation>Jika seseorang hanya mengambil drive-nya, berkas Anda tetap terlindungi. Kata sandi disk dan kunci pemulihan Anda tetap berfungsi.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>PIN startup Anda tidak berfungsi lagi, karena chip tidak akan memerlukannya.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Disk akan terbuka sendiri mulai startup berikutnya</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Beri kata sandi pada setiap akun di PC ini dahulu.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>PIN startup Anda tidak berfungsi lagi, karena chip tidak akan memerlukannya. Ketik kata sandi disk Anda di bawah, bukan PIN.</translation>
         </message>
     </context>
     <context>

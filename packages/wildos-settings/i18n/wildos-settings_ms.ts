@@ -1211,10 +1211,6 @@
             <translation>Jika seseorang hanya mengeluarkan pemacu, fail anda masih dilindungi. Kata laluan cakera dan kunci pemulihan anda terus berfungsi.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>PIN permulaan anda berhenti berfungsi, kerana cip tidak memerlukannya.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Cakera akan terbuka dengan sendirinya mulai permulaan seterusnya</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Berikan kata laluan kepada setiap akaun pada PC ini dahulu.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>PIN permulaan anda berhenti berfungsi, kerana cip tidak memerlukannya. Taip kata laluan cakera anda di bawah, bukan PIN.</translation>
         </message>
     </context>
     <context>

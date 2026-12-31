@@ -1211,10 +1211,6 @@
             <translation>누군가 드라이브만 빼 가면 파일은 여전히 보호됩니다. 디스크 암호와 복구 키도 계속 작동합니다.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>칩에 필요하지 않으므로 시작 PIN은 더 이상 작동하지 않습니다.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>다음 시작부터 디스크가 스스로 열립니다</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>먼저 이 PC의 모든 계정에 암호를 설정하세요.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>칩에 필요하지 않으므로 시작 PIN은 더 이상 작동하지 않습니다. 아래에 PIN이 아닌 디스크 암호를 입력하세요.</translation>
         </message>
     </context>
     <context>

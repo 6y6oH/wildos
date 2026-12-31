@@ -1211,10 +1211,6 @@
             <translation>ドライブだけが持ち出された場合、ファイルは引き続き保護されます。ディスク パスワードと回復キーもそのまま使えます。</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>チップが必要としないため、起動 PIN は使えなくなります。</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>次回の起動からディスクは自動で開きます</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>先に、この PC のすべてのアカウントにパスワードを設定してください。</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>チップが必要としないため、起動 PIN は使えなくなります。下には PIN ではなく、ディスクのパスワードを入力してください。</translation>
         </message>
     </context>
     <context>

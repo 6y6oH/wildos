@@ -1211,10 +1211,6 @@
             <translation>Nếu ai đó chỉ tháo lấy ổ đĩa, tệp của bạn vẫn được bảo vệ. Mật khẩu ổ đĩa và khóa khôi phục của bạn vẫn dùng được.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Mã PIN khởi động của bạn sẽ không còn tác dụng, vì chip không cần đến nó.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Ổ đĩa sẽ tự mở từ lần khởi động tiếp theo</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Trước tiên hãy đặt mật khẩu cho mọi tài khoản trên PC này.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Mã PIN khởi động của bạn sẽ không còn tác dụng, vì chip không cần đến nó. Hãy nhập mật khẩu ổ đĩa của bạn vào bên dưới, không phải mã PIN.</translation>
         </message>
     </context>
     <context>

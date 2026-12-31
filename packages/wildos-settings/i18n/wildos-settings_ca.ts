@@ -1211,10 +1211,6 @@
             <translation>Si algú s'emporta només la unitat, els teus fitxers continuen protegits. La contrasenya del disc i la clau de recuperació continuen funcionant.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>El PIN d'inici deixa de funcionar, perquè el xip no el necessitarà.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>El disc s'obrirà tot sol a partir del pròxim inici</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Primer poseu una contrasenya a tots els comptes d'aquest PC.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>El PIN d'inici deixa de funcionar, perquè el xip no el necessitarà. Escriviu a sota la contrasenya del disc, no el PIN.</translation>
         </message>
     </context>
     <context>

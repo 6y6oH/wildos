@@ -1211,10 +1211,6 @@
             <translation>Ако някой вземе само устройството с диска, файловете ви остават защитени. Паролата за диска и ключът за възстановяване продължават да работят.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>ПИН кодът ви за стартиране спира да работи, защото чипът няма да се нуждае от него.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>От следващото стартиране дискът се отключва сам</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Първо задайте парола за всеки акаунт на този компютър.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>ПИН кодът ви за стартиране спира да работи, защото чипът няма да се нуждае от него. Въведете по-долу паролата за диска, а не ПИН кода.</translation>
         </message>
     </context>
     <context>

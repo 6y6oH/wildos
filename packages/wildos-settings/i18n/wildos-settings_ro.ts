@@ -1211,10 +1211,6 @@
             <translation>Dacă cineva scoate doar unitatea, fișierele dvs. sunt în continuare protejate. Parola discului și cheia de recuperare funcționează în continuare.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>PIN-ul de pornire nu va mai funcționa, deoarece cipul nu va avea nevoie de el.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Discul se deschide singur începând de la următoarea pornire</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Setați mai întâi o parolă pentru fiecare cont de pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>PIN-ul de pornire nu va mai funcționa, deoarece cipul nu va avea nevoie de el. Introduceți mai jos parola discului, nu PIN-ul.</translation>
         </message>
     </context>
     <context>

@@ -1211,10 +1211,6 @@
             <translation>Якщо хтось вийме лише накопичувач, ваші файли залишаться захищеними. Пароль диска та ключ відновлення й далі працюватимуть.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Ваш PIN-код запуску перестане діяти, бо мікросхемі він не потрібен.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>З наступного запуску диск відкриватиметься сам</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Спочатку задайте пароль для кожного облікового запису на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Ваш PIN-код запуску перестане діяти, бо мікросхемі він не потрібен. Введіть нижче пароль диска, а не PIN-код.</translation>
         </message>
     </context>
     <context>

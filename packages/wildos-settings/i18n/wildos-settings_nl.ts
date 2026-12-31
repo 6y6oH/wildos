@@ -1211,10 +1211,6 @@
             <translation>Als iemand alleen de schijf eruit haalt, zijn je bestanden nog steeds beschermd. Je schijfwachtwoord en herstelsleutel blijven werken.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Je opstartpincode werkt niet meer, omdat de chip die niet nodig heeft.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>De schijf opent vanzelf vanaf de volgende start</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Geef eerst elk account op deze pc een wachtwoord.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Je opstartpincode werkt niet meer, omdat de chip die niet nodig heeft. Typ hieronder je schijfwachtwoord, niet de pincode.</translation>
         </message>
     </context>
     <context>

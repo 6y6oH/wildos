@@ -1211,10 +1211,6 @@
             <translation>अगर कोई सिर्फ़ ड्राइव निकालकर ले जाए, तो भी आपकी फ़ाइलें सुरक्षित रहती हैं। आपका डिस्क पासवर्ड और रिकवरी कुंजी काम करते रहते हैं।</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>आपका स्टार्टअप PIN काम करना बंद कर देगा, क्योंकि चिप को इसकी ज़रूरत नहीं होगी।</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>अगली बार शुरू होने से डिस्क अपने आप खुलेगी</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>पहले इस PC के हर खाते के लिए पासवर्ड सेट करें।</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>आपका स्टार्टअप PIN काम करना बंद कर देगा, क्योंकि चिप को इसकी ज़रूरत नहीं होगी। नीचे अपना डिस्क पासवर्ड लिखें, PIN नहीं।</translation>
         </message>
     </context>
     <context>

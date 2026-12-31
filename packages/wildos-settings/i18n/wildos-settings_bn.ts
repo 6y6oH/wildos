@@ -1211,10 +1211,6 @@
             <translation>কেউ শুধু ড্রাইভটি খুলে নিয়ে গেলে আপনার ফাইল তখনও সুরক্ষিত থাকে। আপনার ডিস্কের পাসওয়ার্ড ও রিকভারি কী আগের মতোই কাজ করে।</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>আপনার স্টার্ট-আপ পিন আর কাজ করবে না, কারণ চিপের আর এটি লাগবে না।</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>পরের বার চালু হওয়া থেকে ডিস্ক নিজে থেকেই খুলবে</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>আগে এই পিসির প্রতিটি অ্যাকাউন্টে একটি পাসওয়ার্ড দিন।</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>আপনার স্টার্ট-আপ পিন আর কাজ করবে না, কারণ চিপের আর এটি লাগবে না। নিচে আপনার ডিস্ক পাসওয়ার্ড লিখুন, পিন নয়।</translation>
         </message>
     </context>
     <context>

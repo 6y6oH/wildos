@@ -3,11 +3,14 @@ pragma Singleton
 import QtQuick
 import WildOS.Settings
 import "Pages.js" as PageList
+import "PageOptions.js" as PageOptions
 
 // The pages listed in Pages.js, for the QML of Settings, and which of them
 // this computer has.
 QtObject {
     id: pages
+
+    Component.onCompleted: PageList.useOptions(PageOptions.all)
 
     readonly property var navigation: PageList.navigation
     readonly property var all: PageList.all

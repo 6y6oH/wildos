@@ -36,6 +36,27 @@ TestCase {
         compare(ids(data.tag)[0], data.page);
     }
 
+    // Settings by their own names, which no keyword list has in full (#875).
+    function test_options() {
+        PageList.useOptions({
+            taskbar: { context: "TaskbarPage", names: ["Show the input indicator", "Show seconds in the clock"] },
+            datetime: { context: "DateTimePage", names: ["Show seconds in the clock"] },
+            fonts: { context: "FontsPage", names: ["Add fonts"] },
+            home: { context: "HomePage", names: ["Sleep"] }
+        });
+        compare(ids("show the input indicator"), ["taskbar"]);
+        compare(ids("show the input "), ["taskbar"]);
+        verify(PageList.match("show the input indicator", () => true).pages[0].exact);
+        verify(!PageList.match("show the input", () => true).pages[0].exact);
+        verify(ids("show seconds in the clock").slice(0, 2).includes("datetime"));
+        compare(ids("add font")[0], "fonts");
+        compare(ids("sleep")[0], "power");
+        compare(ids("keyboard")[0], "keyboard");
+        compare(ids("invoice march"), []);
+        PageList.useOptions({});
+        verify(!ids("show the input indicator").includes("taskbar"));
+    }
+
     function test_everyAlphabet() {
         compare(PageList.fold("Écran, Wi-Fi"), "ecran wi fi");
         compare(PageList.fold("Панель задач"), "панель задач");

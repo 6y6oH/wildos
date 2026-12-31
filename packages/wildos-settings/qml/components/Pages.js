@@ -629,6 +629,55 @@ function searchIndex() {
     return pageIndex;
 }
 
+// The names of the settings on each page, read from the pages when Settings
+// is built (tools/page-options.py): { page: { context, names } }.
+let pageOptions = {};
+let optionIndex = null;
+function useOptions(list) {
+    if (pageOptions !== list) {
+        pageOptions = list;
+        optionIndex = null;
+    }
+}
+
+function searchOptions() {
+    if (!optionIndex) {
+        optionIndex = [];
+        for (const id in pageOptions) {
+            for (const name of pageOptions[id].names) {
+                const shownName = qsTranslate(pageOptions[id].context, name);
+                for (const text of shownName === name ? [name] : [name, shownName]) {
+                    optionIndex.push({
+                        id: id,
+                        words: searchWords(text, true),
+                        canonical: queryTokens(text).map(canonical).join(" ")
+                    });
+                }
+            }
+        }
+    }
+    return optionIndex;
+}
+
+// The pages with a setting that has every one of these words in its name,
+// those named exactly so first and then the shortest names. A lone word has
+// to be most of one, or half the pages would answer to "sho".
+function pagesByOption(tokens, queryForms, exists) {
+    const wanted = tokens.map(canonical).join(" ");
+    const found = {};
+    for (const option of searchOptions()) {
+        if (!exists(option.id) || !queryForms.every(q => matchLevel(q, option.words, tokens.length > 1 ? 2 : 4) > 0)) {
+            continue;
+        }
+        const exact = option.canonical === wanted;
+        const rank = exact ? 0 : option.canonical.length;
+        if (!found[option.id] || rank < found[option.id].rank) {
+            found[option.id] = { id: option.id, rank: rank, exact: exact };
+        }
+    }
+    return Object.values(found).sort((a, b) => a.rank - b.rank);
+}
+
 // At most one letter wrong, missing, extra or swapped with its
 // neighbour: "bluetoth", "keybaord", "prnter".
 function nearly(a, b) {
@@ -711,7 +760,7 @@ function wordScore(queryForms, entry, withParents, wholeWord, slips) {
 // page has them all, the pages that have the most come back with
 // `partial` set. exists says whether this computer has a page. A page is
 // `titled` when every word is in its title and `exact` when they are all of
-// it; `slip` marks one found only by putting a typing slip right.
+// it, or all of the name of a setting on it; `slip` marks one found only by putting a typing slip right.
 function match(text, exists) {
     // Looking for typing slips is most of the work, and they only count
     // when nothing was spelt right.
@@ -805,7 +854,24 @@ function matchPages(text, exists, slips) {
         best = best.filter(r => !r.slip);
     }
     best.sort((a, b) => b.score - a.score || a.depth - b.depth || a.title.localeCompare(b.title));
-    return { pages: best.slice(0, 12), partial: partial };
+    return withOptions(best, partial, slips ? [] : pagesByOption(tokens, queryForms, exists), tokens.length);
+}
+
+// Puts the pages found by a setting's name among those found by their own
+// words. They stand in where no page had every word; otherwise a setting
+// typed out in full leads, unless a page has that very name, and the rest
+// follow the pages.
+function withOptions(best, partial, options, typed) {
+    const entry = o => Object.assign({ id: o.id, score: 0, matched: typed, slip: false, titled: false, title: shown()[o.id].title },
+        best.find(r => r.id === o.id && !partial), { exact: o.exact && typed > 1 });
+    if (options.length > 0 && (partial || best.length === 0)) {
+        return { pages: options.slice(0, 6).map(entry), partial: false };
+    }
+    const named = best.some(r => r.exact);
+    const first = typed > 1 && !named ? options.filter(o => o.exact).map(entry) : [];
+    const last = options.filter(o => typed > 1 || o.exact).map(entry).map(r => Object.assign(r, { exact: r.exact && !named }));
+    const pages = first.concat(best).concat(last);
+    return { pages: pages.filter((r, i) => pages.findIndex(o => o.id === r.id) === i).slice(0, 12), partial: partial };
 }
 
 // The words of a query that say something, as find() reads them.

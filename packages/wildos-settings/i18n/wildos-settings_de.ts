@@ -1211,10 +1211,6 @@
             <translation>Wenn jemand nur das Laufwerk ausbaut, sind Ihre Dateien weiterhin geschützt. Ihr Datenträgerkennwort und Ihr Wiederherstellungsschlüssel funktionieren weiterhin.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Ihre Start-PIN funktioniert dann nicht mehr, weil der Chip sie nicht braucht.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Ab dem nächsten Start öffnet sich die Festplatte von selbst</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Geben Sie zuerst jedem Konto auf diesem PC ein Kennwort.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Ihre Start-PIN funktioniert dann nicht mehr, weil der Chip sie nicht braucht. Geben Sie unten Ihr Festplattenkennwort ein, nicht die PIN.</translation>
         </message>
     </context>
     <context>

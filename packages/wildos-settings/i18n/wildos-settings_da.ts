@@ -1211,10 +1211,6 @@
             <translation>Hvis nogen kun tager drevet ud, er dine filer stadig beskyttet. Din diskadgangskode og gendannelsesnøgle virker fortsat.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Din PIN-kode til opstart holder op med at virke, fordi chippen ikke får brug for den.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Disken åbner af sig selv fra næste opstart</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Giv først alle konti på denne pc en adgangskode.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Din PIN-kode til opstart holder op med at virke, fordi chippen ikke får brug for den. Skriv din diskadgangskode nedenfor, ikke PIN-koden.</translation>
         </message>
     </context>
     <context>

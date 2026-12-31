@@ -1211,10 +1211,6 @@
             <translation>Jei kas nors išima tik diską, jūsų failai lieka apsaugoti. Disko slaptažodis ir atkūrimo raktas toliau veikia.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Jūsų paleidimo PIN kodas nustos veikti, nes lustui jo nereikės.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Nuo kito paleidimo diskas atsidarys pats</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Pirmiausia nustatykite slaptažodį kiekvienai šio kompiuterio paskyrai.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Jūsų paleidimo PIN kodas nustos veikti, nes lustui jo nereikės. Žemiau įveskite disko slaptažodį, o ne PIN kodą.</translation>
         </message>
     </context>
     <context>

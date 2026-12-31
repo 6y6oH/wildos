@@ -1211,10 +1211,6 @@
             <translation>Si quelqu'un retire seulement le disque, vos fichiers restent protégés. Le mot de passe du disque et la clé de récupération fonctionnent toujours.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Votre code PIN de démarrage cesse de fonctionner, car la puce n'en aura pas besoin.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Le disque s'ouvrira tout seul à partir du prochain démarrage</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Attribuez d'abord un mot de passe à chaque compte de ce PC.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Votre code PIN de démarrage cesse de fonctionner, car la puce n'en aura pas besoin. Saisissez ci-dessous le mot de passe de votre disque, pas le code PIN.</translation>
         </message>
     </context>
     <context>

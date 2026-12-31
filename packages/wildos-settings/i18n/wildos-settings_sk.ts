@@ -1211,10 +1211,6 @@
             <translation>Ak niekto vyberie iba samotný disk, vaše súbory sú stále chránené. Heslo disku a obnovovací kľúč budú fungovať naďalej.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Váš PIN pri spustení prestane fungovať, pretože čip ho nebude potrebovať.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Od ďalšieho spustenia sa disk otvorí sám</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Najprv nastavte heslo každému účtu v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Váš PIN pri spustení prestane fungovať, pretože čip ho nebude potrebovať. Nižšie zadajte heslo disku, nie PIN.</translation>
         </message>
     </context>
     <context>

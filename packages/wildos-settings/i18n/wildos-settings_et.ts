@@ -1211,10 +1211,6 @@
             <translation>Kui keegi võtab ainult ketta välja, on sinu failid endiselt kaitstud. Sinu kettaparool ja taastevõti töötavad edasi.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Sinu käivitus-PIN lakkab töötamast, sest kiip ei vaja seda.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Alates järgmisest käivitusest avaneb ketas ise</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Määra esmalt igale selle arvuti kontole parool.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Sinu käivitus-PIN lakkab töötamast, sest kiip ei vaja seda. Sisesta allpool oma kettaparool, mitte PIN.</translation>
         </message>
     </context>
     <context>

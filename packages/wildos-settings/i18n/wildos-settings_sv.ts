@@ -1211,10 +1211,6 @@
             <translation>Om någon bara tar ut enheten är dina filer fortfarande skyddade. Ditt disklösenord och din återställningsnyckel fortsätter att fungera.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Din PIN-kod vid start slutar att fungera, eftersom chippet inte behöver den.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Disken öppnas av sig själv från och med nästa start</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Ge först varje konto på den här datorn ett lösenord.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Din PIN-kod vid start slutar att fungera, eftersom chippet inte behöver den. Skriv ditt disklösenord nedan, inte PIN-koden.</translation>
         </message>
     </context>
     <context>

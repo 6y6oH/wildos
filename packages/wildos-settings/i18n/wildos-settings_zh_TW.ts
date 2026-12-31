@@ -1211,10 +1211,6 @@
             <translation>如果有人只把硬碟拆走，您的檔案仍然受到保護。您的磁碟密碼和復原金鑰仍然有效。</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>您的開機 PIN 將失效，因為晶片不再需要它。</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>從下次啟動起，磁碟會自行解鎖</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>請先為這部電腦上的每個帳戶設定密碼。</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>您的開機 PIN 將失效，因為晶片不再需要它。請在下方輸入磁碟密碼，而不是 PIN。</translation>
         </message>
     </context>
     <context>

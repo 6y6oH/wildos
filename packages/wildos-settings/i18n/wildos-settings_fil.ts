@@ -1211,10 +1211,6 @@
             <translation>Kung drive lang ang kukunin ng isang tao, protektado pa rin ang mga file mo. Gagana pa rin ang password ng disk mo at recovery key.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Hindi na gagana ang PIN mo sa start-up, dahil hindi na ito kakailanganin ng chip.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Kusang magbubukas ang disk simula sa susunod na start</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Lagyan muna ng password ang bawat account sa PC na ito.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Hindi na gagana ang PIN mo sa start-up, dahil hindi na ito kakailanganin ng chip. I-type sa ibaba ang password ng disk mo, hindi ang PIN.</translation>
         </message>
     </context>
     <context>

@@ -48,9 +48,18 @@ set_source_files_properties(qml/protect/ProtectSetup.qml PROPERTIES QT_QML_SINGL
 
 set_source_files_properties(qml/components/Pages.js PROPERTIES QT_QML_SKIP_QMLDIR_ENTRY TRUE)
 
+# The names of the settings on every page, for the search.
+set(PAGE_OPTIONS ${CMAKE_CURRENT_BINARY_DIR}/PageOptions.js)
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+execute_process(COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/tools/page-options.py
+    ${CMAKE_CURRENT_SOURCE_DIR}/qml ${PAGE_OPTIONS} COMMAND_ERROR_IS_FATAL ANY)
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${QML_SOURCES} qml/components/Pages.js tools/page-options.py)
+set_source_files_properties(${PAGE_OPTIONS} PROPERTIES QT_QML_SKIP_QMLDIR_ENTRY TRUE
+    QT_RESOURCE_ALIAS qml/components/PageOptions.js)
+
 qt_add_qml_module(wildos-settings
     URI WildOS.Settings
-    QML_FILES ${QML_SOURCES} qml/components/Pages.js
+    QML_FILES ${QML_SOURCES} qml/components/Pages.js ${PAGE_OPTIONS}
     SOURCES
         src/kcmhost.cpp src/kcmhost.h
         src/system.cpp src/system.h
@@ -243,7 +252,7 @@ endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 # Start searches the pages of Settings with these.
-install(FILES data/search/PageSearch.qml qml/components/Pages.js DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/settings)
+install(FILES data/search/PageSearch.qml qml/components/Pages.js ${PAGE_OPTIONS} DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/settings)
 install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 # The helpers are looked up by these exact paths (polkit pins the update
 # helper to it), so they do not follow the distribution's libexec layout.

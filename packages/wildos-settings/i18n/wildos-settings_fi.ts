@@ -1211,10 +1211,6 @@
             <translation>Jos joku ottaa vain aseman, tiedostosi ovat yhä suojassa. Levyn salasana ja palautusavain toimivat edelleen.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Käynnistyksen PIN-koodisi lakkaa toimimasta, koska siru ei tarvitse sitä.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Levy avautuu itsestään seuraavasta käynnistyksestä alkaen</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Aseta ensin salasana jokaiselle tämän tietokoneen tilille.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Käynnistyksen PIN-koodisi lakkaa toimimasta, koska siru ei tarvitse sitä. Kirjoita alle levysi salasana, ei PIN-koodia.</translation>
         </message>
     </context>
     <context>

@@ -1211,10 +1211,6 @@
             <translation>Ja kāds paņem tikai disku, jūsu faili joprojām ir aizsargāti. Diska parole un atkopšanas atslēga joprojām darbojas.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Jūsu startēšanas PIN vairs nedarbosies, jo mikroshēmai tas nebūs vajadzīgs.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>No nākamās startēšanas disks atvērsies pats</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Vispirms iestatiet paroli katram šī datora kontam.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Jūsu startēšanas PIN vairs nedarbosies, jo mikroshēmai tas nebūs vajadzīgs. Zemāk ierakstiet diska paroli, nevis PIN.</translation>
         </message>
     </context>
     <context>

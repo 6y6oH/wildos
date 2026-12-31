@@ -1211,10 +1211,6 @@
             <translation>कोणी फक्त ड्राइव्ह काढून नेली, तरी तुमच्या फाइल्स सुरक्षित राहतात. तुमचा डिस्क पासवर्ड आणि रिकव्हरी की काम करत राहतात.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>तुमचा स्टार्टअप पिन काम करणे बंद होईल, कारण चिपला त्याची गरज लागणार नाही.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>पुढील सुरुवातीपासून डिस्क आपोआप उघडेल</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>आधी या PC वरील प्रत्येक खात्याला पासवर्ड द्या.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>तुमचा स्टार्टअप पिन काम करणे बंद होईल, कारण चिपला त्याची गरज लागणार नाही. खाली तुमचा डिस्क पासवर्ड टाइप करा, पिन नाही.</translation>
         </message>
     </context>
     <context>

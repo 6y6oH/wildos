@@ -2,6 +2,10 @@ wildos-settings (0.1.392) trixie; urgency=medium
 
   * App permissions shows an app as off under Location until it has been
     allowed.
+  * Search finds every setting by its own name. The names are read from the
+    pages when Settings is built (#875).
+  * Opening the disk without a password says to type the disk password, not
+    the start-up PIN.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:35:06 +0000
 

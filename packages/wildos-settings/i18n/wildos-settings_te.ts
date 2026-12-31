@@ -1211,10 +1211,6 @@
             <translation>ఎవరైనా డ్రైవ్‌ను మాత్రమే తీసుకెళ్తే, మీ ఫైల్‌లు ఇంకా రక్షించబడే ఉంటాయి. మీ డిస్క్ పాస్‌వర్డ్ మరియు రికవరీ కీ పని చేస్తూనే ఉంటాయి.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>చిప్‌కు అవసరం ఉండదు కాబట్టి, మీ ప్రారంభ పిన్ పని చేయడం ఆగిపోతుంది.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>తదుపరి ప్రారంభం నుండి డిస్క్ స్వయంగా తెరుచుకుంటుంది</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>ముందుగా ఈ PCలోని ప్రతి ఖాతాకు పాస్‌వర్డ్ పెట్టండి.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>చిప్‌కు అవసరం ఉండదు కాబట్టి, మీ ప్రారంభ పిన్ పని చేయడం ఆగిపోతుంది. కింద మీ డిస్క్ పాస్‌వర్డ్ టైప్ చేయండి, పిన్ కాదు.</translation>
         </message>
     </context>
     <context>

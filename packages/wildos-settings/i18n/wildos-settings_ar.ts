@@ -1211,10 +1211,6 @@
             <translation>إذا أخذ شخص ما محرك الأقراص وحده، تظل ملفاتك محمية. وتظل كلمة مرور القرص ومفتاح الاسترداد يعملان.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>يتوقف رمز PIN لبدء التشغيل عن العمل، لأن الشريحة لن تحتاج إليه.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>يُفتح القرص من تلقاء نفسه بدءًا من التشغيل التالي</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>عيّن كلمة مرور لكل حساب على هذا الكمبيوتر أولًا.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>يتوقف رمز PIN لبدء التشغيل عن العمل، لأن الشريحة لن تحتاج إليه. اكتب كلمة مرور القرص أدناه، وليس رمز PIN.</translation>
         </message>
     </context>
     <context>

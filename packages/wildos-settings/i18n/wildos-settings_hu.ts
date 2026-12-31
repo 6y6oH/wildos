@@ -1211,10 +1211,6 @@
             <translation>Ha valaki csak a meghajtót veszi ki, a fájljai továbbra is védettek. A lemezjelszó és a helyreállítási kulcs továbbra is működik.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Az indítási PIN-kódja nem fog többé működni, mert a chipnek nem lesz rá szüksége.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>A következő indítástól a lemez magától megnyílik</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Előbb adjon jelszót a számítógép minden fiókjának.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Az indítási PIN-kódja nem fog többé működni, mert a chipnek nem lesz rá szüksége. Alább a lemezjelszavát írja be, ne a PIN-kódot.</translation>
         </message>
     </context>
     <context>

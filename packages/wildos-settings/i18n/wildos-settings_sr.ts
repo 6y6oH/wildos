@@ -1211,10 +1211,6 @@
             <translation>Ако неко извади само диск, ваше датотеке су и даље заштићене. Лозинка диска и кључ за опоравак и даље раде.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Ваш PIN за покретање престаје да ради, јер чипу неће бити потребан.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Од следећег покретања диск се отвара сам</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Прво поставите лозинку за сваки налог на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Ваш PIN за покретање престаје да ради, јер чипу неће бити потребан. Испод унесите лозинку диска, а не PIN.</translation>
         </message>
     </context>
     <context>

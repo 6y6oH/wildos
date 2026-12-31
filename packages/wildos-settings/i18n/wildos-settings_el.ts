@@ -1211,10 +1211,6 @@
             <translation>Αν κάποιος πάρει μόνο τη μονάδα δίσκου, τα αρχεία σας παραμένουν προστατευμένα. Ο κωδικός του δίσκου και το κλειδί ανάκτησης συνεχίζουν να λειτουργούν.</translation>
         </message>
         <message>
-            <source>Your start-up PIN stops working, because the chip won't need it.</source>
-            <translation>Το PIN εκκίνησης παύει να λειτουργεί, επειδή το τσιπ δεν θα το χρειάζεται.</translation>
-        </message>
-        <message>
             <source>The disk opens by itself from the next start</source>
             <translation>Από την επόμενη εκκίνηση ο δίσκος ανοίγει από μόνος του</translation>
         </message>
@@ -1253,6 +1249,10 @@
         <message>
             <source>Give every account on this PC a password first.</source>
             <translation>Ορίστε πρώτα κωδικό πρόσβασης σε κάθε λογαριασμό αυτού του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Your start-up PIN stops working, because the chip won't need it. Type your disk password below, not the PIN.</source>
+            <translation>Το PIN εκκίνησης παύει να λειτουργεί, επειδή το τσιπ δεν θα το χρειάζεται. Πληκτρολογήστε παρακάτω τον κωδικό πρόσβασης του δίσκου σας, όχι το PIN.</translation>
         </message>
     </context>
     <context>
