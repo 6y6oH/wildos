@@ -15,6 +15,9 @@ import WildOS.UI as UI
 UI.AppWindow {
     id: window
 
+    // F1 belongs to the PC on the other end.
+    helpKey: false
+
     property var desktop
     property rect sourceRect: Qt.rect(0, 0, 0, 0)
     // The screen it opens full screen on (its connector name). Afterwards
