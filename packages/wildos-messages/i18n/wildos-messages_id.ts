@@ -1090,10 +1090,6 @@
             <translation>Obrolan Anda sudah di sini. Gambar lama datang dari ponsel saat Anda melihatnya.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Halaman milik WhatsApp sendiri, disesuaikan dengan Pesan. Anda masuk dengan ponsel, cukup sekali.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Biarkan WhatsApp tetap berjalan</translation>
         </message>
@@ -1377,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>Pesan baru</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Aplikasi Pesan tidak dibuat oleh WhatsApp, dan WhatsApp dapat membatasi akun yang dipakai di aplikasi yang bukan buatannya.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 sedang tidak berfungsi</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Coba lagi setelah pembaruan berikutnya.</translation>
         </message>
     </context>
 </TS>

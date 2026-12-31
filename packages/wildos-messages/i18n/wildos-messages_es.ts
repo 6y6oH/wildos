@@ -1094,10 +1094,6 @@
             <translation>Tus chats ya están aquí. Las imágenes más antiguas llegan de tu teléfono cuando las miras.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>La página del propio WhatsApp, adaptada a Mensajes. Inicias sesión con tu teléfono, una sola vez.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Mantener WhatsApp en marcha</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Mensaje nuevo</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Mensajes no es un producto de WhatsApp, que puede limitar las cuentas que se usan en aplicaciones que no son suyas.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 no funciona en este momento</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Inténtalo de nuevo después de la próxima actualización.</translation>
         </message>
     </context>
 </TS>

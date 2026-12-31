@@ -1110,10 +1110,6 @@
             <translation>محادثاتك هنا. تأتي الصور الأقدم من هاتفك عندما تشاهدها.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>صفحة WhatsApp نفسها، مهيأة لتناسب تطبيق الرسائل. تسجّل الدخول بهاتفك مرة واحدة فقط.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>إبقاء WhatsApp قيد التشغيل</translation>
         </message>
@@ -1397,6 +1393,18 @@
         <message>
             <source>New message</source>
             <translation>رسالة جديدة</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>تطبيق الرسائل ليس من إنتاج WhatsApp، وقد يفرض WhatsApp قيودًا على الحسابات المستخدمة في تطبيقات ليست من إنتاجه.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 لا يعمل حاليًا</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>حاول مرة أخرى بعد التحديث التالي.</translation>
         </message>
     </context>
 </TS>

@@ -1090,10 +1090,6 @@
             <translation>您的聊天已在這裡。檢視較早的圖片時，會從您的手機傳來。</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp 自己的網頁，已配合「訊息」調整。只需用手機登入一次。</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>讓 WhatsApp 保持執行</translation>
         </message>
@@ -1377,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>新訊息</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>「訊息」不是由 WhatsApp 開發的，WhatsApp 可能會限制在非其開發的應用程式中使用的帳號。</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 目前無法使用</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>請在下次更新後再試一次。</translation>
         </message>
     </context>
 </TS>

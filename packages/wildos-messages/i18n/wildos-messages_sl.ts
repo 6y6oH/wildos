@@ -1102,10 +1102,6 @@
             <translation>Vaši klepeti so tukaj. Starejše slike pridejo iz telefona, ko jih gledate.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Lastna stran WhatsAppa, prilagojena aplikaciji Sporočila. Prijavite se s telefonom, samo enkrat.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Naj WhatsApp ostane zagnan</translation>
         </message>
@@ -1389,6 +1385,18 @@
         <message>
             <source>New message</source>
             <translation>Novo sporočilo</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Aplikacije Sporočila ni izdelal WhatsApp, ki lahko omeji račune, uporabljene v aplikacijah, ki jih ni izdelal sam.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 trenutno ne deluje</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Poskusite znova po naslednji posodobitvi.</translation>
         </message>
     </context>
 </TS>

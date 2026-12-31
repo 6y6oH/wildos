@@ -1094,10 +1094,6 @@
             <translation>Dina chattar är här. Äldre bilder kommer från telefonen när du tittar på dem.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApps egen sida, anpassad till Meddelanden. Du loggar in med telefonen, en gång.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Låt WhatsApp vara igång</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Nytt meddelande</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Meddelanden är inte gjord av WhatsApp, som kan begränsa konton som används i appar de inte har gjort.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 fungerar inte just nu</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Försök igen efter nästa uppdatering.</translation>
         </message>
     </context>
 </TS>

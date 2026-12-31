@@ -1098,10 +1098,6 @@
             <translation>Jūsu tērzēšanas ir šeit. Vecāki attēli pienāk no tālruņa, kad tos skatāt.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Paša WhatsApp lapa, pielāgota lietotnei Ziņojumi. Pierakstāties ar tālruni, vienu reizi.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Turēt WhatsApp palaistu</translation>
         </message>
@@ -1385,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Jauns ziņojums</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Lietotni Ziņojumi nav veidojis WhatsApp, un tas var ierobežot kontus, kurus izmanto ne tā veidotās lietotnēs.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 pašlaik nedarbojas</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Mēģiniet vēlreiz pēc nākamā atjauninājuma.</translation>
         </message>
     </context>
 </TS>

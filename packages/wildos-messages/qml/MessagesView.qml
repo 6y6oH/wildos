@@ -67,6 +67,12 @@ Item {
     // From its tab, or from its row in Settings, where Back then goes.
     property bool fromSettings: false
     function setUp(service: string, settings: bool): void {
+        // Its page does the signing in.
+        if (service === "whatsapp" && !WhatsApp.connected) {
+            Phone.connectService(service);
+            openWeb();
+            return;
+        }
         account.end();
         chat.keepDraft();
         details = false;
@@ -344,7 +350,6 @@ Item {
                         view.back();
                     }
                 }
-                onPageWanted: view.openWeb()
             }
             SettingsPane {
                 anchors.fill: parent

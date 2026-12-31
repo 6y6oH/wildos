@@ -1098,10 +1098,6 @@
             <translation>Vaše čety sú tu. Staršie obrázky prichádzajú z telefónu, keď si ich prezeráte.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Vlastná stránka WhatsAppu prispôsobená aplikácii Správy. Prihlásite sa telefónom, iba raz.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Nechať WhatsApp spustený</translation>
         </message>
@@ -1385,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Nová správa</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Aplikáciu Správy nevytvoril WhatsApp, ktorý môže obmedziť účty používané v aplikáciách, ktoré nevytvoril.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 momentálne nefunguje</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Skúste to znova po ďalšej aktualizácii.</translation>
         </message>
     </context>
 </TS>

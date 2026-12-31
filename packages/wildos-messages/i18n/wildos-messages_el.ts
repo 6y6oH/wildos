@@ -1094,10 +1094,6 @@
             <translation>Οι συνομιλίες σας είναι εδώ. Οι παλαιότερες εικόνες έρχονται από το τηλέφωνό σας καθώς τις βλέπετε.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Η σελίδα του ίδιου του WhatsApp, προσαρμοσμένη στα Μηνύματα. Συνδέεστε με το τηλέφωνό σας, μία μόνο φορά.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Να μένει το WhatsApp σε λειτουργία</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Νέο μήνυμα</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Τα Μηνύματα δεν είναι εφαρμογή του WhatsApp, το οποίο μπορεί να περιορίσει λογαριασμούς που χρησιμοποιούνται σε εφαρμογές που δεν είναι δικές του.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>Το %1 δεν λειτουργεί αυτήν τη στιγμή</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Δοκιμάστε ξανά μετά την επόμενη ενημέρωση.</translation>
         </message>
     </context>
 </TS>

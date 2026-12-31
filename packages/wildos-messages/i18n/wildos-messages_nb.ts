@@ -1094,10 +1094,6 @@
             <translation>Samtalene dine er her. Eldre bilder kommer fra telefonen når du ser på dem.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApps egen side, tilpasset Meldinger. Du logger på med telefonen, én gang.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>La WhatsApp kjøre hele tiden</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Ny melding</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Meldinger er ikke laget av WhatsApp, som kan begrense kontoer som brukes i apper de ikke har laget selv.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 fungerer ikke akkurat nå</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Prøv igjen etter neste oppdatering.</translation>
         </message>
     </context>
 </TS>

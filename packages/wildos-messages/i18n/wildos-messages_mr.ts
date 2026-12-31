@@ -1094,10 +1094,6 @@
             <translation>तुमच्या चॅट येथे आहेत. जुनी चित्रे तुम्ही पाहता तेव्हा तुमच्या फोनवरून येतात.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp चे स्वतःचे पेज, संदेश ॲपमध्ये बसवलेले. तुम्ही तुमच्या फोनने एकदाच साइन इन करता.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp सुरू ठेवा</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>नवीन संदेश</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>संदेश हे ॲप WhatsApp ने बनवलेले नाही. WhatsApp ने न बनवलेल्या ॲप्समध्ये वापरल्या जाणाऱ्या खात्यांवर ते मर्यादा घालू शकते.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 सध्या काम करत नाही</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>पुढील अपडेटनंतर पुन्हा प्रयत्न करा.</translation>
         </message>
     </context>
 </TS>

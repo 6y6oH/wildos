@@ -15,7 +15,7 @@ using namespace Qt::StringLiterals;
 
 namespace
 {
-const QString Page = u"/usr/share/wildos/messages/whatsapp/WhatsApp.qml"_s;
+const QString Page = u"/usr/share/wildos/messages/web/WhatsApp.qml"_s;
 const QString Server = u"org.freedesktop.Notifications"_s;
 const QString ServerPath = u"/org/freedesktop/Notifications"_s;
 
@@ -49,14 +49,9 @@ WhatsApp *WhatsApp::create(QQmlEngine *, QJSEngine *)
     return instance();
 }
 
-bool WhatsApp::installed()
-{
-    return QFile::exists(Page);
-}
-
 bool WhatsApp::connected() const
 {
-    return installed() && QSettings().value("whatsapp/connected"_L1, false).toBool();
+    return QSettings().value("whatsapp/connected"_L1, false).toBool();
 }
 
 void WhatsApp::setConnected(bool on)

@@ -24,7 +24,6 @@ Item {
     property bool fresh: false
 
     signal back()
-    signal pageWanted()
 
     function begin(which: string): void {
         service = which;
@@ -42,10 +41,6 @@ Item {
         service = "";
     }
     onStepChanged: {
-        if (web && step === "ready" && fresh && visible) {
-            pageWanted();
-            return;
-        }
         field.clear();
         if (["phone", "code", "password"].includes(step) && visible) {
             field.forceActiveFocus();
@@ -129,7 +124,7 @@ Item {
                 color: UI.Style.inkMuted
                 text: {
                     switch (pane.step) {
-                    case "get": return pane.web ? qsTr("WhatsApp's own page, fitted to Messages. You sign in with your phone, once.") : qsTr("Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.").arg(pane.title);
+                    case "get": return qsTr("Your %1 chats, beside your texts. They come straight from %1, so your phone does not have to be near.").arg(pane.title);
                     case "installing": return qsTr("Getting what it needs");
                     case "scan": return pane.telegram ? qsTr("In Telegram, open Settings, Devices, then Link Desktop Device.") : qsTr("In Signal, open Settings, Linked devices, then link a new device.");
                     case "phone": return qsTr("The one your %1 account has, with the country code.").arg(pane.title);

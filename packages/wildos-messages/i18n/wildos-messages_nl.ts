@@ -1094,10 +1094,6 @@
             <translation>Je chats zijn er. Oudere afbeeldingen komen van je telefoon als je ze bekijkt.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>De eigen pagina van WhatsApp, aangepast aan Berichten. Je meldt je één keer aan met je telefoon.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp actief houden</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Nieuw bericht</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Berichten is niet gemaakt door WhatsApp. WhatsApp kan accounts beperken die worden gebruikt in apps die het niet zelf heeft gemaakt.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 werkt op dit moment niet</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Probeer het opnieuw na de volgende update.</translation>
         </message>
     </context>
 </TS>

@@ -113,10 +113,7 @@ Phone::Phone(QObject *parent)
     });
     connect(m_installer, &Installer::changed, this, &Phone::installingChanged);
     connect(m_installer, &Installer::finished, this, [this](const QString &service, bool ok) {
-        if (ok && service == WebChats) {
-            WhatsApp::instance()->setConnected(true);
-            loadServices();
-        } else if (ok) {
+        if (ok) {
             when(ask(MessengerSource, u"Connect"_s, {service}, true), this, [this](QDBusPendingCall *) { loadServices(); });
         } else {
             Q_EMIT said(u"not-installed"_s);
@@ -238,7 +235,7 @@ void Phone::loadServices()
         }
         m_services = listOf(reply.value());
         const bool web = WhatsApp::instance()->connected();
-        m_services.append(QVariantMap{{u"id"_s, WebChats}, {u"title"_s, u"WhatsApp"_s}, {u"installed"_s, WhatsApp::installed()},
+        m_services.append(QVariantMap{{u"id"_s, WebChats}, {u"title"_s, u"WhatsApp"_s}, {u"installed"_s, true},
                                       {u"connected"_s, web}, {u"state"_s, web ? u"ready"_s : u"begin"_s}, {u"online"_s, true}, {u"web"_s, true}});
         if (m_open.contains(u':') && m_conversation.isEmpty()) {
             loadThread();
@@ -926,7 +923,7 @@ void Phone::connectService(const QString &service)
         if (one.value(u"id"_s) != service) {
             continue;
         }
-        if (service == WebChats && WhatsApp::installed()) {
+        if (service == WebChats) {
             WhatsApp::instance()->setConnected(true);
             loadServices();
         } else if (one.value(u"installed"_s).toBool()) {

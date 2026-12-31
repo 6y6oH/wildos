@@ -1094,10 +1094,6 @@
             <translation>మీ చాట్‌లు ఇక్కడ ఉన్నాయి. పాత చిత్రాలు మీరు చూసినప్పుడు మీ ఫోన్ నుండి వస్తాయి.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>సందేశాలు యాప్‌కు తగినట్లు అమర్చిన WhatsApp సొంత పేజీ. మీ ఫోన్‌తో ఒక్కసారి సైన్ ఇన్ చేస్తే చాలు.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsAppను నడుస్తూ ఉంచు</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>కొత్త సందేశం</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>సందేశాలు యాప్‌ను WhatsApp తయారు చేయలేదు. తాను తయారు చేయని యాప్‌లలో ఉపయోగించే ఖాతాలను WhatsApp పరిమితం చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 ప్రస్తుతం పనిచేయడం లేదు</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>తదుపరి నవీకరణ తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
 </TS>

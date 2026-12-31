@@ -2,6 +2,7 @@ wildos-messages (0.1.11) trixie; urgency=medium
 
   * Signal, Telegram and WhatsApp always have their tab. One that is not
     connected sets it up.
+  * WhatsApp comes with Messages: its tab opens its page straight away.
   * The panel stays open while a messenger is being installed. It closed when
     the password was asked for.
   * Installing a messenger asks for the password. It was refused at once.

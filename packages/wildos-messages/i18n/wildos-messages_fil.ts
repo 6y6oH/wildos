@@ -1094,10 +1094,6 @@
             <translation>Narito na ang mga chat mo. Dumarating ang mga mas lumang larawan mula sa telepono mo habang tinitingnan mo ang mga ito.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Ang sariling page ng WhatsApp, iniakma sa Mga Mensahe. Isang beses ka lang magsa-sign in gamit ang telepono mo.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Panatilihing tumatakbo ang WhatsApp</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>Bagong mensahe</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Hindi gawa ng WhatsApp ang Mga Mensahe. Puwedeng limitahan ng WhatsApp ang mga account na ginagamit sa mga app na hindi nito gawa.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>Hindi gumagana ang %1 ngayon</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Subukan ulit pagkatapos ng susunod na update.</translation>
         </message>
     </context>
 </TS>

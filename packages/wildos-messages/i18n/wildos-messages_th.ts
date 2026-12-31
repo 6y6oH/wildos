@@ -1090,10 +1090,6 @@
             <translation>แชทของคุณอยู่ที่นี่แล้ว รูปภาพเก่าจะมาจากโทรศัพท์เมื่อคุณดู</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>หน้าเว็บของ WhatsApp เองที่ปรับให้เข้ากับแอปข้อความ คุณลงชื่อเข้าใช้ด้วยโทรศัพท์เพียงครั้งเดียว</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>ให้ WhatsApp ทำงานอยู่ตลอด</translation>
         </message>
@@ -1377,6 +1373,18 @@
         <message>
             <source>New message</source>
             <translation>ข้อความใหม่</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>แอปข้อความไม่ได้สร้างโดย WhatsApp ซึ่งอาจจำกัดบัญชีที่ใช้ในแอปที่ WhatsApp ไม่ได้สร้าง</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 ใช้งานไม่ได้ในขณะนี้</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>ลองอีกครั้งหลังการอัปเดตครั้งถัดไป</translation>
         </message>
     </context>
 </TS>

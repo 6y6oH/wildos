@@ -1098,10 +1098,6 @@
             <translation>Twoje czaty są tutaj. Starsze zdjęcia przychodzą z telefonu, gdy je oglądasz.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Własna strona WhatsAppa, dopasowana do aplikacji Wiadomości. Logujesz się telefonem, tylko raz.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Nie wyłączaj WhatsAppa</translation>
         </message>
@@ -1385,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Nowa wiadomość</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Aplikacja Wiadomości nie jest dziełem twórców WhatsAppa. WhatsApp może ograniczać konta używane w aplikacjach, których sam nie stworzył.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 teraz nie działa</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Spróbuj ponownie po następnej aktualizacji.</translation>
         </message>
     </context>
 </TS>

@@ -36,6 +36,8 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtquick-dialogs,
  qml6-module-qtmultimedia,
+ qml6-module-qtwebengine,
+ qml6-module-qtwebengine-controlsdelegates,
  qml6-module-org-kde-prison,
  plasma-desktop-data,
  ffmpeg,

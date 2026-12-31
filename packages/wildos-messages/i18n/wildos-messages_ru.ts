@@ -1098,10 +1098,6 @@
             <translation>Ваши чаты здесь. Старые изображения приходят с телефона, когда вы их смотрите.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Собственная страница WhatsApp, встроенная в «Сообщения». Вы входите с помощью телефона, один раз.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>Не закрывать WhatsApp</translation>
         </message>
@@ -1385,6 +1381,18 @@
         <message>
             <source>New message</source>
             <translation>Новое сообщение</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Приложение «Сообщения» создано не WhatsApp, а WhatsApp может ограничивать аккаунты, которые используются в чужих приложениях.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 сейчас не работает</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>Повторите попытку после следующего обновления.</translation>
         </message>
     </context>
 </TS>

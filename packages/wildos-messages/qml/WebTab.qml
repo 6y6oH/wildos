@@ -31,11 +31,13 @@ FocusScope {
         onBack: tab.back()
     }
 
-    // Once, and after signing in: before that there are no chats to miss.
+    // What there is to know before signing in, and once after it, when there
+    // are chats to miss in All.
     Rectangle {
         id: note
+        readonly property bool before: tab.web?.stage === "sign-in"
         anchors.top: head.bottom
-        visible: !WhatsApp.noted && ["list", "chat"].includes(tab.web?.stage ?? "")
+        visible: before || !WhatsApp.noted && ["list", "chat"].includes(tab.web?.stage ?? "")
         width: parent.width
         height: visible ? said.height + 24 : 0
         color: UI.Style.surfaceRaised
@@ -46,14 +48,16 @@ FocusScope {
             width: parent.width - 28
             spacing: 10
             UI.Label {
-                width: parent.width - close.width - 10
+                width: note.before ? parent.width : parent.width - close.width - 10
                 anchors.verticalCenter: parent.verticalCenter
                 wrapMode: Text.Wrap
                 size: 13
-                text: qsTr("WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.")
+                text: note.before ? qsTr("Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.")
+                    : qsTr("WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.")
             }
             UI.Button {
                 id: close
+                visible: !note.before
                 size: "small"
                 text: qsTr("Got it")
                 onClicked: WhatsApp.noted = true
@@ -84,7 +88,8 @@ FocusScope {
                 allow: qsTr("Allow"),
                 refuse: qsTr("Don't allow"),
                 failed: qsTr("Could not open WhatsApp. Check your internet connection."),
-                again: qsTr("Try again")
+                again: qsTr("Try again"),
+                old: qsTr("%1 is not working right now").arg("WhatsApp") + "\n" + qsTr("Try again after the next update.")
             }
         })
         onLoaded: item.narrow = Qt.binding(() => tab.narrow)

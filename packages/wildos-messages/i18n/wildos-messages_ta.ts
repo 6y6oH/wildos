@@ -1094,10 +1094,6 @@
             <translation>உங்கள் உரையாடல்கள் இங்கே உள்ளன. பழைய படங்கள் நீங்கள் பார்க்கும்போது உங்கள் ஃபோனிலிருந்து வரும்.</translation>
         </message>
         <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>செய்திகள் பயன்பாட்டுக்கு ஏற்ப அமைக்கப்பட்ட WhatsApp இன் சொந்தப் பக்கம். உங்கள் ஃபோன் மூலம் ஒருமுறை மட்டும் உள்நுழைந்தால் போதும்.</translation>
-        </message>
-        <message>
             <source>Keep WhatsApp running</source>
             <translation>WhatsApp ஐ இயங்க விடு</translation>
         </message>
@@ -1381,6 +1377,18 @@
         <message>
             <source>New message</source>
             <translation>புதிய செய்தி</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>செய்திகள் பயன்பாடு WhatsApp உருவாக்கியது அல்ல. தான் உருவாக்காத பயன்பாடுகளில் பயன்படுத்தப்படும் கணக்குகளை WhatsApp கட்டுப்படுத்தக்கூடும்.</translation>
+        </message>
+        <message>
+            <source>%1 is not working right now</source>
+            <translation>%1 இப்போது வேலை செய்யவில்லை</translation>
+        </message>
+        <message>
+            <source>Try again after the next update.</source>
+            <translation>அடுத்த புதுப்பிப்புக்குப் பிறகு மீண்டும் முயலவும்.</translation>
         </message>
     </context>
 </TS>
