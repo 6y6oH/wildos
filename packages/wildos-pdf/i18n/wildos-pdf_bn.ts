@@ -179,6 +179,10 @@
             <translation>কপি করুন</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>গাঢ় পৃষ্ঠা</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>ডানে ঘোরান</translation>
         </message>

@@ -179,6 +179,10 @@
             <translation>Másolás</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Sötét oldalak</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Forgatás jobbra</translation>
         </message>

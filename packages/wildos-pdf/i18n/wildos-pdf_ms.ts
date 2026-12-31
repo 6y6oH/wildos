@@ -179,6 +179,10 @@
             <translation>Salin</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Halaman gelap</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Putar ke kanan</translation>
         </message>

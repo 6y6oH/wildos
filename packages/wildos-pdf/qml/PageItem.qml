@@ -16,6 +16,8 @@ Item {
     property real pointScale: 1
     readonly property int revision: PdfDocument.revisions[index] ?? 0
     readonly property string tool: app.tool
+    // Dark pages: only how the page is shown, never the file.
+    readonly property bool dark: app.darkPages
     // The sharp image is asked for again only once zooming has paused.
     property int sharpWidth: 0
     property var fields: []
@@ -27,10 +29,13 @@ Item {
 
     // Paper colours: these sit on the page itself, which is white in either
     // scheme, so they are the document's colours rather than the window's.
-    readonly property color paperFieldFill: "#eef3ff"
+    // On a dark page they are what the page's own colours turn into.
+    readonly property color paper: dark ? "#1e1e1e" : "#ffffff"
+    readonly property color paperFieldFill: dark ? "#262b36" : "#eef3ff"
     readonly property color paperFieldEdge: "#7f9ad8"
-    readonly property color paperInk: "#1f2633"
-    readonly property color penInk: "#1f2a6b"
+    readonly property color paperInk: dark ? "#d5dae4" : "#1f2633"
+    readonly property color textInk: dark ? "#e6e6e6" : "#000000"
+    readonly property color penInk: dark ? "#a6aee5" : "#1f2a6b"
 
     function norm(x, y) {
         return Qt.point(Math.max(0, Math.min(1, x / width)), Math.max(0, Math.min(1, y / height)));
@@ -39,7 +44,7 @@ Item {
         fields = tool === "fill" ? PdfDocument.formFields(index) : [];
     }
     function pageUrl(pixels) {
-        return "image://page/" + PdfDocument.generation + "/" + index + "/" + pixels + "/" + revision;
+        return "image://page/" + PdfDocument.generation + "/" + index + "/" + pixels + "/" + revision + (dark ? "/dark" : "");
     }
 
     onToolChanged: refreshFields()
@@ -88,7 +93,7 @@ Item {
 
     Rectangle {
         anchors.fill: parent
-        color: "#ffffff"
+        color: page.paper
     }
 
     // The thumbnail's picture, already drawn and cached, fills the page at
@@ -365,7 +370,7 @@ Item {
             width: Math.max(60, contentWidth + 2)
             font.family: "Liberation Sans"
             font.pixelSize: editor.fontPoints * page.pointScale
-            color: "#000000"
+            color: page.textInk
             selectionColor: UI.Style.textSelection
             // The dark mode selection is a solid deep accent, which wants white text.
             selectedTextColor: UI.Style.dark ? "#ffffff" : "#000000"

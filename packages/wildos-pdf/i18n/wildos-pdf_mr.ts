@@ -179,6 +179,10 @@
             <translation>कॉपी करा</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>गडद पृष्ठे</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>उजवीकडे फिरवा</translation>
         </message>

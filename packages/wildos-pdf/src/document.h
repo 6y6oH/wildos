@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QHash>
 #include <QImage>
 #include <QMutex>
 #include <QObject>
@@ -75,7 +76,8 @@ public:
 
     // For PageProvider, on a worker thread: the page drawn pixelWidth wide,
     // or a null image if the document has changed since it was asked for.
-    QImage render(int generation, int page, int pixelWidth);
+    // Dark is for the screen only, printing and saving never ask for it.
+    QImage render(int generation, int page, int pixelWidth, bool dark = false);
 
     // "" when it opened, "locked" when it needs a password, otherwise a
     // sentence saying why it could not be opened.
@@ -171,6 +173,9 @@ private:
 
     mutable QMutex m_lock;
     std::unique_ptr<Poppler::Document> m_doc;
+    // Where each page's pictures are, found the first time it is drawn dark.
+    QHash<int, QList<QRectF>> m_pictures;
+    int m_picturesOf = -1;
     QString m_path;
     QByteArray m_password;
     int m_generation = 0;

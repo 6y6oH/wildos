@@ -179,6 +179,10 @@
             <translation>Kopírovat</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Tmavé stránky</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Otočit doprava</translation>
         </message>

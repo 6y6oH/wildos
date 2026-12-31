@@ -179,6 +179,10 @@
             <translation>Copiere</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Pagini întunecate</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Rotire la dreapta</translation>
         </message>

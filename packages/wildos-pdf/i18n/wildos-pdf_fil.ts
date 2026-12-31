@@ -179,6 +179,10 @@
             <translation>Kopyahin</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Madilim na mga pahina</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>I-rotate pakanan</translation>
         </message>

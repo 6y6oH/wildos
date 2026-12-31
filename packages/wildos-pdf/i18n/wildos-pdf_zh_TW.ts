@@ -179,6 +179,10 @@
             <translation>複製</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>深色頁面</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>向右旋轉</translation>
         </message>

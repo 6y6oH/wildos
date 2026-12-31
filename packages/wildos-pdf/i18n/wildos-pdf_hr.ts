@@ -179,6 +179,10 @@
             <translation>Kopiraj</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Tamne stranice</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Zakreni udesno</translation>
         </message>

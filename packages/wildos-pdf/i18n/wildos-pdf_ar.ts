@@ -179,6 +179,10 @@
             <translation>نسخ</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>صفحات داكنة</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>تدوير لليمين</translation>
         </message>

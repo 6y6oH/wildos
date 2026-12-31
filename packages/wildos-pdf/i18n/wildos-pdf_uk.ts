@@ -179,6 +179,10 @@
             <translation>Копіювати</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Темні сторінки</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Повернути праворуч</translation>
         </message>

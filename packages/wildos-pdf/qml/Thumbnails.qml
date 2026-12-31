@@ -12,6 +12,7 @@ Rectangle {
     id: strip
 
     property int current: 0
+    property bool darkPages: false
     readonly property var sizes: PdfDocument.pageSizes
     readonly property var outline: PdfDocument.outline
     // Contents was the last one picked; it shows when this PDF has one.
@@ -215,12 +216,12 @@ Rectangle {
                 anchors.horizontalCenter: parent.horizontalCenter
                 width: 104
                 height: thumb.frameHeight
-                color: "#ffffff"
+                color: strip.darkPages ? "#1e1e1e" : "#ffffff"
                 radius: 2
 
                 Image {
                     anchors.fill: parent
-                    source: "image://page/" + PdfDocument.generation + "/" + thumb.index + "/" + Math.round(104 * Screen.devicePixelRatio) + "/" + (PdfDocument.revisions[thumb.index] ?? 0)
+                    source: "image://page/" + PdfDocument.generation + "/" + thumb.index + "/" + Math.round(104 * Screen.devicePixelRatio) + "/" + (PdfDocument.revisions[thumb.index] ?? 0) + (strip.darkPages ? "/dark" : "")
                     asynchronous: true
                     smooth: true
                     retainWhileLoading: true

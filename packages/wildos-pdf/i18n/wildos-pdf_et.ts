@@ -179,6 +179,10 @@
             <translation>Kopeeri</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Tumedad lehed</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Pööra paremale</translation>
         </message>

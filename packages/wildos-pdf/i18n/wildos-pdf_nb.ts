@@ -179,6 +179,10 @@
             <translation>Kopier</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Mørke sider</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Roter til høyre</translation>
         </message>

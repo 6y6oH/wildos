@@ -179,6 +179,10 @@
             <translation>Copia</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Pagine scure</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Ruota a destra</translation>
         </message>

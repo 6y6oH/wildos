@@ -179,6 +179,10 @@
             <translation>Копиране</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Тъмни страници</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Завъртане надясно</translation>
         </message>

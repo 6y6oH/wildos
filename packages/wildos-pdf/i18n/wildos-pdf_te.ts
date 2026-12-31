@@ -179,6 +179,10 @@
             <translation>కాపీ చేయి</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>ముదురు పేజీలు</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>కుడివైపు తిప్పు</translation>
         </message>

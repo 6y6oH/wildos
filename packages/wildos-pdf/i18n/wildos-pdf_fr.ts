@@ -291,6 +291,10 @@
             <translation>Rétablir</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Pages sombres</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Faire pivoter à droite</translation>
         </message>

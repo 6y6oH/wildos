@@ -1,3 +1,10 @@
+wildos-pdf (0.1.36) trixie; urgency=medium
+
+  * Dark pages in the menu, or Ctrl+Shift+D: pages turn light on dark on the
+    screen only, photos stay as they are, and the choice is remembered (D804).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:20:24 +0000
+
 wildos-pdf (0.1.35) trixie; urgency=medium
 
   * No loading splash: the window opens as soon as it is ready.

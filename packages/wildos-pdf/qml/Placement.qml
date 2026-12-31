@@ -32,6 +32,15 @@ Item {
         });
     }
 
+    // Signatures are dark ink on nothing, so a dark page needs something
+    // light behind them until they are saved into it.
+    Rectangle {
+        anchors.fill: parent
+        visible: item.app.darkPages
+        color: "#e6e6e6"
+        radius: 3
+    }
+
     Image {
         anchors.fill: parent
         visible: !item.isDate

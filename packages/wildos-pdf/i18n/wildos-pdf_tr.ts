@@ -179,6 +179,10 @@
             <translation>Kopyala</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Koyu sayfalar</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Sağa döndür</translation>
         </message>

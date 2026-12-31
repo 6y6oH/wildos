@@ -179,6 +179,10 @@
             <translation>Kopioi</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Tummat sivut</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Kierrä oikealle</translation>
         </message>

@@ -179,6 +179,10 @@
             <translation>Kopijuoti</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Tamsūs puslapiai</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Pasukti dešinėn</translation>
         </message>

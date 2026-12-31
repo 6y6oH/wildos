@@ -11,10 +11,11 @@ namespace
 class PageResponse : public QQuickImageResponse, public QRunnable
 {
 public:
-    PageResponse(int generation, int page, int width)
+    PageResponse(int generation, int page, int width, bool dark)
         : m_generation(generation)
         , m_page(page)
         , m_width(width)
+        , m_dark(dark)
     {
         // QML deletes the response once it has finished, not the pool.
         setAutoDelete(false);
@@ -29,7 +30,7 @@ public:
     {
         // A page scrolled past before its turn came is never drawn.
         if (!m_cancelled.load()) {
-            m_image = PdfDocument::instance()->render(m_generation, m_page, m_width);
+            m_image = PdfDocument::instance()->render(m_generation, m_page, m_width, m_dark);
         }
         Q_EMIT finished();
     }
@@ -43,6 +44,7 @@ private:
     int m_generation;
     int m_page;
     int m_width;
+    bool m_dark;
     QImage m_image;
     std::atomic_bool m_cancelled{false};
 };
@@ -58,7 +60,8 @@ PageProvider::PageProvider()
 QQuickImageResponse *PageProvider::requestImageResponse(const QString &id, const QSize &)
 {
     const QStringList parts = id.split(QLatin1Char('/'));
-    auto *response = new PageResponse(parts.value(0).toInt(), parts.value(1).toInt(), parts.value(2).toInt());
+    auto *response = new PageResponse(parts.value(0).toInt(), parts.value(1).toInt(), parts.value(2).toInt(),
+                                      parts.value(4) == QLatin1String("dark"));
     m_pool.start(response);
     return response;
 }

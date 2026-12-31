@@ -179,6 +179,10 @@
             <translation>Kopēt</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Tumšas lapas</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Pagriezt pa labi</translation>
         </message>

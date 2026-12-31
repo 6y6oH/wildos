@@ -1,5 +1,7 @@
 #include "document.h"
 
+#include "darkpage.h"
+
 #include "history.h"
 #include "signatures.h"
 #include "printdialog.h"
@@ -308,7 +310,7 @@ void PdfDocument::afterLoad()
     Q_EMIT revisionsChanged();
 }
 
-QImage PdfDocument::render(int generation, int index, int pixelWidth)
+QImage PdfDocument::render(int generation, int index, int pixelWidth, bool dark)
 {
     QMutexLocker locker(&m_lock);
     if (!m_doc || m_doc->isLocked() || generation != m_generation || index < 0 || index >= m_pageCount || pixelWidth <= 0) {
@@ -334,7 +336,21 @@ QImage PdfDocument::render(int generation, int index, int pixelWidth)
         height *= shrink;
     }
     const double dpi = 72.0 * width / size.width();
-    return page->renderToImage(dpi, dpi);
+    if (!dark) {
+        return page->renderToImage(dpi, dpi);
+    }
+    if (m_picturesOf != m_generation) {
+        m_pictures.clear();
+        m_picturesOf = m_generation;
+    }
+    if (!m_pictures.contains(index)) {
+        m_pictures.insert(index, DarkPage::pictures(*m_doc, *page));
+    }
+    const QList<QRectF> pictures = m_pictures.value(index);
+    QImage image = page->renderToImage(dpi, dpi);
+    locker.unlock();
+    DarkPage::apply(image, pictures);
+    return image;
 }
 
 void PdfDocument::touch(int page)

@@ -381,7 +381,9 @@ UI.AppWindow {
         property bool showThumbnails: true
         property bool showContents: false
         property real zoom: 0
+        property bool darkPages: false
     }
+    readonly property bool darkPages: settings.darkPages
 
     TextMetrics {
         id: dateMetrics
@@ -402,6 +404,7 @@ UI.AppWindow {
     Shortcut { sequences: [StandardKey.ZoomIn, "Ctrl+="]; enabled: window.ready; onActivated: pages.setZoom(pages.zoom * 1.25) }
     Shortcut { sequences: [StandardKey.ZoomOut]; enabled: window.ready; onActivated: pages.setZoom(pages.zoom / 1.25) }
     Shortcut { sequence: "Ctrl+0"; enabled: window.ready; onActivated: pages.setZoom(1) }
+    Shortcut { sequence: "Ctrl+Shift+D"; onActivated: settings.darkPages = !settings.darkPages }
     Shortcut { sequence: "Ctrl+]"; enabled: window.ready; onActivated: pages.turn(1) }
     Shortcut { sequence: "Ctrl+["; enabled: window.ready; onActivated: pages.turn(-1) }
     Shortcut { sequence: StandardKey.Close; onActivated: window.close() }
@@ -729,6 +732,7 @@ UI.AppWindow {
                     { separator: true },
                     { text: ReadAloud.active ? qsTr("Stop reading") : qsTr("Read aloud"), shortcut: "Ctrl+Shift+U", enabled: window.ready, run: () => window.toggleReadAloud() },
                     { separator: true },
+                    { text: qsTr("Dark pages"), shortcut: "Ctrl+Shift+D", checked: window.darkPages, run: () => settings.darkPages = !settings.darkPages },
                     { text: qsTr("Rotate right"), icon: "rotate", shortcut: "Ctrl+]", enabled: window.ready, run: () => pages.turn(1) },
                     { text: qsTr("Rotate left"), shortcut: "Ctrl+[", enabled: window.ready, run: () => pages.turn(-1) },
                     { separator: true },
@@ -775,6 +779,7 @@ UI.AppWindow {
                     height: parent.height
                     maximised: window.maximised
                     current: pages.currentPage
+                    darkPages: window.darkPages
                     wantContents: settings.showContents
                     onContentsChosen: shown => settings.showContents = shown
                     onPageChosen: index => {

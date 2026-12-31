@@ -179,6 +179,10 @@
             <translation>Sao chép</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Trang tối</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Xoay phải</translation>
         </message>

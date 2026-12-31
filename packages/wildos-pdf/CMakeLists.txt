@@ -30,6 +30,7 @@ qt_add_qml_module(wildos-pdf
     RESOURCES data/wildos-pdf.svg
     SOURCES
         src/document.cpp src/document.h
+        src/darkpage.cpp src/darkpage.h
         src/printdialog.cpp src/printdialog.h
         src/history.cpp src/history.h
         src/langdetect.cpp src/langdetect.h
@@ -53,6 +54,10 @@ if(WILDOS_PDF_TESTS)
     target_include_directories(langdetect-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(langdetect-test PRIVATE Qt6::Core)
     add_test(NAME langdetect COMMAND langdetect-test)
+    qt_add_executable(darkpage-test tests/darkpage_test.cpp src/darkpage.cpp)
+    target_include_directories(darkpage-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(darkpage-test PRIVATE Qt6::Gui PkgConfig::POPPLER)
+    add_test(NAME darkpage COMMAND darkpage-test)
 endif()
 
 install(TARGETS wildos-pdf RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

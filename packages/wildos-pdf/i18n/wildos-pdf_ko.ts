@@ -179,6 +179,10 @@
             <translation>복사</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>어두운 페이지</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>오른쪽으로 회전</translation>
         </message>

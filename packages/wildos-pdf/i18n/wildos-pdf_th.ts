@@ -179,6 +179,10 @@
             <translation>คัดลอก</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>หน้าสีเข้ม</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>หมุนขวา</translation>
         </message>

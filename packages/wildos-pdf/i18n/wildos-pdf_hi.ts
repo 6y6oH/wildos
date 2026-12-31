@@ -179,6 +179,10 @@
             <translation>कॉपी करें</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>गहरे पेज</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>दाएँ घुमाएँ</translation>
         </message>

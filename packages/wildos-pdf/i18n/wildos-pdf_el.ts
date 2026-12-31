@@ -179,6 +179,10 @@
             <translation>Αντιγραφή</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>Σκούρες σελίδες</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>Περιστροφή δεξιά</translation>
         </message>

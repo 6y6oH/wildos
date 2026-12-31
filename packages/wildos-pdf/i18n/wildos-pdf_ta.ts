@@ -179,6 +179,10 @@
             <translation>நகலெடு</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>இருண்ட பக்கங்கள்</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>வலப்புறம் சுழற்று</translation>
         </message>

@@ -179,6 +179,10 @@
             <translation>コピー</translation>
         </message>
         <message>
+            <source>Dark pages</source>
+            <translation>ダーク ページ</translation>
+        </message>
+        <message>
             <source>Rotate right</source>
             <translation>右に回転</translation>
         </message>
