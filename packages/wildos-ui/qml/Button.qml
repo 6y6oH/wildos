@@ -44,6 +44,12 @@ T.Button {
     // the dark-mode fill, edge and light text in either scheme, since the
     // backdrop stays dark.
     property bool onWallpaper: false
+    // A label too long for a button of a set width goes on to a second line
+    // (ButtonBar). naturalWidth is what the label takes on one line, however
+    // wide the button is, so a layout can choose by it and never loop.
+    property bool wrapLabel: false
+    readonly property real naturalWidth: label.implicitWidth + leftPadding + rightPadding
+        + (iconName.length > 0 ? iconSize + row.spacing : 0) + (dropDown ? 11 + row.spacing : 0)
     property string accessKey
     property bool accessKeys: true
     property QtObject accessShortcut: null
@@ -110,7 +116,7 @@ T.Button {
     }
 
     contentItem: Item {
-        implicitWidth: row.implicitWidth
+        implicitWidth: control.wrapLabel ? control.naturalWidth - control.leftPadding - control.rightPadding : row.implicitWidth
         implicitHeight: row.implicitHeight
 
         Row {
@@ -133,7 +139,10 @@ T.Button {
                 // The middle of its capitals goes in the middle of the button.
                 // Centring the line instead rounds twice, for the row and for
                 // the baseline, and Albert Sans came out a pixel or two high.
-                y: Math.round(row.parent.height / 2 + Style.capitals * font.pixelSize / 2) - Math.round(baselineOffset) - row.y
+                width: control.wrapLabel ? Math.min(implicitWidth, control.width - control.naturalWidth + implicitWidth) : implicitWidth
+                wrapMode: control.wrapLabel ? Text.Wrap : Text.NoWrap
+                horizontalAlignment: Text.AlignHCenter
+                y: lineCount > 1 ? Math.round((row.parent.height - height) / 2) - row.y : Math.round(row.parent.height / 2 + Style.capitals * font.pixelSize / 2) - Math.round(baselineOffset) - row.y
                 source: control.text
                 key: control.accessKey
                 keys: control.accessKeys

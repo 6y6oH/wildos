@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Заявляє, що це клавіатура</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Миша</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Пристрій введення</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-диск</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Мережевий адаптер</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Бездротовий адаптер</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Камера</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Телефон або камера</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Аудіопристрій</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Принтер</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-концентратор</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-пристрій</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB-пристрій без назви</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Очікування дозволу</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Дозволяйте, лише якщо він вам знайомий.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Дозволити один раз</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Дозволити %1 один раз</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Дозволити цей пристрій один раз</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Залишити заблокованим</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Залишити %1 заблокованим</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Залишити цей пристрій заблокованим</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Або перетягніть вікно до краю екрана.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Потрібна дія</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Перевірка вашого захисту</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Ваш комп'ютер захищено</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Виконайте перевірку зараз, щоб побачити, чи очікують якісь оновлення безпеки.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-розрядні програми ввімкнено за вашим вибором.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Ніщо не потребує вашої уваги.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 елемент потребує вашої уваги.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>Елементів, що потребують вашої уваги: %1.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>Готове 1 оновлення</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>Готових оновлень: %1</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Перевірка</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Установлення</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Оновлення системи</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Перевірка</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Повторити</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Відкрити у «Файлах»</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Оновлення призупинено</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Упорядкувати цей робочий стіл</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Параметри точки доступу</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 елемент потребує вашої уваги</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>Елементів, що потребують вашої уваги: %1</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Ніщо не потребує вашої уваги</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Ви вирішили ігнорувати 1 попередження.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Ігнорованих попереджень: %1.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>Заблоковано USB-пристроїв: %1</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Дозволяйте лише знайомі пристрої.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Переглянути</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Усе інше гаразд</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Усе інше</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Можна продовжувати роботу.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 з них виправлення безпеки.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>З них виправлень безпеки: %1.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Ви можете продовжувати працювати, поки вони встановлюються.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Відкритим програмам буде запропоновано спершу зберегти дані.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Пізніше</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Перезавантажити зараз</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Увімк.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Вимк.</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Папка</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Ви це ігноруєте. Це більше не вважається завданням.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Показати знову</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2569,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Назад до швидких параметрів</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Назад до захисту</translation>
         </message>
     </context>
     <context>
@@ -3411,96 +3536,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Заявляє, що це клавіатура</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Миша</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Пристрій введення</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-диск</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Мережевий адаптер</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Бездротовий адаптер</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Камера</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Телефон або камера</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Аудіопристрій</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Принтер</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-концентратор</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-пристрій</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Назад до захисту</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Заблоковані USB-пристрої</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS утримує нові USB-пристрої, доки ви не підтвердите, що вони надійні. Дозволяйте лише пристрої, які ви знаєте.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB-пристрій без назви</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Очікування дозволу</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Дозволити один раз</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Дозволити %1 один раз</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Дозволити цей пристрій один раз</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Залишити заблокованим</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Залишити %1 заблокованим</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Залишити цей пристрій заблокованим</translation>
         </message>
     </context>
     <context>
@@ -4444,10 +4485,6 @@
             <translation>Перевірити оновлення</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Захищено</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Оновлення ще не перевірялися</translation>
         </message>
@@ -4528,10 +4565,6 @@
             <translation>Ще не перевірялося</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Перевірити зараз</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Захист програм</translation>
         </message>
@@ -4558,10 +4591,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>Заблоковано USB-пристроїв: %1</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Переглянути</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4600,14 +4629,6 @@
             <translation>Як увімкнути</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Проігноровано</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Показати знову</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Щойно перевірено</translation>
         </message>
@@ -4634,10 +4655,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Перевірка вашого захисту</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Ваш комп'ютер захищено</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5371,6 +5388,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Приховати з меню «Пуск»</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Ніщо не потребує вашої уваги</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Увімк.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Вимк.</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Інші комп'ютери можуть отримати доступ до програм на цьому комп'ютері.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Кожен, хто забере цей комп'ютер, зможе прочитати ваші файли.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Після встановлення</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Актуально</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Не перевірено</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Програма може отримати доступ до чужих файлів і налаштувань.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Перевірка на зловмисні програми</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Правила не завантажилися</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Доки вони не завантажаться, відомі зловмисні програми не розпізнаватимуться.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Програми не зі Store не перевіряються</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 збіг сьогодні</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Збігів сьогодні: %1</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Програми не зі Store перевіряються</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Під'єднаний пристрій працює одразу.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Деякі програми відкриті</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Змінене програмне забезпечення може запуститися до Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ігнорується</translation>
         </message>
     </context>
     <context>

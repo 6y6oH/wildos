@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Tvrdí, že je klávesnica</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Myš</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Vstupné zariadenie</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>Jednotka USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Sieťový adaptér</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Bezdrôtový adaptér</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefón alebo kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Zvukové zariadenie</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Tlačiareň</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>Rozbočovač USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>Zariadenie USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Nepomenované zariadenie USB</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Čaká sa na povolenie</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Povoľte ho, iba ak ho poznáte.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Povoliť jedenkrát</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Povoliť %1 jedenkrát</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Povoliť toto zariadenie jedenkrát</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Ponechať zablokované</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Ponechať %1 zablokované</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Ponechať toto zariadenie zablokované</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Alebo presuňte okno k okraju obrazovky.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Vyžaduje sa akcia</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Kontroluje sa vaša ochrana</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Váš počítač je chránený</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Skontrolujte teraz, či nečakajú nejaké aktualizácie zabezpečenia.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bitové aplikácie sú zapnuté na základe vašej voľby.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Nič nevyžaduje vašu pozornosť.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 vec vyžaduje vašu pozornosť.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>Vecí vyžadujúcich vašu pozornosť: %1.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 aktualizácia je pripravená</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>Aktualizácie pripravené: %1</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Prebieha kontrola</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Prebieha inštalácia</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Aktualizácie systému</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Kontroluje sa</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Skúsiť znova</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Otvoriť v aplikácii Súbory</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Aktualizácie sú pozastavené</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Usporiadať túto plochu</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Nastavenia hotspotu</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 vec vyžaduje vašu pozornosť</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>Vecí vyžadujúcich vašu pozornosť: %1</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nič nevyžaduje vašu pozornosť</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Ignorujete 1 upozornenie.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Počet ignorovaných upozornení: %1.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>Zablokované zariadenia USB: %1</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Povoľujte iba zariadenia, ktoré poznáte.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Skontrolovať</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Všetko ostatné vyzerá v poriadku</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Všetko ostatné</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Môžete ďalej pracovať.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 je oprava zabezpečenia.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>Z toho opravy zabezpečenia: %1.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Počas inštalácie môžete pokračovať v práci.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Otvorené aplikácie sa najprv požiadajú o uloženie.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Neskôr</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reštartovať teraz</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Vypnuté</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Priečinok</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Toto ignorujete. Už sa to nepočíta ako úloha.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Zobraziť znova</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2569,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Späť na rýchle nastavenia</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Späť na zabezpečenie</translation>
         </message>
     </context>
     <context>
@@ -3411,96 +3536,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Tvrdí, že je klávesnica</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Myš</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Vstupné zariadenie</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>Jednotka USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Sieťový adaptér</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Bezdrôtový adaptér</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefón alebo kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Zvukové zariadenie</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Tlačiareň</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>Rozbočovač USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>Zariadenie USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Späť na zabezpečenie</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Zablokované zariadenia USB</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS zadržiava nové zariadenia USB, kým nepotvrdíte, že sú v poriadku. Povoľte iba zariadenia, ktoré poznáte.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Nepomenované zariadenie USB</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Čaká sa na povolenie</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Povoliť jedenkrát</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Povoliť %1 jedenkrát</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Povoliť toto zariadenie jedenkrát</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Ponechať zablokované</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Ponechať %1 zablokované</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Ponechať toto zariadenie zablokované</translation>
         </message>
     </context>
     <context>
@@ -4444,10 +4485,6 @@
             <translation>Skontrolovať aktualizácie</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Chránené</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Aktualizácie zatiaľ neboli skontrolované</translation>
         </message>
@@ -4528,10 +4565,6 @@
             <translation>Zatiaľ nekontrolované</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Skontrolovať teraz</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Ochrana aplikácií</translation>
         </message>
@@ -4558,10 +4591,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>Zablokované zariadenia USB: %1</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Skontrolovať</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4600,14 +4629,6 @@
             <translation>Ako ho zapnúť</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignorované</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Zobraziť znova</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Práve skontrolované</translation>
         </message>
@@ -4634,10 +4655,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Kontroluje sa vaša ochrana</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Váš počítač je chránený</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5371,6 +5388,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Skryť z ponuky Štart</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nič nevyžaduje vašu pozornosť</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Vypnuté</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Iné počítače sa dostanú k aplikáciám v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Ktokoľvek vezme tento počítač, mohol by čítať vaše súbory.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Po inštalácii</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Aktuálne</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Neskontrolované</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Aplikácia by sa mohla dostať k cudzím súborom a nastaveniam.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kontrola malvéru</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Pravidlá sa nenačítali</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Kým sa nenačítajú, známy malvér sa nerozpozná.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programy mimo Storu sa nekontrolujú</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Dnes 1 zhoda</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Zhody dnes: %1</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programy mimo Storu sa kontrolujú</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Pripojené zariadenie funguje okamžite.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Niektoré aplikácie otvorené</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Pred spustením Wild OS by sa mohol spustiť zmenený softvér.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignorované</translation>
         </message>
     </context>
     <context>

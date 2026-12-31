@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Diu que és un teclat</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Ratolí</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Dispositiu d'entrada</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>Unitat USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Adaptador de xarxa</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Adaptador sense fil</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Càmera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telèfon o càmera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Dispositiu d'àudio</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Impressora</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>Concentrador USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>Dispositiu USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Dispositiu USB sense nom</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Esperant permís</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Permet-lo només si el coneixes.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Permet una vegada</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Permet %1 una vegada</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Permet aquest dispositiu una vegada</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Mantén bloquejat</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Mantén %1 bloquejat</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Mantén aquest dispositiu bloquejat</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>O arrossega una finestra a una vora de la pantalla.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Cal fer alguna cosa</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>S'està comprovant la teva protecció</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>El teu ordinador està protegit</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Comprova-ho ara per veure si hi ha actualitzacions de seguretat en espera.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>Les aplicacions de 32 bits estan activades, per decisió teva.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Res no requereix la teva atenció.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 cosa requereix la teva atenció.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 coses requereixen la teva atenció.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 actualització a punt</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 actualitzacions a punt</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>S'està comprovant ara</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>S'està instal·lant ara</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Actualitzacions del sistema</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>S'està comprovant</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Torna-ho a provar</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Obre a Fitxers</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Les actualitzacions estan en pausa</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Organitza aquest escriptori</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Configuració del punt d'accés</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 cosa requereix la teva atenció</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 coses requereixen la teva atenció</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Res no requereix la teva atenció</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Has triat ignorar 1 avís.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Has triat ignorar %1 avisos.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 dispositius USB estan bloquejats</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Permet només dispositius que coneguis.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Revisa</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Tota la resta sembla correcta</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Tota la resta</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Pots continuar treballant.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 és una correcció de seguretat.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 són correccions de seguretat.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Pots continuar treballant mentre s'instal·len.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Es demana a les aplicacions obertes que desin primer.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Més tard</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reinicia ara</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Desactivat</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Carpeta</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Has ignorat això. Ja no compta com a cosa pendent.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Mostra de nou</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Torna a la configuració ràpida</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Torna a seguretat</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Diu que és un teclat</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Ratolí</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Dispositiu d'entrada</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>Unitat USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Adaptador de xarxa</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Adaptador sense fil</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Càmera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telèfon o càmera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Dispositiu d'àudio</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Impressora</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>Concentrador USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>Dispositiu USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Torna a seguretat</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Dispositius USB bloquejats</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS reté els dispositius USB nous fins que dius que són de confiança. Permet només els dispositius que reconeguis.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Dispositiu USB sense nom</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Esperant permís</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Permet una vegada</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Permet %1 una vegada</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Permet aquest dispositiu una vegada</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Mantén bloquejat</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Mantén %1 bloquejat</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Mantén aquest dispositiu bloquejat</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Cerca actualitzacions</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Protegit</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Encara no s'han cercat actualitzacions</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Encara no s'ha comprovat</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Comprova ara</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Protecció d'aplicacions</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 dispositius USB estan bloquejats</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Revisa</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Com activar-la</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignorat</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Mostra de nou</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Comprovat ara mateix</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>S'està comprovant la teva protecció</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>El teu ordinador està protegit</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Amaga d'Inici</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Res no requereix la teva atenció</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Altres ordinadors poden accedir a aplicacions d'aquest PC.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Qui s'endugui aquest PC podria llegir els teus fitxers.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Després d'instal·lar</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Al dia</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>No comprovat</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Una aplicació podria accedir a fitxers i configuracions que no són seus.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Comprovació de programari maliciós</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Les regles no s'han carregat</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>El programari maliciós conegut no es reconeixerà fins que es carreguin.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Els programes de fora de Store no es comproven</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 coincidència avui</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 coincidències avui</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Els programes de fora de Store es comproven</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Un dispositiu que connectes funciona immediatament.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Algunes aplicacions obertes</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Programari modificat es podria executar abans que Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignorat</translation>
         </message>
     </context>
     <context>

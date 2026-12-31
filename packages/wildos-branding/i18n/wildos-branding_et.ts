@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Väidab end olevat klaviatuur</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Hiir</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Sisendseade</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-draiv</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Võrguadapter</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Juhtmevaba adapter</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kaamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon või kaamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Heliseade</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Printer</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-jaotur</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-seade</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Nimetu USB-seade</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Ootab luba</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Luba see ainult siis, kui sa seda tunned.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Luba üks kord</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Luba %1 üks kord</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Luba see seade üks kord</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Hoia blokeerituna</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Hoia %1 blokeerituna</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Hoia see seade blokeerituna</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Või lohista aken ekraani servale.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Vajalik on tegevus</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Kaitse kontrollimine</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Sinu arvuti on kaitstud</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Kontrolli kohe, kas turvavärskendusi on ootel.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bitised rakendused on sinu valikul sisse lülitatud.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Miski ei vaja sinu tähelepanu.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 asi vajab sinu tähelepanu.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 asja vajavad sinu tähelepanu.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 värskendus valmis</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 värskendust valmis</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Kontrollimine</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Installimine</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Süsteemivärskendused</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Kontrollimine</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Proovi uuesti</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Ava Failides</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Värskendused on peatatud</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Korralda see töölaud</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Kuumkoha sätted</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 asi vajab sinu tähelepanu</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 asja vajavad sinu tähelepanu</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Miski ei vaja sinu tähelepanu</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Oled otsustanud eirata 1 hoiatust.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Oled otsustanud eirata %1 hoiatust.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-seadet on blokeeritud</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Luba ainult seadmeid, mida tunned.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Vaata üle</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Kõik muu on korras</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Kõik muu</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Võid edasi töötada.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 on turvaparandus.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 on turvaparandused.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Võid installimise ajal tööd jätkata.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Avatud rakendustel palutakse enne salvestada.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Hiljem</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Väljas</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Kaust</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Sa eirasid seda. See ei lähe enam arvesse tegemist vajavana.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Näita uuesti</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Tagasi kiirsätete juurde</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Tagasi turvalisuse juurde</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Väidab end olevat klaviatuur</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Hiir</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Sisendseade</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-draiv</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Võrguadapter</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Juhtmevaba adapter</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kaamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon või kaamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Heliseade</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Printer</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-jaotur</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-seade</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Tagasi turvalisuse juurde</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Blokeeritud USB-seadmed</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS hoiab uusi USB-seadmeid tagasi, kuni ütled, et need on korras. Luba ainult seadmeid, mida tunned.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Nimetu USB-seade</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Ootab luba</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Luba üks kord</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Luba %1 üks kord</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Luba see seade üks kord</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Hoia blokeerituna</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Hoia %1 blokeerituna</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Hoia see seade blokeerituna</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Otsi värskendusi</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Kaitstud</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Värskendusi pole veel kontrollitud</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Pole veel kontrollitud</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Kontrolli kohe</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Rakenduste kaitse</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-seadet on blokeeritud</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Vaata üle</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Kuidas sisse lülitada</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Eiratud</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Näita uuesti</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Kontrollitud äsja</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Kaitse kontrollimine</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Sinu arvuti on kaitstud</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Peida Startist</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Miski ei vaja sinu tähelepanu</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Väljas</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Teised arvutid pääsevad selle arvuti rakendustele ligi.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Igaüks, kes selle arvuti võtab, võib sinu faile lugeda.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Pärast installimist</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Ajakohane</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Kontrollimata</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Rakendus võib pääseda ligi võõrastele failidele ja sätetele.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Pahavara kontroll</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Reegleid ei laaditud</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Teadaolevat pahavara ei tuvastata enne, kui need on laaditud.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programme väljastpoolt Store'i ei kontrollita</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Täna 1 vaste</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Täna %1 vastet</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programme väljastpoolt Store'i kontrollitakse</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Ühendatud seade töötab kohe.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Mõned rakendused avatud</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Muudetud tarkvara võib käivituda enne Wild OS-i.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Eiratud</translation>
         </message>
     </context>
     <context>

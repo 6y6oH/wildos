@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Meldet sich als Tastatur</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Maus</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Eingabegerät</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-Laufwerk</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Netzwerkadapter</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>WLAN-Adapter</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Smartphone oder Kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Audiogerät</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Drucker</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-Hub</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-Gerät</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB-Gerät ohne Namen</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Wartet auf Genehmigung</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Erlauben Sie es nur, wenn Sie es kennen.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Einmal zulassen</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 einmal zulassen</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Dieses Gerät einmal zulassen</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Gesperrt lassen</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 gesperrt lassen</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Dieses Gerät gesperrt lassen</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Oder ziehen Sie ein Fenster an einen Bildschirmrand.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Aktion erforderlich</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Ihr Schutz wird überprüft</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Ihr Computer ist geschützt</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Prüfen Sie jetzt, ob Sicherheitsupdates bereitstehen.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-Bit-Apps sind auf Ihren Wunsch eingeschaltet.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Nichts erfordert Ihre Aufmerksamkeit.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 Element erfordert Ihre Aufmerksamkeit.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 Elemente erfordern Ihre Aufmerksamkeit.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 Update bereit</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 Updates bereit</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Wird gerade geprüft</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Wird gerade installiert</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Systemupdates</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Wird geprüft</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Erneut versuchen</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>In Dateien öffnen</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Updates sind angehalten</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Diesen Desktop anordnen</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Hotspot-Einstellungen</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 Element erfordert Ihre Aufmerksamkeit</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 Elemente erfordern Ihre Aufmerksamkeit</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nichts erfordert Ihre Aufmerksamkeit</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Sie ignorieren 1 Hinweis.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Sie ignorieren %1 Hinweise.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-Geräte sind blockiert</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Erlauben Sie nur Geräte, die Sie kennen.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Überprüfen</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Alles andere sieht gut aus</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Alles andere</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Sie können weiterarbeiten.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 ist eine Sicherheitskorrektur.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 sind Sicherheitskorrekturen.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Sie können weiterarbeiten, während sie installiert werden.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Geöffnete Apps werden zuerst zum Speichern aufgefordert.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Später</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Jetzt neu starten</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Ein</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Aus</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Ordner</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Sie haben dies ignoriert. Es zählt nicht mehr als offene Aufgabe.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Wieder anzeigen</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Zurück zu den Schnelleinstellungen</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Zurück zur Sicherheit</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Meldet sich als Tastatur</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Maus</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Eingabegerät</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-Laufwerk</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Netzwerkadapter</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>WLAN-Adapter</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Smartphone oder Kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Audiogerät</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Drucker</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-Hub</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-Gerät</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Zurück zur Sicherheit</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Blockierte USB-Geräte</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS hält neue USB-Geräte zurück, bis Sie sie freigeben. Erlauben Sie nur Geräte, die Sie kennen.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB-Gerät ohne Namen</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Wartet auf Genehmigung</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Einmal zulassen</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 einmal zulassen</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Dieses Gerät einmal zulassen</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Gesperrt lassen</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 gesperrt lassen</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Dieses Gerät gesperrt lassen</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Updates prüfen</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Geschützt</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Updates noch nicht geprüft</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Noch nicht geprüft</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Jetzt prüfen</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>App-Schutz</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-Geräte sind blockiert</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Überprüfen</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>So schalten Sie es ein</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignoriert</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Wieder anzeigen</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Gerade eben geprüft</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Ihr Schutz wird überprüft</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Ihr Computer ist geschützt</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Aus Start ausblenden</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nichts erfordert Ihre Aufmerksamkeit</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Ein</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Aus</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Andere Computer können Apps auf diesem PC erreichen.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Wer diesen PC mitnimmt, könnte Ihre Dateien lesen.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Nach der Installation</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Auf dem neuesten Stand</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Nicht geprüft</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Eine App könnte auf fremde Dateien und Einstellungen zugreifen.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Schadsoftwareprüfung</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Die Regeln wurden nicht geladen</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Bekannte Schadsoftware wird erst wieder erkannt, wenn sie geladen sind.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programme von außerhalb des Stores werden nicht geprüft</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 Treffer heute</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 Treffer heute</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programme von außerhalb des Stores werden geprüft</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Ein angeschlossenes Gerät funktioniert sofort.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Einige Apps offen</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Veränderte Software könnte vor Wild OS starten.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignoriert</translation>
         </message>
     </context>
     <context>

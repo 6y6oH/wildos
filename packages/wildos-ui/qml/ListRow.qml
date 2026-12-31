@@ -23,7 +23,14 @@ import QtQuick.Templates as T
 // When the window is too narrow to keep the words readable beside the
 // control, the control and status move under the description, as a
 // Windows 11 SettingsCard does. `wrapBelow` is the least room the title
-// and description keep before that happens; 0 never wraps.
+// and description keep before that happens; 0 never asks to wrap.
+//
+// Rows in one list decide together: when one of them has no room for its
+// control or status, they all move theirs under the words, so nothing sits
+// lower in one row than in the next. A Card is such a list by itself. Any
+// other item that holds the rows of a list says so with
+//     property bool rowGroup: true
+//     property int tightRows: 0
 T.AbstractButton {
     id: row
 
@@ -40,6 +47,10 @@ T.AbstractButton {
     property string description
     property string status
     property color statusColor: Style.inkMuted
+    property real statusSize: 12
+    // The status right beside the chevron, for a list whose rows never hold
+    // a control between the two.
+    property bool statusByChevron: false
     // A description that is itself the news (Security's "This disk isn't
     // encrypted") can take the warning or accent text colour.
     property color descriptionColor: Style.inkMuted
@@ -68,8 +79,11 @@ T.AbstractButton {
         let total = statusLabel.visible ? statusLabel.implicitWidth : 0;
         let count = statusLabel.visible ? 1 : 0;
         for (const control of trailingRow.visibleChildren) {
-            total += control.implicitWidth;
-            count += 1;
+            // A tooltip put in the row is there too, but takes no room.
+            if (control.implicitWidth > 0) {
+                total += control.implicitWidth;
+                count += 1;
+            }
         }
         return total + Math.max(0, count - 1) * 12 + (statusLabel.visible && count > 1 ? 4 : 0);
     }
@@ -78,12 +92,50 @@ T.AbstractButton {
     readonly property real wordsWidth: Math.max(titleLabel.implicitWidth,
         descriptionLabel.visible ? descriptionLabel.implicitWidth : 0,
         belowFlow.visible ? wrapBelow : 0)
-    readonly property bool wrapped: wrapBelow > 0 && endWidth > 0
+    readonly property bool tight: wrapBelow > 0 && endWidth > 0 && width > 0
         && wrapRoom - layout.columnSpacing - endWidth < Math.min(wrapBelow, wordsWidth)
+    // The list this row belongs to, and the one it has told it is tight.
+    property Item group: null
+    property Item toldGroup: null
+    // Decided once the row has its place: a width of nothing on the way
+    // there would wrap it and undo that again.
+    property bool placed: false
+    readonly property bool wrapped: placed && (group ? endWidth > 0 && group.tightRows > 0 : tight)
+    // A status by itself goes right under the title, as a description does,
+    // and the icons stay in the middle of the two.
+    readonly property bool statusUnder: wrapped && statusLabel.visible && endWidth === statusLabel.implicitWidth
+
+    function findGroup(): void {
+        let item = parent;
+        while (item && item.rowGroup !== true) {
+            item = item.parent;
+        }
+        group = item;
+        tellGroup();
+    }
+    function tellGroup(): void {
+        const next = tight && visible ? group : null;
+        if (next === toldGroup) {
+            return;
+        }
+        if (toldGroup) {
+            toldGroup.tightRows -= 1;
+        }
+        toldGroup = next;
+        if (toldGroup) {
+            toldGroup.tightRows += 1;
+        }
+    }
+    // After the layout pass that found it, as the answer moves this row too.
+    onTightChanged: if (placed) Qt.callLater(tellGroup)
+    onVisibleChanged: if (placed) Qt.callLater(tellGroup)
+    onParentChanged: findGroup()
+    Component.onDestruction: if (toldGroup) toldGroup.tightRows -= 1
     // The words keep their 10px above but give up the 10px below once the
     // controls move under them, so the icons, centred in that first line of
     // the grid, take the same 10px above to stay level with the words.
-    readonly property real iconTop: wrapped ? 10 : 0
+    readonly property real iconTop: wrapped && !statusUnder ? 10 : 0
+    readonly property int iconRows: statusUnder ? 2 : 1
     // Controls narrowed to fit under the words, with the width each had.
     property var narrowed: []
 
@@ -123,6 +175,8 @@ T.AbstractButton {
     Component.onCompleted: {
         namesControls = true;
         nameControls();
+        findGroup();
+        placed = true;
     }
 
     implicitWidth: 360
@@ -131,7 +185,14 @@ T.AbstractButton {
     // Layouts size a wrapped description by its one-line height, so the
     // laid-out text height is counted too; without it larger text or a
     // narrow row overflows into the next row.
-    readonly property real textHeight: titleLabel.contentHeight
+    // Asked again once the words have settled. When the status moves under a
+    // title that had wrapped beside it, the title goes back to one line while
+    // this is being worked out, and the row would keep the taller height.
+    property int settled: 0
+    function settle(): void {
+        settled += 1;
+    }
+    readonly property real textHeight: settled * 0 + titleLabel.contentHeight
         + (descriptionLabel.visible ? 2 + descriptionLabel.contentHeight : 0)
         + (belowFlow.visible ? 4 + belowFlow.height : 0)
         + (wrapped ? layout.rowSpacing + endRow.implicitHeight + 2 : 0)
@@ -181,7 +242,7 @@ T.AbstractButton {
     contentItem: GridLayout {
         id: layout
         columnSpacing: 16
-        rowSpacing: 8
+        rowSpacing: row.statusUnder ? 1 : 8
 
         Item {
             Layout.row: 0
@@ -197,6 +258,7 @@ T.AbstractButton {
             visible: children.length > 0
             Layout.alignment: Qt.AlignVCenter
             Layout.topMargin: row.iconTop
+            Layout.rowSpan: row.iconRows
             spacing: 12
         }
 
@@ -209,6 +271,7 @@ T.AbstractButton {
             color: row.iconColor
             opacity: row.enabled ? 1 : Style.disabledOpacity
             Layout.topMargin: row.iconTop
+            Layout.rowSpan: row.iconRows
         }
 
         Rectangle {
@@ -217,6 +280,7 @@ T.AbstractButton {
             visible: row.iconTile
             Layout.preferredWidth: 38
             Layout.topMargin: row.iconTop
+            Layout.rowSpan: row.iconRows
             Layout.preferredHeight: 38
             radius: 10
             color: Style.surfaceTile
@@ -243,6 +307,7 @@ T.AbstractButton {
             visible: row.themeIcon.length > 0 && !row.iconTile
             Layout.preferredWidth: 24
             Layout.topMargin: row.iconTop
+            Layout.rowSpan: row.iconRows
             Layout.preferredHeight: 24
             name: row.themeIcon
         }
@@ -265,6 +330,7 @@ T.AbstractButton {
                 font.weight: row.question ? Style.weightMedium : Style.weightRegular
                 wrapMode: row.wrapTitle ? Text.Wrap : Text.NoWrap
                 color: row.interactive && row.down ? Style.inkPressed : Style.ink
+                onContentHeightChanged: Qt.callLater(row.settle)
             }
 
             Label {
@@ -276,6 +342,7 @@ T.AbstractButton {
                 color: row.descriptionColor
                 wrapMode: Text.Wrap
                 elide: Text.ElideNone
+                onContentHeightChanged: Qt.callLater(row.settle)
             }
 
             Flow {
@@ -293,8 +360,11 @@ T.AbstractButton {
             id: endRow
             Layout.row: row.wrapped ? 1 : 0
             Layout.column: row.wrapped ? 5 : 6
-            Layout.alignment: row.wrapped ? Qt.AlignLeft | Qt.AlignTop : Qt.AlignVCenter
-            Layout.bottomMargin: row.wrapped ? 12 : 0
+            // Text puts an Arabic title at the right by itself, even in a row
+            // that isn't mirrored, and the status goes below its start.
+            Layout.alignment: !row.wrapped ? Qt.AlignVCenter
+                : Qt.AlignTop | (row.statusUnder && !row.LayoutMirroring.enabled && Qt.locale().textDirection === Qt.RightToLeft ? Qt.AlignRight : Qt.AlignLeft)
+            Layout.bottomMargin: row.statusUnder ? 10 : row.wrapped ? 12 : 0
             Layout.maximumWidth: row.wrapped ? row.wrapRoom : Number.POSITIVE_INFINITY
             // A layout fills by default when a child does, and the status
             // must not take room from the words.
@@ -303,13 +373,13 @@ T.AbstractButton {
             // children shown on screen, so a row first made inside a hidden
             // card, or whose button starts hidden, would hide this for good
             // and keep its controls hidden once they should show.
-            spacing: 16
+            spacing: row.statusByChevron ? 0 : 16
 
             Label {
                 id: statusLabel
                 visible: row.status.length > 0
                 text: row.status
-                size: 12
+                size: row.statusSize
                 color: row.statusColor
             }
 
@@ -326,8 +396,9 @@ T.AbstractButton {
             Layout.row: 0
             Layout.column: 7
             visible: row.chevron || row.external
-            name: row.external ? "external" : "chevron"
+            name: row.external ? "external" : row.LayoutMirroring.enabled ? "chevron-left" : "chevron"
             Layout.topMargin: row.iconTop
+            Layout.rowSpan: row.iconRows
             size: 14
             strokeWidth: 2
             color: Style.iconMuted

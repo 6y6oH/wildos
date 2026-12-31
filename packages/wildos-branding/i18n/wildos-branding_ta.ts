@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>இது ஒரு விசைப்பலகை என்று சொல்கிறது</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>மவுஸ்</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>உள்ளீட்டுச் சாதனம்</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB டிரைவ்</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>நெட்வொர்க் அடாப்டர்</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>வயர்லெஸ் அடாப்டர்</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>கேமரா</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>ஃபோன் அல்லது கேமரா</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>ஆடியோ சாதனம்</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>அச்சுப்பொறி</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB ஹப்</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB சாதனம்</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>பெயரில்லாத USB சாதனம்</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>அனுமதிக்காகக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>உங்களுக்குத் தெரிந்தால் மட்டும் அனுமதிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>ஒரு முறை அனுமதி</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 ஐ ஒரு முறை அனுமதி</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>இந்தச் சாதனத்தை ஒரு முறை அனுமதி</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>தடுத்தே வை</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 ஐத் தடுத்தே வை</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>இந்தச் சாதனத்தைத் தடுத்தே வை</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>அல்லது ஒரு சாளரத்தைத் திரையின் ஓரத்துக்கு இழுக்கவும்.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>நடவடிக்கை தேவை</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>உங்கள் பாதுகாப்பைச் சரிபார்க்கிறது</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>உங்கள் கணினி பாதுகாக்கப்பட்டுள்ளது</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>பாதுகாப்புப் புதுப்பிப்புகள் காத்திருக்கின்றனவா என இப்போது சரிபார்க்கவும்.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>உங்கள் தேர்வின்படி 32-பிட் பயன்பாடுகள் இயக்கத்தில் உள்ளன.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>உங்கள் கவனம் தேவைப்படுவது எதுவும் இல்லை.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>உங்கள் கவனம் தேவைப்படுவது 1 உள்ளது.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>உங்கள் கவனம் தேவைப்படுபவை %1 உள்ளன.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 புதுப்பிப்பு தயார்</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 புதுப்பிப்புகள் தயார்</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>இப்போது சரிபார்க்கிறது</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>இப்போது நிறுவுகிறது</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>கணினிப் புதுப்பிப்புகள்</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>சரிபார்க்கிறது</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>மீண்டும் முயல்</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>கோப்புகளில் திற</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>இந்த டெஸ்க்டாப்பை அமை</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>ஹாட்ஸ்பாட் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>உங்கள் கவனம் தேவைப்படுவது 1 உள்ளது</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>உங்கள் கவனம் தேவைப்படுபவை %1 உள்ளன</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>உங்கள் கவனம் தேவைப்படுவது எதுவும் இல்லை</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>1 எச்சரிக்கையைப் புறக்கணித்துள்ளீர்கள்.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>%1 எச்சரிக்கைகளைப் புறக்கணித்துள்ளீர்கள்.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB சாதனங்கள் தடுக்கப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>உங்களுக்குத் தெரிந்த சாதனங்களை மட்டும் அனுமதிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>மதிப்பாய்வு</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>மற்ற அனைத்தும் சரியாக உள்ளன</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>மற்ற அனைத்தும்</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>நீங்கள் தொடர்ந்து வேலை செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 பாதுகாப்புத் திருத்தம்.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 பாதுகாப்புத் திருத்தங்கள்.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>அவை நிறுவப்படும்போது நீங்கள் வேலையைத் தொடரலாம்.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>திறந்த பயன்பாடுகளிடம் முதலில் சேமிக்கக் கேட்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>பிறகு</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>முடக்கத்தில்</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>கோப்புறை</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>இதைப் புறக்கணித்துள்ளீர்கள். இது இனி செய்ய வேண்டியதாகக் கணக்கிடப்படாது.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>மீண்டும் காட்டு</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>விரை அமைப்புகளுக்குத் திரும்பு</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>பாதுகாப்புக்குத் திரும்பு</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>இது ஒரு விசைப்பலகை என்று சொல்கிறது</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>மவுஸ்</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>உள்ளீட்டுச் சாதனம்</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB டிரைவ்</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>நெட்வொர்க் அடாப்டர்</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>வயர்லெஸ் அடாப்டர்</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>கேமரா</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>ஃபோன் அல்லது கேமரா</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>ஆடியோ சாதனம்</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>அச்சுப்பொறி</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB ஹப்</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB சாதனம்</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>பாதுகாப்புக்குத் திரும்பு</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>தடுக்கப்பட்ட USB சாதனங்கள்</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>புதிய USB சாதனங்கள் சரி என்று நீங்கள் சொல்லும் வரை Wild OS அவற்றைத் தடுத்து வைக்கிறது. உங்களுக்குத் தெரிந்த சாதனங்களை மட்டும் அனுமதிக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>பெயரில்லாத USB சாதனம்</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>அனுமதிக்காகக் காத்திருக்கிறது</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>ஒரு முறை அனுமதி</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 ஐ ஒரு முறை அனுமதி</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>இந்தச் சாதனத்தை ஒரு முறை அனுமதி</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>தடுத்தே வை</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 ஐத் தடுத்தே வை</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>இந்தச் சாதனத்தைத் தடுத்தே வை</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>புதுப்பிப்புகளைச் சரிபார்</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>பாதுகாக்கப்பட்டுள்ளது</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>புதுப்பிப்புகள் இன்னும் சரிபார்க்கப்படவில்லை</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>இன்னும் சரிபார்க்கப்படவில்லை</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>இப்போது சரிபார்</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>பயன்பாட்டுப் பாதுகாப்பு</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB சாதனங்கள் தடுக்கப்பட்டுள்ளன</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>மதிப்பாய்வு</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>இயக்குவது எப்படி</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. புறக்கணிக்கப்பட்டது</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>மீண்டும் காட்டு</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>இப்போதுதான் சரிபார்க்கப்பட்டது</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>உங்கள் பாதுகாப்பைச் சரிபார்க்கிறது</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>உங்கள் கணினி பாதுகாக்கப்பட்டுள்ளது</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>தொடக்கத்திலிருந்து மறை</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>உங்கள் கவனம் தேவைப்படுவது எதுவும் இல்லை</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>பிற கணினிகள் இந்த PC இல் உள்ள ஆப்ஸை அணுகலாம்.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>இந்த PC ஐ எடுப்பவர் உங்கள் கோப்புகளைப் படிக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>நிறுவிய பிறகு</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>புதுப்பித்த நிலையில்</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>சரிபார்க்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>ஒரு ஆப் தனக்குச் சொந்தமில்லாத கோப்புகளையும் அமைப்புகளையும் அணுகலாம்.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>தீம்பொருள் சோதனை</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>விதிகள் ஏற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>அவை ஏற்றப்படும் வரை அறியப்பட்ட தீம்பொருள் கண்டறியப்படாது.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store க்கு வெளியே உள்ள நிரல்கள் சோதிக்கப்படுவதில்லை</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>இன்று 1 பொருத்தம்</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>இன்று %1 பொருத்தங்கள்</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store க்கு வெளியே உள்ள நிரல்கள் சோதிக்கப்படுகின்றன</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>இணைக்கும் சாதனம் உடனே இயங்கும்.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>சில ஆப்ஸ் திறந்துள்ளன</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Wild OS தொடங்கும் முன் மாற்றப்பட்ட மென்பொருள் இயங்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>புறக்கணிக்கப்பட்டது</translation>
         </message>
     </context>
     <context>

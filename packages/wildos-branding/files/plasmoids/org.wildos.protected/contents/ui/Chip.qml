@@ -47,7 +47,7 @@ MouseArea {
     hoverEnabled: true
     acceptedButtons: Qt.LeftButton | Qt.RightButton
     Accessible.role: Accessible.Button
-    Accessible.name: qsTr("Security: %1").arg(security.chipText.toLowerCase())
+    Accessible.name: qsTr("Security: %1").arg(security.chipText)
     Accessible.description: security.toolTipSubText
 
     // Remembering the state at press time stops a click that closes the popup

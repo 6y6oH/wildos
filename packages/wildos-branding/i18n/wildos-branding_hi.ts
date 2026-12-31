@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>खुद को कीबोर्ड बताता है</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>माउस</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>इनपुट डिवाइस</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB ड्राइव</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>नेटवर्क एडॉप्टर</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>वायरलेस एडॉप्टर</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>कैमरा</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>फ़ोन या कैमरा</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>ऑडियो डिवाइस</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>प्रिंटर</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB हब</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB डिवाइस</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>बिना नाम का USB डिवाइस</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>अनुमति की प्रतीक्षा है</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>इसे तभी अनुमति दें जब आप इसे पहचानते हों।</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>एक बार अनुमति दें</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 को एक बार अनुमति दें</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>इस डिवाइस को एक बार अनुमति दें</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>अवरुद्ध रखें</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 को अवरुद्ध रखें</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>इस डिवाइस को अवरुद्ध रखें</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>या किसी विंडो को स्क्रीन के किनारे पर खींचें।</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>कार्रवाई ज़रूरी है</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>आपकी सुरक्षा की जाँच हो रही है</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>आपका कंप्यूटर सुरक्षित है</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>यह देखने के लिए अभी जाँचें कि कोई सुरक्षा अपडेट प्रतीक्षा में है या नहीं।</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bit ऐप्स आपकी पसंद से चालू हैं।</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>किसी चीज़ पर आपके ध्यान की ज़रूरत नहीं है।</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 चीज़ पर आपके ध्यान की ज़रूरत है।</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 चीज़ों पर आपके ध्यान की ज़रूरत है।</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2।</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1।</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 अपडेट तैयार है</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 अपडेट तैयार हैं</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>अभी जाँच हो रही है</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>अभी इंस्टॉल हो रहा है</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>सिस्टम अपडेट</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>जाँच हो रही है</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>दोबारा कोशिश करें</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>फ़ाइलें में खोलें</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>अपडेट रोके गए हैं</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>इस डेस्कटॉप को व्यवस्थित करें</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>हॉटस्पॉट सेटिंग</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 चीज़ पर आपके ध्यान की ज़रूरत है</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 चीज़ों पर आपके ध्यान की ज़रूरत है</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>किसी चीज़ पर आपके ध्यान की ज़रूरत नहीं है</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>आपने 1 चेतावनी अनदेखी की है।</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>आपने %1 चेतावनियाँ अनदेखी की हैं।</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB डिवाइस अवरुद्ध हैं</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>केवल उन्हीं डिवाइस को अनुमति दें जिन्हें आप पहचानते हैं।</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>समीक्षा करें</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>बाकी सब ठीक है</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>बाकी सब</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>आप काम जारी रख सकते हैं।</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 सुरक्षा सुधार है।</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 सुरक्षा सुधार हैं।</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>इंस्टॉल होने के दौरान आप काम करते रह सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>खुले ऐप्स से पहले सहेजने को कहा जाता है।</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>बाद में</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>अभी पुनः आरंभ करें</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>बंद</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>फ़ोल्डर</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>आपने इसे अनदेखा किया है। यह अब करने लायक काम में नहीं गिना जाता।</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>फिर से दिखाएँ</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>त्वरित सेटिंग पर वापस जाएँ</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>सुरक्षा पर वापस जाएँ</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>खुद को कीबोर्ड बताता है</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>माउस</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>इनपुट डिवाइस</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB ड्राइव</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>नेटवर्क एडॉप्टर</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>वायरलेस एडॉप्टर</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>कैमरा</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>फ़ोन या कैमरा</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>ऑडियो डिवाइस</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>प्रिंटर</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB हब</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB डिवाइस</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>सुरक्षा पर वापस जाएँ</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>अवरुद्ध USB डिवाइस</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS नए USB डिवाइस को तब तक रोककर रखता है जब तक आप न कहें कि वे ठीक हैं। केवल उन्हीं डिवाइस को अनुमति दें जिन्हें आप पहचानते हैं।</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>बिना नाम का USB डिवाइस</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>अनुमति की प्रतीक्षा है</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>एक बार अनुमति दें</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 को एक बार अनुमति दें</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>इस डिवाइस को एक बार अनुमति दें</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>अवरुद्ध रखें</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 को अवरुद्ध रखें</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>इस डिवाइस को अवरुद्ध रखें</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>अपडेट जाँचें</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>सुरक्षित</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>अपडेट अभी तक जाँचे नहीं गए</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>अभी तक जाँच नहीं हुई</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>अभी जाँचें</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>ऐप सुरक्षा</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB डिवाइस अवरुद्ध हैं</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>समीक्षा करें</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>इसे चालू कैसे करें</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1। अनदेखा किया गया</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>फिर से दिखाएँ</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>अभी जाँचा गया</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>आपकी सुरक्षा की जाँच हो रही है</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>आपका कंप्यूटर सुरक्षित है</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>प्रारंभ से छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>किसी चीज़ पर आपके ध्यान की ज़रूरत नहीं है</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>दूसरे कंप्यूटर इस PC के ऐप्स तक पहुँच सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>जो भी यह PC ले जाए, वह आपकी फ़ाइलें पढ़ सकता है।</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>इंस्टॉल के बाद</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>अद्यतित</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>जाँचा नहीं गया</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>कोई ऐप दूसरों की फ़ाइलों और सेटिंग्स तक पहुँच सकता है।</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>मैलवेयर जाँच</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>नियम लोड नहीं हुए</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>जब तक वे लोड नहीं होते, ज्ञात मैलवेयर पहचाना नहीं जाएगा।</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store के बाहर के प्रोग्राम जाँचे नहीं जाते</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>आज 1 मिलान</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>आज %1 मिलान</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store के बाहर के प्रोग्राम जाँचे जाते हैं</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>लगाया गया डिवाइस तुरंत काम करने लगता है।</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>कुछ ऐप्स खुले</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Wild OS शुरू होने से पहले बदला हुआ सॉफ़्टवेयर चल सकता है।</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>अनदेखा</translation>
         </message>
     </context>
     <context>

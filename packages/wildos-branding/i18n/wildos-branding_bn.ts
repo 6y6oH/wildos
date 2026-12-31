@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>নিজেকে কীবোর্ড বলছে</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>মাউস</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>ইনপুট ডিভাইস</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB ড্রাইভ</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>নেটওয়ার্ক অ্যাডাপ্টার</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>ওয়্যারলেস অ্যাডাপ্টার</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>ক্যামেরা</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>ফোন বা ক্যামেরা</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>অডিও ডিভাইস</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>প্রিন্টার</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB হাব</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB ডিভাইস</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>নামহীন USB ডিভাইস</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>অনুমতির অপেক্ষায়</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>চেনা হলে তবেই অনুমতি দিন।</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>একবার অনুমতি দিন</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1-কে একবার অনুমতি দিন</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>এই ডিভাইসকে একবার অনুমতি দিন</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>ব্লক করা রাখুন</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 ব্লক করা রাখুন</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>এই ডিভাইস ব্লক করা রাখুন</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>অথবা একটি উইন্ডো স্ক্রিনের কিনারায় টেনে আনুন।</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>পদক্ষেপ দরকার</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>আপনার সুরক্ষা পরীক্ষা করা হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>আপনার কম্পিউটার সুরক্ষিত</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>কোনো নিরাপত্তা আপডেট অপেক্ষায় আছে কি না দেখতে এখনই পরীক্ষা করুন।</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>আপনার পছন্দে 32-বিট অ্যাপ চালু আছে।</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>আপনার মনোযোগের মতো কিছু নেই।</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1টি বিষয়ে আপনার মনোযোগ দরকার।</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1টি বিষয়ে আপনার মনোযোগ দরকার।</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2।</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1।</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1টি আপডেট প্রস্তুত</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1টি আপডেট প্রস্তুত</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>এখন পরীক্ষা করা হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>এখন ইনস্টল হচ্ছে</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>সিস্টেম আপডেট</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>পরীক্ষা করা হচ্ছে</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>আবার চেষ্টা করুন</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>ফাইলে খুলুন</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>আপডেট বিরতিতে আছে</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>এই ডেস্কটপ সাজান</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>হটস্পট সেটিংস</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1টি বিষয়ে আপনার মনোযোগ দরকার</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1টি বিষয়ে আপনার মনোযোগ দরকার</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>আপনার মনোযোগের মতো কিছু নেই</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>আপনি ১টি সতর্কতা উপেক্ষা করেছেন।</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>আপনি %1টি সতর্কতা উপেক্ষা করেছেন।</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1টি USB ডিভাইস ব্লক করা আছে</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>শুধু চেনা ডিভাইসের অনুমতি দিন।</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>পর্যালোচনা করুন</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>বাকি সব ঠিক আছে</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>বাকি সব</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>আপনি কাজ চালিয়ে যেতে পারেন।</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>১টি নিরাপত্তা সংশোধন।</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1টি নিরাপত্তা সংশোধন।</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>ইনস্টল হওয়ার সময় আপনি কাজ চালিয়ে যেতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>খোলা অ্যাপকে আগে সংরক্ষণ করতে বলা হয়।</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>পরে</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>বন্ধ</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>ফোল্ডার</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>আপনি এটি উপেক্ষা করেছেন। এটি আর করণীয় হিসেবে গণ্য হয় না।</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>আবার দেখান</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>দ্রুত সেটিংসে ফিরে যান</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>নিরাপত্তায় ফিরে যান</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>নিজেকে কীবোর্ড বলছে</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>মাউস</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>ইনপুট ডিভাইস</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB ড্রাইভ</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>নেটওয়ার্ক অ্যাডাপ্টার</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>ওয়্যারলেস অ্যাডাপ্টার</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>ক্যামেরা</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>ফোন বা ক্যামেরা</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>অডিও ডিভাইস</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>প্রিন্টার</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB হাব</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB ডিভাইস</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>নিরাপত্তায় ফিরে যান</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>ব্লক করা USB ডিভাইস</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>আপনি ঠিক আছে না বলা পর্যন্ত Wild OS নতুন USB ডিভাইস আটকে রাখে। শুধু চেনা ডিভাইসকে অনুমতি দিন।</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>নামহীন USB ডিভাইস</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>অনুমতির অপেক্ষায়</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>একবার অনুমতি দিন</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1-কে একবার অনুমতি দিন</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>এই ডিভাইসকে একবার অনুমতি দিন</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>ব্লক করা রাখুন</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 ব্লক করা রাখুন</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>এই ডিভাইস ব্লক করা রাখুন</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>আপডেট পরীক্ষা করুন</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>সুরক্ষিত</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>আপডেট এখনও পরীক্ষা করা হয়নি</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>এখনও পরীক্ষা করা হয়নি</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>এখনই পরীক্ষা করুন</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>অ্যাপ সুরক্ষা</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1টি USB ডিভাইস ব্লক করা আছে</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>পর্যালোচনা করুন</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>কীভাবে চালু করবেন</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1। উপেক্ষা করা হয়েছে</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>আবার দেখান</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>এইমাত্র পরীক্ষা করা হয়েছে</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>আপনার সুরক্ষা পরীক্ষা করা হচ্ছে</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>আপনার কম্পিউটার সুরক্ষিত</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>শুরু থেকে লুকান</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>আপনার মনোযোগের মতো কিছু নেই</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>বন্ধ</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>অন্য কম্পিউটার এই PC-র অ্যাপে পৌঁছাতে পারে।</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>যে এই PC নিয়ে যাবে সে আপনার ফাইল পড়তে পারবে।</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>ইনস্টলের পরে</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>হালনাগাদ</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>পরীক্ষা করা হয়নি</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>কোনো অ্যাপ অন্যের ফাইল ও সেটিংসে পৌঁছাতে পারে।</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>ম্যালওয়্যার পরীক্ষা</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>নিয়মগুলো লোড হয়নি</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>সেগুলো লোড না হওয়া পর্যন্ত পরিচিত ম্যালওয়্যার চেনা যাবে না।</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store-এর বাইরের প্রোগ্রাম পরীক্ষা করা হয় না</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>আজ ১টি মিল</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>আজ %1টি মিল</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store-এর বাইরের প্রোগ্রাম পরীক্ষা করা হয়</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>ডিভাইস লাগালেই তা সঙ্গে সঙ্গে কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>কিছু অ্যাপ খোলা</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Wild OS শুরুর আগে পরিবর্তিত সফটওয়্যার চলতে পারে।</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>উপেক্ষিত</translation>
         </message>
     </context>
     <context>

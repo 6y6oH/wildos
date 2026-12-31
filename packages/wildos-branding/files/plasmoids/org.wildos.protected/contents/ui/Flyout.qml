@@ -3,19 +3,25 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import org.kde.ksvg as KSvg
+import org.wildos.shell as WildOS
 import WildOS.UI as UI
 
-// The security flyout, built like quick settings: Plasma's theme draws the
+// The security drawer, built like quick settings: Plasma's theme draws the
 // glass, and sizes come from the design's outer edge with the theme's frame
-// margins taken off. The status banner is the Privacy and security page's,
-// scaled to a flyout; the rows are Settings' grouped list.
+// margins taken off. An answer at the top, a card for each thing to decide
+// about, then one list of everything else.
 FocusScope {
     id: flyout
 
     required property var security
 
-    // "" is the summary; "usb" lists the blocked devices.
+    // "" is the summary; "usb" lists the blocked devices, "ignored" is a
+    // warning the person ignored.
     property string page: ""
+    property string ignoredId: ""
+    readonly property var ignoredArea: security.areas.find(a => a.id === ignoredId && a.ignored) ?? null
+    // The list of what is fine, folded away while something needs doing.
+    property bool unfolded: false
 
     KSvg.FrameSvgItem {
         id: frame
@@ -28,9 +34,16 @@ FocusScope {
     readonly property real edgeTop: frame.margins.top
     readonly property real edgeBottom: frame.margins.bottom
 
-    readonly property real innerWidth: Metrics.flyoutWidth - 2 * (Metrics.glassBorder + Metrics.pad)
-    readonly property real bodyHeight: page === "usb" ? usbPage.implicitHeight : summary.implicitHeight
-    readonly property real glassHeight: 2 * Metrics.glassBorder + Metrics.pad + bodyHeight + Metrics.sectionGap + Metrics.footerHeight
+    readonly property real chromeHeight: 2 * Metrics.glassBorder + Metrics.pad + Metrics.sectionGap + Metrics.footerHeight
+    // The room between the taskbar and the far edge of the screen, 14 px off
+    // the taskbar as every pop-up sits and 12 px in from the edge.
+    readonly property Item barButton: security.compactRepresentationItem
+    readonly property real barHeight: WildOS.TaskbarStyle.vertical || !barButton || !barButton.Window.window ? 0 : barButton.Window.window.height
+    readonly property real bodyRoom: barButton && barButton.Screen.height > 0
+        ? Math.max(120, barButton.Screen.height - barHeight - 14 - 12 - chromeHeight) : Number.POSITIVE_INFINITY
+    readonly property real naturalHeight: page === "usb" ? usbPage.implicitHeight : page === "ignored" ? ignoredPage.implicitHeight : summary.implicitHeight
+    readonly property real bodyHeight: Math.min(bodyRoom, naturalHeight)
+    readonly property real glassHeight: chromeHeight + bodyHeight
 
     readonly property real contentWidth: Metrics.flyoutWidth - edgeLeft - edgeRight
     readonly property real contentHeight: glassHeight - edgeTop - edgeBottom
@@ -47,49 +60,108 @@ FocusScope {
 
     readonly property bool attention: security.level === "attention"
 
+    readonly property int pending: security.pendingDevices.length
+    readonly property bool deciding: attention || pending > 0
+    readonly property string deviceTitle: security.areas.find(a => a.id === "devices")?.title ?? ""
+    readonly property int cardCount: security.warnings.length + (pending > 0 ? 1 : 0)
+    // What is ignored or not known can't be called fine.
+    readonly property bool restIsFine: security.settled.every(a => !a.ignored && a.tone !== "unsure")
+
+    readonly property string title: {
+        switch (security.level) {
+        case "checking": return qsTr("Checking your protection");
+        case "attention": return security.plural(cardCount, qsTr("1 thing needs your attention"), qsTr("%1 things need your attention"));
+        }
+        if (pending > 0) {
+            return security.areas.find(a => a.tone === "note").status;
+        }
+        return security.level === "unchecked" ? security.uncheckedTitle : qsTr("Nothing needs your attention");
+    }
+
+    readonly property string detail: {
+        if (security.level === "checking") {
+            return qsTr("This only takes a moment.");
+        }
+        // "Checked just now" would read as an update check that never
+        // happened.
+        if (security.level === "unchecked" && pending === 0) {
+            return qsTr("Check now to see whether any security updates are waiting.");
+        }
+        const checked = qsTr("%1.").arg(security.checkedText());
+        const ignored = security.ignoredCount;
+        return deciding || ignored === 0 ? checked
+            : security.plural(ignored, qsTr("You chose to ignore 1 thing."), qsTr("You chose to ignore %1 things.")) + " " + checked;
+    }
+
     function open(what: string): void {
         if (what === "page:usb") {
-            page = "usb";
-            if (Nav.keyboard) {
-                Qt.callLater(() => usbPage.focusFirst());
-            }
+            showPage("usb");
         } else {
             security.act(what);
+        }
+    }
+
+    function openArea(area: var): void {
+        if (area.ignored) {
+            ignoredId = area.id;
+            showPage("ignored");
+        } else {
+            open(area.run);
+        }
+    }
+
+    function showPage(name: string): void {
+        page = name;
+        scroll.contentY = 0;
+        if (Nav.keyboard) {
+            Qt.callLater(() => (name === "usb" ? usbPage : ignoredPage).focusFirst());
         }
     }
 
     function devicesIfAsked(): void {
         if (security.devicesNext) {
             security.devicesNext = false;
-            if (security.pendingDevices.length > 0) {
-                page = "usb";
-            }
+            showDevices();
+        }
+    }
+
+    // One blocked device is on the summary; several have their page.
+    function showDevices(): void {
+        if (pending > 1) {
+            showPage("usb");
+        } else {
+            showSummary();
         }
     }
 
     Component.onCompleted: devicesIfAsked()
 
+    onIgnoredAreaChanged: if (page === "ignored" && !ignoredArea) showSummary()
+
     function showSummary(): void {
         page = "";
+        scroll.contentY = 0;
+        flyout.forceActiveFocus();
     }
 
     Connections {
         target: flyout.security
         function onExpandedChanged() {
             if (flyout.security.expanded) {
-                flyout.page = "";
+                flyout.showSummary();
+                flyout.unfolded = false;
                 Nav.keyboard = false;
                 flyout.forceActiveFocus();
                 flyout.devicesIfAsked();
             }
         }
         function onDevicesRequested() {
-            flyout.page = "usb";
+            flyout.showDevices();
         }
-        // Nothing left to review: back to the summary rather than an empty page.
+        // The last one is on the summary.
         function onPendingDevicesChanged() {
-            if (flyout.page === "usb" && flyout.security.pendingDevices.length === 0) {
-                flyout.page = "";
+            if (flyout.page === "usb" && flyout.security.pendingDevices.length < 2) {
+                flyout.showSummary();
             }
         }
     }
@@ -114,12 +186,58 @@ FocusScope {
         onPointChanged: Nav.keyboard = false
     }
 
-    Item {
-        id: body
-        x: Metrics.glassBorder + Metrics.pad - flyout.edgeLeft
-        y: Metrics.glassBorder + Metrics.pad - flyout.edgeTop
-        width: flyout.innerWidth
-        height: flyout.bodyHeight
+    component AreaList: UI.Card {
+        id: areas
+
+        property alias model: rows.model
+
+        Layout.fillWidth: true
+        radius: UI.Style.radiusLg
+
+        Column {
+            width: parent.width
+
+            Repeater {
+                id: rows
+
+                UI.ListRow {
+                    id: row
+
+                    required property var modelData
+
+                    minHeight: 46
+                    iconName: modelData.icon
+                    title: modelData.title
+                    wrapTitle: true
+                    // The title keeps to one line before the words beside it
+                    // move, whatever its length.
+                    wrapBelow: 1000
+                    status: modelData.word
+                    statusSize: 13
+                    statusByChevron: true
+                    chevron: true
+                    Accessible.description: qsTr("%1.").arg(modelData.word) + " " + qsTr("%1.").arg(modelData.status)
+                    onClicked: flyout.openArea(modelData)
+
+                    // The whole sentence, which the row has no room for.
+                    UI.LazyTooltip {
+                        target: row
+                        text: row.modelData.status
+                        shown: row.hovered || row.visualFocus
+                    }
+                }
+            }
+        }
+    }
+
+    UI.DrawerScroll {
+        id: scroll
+        x: Metrics.glassBorder - flyout.edgeLeft
+        y: Metrics.glassBorder + Metrics.pad - flyout.edgeTop - inset
+        width: Metrics.flyoutWidth - 2 * Metrics.glassBorder
+        height: flyout.bodyHeight + 2 * inset
+        naturalHeight: flyout.naturalHeight
+        pad: Metrics.pad
 
         ColumnLayout {
             id: summary
@@ -127,137 +245,120 @@ FocusScope {
             width: parent.width
             spacing: Metrics.sectionGap
 
-            // The status banner: a filled shield in a circle, the answer in
-            // the design's 18 px title and one line of why underneath.
-            Rectangle {
+            UI.DrawerHeading {
                 Layout.fillWidth: true
-                implicitHeight: Math.max(44, bannerText.implicitHeight) + 32
-                radius: UI.Style.radiusLg
-                color: flyout.attention ? UI.Style.warningSoft : UI.Style.accentSoft
-                border.width: 1
-                border.color: flyout.attention ? Qt.rgba(UI.Style.warning.r, UI.Style.warning.g, UI.Style.warning.b, 0.28) : UI.Style.accentBorder
+                title: flyout.title
+                detail: flyout.detail
 
-                Rectangle {
-                    id: badge
-                    x: 16
-                    anchors.verticalCenter: parent.verticalCenter
-                    width: 44
-                    height: 44
-                    radius: 22
+                ShieldGlyph {
+                    anchors.fill: parent
+                    mark: flyout.attention ? "bang" : flyout.security.level === "protected" ? "tick" : ""
                     color: flyout.attention ? UI.Style.warning : UI.Style.accent
+                    strokeWidth: 1.7
+                }
+            }
 
-                    ShieldGlyph {
-                        anchors.centerIn: parent
-                        width: 24
-                        height: 24
-                        mark: flyout.security.level === "protected" ? "tick"
-                            : flyout.attention ? "bang" : ""
-                        color: UI.Style.textOnAccent
-                        strokeWidth: 2.2
+            UI.ButtonBar {
+                visible: flyout.security.level === "unchecked" && !flyout.deciding
+                Layout.fillWidth: true
+
+                UI.Button {
+                    text: qsTr("Check now")
+                    kind: "primary"
+                    onClicked: flyout.open("updates")
+                }
+            }
+
+            ColumnLayout {
+                visible: flyout.deciding
+                Layout.fillWidth: true
+                spacing: 8
+
+                Repeater {
+                    model: flyout.security.warnings
+
+                    ProblemCard {
+                        id: problem
+                        required property var modelData
+                        iconName: modelData.icon
+                        title: modelData.status
+                        detail: modelData.why
+
+                        UI.Button {
+                            visible: problem.modelData.ignorable
+                            text: qsTr("Ignore")
+                            onClicked: flyout.open("ignore:" + problem.modelData.id)
+                        }
+
+                        UI.Button {
+                            text: problem.modelData.action
+                            kind: "primary"
+                            onClicked: flyout.open(problem.modelData.run)
+                        }
                     }
                 }
 
-                ColumnLayout {
-                    id: bannerText
-                    anchors.left: badge.right
-                    anchors.leftMargin: 16
-                    anchors.right: parent.right
-                    anchors.rightMargin: 16
-                    anchors.verticalCenter: parent.verticalCenter
-                    spacing: 4
+                Repeater {
+                    model: flyout.pending === 1 ? flyout.security.pendingDevices : []
 
-                    UI.Label {
-                        Layout.fillWidth: true
-                        text: flyout.security.level === "attention" ? qsTr("Action needed")
-                            : flyout.security.level === "checking" ? qsTr("Checking your protection")
-                            : flyout.security.level === "unchecked" ? flyout.security.uncheckedTitle
-                            : qsTr("Your computer is protected")
-                        size: 18
-                        font.weight: UI.Style.weightSemiBold
-                        Accessible.role: Accessible.Heading
+                    DeviceCard {
+                        required property var modelData
+                        security: flyout.security
+                        device: modelData
                     }
+                }
 
-                    UI.Label {
-                        Layout.fillWidth: true
-                        text: {
-                            const s = flyout.security;
-                            if (s.level === "checking") {
-                                return qsTr("This only takes a moment.");
-                            }
-                            // "Checked just now" would read as an update check
-                            // that never happened.
-                            if (s.level === "unchecked") {
-                                return qsTr("Check now to see whether any security updates are waiting.");
-                            }
-                            const count = s.warnings.length;
-                            // 32-bit apps on is a choice, not a problem, but
-                            // the summary should not read as if it weren't there.
-                            const lead = count === 0 && s.status.compat32 === "on" ? qsTr("32-bit apps are on, by your choice.")
-                                : count === 0 ? qsTr("Nothing needs your attention.")
-                                : count === 1 ? qsTr("1 thing needs your attention.")
-                                : qsTr("%1 things need your attention.").arg(count);
-                            // On its own line, so "just now" never wraps alone.
-                            return qsTr("%1\n%2.").arg(lead).arg(s.checkedText());
-                        }
-                        color: UI.Style.inkStatus
-                        lineHeight: 1.3
-                        wrapMode: Text.Wrap
-                        elide: Text.ElideNone
+                ProblemCard {
+                    visible: flyout.pending > 1
+                    iconName: "usb"
+                    // The heading says how many unless it counts other things too.
+                    title: flyout.attention ? qsTr("%1 USB devices are blocked").arg(flyout.pending) : flyout.deviceTitle
+                    detail: qsTr("Only allow devices you recognise.")
+
+                    UI.Button {
+                        text: qsTr("Review")
+                        kind: "primary"
+                        onClicked: flyout.open("page:usb")
                     }
                 }
             }
 
-            // Settings' grouped list: 62 px rows in a 12 px card, the status
-            // under each title in sand when it needs doing, and either the one
-            // thing to do or a chevron. The whole row does what its button
-            // does, so the button labels the click rather than being a small
-            // target of its own.
+            // Everything else, one row that opens in place while there is
+            // something to decide.
             UI.Card {
-                visible: flyout.security.checked
+                visible: flyout.security.checked && flyout.deciding
                 Layout.fillWidth: true
+                radius: UI.Style.radiusLg
 
-                Column {
+                UI.ListRow {
+                    id: restRow
                     width: parent.width
+                    minHeight: 46
+                    iconName: flyout.restIsFine ? "check" : "list"
+                    title: flyout.restIsFine ? qsTr("Everything else looks fine") : qsTr("Everything else")
+                    wrapTitle: true
+                    wrapBelow: 0
+                    interactive: true
+                    Accessible.checkable: true
+                    Accessible.checked: flyout.unfolded
+                    onClicked: {
+                        flyout.unfolded = !flyout.unfolded;
+                        scroll.showBelow(flyout.unfolded ? restRow : null);
+                    }
 
-                    Repeater {
-                        model: flyout.security.areas
-
-                        UI.ListRow {
-                            id: area
-                            required property var modelData
-                            iconName: modelData.icon
-                            title: modelData.title
-                            description: modelData.status
-                            descriptionColor: modelData.tone === "warn" ? UI.Style.warning
-                                : modelData.tone === "note" ? UI.Style.accentText : UI.Style.inkMuted
-                            interactive: true
-                            chevron: modelData.action.length === 0
-                            onClicked: flyout.open(modelData.run)
-
-                            Row {
-                                anchors.verticalCenter: parent.verticalCenter
-                                spacing: 6
-
-                                UI.Button {
-                                    visible: area.modelData.ignorable === true
-                                    size: "small"
-                                    kind: "text"
-                                    text: qsTr("Ignore")
-                                    focusPolicy: Qt.NoFocus
-                                    onClicked: flyout.open("ignore:" + area.modelData.id)
-                                }
-
-                                UI.Button {
-                                    visible: area.modelData.action.length > 0
-                                    size: "small"
-                                    text: area.modelData.action
-                                    focusPolicy: Qt.NoFocus
-                                    onClicked: flyout.open(area.modelData.run)
-                                }
-                            }
-                        }
+                    UI.Icon {
+                        name: "chevron-down"
+                        size: 14
+                        strokeWidth: 2
+                        color: UI.Style.iconMuted
+                        rotation: flyout.unfolded ? 180 : 0
                     }
                 }
+            }
+
+            AreaList {
+                visible: flyout.security.checked && (!flyout.deciding || flyout.unfolded)
+                model: flyout.security.settled
             }
         }
 
@@ -267,6 +368,15 @@ FocusScope {
             width: parent.width
             security: flyout.security
             onBack: flyout.showSummary()
+        }
+
+        IgnoredPage {
+            id: ignoredPage
+            visible: flyout.page === "ignored"
+            width: parent.width
+            area: flyout.ignoredArea
+            onBack: flyout.showSummary()
+            onOpened: what => flyout.open(what)
         }
     }
 
@@ -294,7 +404,8 @@ FocusScope {
 
         UI.LinkButton {
             // The link's text lines up with the content edge above it.
-            x: Metrics.pad - 4
+            anchors.left: parent.left
+            anchors.leftMargin: Metrics.pad - 4
             anchors.verticalCenter: parent.verticalCenter
             text: qsTr("Open Privacy and security")
             onClicked: flyout.security.openPrivacy()

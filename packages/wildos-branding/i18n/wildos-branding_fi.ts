@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Ilmoittaa olevansa näppäimistö</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Hiiri</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Syöttölaite</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-asema</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Verkkosovitin</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Langaton sovitin</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Puhelin tai kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Äänilaite</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Tulostin</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-keskitin</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-laite</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Nimetön USB-laite</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Odottaa lupaa</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Salli se vain, jos tunnet sen.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Salli kerran</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Salli %1 kerran</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Salli tämä laite kerran</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Pidä estettynä</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Pidä %1 estettynä</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Pidä tämä laite estettynä</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Tai vedä ikkuna näytön reunaan.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Toimenpide tarvitaan</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Tarkistetaan suojaustasi</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Tietokoneesi on suojattu</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Tarkista nyt, odottaako tietoturvapäivityksiä.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bittiset sovellukset ovat käytössä valintasi mukaan.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Mikään ei vaadi huomiotasi.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 asia vaatii huomiotasi.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 asiaa vaatii huomiotasi.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 päivitys valmiina</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 päivitystä valmiina</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Tarkistetaan nyt</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Asennetaan nyt</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Järjestelmäpäivitykset</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Tarkistetaan</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Yritä uudelleen</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Avaa Tiedostoissa</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Päivitykset on keskeytetty</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Järjestä tämä työpöytä</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Yhteyspisteen asetukset</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 asia vaatii huomiotasi</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 asiaa vaatii huomiotasi</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Mikään ei vaadi huomiotasi</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Olet ohittanut 1 varoituksen.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Olet ohittanut %1 varoitusta.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-laitetta on estetty</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Salli vain laitteet, jotka tunnistat.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Tarkista</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Kaikki muu näyttää olevan kunnossa</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Kaikki muu</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Voit jatkaa työskentelyä.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 on tietoturvakorjaus.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 on tietoturvakorjauksia.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Voit jatkaa työskentelyä niiden asentuessa.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Avoimia sovelluksia pyydetään tallentamaan ensin.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Myöhemmin</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Ei käytössä</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Kansio</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Ohitit tämän. Sitä ei enää lasketa tehtäväksi.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Näytä uudelleen</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Takaisin pika-asetuksiin</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Takaisin suojaukseen</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Ilmoittaa olevansa näppäimistö</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Hiiri</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Syöttölaite</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-asema</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Verkkosovitin</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Langaton sovitin</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Puhelin tai kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Äänilaite</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Tulostin</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-keskitin</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-laite</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Takaisin suojaukseen</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Estetyt USB-laitteet</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS pidättelee uusia USB-laitteita, kunnes hyväksyt ne. Salli vain tuntemasi laitteet.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Nimetön USB-laite</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Odottaa lupaa</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Salli kerran</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Salli %1 kerran</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Salli tämä laite kerran</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Pidä estettynä</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Pidä %1 estettynä</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Pidä tämä laite estettynä</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Tarkista päivitykset</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Suojattu</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Päivityksiä ei ole vielä tarkistettu</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Ei vielä tarkistettu</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Tarkista nyt</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Sovellusten suojaus</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-laitetta on estetty</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Tarkista</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Näin otat sen käyttöön</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ohitettu</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Näytä uudelleen</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Tarkistettu juuri nyt</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Tarkistetaan suojaustasi</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Tietokoneesi on suojattu</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Piilota Käynnistä-valikosta</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Mikään ei vaadi huomiotasi</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Muut tietokoneet voivat käyttää tämän tietokoneen sovelluksia.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Kuka tahansa tämän tietokoneen vievä voisi lukea tiedostosi.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Asennuksen jälkeen</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Ajan tasalla</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Ei tarkistettu</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Sovellus voisi päästä muiden tiedostoihin ja asetuksiin.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Haittaohjelmien tarkistus</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Sääntöjä ei ladattu</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Tunnettuja haittaohjelmia ei tunnisteta ennen kuin säännöt on ladattu.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Storen ulkopuolisia ohjelmia ei tarkisteta</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 osuma tänään</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 osumaa tänään</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Storen ulkopuoliset ohjelmat tarkistetaan</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Kytkemäsi laite toimii heti.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Joitakin sovelluksia avoinna</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Muutettu ohjelmisto voisi käynnistyä ennen Wild OS:ää.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ohitettu</translation>
         </message>
     </context>
     <context>

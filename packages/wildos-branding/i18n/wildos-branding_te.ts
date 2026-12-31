@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>ఇది కీబోర్డ్ అని చెబుతోంది</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>మౌస్</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>ఇన్‌పుట్ పరికరం</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB డ్రైవ్</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>నెట్‌వర్క్ అడాప్టర్</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>వైర్‌లెస్ అడాప్టర్</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>కెమెరా</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>ఫోన్ లేదా కెమెరా</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>ఆడియో పరికరం</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>ప్రింటర్</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB హబ్</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB పరికరం</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>పేరు లేని USB పరికరం</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>అనుమతి కోసం వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>మీకు తెలిసినదైతేనే అనుమతించండి.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>ఒకసారి అనుమతించు</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1ను ఒకసారి అనుమతించు</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>ఈ పరికరాన్ని ఒకసారి అనుమతించు</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>బ్లాక్ చేసి ఉంచు</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1ను బ్లాక్ చేసి ఉంచు</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>ఈ పరికరాన్ని బ్లాక్ చేసి ఉంచు</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>లేదా విండోను స్క్రీన్ అంచుకు లాగండి.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>చర్య అవసరం</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>మీ రక్షణను తనిఖీ చేస్తోంది</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>మీ కంప్యూటర్ రక్షించబడింది</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>భద్రతా నవీకరణలు ఏవైనా వేచి ఉన్నాయో లేదో చూడటానికి ఇప్పుడే తనిఖీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-బిట్ యాప్‌లు మీ ఎంపిక ప్రకారం ఆన్‌లో ఉన్నాయి.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>మీ దృష్టి అవసరమైనది ఏదీ లేదు.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 అంశానికి మీ దృష్టి అవసరం.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 అంశాలకు మీ దృష్టి అవసరం.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 నవీకరణ సిద్ధంగా ఉంది</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 నవీకరణలు సిద్ధంగా ఉన్నాయి</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>ఇప్పుడు తనిఖీ చేస్తోంది</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>ఇప్పుడు ఇన్‌స్టాల్ అవుతోంది</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>సిస్టమ్ నవీకరణలు</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>తనిఖీ చేస్తోంది</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>మళ్లీ ప్రయత్నించు</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>ఫైళ్లలో తెరువు</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>ఈ డెస్క్‌టాప్‌ను అమర్చు</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>హాట్‌స్పాట్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 అంశానికి మీ దృష్టి అవసరం</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 అంశాలకు మీ దృష్టి అవసరం</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>మీ దృష్టి అవసరమైనది ఏదీ లేదు</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>మీరు 1 హెచ్చరికను విస్మరించారు.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>మీరు %1 హెచ్చరికలను విస్మరించారు.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB పరికరాలు బ్లాక్ చేయబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>మీకు తెలిసిన పరికరాలను మాత్రమే అనుమతించండి.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>సమీక్షించు</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>మిగతావన్నీ బాగున్నాయి</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>మిగతావన్నీ</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>మీరు పని కొనసాగించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 భద్రతా పరిష్కారం.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 భద్రతా పరిష్కారాలు.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>అవి ఇన్‌స్టాల్ అవుతున్నప్పుడు మీరు పని కొనసాగించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>తెరిచి ఉన్న యాప్‌లను ముందుగా సేవ్ చేయమని అడుగుతారు.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>తర్వాత</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>ఆఫ్</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>ఫోల్డర్</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>మీరు దీన్ని విస్మరించారు. ఇది ఇకపై చేయాల్సిన పనిగా లెక్కించబడదు.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>మళ్లీ చూపించు</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>త్వరిత సెట్టింగ్‌లకు తిరిగి వెళ్లు</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>భద్రతకు తిరిగి వెళ్లు</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>ఇది కీబోర్డ్ అని చెబుతోంది</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>మౌస్</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>ఇన్‌పుట్ పరికరం</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB డ్రైవ్</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>నెట్‌వర్క్ అడాప్టర్</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>వైర్‌లెస్ అడాప్టర్</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>కెమెరా</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>ఫోన్ లేదా కెమెరా</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>ఆడియో పరికరం</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>ప్రింటర్</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB హబ్</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB పరికరం</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>భద్రతకు తిరిగి వెళ్లు</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>బ్లాక్ చేసిన USB పరికరాలు</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>మీరు సరే అని చెప్పే వరకు Wild OS కొత్త USB పరికరాలను ఆపి ఉంచుతుంది. మీకు తెలిసిన పరికరాలను మాత్రమే అనుమతించండి.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>పేరు లేని USB పరికరం</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>అనుమతి కోసం వేచి ఉంది</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>ఒకసారి అనుమతించు</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1ను ఒకసారి అనుమతించు</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>ఈ పరికరాన్ని ఒకసారి అనుమతించు</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>బ్లాక్ చేసి ఉంచు</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1ను బ్లాక్ చేసి ఉంచు</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>ఈ పరికరాన్ని బ్లాక్ చేసి ఉంచు</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>నవీకరణలను తనిఖీ చేయి</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>రక్షించబడింది</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>నవీకరణలు ఇంకా తనిఖీ చేయలేదు</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>ఇంకా తనిఖీ చేయలేదు</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>ఇప్పుడే తనిఖీ చేయి</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>యాప్ రక్షణ</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB పరికరాలు బ్లాక్ చేయబడ్డాయి</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>సమీక్షించు</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>దీన్ని ఎలా ఆన్ చేయాలి</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. విస్మరించబడింది</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>మళ్లీ చూపించు</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>ఇప్పుడే తనిఖీ చేయబడింది</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>మీ రక్షణను తనిఖీ చేస్తోంది</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>మీ కంప్యూటర్ రక్షించబడింది</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>ప్రారంభం నుండి దాచు</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>మీ దృష్టి అవసరమైనది ఏదీ లేదు</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>ఇతర కంప్యూటర్లు ఈ PCలోని యాప్‌లను చేరుకోగలవు.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>ఈ PCని తీసుకున్నవారు మీ ఫైళ్లను చదవగలరు.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>ఇన్‌స్టాల్ చేసిన తర్వాత</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>తాజాగా ఉంది</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>తనిఖీ చేయలేదు</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>ఒక యాప్ తనది కాని ఫైళ్లు, సెట్టింగ్‌లను చేరుకోగలదు.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>మాల్వేర్ తనిఖీ</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>నియమాలు లోడ్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>అవి లోడ్ అయ్యే వరకు తెలిసిన మాల్వేర్ గుర్తించబడదు.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store వెలుపలి ప్రోగ్రామ్‌లు తనిఖీ చేయబడవు</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>ఈరోజు 1 సరిపోలిక</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>ఈరోజు %1 సరిపోలికలు</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store వెలుపలి ప్రోగ్రామ్‌లు తనిఖీ చేయబడతాయి</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>మీరు ప్లగ్ చేసిన పరికరం వెంటనే పనిచేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>కొన్ని యాప్‌లు తెరిచి ఉన్నాయి</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Wild OS ప్రారంభం కాకముందే మార్చిన సాఫ్ట్‌వేర్ నడవవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>విస్మరించబడింది</translation>
         </message>
     </context>
     <context>

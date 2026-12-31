@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Meldt zich als toetsenbord</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Muis</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Invoerapparaat</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-station</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Netwerkadapter</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Draadloze adapter</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Camera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefoon of camera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Audioapparaat</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Printer</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-hub</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-apparaat</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB-apparaat zonder naam</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Wacht op toestemming</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Sta het alleen toe als je het kent.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Eenmalig toestaan</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 eenmalig toestaan</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Dit apparaat eenmalig toestaan</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Geblokkeerd houden</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 geblokkeerd houden</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Dit apparaat geblokkeerd houden</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Of sleep een venster naar de rand van het scherm.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Actie vereist</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Je beveiliging controleren</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Je computer is beveiligd</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Controleer nu of er beveiligingsupdates wachten.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bits apps staan aan, op jouw keuze.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Er hoeft niets te worden bekeken.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 ding vraagt je aandacht.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 dingen vragen je aandacht.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 update klaar</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 updates klaar</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Nu controleren</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Nu installeren</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Systeemupdates</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Controleren</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Opnieuw proberen</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Openen in Bestanden</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Updates zijn gepauzeerd</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Dit bureaublad rangschikken</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Hotspotinstellingen</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 ding vraagt je aandacht</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 dingen vragen je aandacht</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Er hoeft niets te worden bekeken</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Je hebt ervoor gekozen 1 waarschuwing te negeren.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Je hebt ervoor gekozen %1 waarschuwingen te negeren.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-apparaten zijn geblokkeerd</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Sta alleen apparaten toe die je herkent.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Bekijken</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Al het andere ziet er goed uit</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Al het andere</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Je kunt doorwerken.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 is een beveiligingsoplossing.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 zijn beveiligingsoplossingen.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Je kunt doorwerken terwijl ze worden geïnstalleerd.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Geopende apps wordt gevraagd eerst op te slaan.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Later</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Uit</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Map</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Je hebt dit genegeerd. Het telt niet meer als iets om te doen.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Opnieuw weergeven</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Terug naar snelle instellingen</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Terug naar beveiliging</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Meldt zich als toetsenbord</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Muis</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Invoerapparaat</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-station</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Netwerkadapter</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Draadloze adapter</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Camera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefoon of camera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Audioapparaat</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Printer</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-hub</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-apparaat</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Terug naar beveiliging</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Geblokkeerde USB-apparaten</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS houdt nieuwe USB-apparaten tegen totdat je zegt dat ze goed zijn. Sta alleen apparaten toe die je herkent.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB-apparaat zonder naam</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Wacht op toestemming</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Eenmalig toestaan</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 eenmalig toestaan</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Dit apparaat eenmalig toestaan</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Geblokkeerd houden</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 geblokkeerd houden</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Dit apparaat geblokkeerd houden</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Updates controleren</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Beveiligd</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Updates nog niet gecontroleerd</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Nog niet gecontroleerd</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Nu controleren</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Appbeveiliging</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-apparaten zijn geblokkeerd</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Bekijken</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Hoe schakel je het in</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Genegeerd</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Opnieuw weergeven</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Zojuist gecontroleerd</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Je beveiliging controleren</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Je computer is beveiligd</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Verbergen in Start</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Er hoeft niets te worden bekeken</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Andere computers kunnen apps op deze pc bereiken.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Wie deze pc meeneemt, kan je bestanden lezen.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Na installatie</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Bijgewerkt</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Niet gecontroleerd</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Een app kan bij bestanden en instellingen die niet van de app zijn.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Malwarecontrole</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>De regels zijn niet geladen</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Bekende malware wordt pas herkend als ze geladen zijn.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programma's van buiten de Store worden niet gecontroleerd</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 overeenkomst vandaag</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 overeenkomsten vandaag</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programma's van buiten de Store worden gecontroleerd</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Een apparaat dat je aansluit, werkt meteen.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Sommige apps open</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Gewijzigde software kan draaien voordat Wild OS start.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Genegeerd</translation>
         </message>
     </context>
     <context>

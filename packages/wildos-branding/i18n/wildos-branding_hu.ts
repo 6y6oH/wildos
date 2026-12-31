@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Billentyűzetnek mondja magát</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Egér</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Beviteli eszköz</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-meghajtó</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Hálózati adapter</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Vezeték nélküli adapter</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon vagy kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Hangeszköz</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Nyomtató</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-elosztó</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-eszköz</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Névtelen USB-eszköz</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Engedélyre vár</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Csak akkor engedélyezze, ha ismeri.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Egyszeri engedélyezés</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 egyszeri engedélyezése</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Az eszköz egyszeri engedélyezése</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Tiltás megtartása</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 tiltásának megtartása</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Az eszköz tiltásának megtartása</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Vagy húzzon egy ablakot a képernyő szélére.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Beavatkozás szükséges</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>A védelem ellenőrzése</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>A számítógép védett</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Ellenőrizze most, hogy várakoznak-e biztonsági frissítések.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>A 32 bites alkalmazások az Ön döntése alapján be vannak kapcsolva.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Semmi nem igényel figyelmet.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 dolog igényel figyelmet.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 dolog igényel figyelmet.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 frissítés kész</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 frissítés kész</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Ellenőrzés folyamatban</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Telepítés folyamatban</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Rendszerfrissítések</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Ellenőrzés</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Próbálja újra</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Megnyitás a Fájlokban</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>A frissítések szüneteltetve</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Asztal elrendezése</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Hotspot beállításai</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 dolog igényel figyelmet</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 dolog igényel figyelmet</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Semmi nem igényel figyelmet</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>1 figyelmeztetést figyelmen kívül hagyott.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>%1 figyelmeztetést figyelmen kívül hagyott.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-eszköz le van tiltva</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Csak olyan eszközöket engedélyezzen, amelyeket ismer.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Áttekintés</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Minden más rendben van</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Minden más</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Folytathatja a munkát.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 biztonsági javítás.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 biztonsági javítás.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>A telepítés közben dolgozhat tovább.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>A nyitott alkalmazásokat előbb mentésre kéri.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Később</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Újraindítás most</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Ki</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Mappa</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Ezt figyelmen kívül hagyta. Már nem számít teendőnek.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Megjelenítés újra</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Vissza a gyorsbeállításokhoz</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Vissza a biztonsághoz</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Billentyűzetnek mondja magát</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Egér</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Beviteli eszköz</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-meghajtó</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Hálózati adapter</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Vezeték nélküli adapter</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon vagy kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Hangeszköz</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Nyomtató</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-elosztó</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-eszköz</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Vissza a biztonsághoz</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Letiltott USB-eszközök</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>A Wild OS visszatartja az új USB-eszközöket, amíg Ön nem engedélyezi őket. Csak olyan eszközöket engedélyezzen, amelyeket felismer.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Névtelen USB-eszköz</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Engedélyre vár</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Egyszeri engedélyezés</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 egyszeri engedélyezése</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Az eszköz egyszeri engedélyezése</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Tiltás megtartása</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 tiltásának megtartása</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Az eszköz tiltásának megtartása</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>Frissítések keresése</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Védett</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>A frissítések még nincsenek ellenőrizve</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>Még nincs ellenőrizve</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Ellenőrzés most</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Alkalmazásvédelem</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-eszköz le van tiltva</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Áttekintés</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>Hogyan kapcsolható be</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Mellőzve</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Megjelenítés újra</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Épp most ellenőrizve</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>A védelem ellenőrzése</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>A számítógép védett</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Elrejtés a Start menüből</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Semmi nem igényel figyelmet</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Más számítógépek elérhetik a számítógép alkalmazásait.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Aki elviszi ezt a számítógépet, elolvashatja a fájljait.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Telepítés után</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Naprakész</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Nincs ellenőrizve</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Egy alkalmazás más fájljait és beállításait is elérheti.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kártevő-ellenőrzés</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>A szabályok nem töltődtek be</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Az ismert kártevők nem ismerhetők fel, amíg be nem töltődnek.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>A Store-on kívüli programok nincsenek ellenőrizve</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Ma 1 találat</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Ma %1 találat</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>A Store-on kívüli programok ellenőrizve vannak</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>A csatlakoztatott eszköz azonnal működik.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Néhány alkalmazás nyitott</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Módosított szoftver futhat a Wild OS indulása előtt.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Figyelmen kívül hagyva</translation>
         </message>
     </context>
     <context>

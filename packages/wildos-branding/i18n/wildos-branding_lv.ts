@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Uzdodas par tastatūru</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Pele</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Ievades ierīce</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB disks</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Tīkla adapteris</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Bezvadu adapteris</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Tālrunis vai kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Audio ierīce</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Printeris</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB centrmezgls</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB ierīce</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB ierīce bez nosaukuma</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Gaida atļauju</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Atļaujiet to tikai tad, ja to pazīstat.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Atļaut vienreiz</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Atļaut %1 vienreiz</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Atļaut šo ierīci vienreiz</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Paturēt bloķētu</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Paturēt %1 bloķētu</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Paturēt šo ierīci bloķētu</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Vai velciet logu uz ekrāna malu.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Nepieciešama darbība</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Notiek aizsardzības pārbaude</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Jūsu dators ir aizsargāts</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Pārbaudiet tūlīt, lai uzzinātu, vai gaida kādi drošības atjauninājumi.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32 bitu lietotnes ir ieslēgtas pēc jūsu izvēles.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Nekam nav nepieciešama jūsu uzmanība.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 lietai nepieciešama jūsu uzmanība.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 lietām nepieciešama jūsu uzmanība.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 atjauninājums gatavs</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 atjauninājumi gatavi</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Notiek pārbaude</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Notiek instalēšana</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Sistēmas atjauninājumi</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Notiek pārbaude</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Mēģināt vēlreiz</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Atvērt lietotnē Faili</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Atjauninājumi ir apturēti</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Sakārtot šo darbvirsmu</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Tīklāja iestatījumi</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 lietai nepieciešama jūsu uzmanība</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 lietām nepieciešama jūsu uzmanība</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nekam nav nepieciešama jūsu uzmanība</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Jūs izvēlējāties ignorēt 1 brīdinājumu.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Ignorēto brīdinājumu skaits: %1.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB ierīces ir bloķētas</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Atļaujiet tikai ierīces, kuras pazīstat.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Pārskatīt</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Viss pārējais izskatās labi</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Viss pārējais</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Varat turpināt strādāt.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 ir drošības labojums.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>No tiem drošības labojumi: %1.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Varat turpināt strādāt, kamēr tie tiek instalēti.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Atvērtajām lietotnēm tiek lūgts vispirms saglabāt.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vēlāk</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartēt tagad</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Izslēgts</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Mape</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Jūs to ignorējāt. Tas vairs netiek skaitīts kā darāms.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Rādīt atkal</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2569,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Atpakaļ uz ātrajiem iestatījumiem</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Atpakaļ uz drošību</translation>
         </message>
     </context>
     <context>
@@ -3411,96 +3536,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Uzdodas par tastatūru</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Pele</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Ievades ierīce</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB disks</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Tīkla adapteris</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Bezvadu adapteris</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Tālrunis vai kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Audio ierīce</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Printeris</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB centrmezgls</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB ierīce</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Atpakaļ uz drošību</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Bloķētās USB ierīces</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS aptur jaunas USB ierīces, līdz jūs apstiprināt, ka tās ir drošas. Atļaujiet tikai ierīces, ko atpazīstat.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB ierīce bez nosaukuma</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Gaida atļauju</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Atļaut vienreiz</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Atļaut %1 vienreiz</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Atļaut šo ierīci vienreiz</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Paturēt bloķētu</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Paturēt %1 bloķētu</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Paturēt šo ierīci bloķētu</translation>
         </message>
     </context>
     <context>
@@ -4444,10 +4485,6 @@
             <translation>Pārbaudīt atjauninājumus</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Aizsargāts</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Atjauninājumi vēl nav pārbaudīti</translation>
         </message>
@@ -4528,10 +4565,6 @@
             <translation>Vēl nav pārbaudīts</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Pārbaudīt tūlīt</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Lietotņu aizsardzība</translation>
         </message>
@@ -4558,10 +4591,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB ierīces ir bloķētas</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Pārskatīt</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4600,14 +4629,6 @@
             <translation>Kā to ieslēgt</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignorēts</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Rādīt atkal</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Pārbaudīts tikko</translation>
         </message>
@@ -4634,10 +4655,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Notiek aizsardzības pārbaude</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Jūsu dators ir aizsargāts</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5371,6 +5388,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Paslēpt no izvēlnes Sākums</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nekam nav nepieciešama jūsu uzmanība</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Citi datori var piekļūt šī datora lietotnēm.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Ikviens, kas paņem šo datoru, varētu lasīt jūsu failus.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Pēc instalēšanas</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Atjaunināts</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Nav pārbaudīts</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Lietotne varētu piekļūt svešiem failiem un iestatījumiem.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Ļaunatūras pārbaude</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Kārtulas netika ielādētas</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Kamēr tās nav ielādētas, zināma ļaunatūra netiks atpazīta.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programmas ārpus Store netiek pārbaudītas</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Šodien 1 atbilstība</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Atbilstības šodien: %1</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programmas ārpus Store tiek pārbaudītas</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Pievienota ierīce darbojas uzreiz.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Dažas lietotnes atvērtas</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Pārveidota programmatūra varētu palaisties pirms Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignorēts</translation>
         </message>
     </context>
     <context>

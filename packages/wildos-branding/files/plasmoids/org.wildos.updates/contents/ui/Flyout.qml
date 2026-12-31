@@ -3,12 +3,13 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import org.kde.ksvg as KSvg
+import org.wildos.shell as WildOS
 import WildOS.UI as UI
 
-// The updates flyout, built as the security flyout is: Plasma's theme draws
+// The updates drawer, built as the security drawer is: Plasma's theme draws
 // the glass, and sizes come from the design's outer edge with the theme's
-// frame margins taken off. The status banner is the Updates page's status
-// card scaled to a flyout; the rows are Settings' grouped list.
+// frame margins taken off. What is happening at the top, one main button for
+// it, then the list.
 FocusScope {
     id: flyout
 
@@ -25,9 +26,16 @@ FocusScope {
     readonly property real edgeTop: frame.margins.top
     readonly property real edgeBottom: frame.margins.bottom
 
-    readonly property real innerWidth: Metrics.flyoutWidth - 2 * (Metrics.glassBorder + Metrics.pad)
-    readonly property real bodyHeight: summary.implicitHeight
-    readonly property real glassHeight: 2 * Metrics.glassBorder + Metrics.pad + bodyHeight + Metrics.sectionGap + Metrics.footerHeight
+    readonly property real chromeHeight: 2 * Metrics.glassBorder + Metrics.pad + Metrics.sectionGap + Metrics.footerHeight
+    // The room between the taskbar and the far edge of the screen, 14 px off
+    // the taskbar as every pop-up sits and 12 px in from the edge.
+    readonly property Item barButton: updates.compactRepresentationItem
+    readonly property real barHeight: WildOS.TaskbarStyle.vertical || !barButton || !barButton.Window.window ? 0 : barButton.Window.window.height
+    readonly property real bodyRoom: barButton && barButton.Screen.height > 0
+        ? Math.max(120, barButton.Screen.height - barHeight - 14 - 12 - chromeHeight) : Number.POSITIVE_INFINITY
+    readonly property real naturalHeight: summary.implicitHeight
+    readonly property real bodyHeight: Math.min(bodyRoom, naturalHeight)
+    readonly property real glassHeight: chromeHeight + bodyHeight
 
     readonly property real contentWidth: Metrics.flyoutWidth - edgeLeft - edgeRight
     readonly property real contentHeight: glassHeight - edgeTop - edgeBottom
@@ -42,8 +50,40 @@ FocusScope {
 
     focus: true
 
-    // Sand for what needs doing: a failed check, or security fixes waiting.
-    readonly property bool attention: updates.failed || (updates.ready && updates.securityCount > 0)
+    // Sand for what needs doing: a failed check, or updates waiting.
+    readonly property bool attention: (updates.failed || updates.ready) && !updates.showPaused
+    readonly property bool restart: updates.restartShown && !updates.showPaused
+    readonly property bool warned: updates.failed && !updates.showPaused
+    readonly property bool done: updates.phase === "current" && !updates.restartNeeded && !updates.showPaused
+    // The Orbit ring while checking, downloading and installing, closing
+    // into a tick at the end; up to date, the closed ring and tick, as on
+    // Settings > Updates.
+    readonly property bool moving: updates.busy || updates.finishing
+    readonly property color iconColor: attention && !moving ? UI.Style.warning : UI.Style.accent
+
+    readonly property string detail: {
+        const u = updates;
+        if (u.showPaused || u.phase === "error" || u.phase === "checking" || u.phase === "na" || !u.loaded) {
+            return u.detail;
+        }
+        if (u.installing) {
+            return u.byAuto || u.byBackground ? u.detail : qsTr("You can keep working.");
+        }
+        if (u.ready) {
+            if (u.count === 1) {
+                return u.detail;
+            }
+            const fixes = u.securityCount > 0 ? u.plural(u.securityCount, qsTr("1 is a security fix."), qsTr("%1 are security fixes.")) + " " : "";
+            return fixes + qsTr("You can keep working while they install.");
+        }
+        if (restart) {
+            return qsTr("Open apps are asked to save first.");
+        }
+        if (u.phase === "unchecked") {
+            return u.detail;
+        }
+        return qsTr("%1.").arg(u.checkedText);
+    }
 
     Connections {
         target: flyout.updates
@@ -61,12 +101,13 @@ FocusScope {
         }
     }
 
-    Item {
-        id: body
-        x: Metrics.glassBorder + Metrics.pad - flyout.edgeLeft
-        y: Metrics.glassBorder + Metrics.pad - flyout.edgeTop
-        width: flyout.innerWidth
-        height: flyout.bodyHeight
+    UI.DrawerScroll {
+        x: Metrics.glassBorder - flyout.edgeLeft
+        y: Metrics.glassBorder + Metrics.pad - flyout.edgeTop - inset
+        width: Metrics.flyoutWidth - 2 * Metrics.glassBorder
+        height: flyout.bodyHeight + 2 * inset
+        naturalHeight: flyout.naturalHeight
+        pad: Metrics.pad
 
         ColumnLayout {
             id: summary
@@ -78,163 +119,119 @@ FocusScope {
                 visible: flyout.updates.offered
                 Layout.fillWidth: true
                 wrapMode: Text.WordWrap
+                elide: Text.ElideNone
                 text: qsTr("Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.")
                 size: 13
             }
 
-            // The status banner: the icon in a filled circle, the answer in
-            // the design's 18 px title and one line of why underneath.
-            Rectangle {
+            UI.DrawerHeading {
                 Layout.fillWidth: true
-                implicitHeight: Math.max(44, bannerText.implicitHeight) + 32
-                radius: UI.Style.radiusLg
-                color: flyout.attention ? UI.Style.warningSoft : UI.Style.accentSoft
-                border.width: 1
-                border.color: flyout.attention ? Qt.rgba(UI.Style.warning.r, UI.Style.warning.g, UI.Style.warning.b, 0.28) : UI.Style.accentBorder
+                title: flyout.updates.ready && !flyout.updates.showPaused ? flyout.updates.summary : flyout.updates.title
+                detail: flyout.detail
 
-                Rectangle {
-                    id: badge
-                    x: 16
-                    anchors.verticalCenter: parent.verticalCenter
-                    width: 44
-                    height: 44
-                    radius: 22
-                    color: flyout.attention ? UI.Style.warning : UI.Style.accent
-
-                    readonly property bool done: flyout.updates.phase === "current" && !flyout.updates.restartNeeded
-                    // The Orbit ring while checking, downloading and
-                    // installing, closing into a tick at the end; up to date,
-                    // the closed ring and tick, as on Settings > Updates.
-                    readonly property bool moving: flyout.updates.busy || flyout.updates.finishing
-
-                    UI.Icon {
-                        visible: !badge.moving && flyout.updates.failed
-                        anchors.centerIn: parent
-                        name: "warning"
-                        size: 24
-                        strokeWidth: 2.2
-                        color: UI.Style.textOnAccent
-                    }
-
-                    // The taskbar's two-arrow icon, while updates wait.
-                    UI.Glyph {
-                        visible: !badge.moving && !flyout.updates.failed && !badge.done
-                        anchors.centerIn: parent
-                        width: 22
-                        height: 22
-                        path: "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8M21 3v5h-5M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16M8 16H3v5"
-                        strokeWidth: 2.2
-                        color: UI.Style.textOnAccent
-                    }
-
-                    UI.UpdateOrbit {
-                        visible: badge.moving || badge.done
-                        anchors.centerIn: parent
-                        width: 24
-                        height: 24
-                        color: UI.Style.textOnAccent
-                        stage: flyout.updates.installing ? flyout.updates.stage
-                            : flyout.updates.phase === "checking" ? "checking"
-                            : "done"
-                        stageProgress: flyout.updates.installing ? flyout.updates.stageProgress : -1
-                        running: flyout.updates.phase !== "installing" || flyout.updates.working
-                        settled: !flyout.updates.ranHere
-                    }
+                UI.Icon {
+                    visible: !flyout.moving && !flyout.done && flyout.warned
+                    anchors.centerIn: parent
+                    name: "alert"
+                    size: 34
+                    strokeWidth: 1.7
+                    color: flyout.iconColor
                 }
 
-                ColumnLayout {
-                    id: bannerText
-                    anchors.left: badge.right
-                    anchors.leftMargin: 16
-                    anchors.right: parent.right
-                    anchors.rightMargin: 16
-                    anchors.verticalCenter: parent.verticalCenter
-                    spacing: 4
+                // The two arrows, as on the taskbar.
+                UI.Glyph {
+                    visible: !flyout.moving && !flyout.done && !flyout.warned
+                    anchors.fill: parent
+                    path: UpdateArrows.path
+                    color: flyout.iconColor
+                    strokeWidth: 1.7
+                }
 
-                    UI.Label {
-                        Layout.fillWidth: true
-                        text: flyout.updates.title
-                        size: 18
-                        font.weight: UI.Style.weightSemiBold
-                        wrapMode: Text.Wrap
-                        elide: Text.ElideNone
-                        Accessible.role: Accessible.Heading
-                    }
-
-                    UI.Label {
-                        Layout.fillWidth: true
-                        visible: text.length > 0
-                        // The last check on its own line, as on the security
-                        // flyout, so the time never wraps alone. Not while
-                        // checking, when it would read as the check now running,
-                        // nor after a failed one, which it would seem to contradict.
-                        text: {
-                            const u = flyout.updates;
-                            const when = u.loaded && ["na", "checking", "error"].indexOf(u.phase) < 0 && u.number(u.status.checked) > 0
-                                ? qsTr("%1.").arg(u.checkedText) : "";
-                            return [u.detail, when].filter(t => t.length > 0).join("\n");
-                        }
-                        color: UI.Style.inkStatus
-                        lineHeight: 1.3
-                        wrapMode: Text.Wrap
-                        elide: Text.ElideNone
-                    }
+                UI.UpdateOrbit {
+                    visible: flyout.moving || flyout.done
+                    anchors.fill: parent
+                    color: flyout.iconColor
+                    stage: flyout.updates.installing ? flyout.updates.stage
+                        : flyout.updates.phase === "checking" ? "checking"
+                        : "done"
+                    stageProgress: flyout.updates.installing ? flyout.updates.stageProgress : -1
+                    running: flyout.updates.phase !== "installing" || flyout.updates.working
+                    settled: !flyout.updates.ranHere
                 }
             }
 
-            // Settings' grouped list: what is waiting, with Check now and
-            // Install, then whether security fixes install by themselves. A
-            // click anywhere else on a row opens Settings > Updates.
-            UI.Card {
-                visible: flyout.updates.loaded && flyout.updates.phase !== "na"
+            // One main button for what is happening, none while it is busy.
+            UI.ButtonBar {
+                visible: flyout.updates.canCheck
                 Layout.fillWidth: true
+
+                UI.Button {
+                    visible: flyout.restart
+                    text: qsTr("Later")
+                    onClicked: flyout.updates.expanded = false
+                }
+
+                UI.Button {
+                    visible: flyout.restart
+                    text: qsTr("Restart now")
+                    kind: "primary"
+                    onClicked: flyout.updates.restartNow()
+                }
+
+                UI.Button {
+                    visible: !flyout.restart
+                    text: flyout.updates.failed ? qsTr("Try again") : qsTr("Check now")
+                    kind: flyout.updates.failed || flyout.updates.phase === "unchecked" ? "primary" : "secondary"
+                    onClicked: flyout.updates.checkNow()
+                }
+
+                UI.Button {
+                    visible: flyout.updates.ready
+                    text: qsTr("Install")
+                    kind: "primary"
+                    onClicked: flyout.updates.install()
+                }
+            }
+
+            UI.Card {
+                Layout.fillWidth: true
+                radius: UI.Style.radiusLg
 
                 Column {
                     width: parent.width
 
                     UI.ListRow {
-                        iconName: "refresh"
-                        title: flyout.updates.ready ? flyout.updates.plural(flyout.updates.count, qsTr("1 update ready"), qsTr("%1 updates ready"))
-                            : flyout.updates.phase === "checking" ? qsTr("Checking now")
-                            : flyout.updates.phase === "installing" ? qsTr("Installing now")
-                            : flyout.updates.paused ? qsTr("Updates are paused")
-                            : qsTr("System updates")
-                        interactive: true
+                        id: auto
+                        readonly property bool on: flyout.updates.status.auto === "on"
+                        visible: flyout.updates.status.auto !== undefined && flyout.updates.phase !== "na"
+                        minHeight: 46
+                        iconName: "shield"
+                        title: qsTr("Automatic security updates")
+                        wrapTitle: true
+                        wrapBelow: 1000
+                        status: on ? qsTr("On", "a protection") : qsTr("Off", "a protection")
+                        statusSize: 13
+                        statusByChevron: true
+                        chevron: true
+                        Accessible.description: qsTr("%1.").arg(status) + " " + qsTr("%1.").arg(tip.text)
                         onClicked: flyout.updates.openUpdates()
 
-                        Row {
-                            anchors.verticalCenter: parent.verticalCenter
-                            spacing: 6
-
-                            UI.Button {
-                                visible: flyout.updates.phase !== "installing" && !flyout.updates.paused
-                                size: "small"
-                                kind: flyout.updates.ready ? "text" : "secondary"
-                                text: flyout.updates.phase === "checking" ? qsTr("Checking") : flyout.updates.failed ? qsTr("Try again") : qsTr("Check now")
-                                busy: flyout.updates.phase === "checking"
-                                enabled: flyout.updates.canCheck
-                                focusPolicy: Qt.NoFocus
-                                onClicked: flyout.updates.checkNow()
-                            }
-
-                            UI.Button {
-                                visible: flyout.updates.ready && !flyout.updates.paused
-                                size: "small"
-                                text: qsTr("Install")
-                                focusPolicy: Qt.NoFocus
-                                onClicked: flyout.updates.install()
-                            }
+                        UI.LazyTooltip {
+                            id: tip
+                            target: auto
+                            text: auto.on ? qsTr("Security fixes install by themselves") : qsTr("Off, security fixes wait for you")
+                            shown: auto.hovered || auto.visualFocus
                         }
                     }
 
+                    // What the builds installed here changed, with links to
+                    // any new settings (Settings > Updates > What's new).
                     UI.ListRow {
-                        visible: flyout.updates.status.auto !== undefined
-                        iconName: "shield"
-                        title: qsTr("Automatic security updates")
-                        description: flyout.updates.status.auto === "on"
-                            ? qsTr("Security fixes install by themselves") : qsTr("Off, security fixes wait for you")
+                        minHeight: 46
+                        iconName: "star"
+                        title: qsTr("What's new")
                         chevron: true
-                        onClicked: flyout.updates.openUpdates()
+                        onClicked: flyout.updates.openSettings("whatsnew")
                     }
                 }
             }
@@ -265,20 +262,11 @@ FocusScope {
 
         UI.LinkButton {
             // The link's text lines up with the content edge above it.
-            x: Metrics.pad - 4
+            anchors.left: parent.left
+            anchors.leftMargin: Metrics.pad - 4
             anchors.verticalCenter: parent.verticalCenter
             text: qsTr("Open Updates settings")
             onClicked: flyout.updates.openUpdates()
-        }
-
-        // What the builds installed here changed, with links to any new
-        // settings (Settings > Updates > What's new).
-        UI.LinkButton {
-            anchors.right: parent.right
-            anchors.rightMargin: Metrics.pad - 4
-            anchors.verticalCenter: parent.verticalCenter
-            text: qsTr("What's new")
-            onClicked: flyout.updates.openSettings("whatsnew")
         }
     }
 }

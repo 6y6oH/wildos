@@ -6,11 +6,10 @@ import org.kde.plasma.core as PlasmaCore
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
-// The "Protected" chip on the taskbar and its flyout, in the manner of Windows
-// Security: a plain answer to "is my computer safe?", then the few things
-// people care about, each with the one thing to do about it. Everything shown
-// comes from /usr/libexec/wildos/security-status and usb-devices, so it never
-// claims protection the machine does not have.
+// The shield on the taskbar and its drawer: whether anything needs doing,
+// then the few things people care about. Everything shown comes from
+// /usr/libexec/wildos/security-status and usb-devices, and it says that
+// nothing needs attention, never that the computer is safe.
 PlasmoidItem {
     id: security
 
@@ -44,6 +43,9 @@ PlasmoidItem {
     readonly property var pendingDevices: blockedDevices.filter(d => !dismissed[deviceKey(d)])
     readonly property var areas: buildAreas(status, pendingDevices.length)
     readonly property var warnings: areas.filter(a => a.tone === "warn")
+    // Everything with nothing to decide, for the list of rows.
+    readonly property var settled: areas.filter(a => a.tone !== "warn" && a.tone !== "note")
+    readonly property int ignoredCount: areas.filter(a => a.ignored).length
     // Until the list of updates has been refreshed, nobody can say whether a
     // security update is waiting, so the computer is not called protected.
     // A new install has no list until its first check.
@@ -55,7 +57,7 @@ PlasmoidItem {
         : updatesUnchecked ? "unchecked" : "protected"
     readonly property string chipText: level === "attention" ? qsTr("Action needed")
         : level === "checking" ? qsTr("Checking")
-        : level === "unchecked" ? qsTr("Check updates") : qsTr("Protected")
+        : level === "unchecked" ? qsTr("Check updates") : qsTr("Nothing needs your attention")
     readonly property string uncheckedTitle: updatesNeverChecked ? qsTr("Updates not checked yet") : qsTr("Updates not checked lately")
 
     function number(value: var): int {
@@ -72,107 +74,125 @@ PlasmoidItem {
         return n === 1 ? one : many.arg(n);
     }
 
-    // Each area: the row's icon, title and status, how loud the status is,
-    // the button label if there is something to do, and what a click does.
+    // Each area: its icon and title, the one or two words its row shows, the
+    // whole sentence (the row's tooltip, the headline of its card and the
+    // shield's tooltip), why it matters, how loud it is, the button label if
+    // there is something to do, and what that or a click on the row does.
     function buildAreas(s: var, pending: int): var {
         const list = [];
-        const row = (id, icon, title, text, tone, action, run) =>
-            list.push({ id: id, icon: icon, title: title, status: text, tone: tone, action: action, run: run });
+        const on = qsTr("On", "a protection");
+        const off = qsTr("Off", "a protection");
+        const row = (id, icon, title, word, text, tone, run) =>
+            list.push({ id: id, icon: icon, title: title, word: word, status: text, why: "", tone: tone,
+                        action: "", run: run, ignorable: false, ignored: false });
+        const problem = (id, icon, title, word, text, why, action, run) =>
+            list.push({ id: id, icon: icon, title: title, word: word, status: text, why: why, tone: "warn",
+                        action: action, run: run, ignorable: false, ignored: false });
 
         // Only a row while it is off, switched off in Settings or failed to
         // load, and never one that can be ignored: the shield stays amber
         // until the firewall is back.
         if (s.firewall === "off") {
-            row("firewall", "firewall", qsTr("Firewall"), qsTr("Firewall is off"), "warn", qsTr("Turn on"), "settings:firewall");
+            problem("firewall", "firewall", qsTr("Firewall"), off, qsTr("Firewall is off"),
+                qsTr("Other computers can reach apps on this PC."), qsTr("Turn on"), "settings:firewall");
         }
 
         if (s.encryption === "on") {
-            row("encryption", "lock", qsTr("Disk encryption"), qsTr("Your files are encrypted"), "ok", "", "privacy");
+            row("encryption", "lock", qsTr("Disk encryption"), on, qsTr("Your files are encrypted"), "ok", "privacy");
         } else if (s.encryption === "off") {
-            row("encryption", "lock", qsTr("Disk encryption"), qsTr("This disk isn't encrypted"), "warn", qsTr("Learn how"), "help:encryption");
+            problem("encryption", "lock", qsTr("Disk encryption"), off, qsTr("This disk isn't encrypted"),
+                qsTr("Anyone who takes this PC could read your files."), qsTr("Learn how"), "help:encryption");
         } else {
-            row("encryption", "lock", qsTr("Disk encryption"), qsTr("You can turn this on when you install"), "quiet", "", "help:encryption");
+            row("encryption", "lock", qsTr("Disk encryption"), qsTr("After installing"),
+                qsTr("You can turn this on when you install"), "quiet", "help:encryption");
         }
 
         const securityUpdates = number(s.updates_security);
         if (s.updates === "waiting") {
-            row("updates", "refresh", qsTr("Security updates"),
+            problem("updates", "refresh", qsTr("Security updates"), "",
                 plural(securityUpdates, qsTr("1 security update is ready"), qsTr("%1 security updates are ready")),
-                "warn", qsTr("Install now"), "updates");
+                securityUpdates === 1 ? qsTr("Install it now to stay protected.") : qsTr("Install them now to stay protected."),
+                qsTr("Install now"), "updates");
         } else if (s.updates === "current") {
-            row("updates", "refresh", qsTr("Security updates"),
+            row("updates", "refresh", qsTr("Security updates"), qsTr("Up to date"),
                 number(s.updates_other) > 0 ? qsTr("No security updates waiting") : qsTr("You're up to date"),
-                "ok", "", "updates");
+                "ok", "updates");
         } else if (s.updates === "na") {
-            row("updates", "refresh", qsTr("Security updates"), qsTr("Updates start once Wild OS is installed"), "quiet", "", "privacy");
+            row("updates", "refresh", qsTr("Security updates"), qsTr("After installing"),
+                qsTr("Updates start once Wild OS is installed"), "quiet", "privacy");
         } else {
             const checkedAt = number(s.updates_checked);
             const days = checkedAt > 0 ? Math.floor((now / 1000 - checkedAt) / 86400) : 0;
-            row("updates", "refresh", qsTr("Security updates"),
+            row("updates", "refresh", qsTr("Security updates"), qsTr("Not checked"),
                 days >= 1 ? plural(days, qsTr("Not checked for 1 day"), qsTr("Not checked for %1 days")) : qsTr("Not checked yet"),
-                "quiet", qsTr("Check now"), "updates");
+                "unsure", "updates");
         }
 
         if (s.apps === "off") {
-            row("apps", "box", qsTr("App protection"), qsTr("Apps aren't being contained"), "warn", qsTr("Learn how"), "help:app-protection");
+            problem("apps", "box", qsTr("App protection"), off, qsTr("Apps aren't being contained"),
+                qsTr("An app could reach files and settings that aren't its own."), qsTr("Learn how"), "help:app-protection");
         } else {
-            row("apps", "box", qsTr("App protection"), qsTr("Apps are limited in what they can reach"), "ok", "", "privacy");
+            row("apps", "box", qsTr("App protection"), on, qsTr("Apps are limited in what they can reach"), "ok", "privacy");
         }
 
         // Off is a choice made in Settings, so it is never a warning. Rules
         // that don't load are: the check is on and finds nothing.
         if (s.malware === "broken") {
-            row("malware", "document", qsTr("Malware check"), qsTr("The rules did not load"), "warn", qsTr("Check updates"), "updates");
+            problem("malware", "document", qsTr("Malware check"), off, qsTr("The rules did not load"),
+                qsTr("Known malware won't be recognised until they do."), qsTr("Check updates"), "updates");
         } else if (s.malware === "off") {
-            row("malware", "document", qsTr("Malware check"), qsTr("Off"), "quiet", "", "settings:malwarecheck");
+            row("malware", "document", qsTr("Malware check"), off, qsTr("Programs from outside the Store aren't checked"),
+                "quiet", "settings:malwarecheck");
         } else if (s.malware === "on") {
             const matches = number(s.malware_today);
             row("malware", "document", qsTr("Malware check"),
-                matches > 0 ? plural(matches, qsTr("1 match today"), qsTr("%1 matches today")) : qsTr("Programs from outside the Store are checked"),
-                matches > 0 ? "quiet" : "ok", "", "settings:malwarecheck");
+                matches > 0 ? plural(matches, qsTr("1 match today"), qsTr("%1 matches today")) : on,
+                qsTr("Programs from outside the Store are checked"),
+                matches > 0 ? "quiet" : "ok", "settings:malwarecheck");
         }
 
         if (s.devices === "off") {
-            row("devices", "plug", qsTr("Device protection"), qsTr("New USB devices aren't checked"), "warn", qsTr("Learn how"), "help:usb-protection");
+            problem("devices", "plug", qsTr("Device protection"), off, qsTr("New USB devices aren't checked"),
+                qsTr("A device you plug in works straight away."), qsTr("Learn how"), "help:usb-protection");
         } else if (pending > 0) {
-            row("devices", "plug", qsTr("Device protection"),
-                plural(pending, qsTr("1 USB device is blocked"), qsTr("%1 USB devices are blocked")), "note", qsTr("Review"), "page:usb");
+            row("devices", "plug", qsTr("Device protection"), "",
+                plural(pending, qsTr("1 USB device is blocked"), qsTr("%1 USB devices are blocked")), "note", "page:usb");
         } else {
-            row("devices", "plug", qsTr("Device protection"), qsTr("New USB devices need your OK"), "ok", "", "privacy");
+            row("devices", "plug", qsTr("Device protection"), on, qsTr("New USB devices need your OK"), "ok", "privacy");
         }
 
         if (s.network === "off") {
-            row("network", "globe", qsTr("Network protection"), qsTr("Other computers can reach some apps"), "quiet", "", "privacy");
+            row("network", "globe", qsTr("Network protection"), qsTr("Some apps open"),
+                qsTr("Other computers can reach some apps"), "quiet", "privacy");
         } else {
-            row("network", "globe", qsTr("Network protection"), qsTr("Other computers can't connect to this one"), "ok", "", "privacy");
+            row("network", "globe", qsTr("Network protection"), on, qsTr("Other computers can't connect to this one"), "ok", "privacy");
         }
 
         // A choice made in Settings, so it is listed but never a warning.
         if (s.compat32 === "on") {
-            row("compat32", "chip", qsTr("32-bit apps"), qsTr("On, for Steam and older apps"), "quiet", "", "privacy");
+            row("compat32", "chip", qsTr("32-bit apps"), on, qsTr("On, for Steam and older apps"), "quiet", "privacy");
         }
 
         // Only worth a row when it could be on and is not; on a BIOS machine
         // there is nothing anyone can do about it.
         if (s.secureboot === "off") {
-            row("secureboot", "chip", qsTr("Startup protection"), qsTr("Secure Boot is off"), "warn", qsTr("How to turn it on"), "help:secure-boot");
+            problem("secureboot", "chip", qsTr("Startup protection"), off, qsTr("Secure Boot is off"),
+                qsTr("Changed software could run before Wild OS starts."), qsTr("How to turn it on"), "help:secure-boot");
         }
 
-        // A warning the person chose to ignore stays listed but quiet, with
-        // the way back; one they could ignore gets an Ignore button. Security
-        // updates are never in either set.
-        const ignored = String(s.ignored || "").split(",").filter(k => k.length > 0);
+        // A warning the person chose to ignore stays listed but quiet, and
+        // its row opens a page with the way back; one they could ignore gets
+        // an Ignore button. Security updates are never in either set.
+        const chosen = String(s.ignored || "").split(",").filter(k => k.length > 0);
         const ignorable = ["encryption", "apps", "devices", "secureboot"];
         for (const area of list) {
-            area.ignorable = false;
             if (area.tone !== "warn" || !ignorable.includes(area.id)) {
                 continue;
             }
-            if (ignored.includes(area.id)) {
+            if (chosen.includes(area.id)) {
                 area.tone = "quiet";
-                area.status = qsTr("%1. Ignored").arg(area.status);
-                area.action = qsTr("Show again");
-                area.run = "unignore:" + area.id;
+                area.word = qsTr("Ignored");
+                area.ignored = true;
             } else {
                 area.ignorable = true;
             }
@@ -400,7 +420,8 @@ PlasmoidItem {
         run(libexec + "usb-devices allow " + port);
     }
 
-    // Clicking the notification opens the flyout on its blocked devices.
+    // Clicking the notification opens the flyout on its blocked devices: the
+    // summary has a single one, several have a page.
     // The flyout is made the first time it opens, so it looks at
     // devicesNext then rather than waiting for a signal.
     property bool devicesNext: false
@@ -504,7 +525,7 @@ PlasmoidItem {
     Plasmoid.status: level === "attention" ? PlasmaCore.Types.ActiveStatus
         : hiddenByChoice ? PlasmaCore.Types.HiddenStatus : PlasmaCore.Types.PassiveStatus
     toolTipMainText: level === "attention" ? qsTr("Action needed") : level === "checking" ? qsTr("Checking your protection")
-        : level === "unchecked" ? uncheckedTitle : qsTr("Your computer is protected")
+        : level === "unchecked" ? uncheckedTitle : qsTr("Nothing needs your attention")
     toolTipSubText: level === "attention" ? warnings.map(a => a.status).join("\n") : qsTr("Click for details")
 
     preferredRepresentation: compactRepresentation

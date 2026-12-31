@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>ระบุว่าเป็นคีย์บอร์ด</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>เมาส์</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>อุปกรณ์อินพุต</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>ไดรฟ์ USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>อะแดปเตอร์เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>อะแดปเตอร์ไร้สาย</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>กล้อง</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>โทรศัพท์หรือกล้อง</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>อุปกรณ์เสียง</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>เครื่องพิมพ์</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>ฮับ USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>อุปกรณ์ USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>อุปกรณ์ USB ที่ไม่มีชื่อ</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>กำลังรอการอนุญาต</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>อนุญาตเฉพาะเมื่อคุณรู้จักอุปกรณ์นี้</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>อนุญาตครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>อนุญาต %1 ครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>อนุญาตอุปกรณ์นี้ครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>บล็อกต่อไป</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>บล็อก %1 ต่อไป</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>บล็อกอุปกรณ์นี้ต่อไป</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>หรือลากหน้าต่างไปที่ขอบหน้าจอ</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>ต้องดำเนินการ</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>กำลังตรวจสอบการป้องกันของคุณ</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>คอมพิวเตอร์ของคุณได้รับการป้องกัน</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>ตรวจสอบทันทีเพื่อดูว่ามีการอัปเดตความปลอดภัยที่รออยู่หรือไม่</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>แอป 32 บิตเปิดอยู่ตามที่คุณเลือก</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>ไม่มีสิ่งใดที่ต้องให้ความสนใจ</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>มี 1 สิ่งที่ต้องให้ความสนใจ</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>มี %1 สิ่งที่ต้องให้ความสนใจ</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>มี 1 การอัปเดตพร้อมแล้ว</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>มี %1 การอัปเดตพร้อมแล้ว</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>กำลังตรวจสอบ</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>กำลังติดตั้ง</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>การอัปเดตระบบ</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>กำลังตรวจสอบ</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>ลองอีกครั้ง</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>เปิดในไฟล์</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>จัดเรียงเดสก์ท็อปนี้</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>การตั้งค่าฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>มี 1 สิ่งที่ต้องให้ความสนใจ</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>มี %1 สิ่งที่ต้องให้ความสนใจ</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>ไม่มีสิ่งใดที่ต้องให้ความสนใจ</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>คุณเลือกละเว้นคำเตือน 1 รายการ</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>คุณเลือกละเว้นคำเตือน %1 รายการ</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>อุปกรณ์ USB ถูกบล็อก %1 รายการ</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>อนุญาตเฉพาะอุปกรณ์ที่คุณรู้จัก</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>ตรวจทาน</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>รายการอื่นทั้งหมดเรียบร้อยดี</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>รายการอื่นทั้งหมด</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>คุณทำงานต่อได้</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 รายการเป็นการแก้ไขความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 รายการเป็นการแก้ไขความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>คุณทำงานต่อได้ขณะติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>แอปที่เปิดอยู่จะถูกขอให้บันทึกก่อน</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>ภายหลัง</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>ปิด</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>โฟลเดอร์</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>คุณละเว้นรายการนี้แล้ว จึงไม่นับเป็นสิ่งที่ต้องทำอีก</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>แสดงอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>กลับไปที่การตั้งค่าด่วน</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>กลับไปที่ความปลอดภัย</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>ระบุว่าเป็นคีย์บอร์ด</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>เมาส์</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>อุปกรณ์อินพุต</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>ไดรฟ์ USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>อะแดปเตอร์เครือข่าย</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>อะแดปเตอร์ไร้สาย</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>กล้อง</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>โทรศัพท์หรือกล้อง</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>อุปกรณ์เสียง</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>เครื่องพิมพ์</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>ฮับ USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>อุปกรณ์ USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>กลับไปที่ความปลอดภัย</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>อุปกรณ์ USB ที่ถูกบล็อก</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS จะระงับอุปกรณ์ USB ใหม่ไว้จนกว่าคุณจะบอกว่าใช้ได้ อนุญาตเฉพาะอุปกรณ์ที่คุณรู้จัก</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>อุปกรณ์ USB ที่ไม่มีชื่อ</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>กำลังรอการอนุญาต</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>อนุญาตครั้งเดียว</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>อนุญาต %1 ครั้งเดียว</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>อนุญาตอุปกรณ์นี้ครั้งเดียว</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>บล็อกต่อไป</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>บล็อก %1 ต่อไป</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>บล็อกอุปกรณ์นี้ต่อไป</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>ตรวจหาการอัปเดต</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>ได้รับการป้องกัน</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>ยังไม่ได้ตรวจหาการอัปเดต</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>ยังไม่ได้ตรวจสอบ</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>ตรวจสอบทันที</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>การป้องกันแอป</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>อุปกรณ์ USB ถูกบล็อก %1 รายการ</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>ตรวจทาน</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>วิธีเปิดใช้งาน</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1 เพิกเฉยแล้ว</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>แสดงอีกครั้ง</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>ตรวจสอบเมื่อสักครู่</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>กำลังตรวจสอบการป้องกันของคุณ</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>คอมพิวเตอร์ของคุณได้รับการป้องกัน</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>ซ่อนจาก เริ่ม</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>ไม่มีสิ่งใดที่ต้องให้ความสนใจ</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>คอมพิวเตอร์เครื่องอื่นเข้าถึงแอปในพีซีนี้ได้</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>ใครก็ตามที่นำพีซีนี้ไปอาจอ่านไฟล์ของคุณได้</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>หลังติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>เป็นปัจจุบัน</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>ยังไม่ได้ตรวจสอบ</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>แอปอาจเข้าถึงไฟล์และการตั้งค่าที่ไม่ใช่ของตัวเอง</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>การตรวจหามัลแวร์</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>โหลดกฎไม่สำเร็จ</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>ระบบจะไม่รู้จักมัลแวร์ที่เคยพบจนกว่าจะโหลดกฎได้</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>ไม่มีการตรวจโปรแกรมจากนอก Store</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>พบตรงกัน 1 รายการวันนี้</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>พบตรงกัน %1 รายการวันนี้</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>มีการตรวจโปรแกรมจากนอก Store</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>อุปกรณ์ที่คุณเสียบใช้งานได้ทันที</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>บางแอปเปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>ซอฟต์แวร์ที่ถูกแก้ไขอาจทำงานก่อน Wild OS เริ่ม</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>ละเว้นแล้ว</translation>
         </message>
     </context>
     <context>

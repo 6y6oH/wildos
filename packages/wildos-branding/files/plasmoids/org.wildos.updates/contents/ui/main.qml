@@ -3,6 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
+import org.kde.plasma.private.sessions as Sessions
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
@@ -396,6 +397,31 @@ PlasmoidItem {
 
     function openUpdates(): void {
         openSettings("update");
+    }
+
+    // As Start restarts: with an update waiting to go in at start-up the
+    // helper has to be told, otherwise Plasma asks the open apps to close.
+    readonly property Sessions.SessionManagement session: Sessions.SessionManagement {}
+
+    WildOS.CommandSource {
+        id: restarter
+        readonly property string power: updates.libexec + "update-power"
+        onNewData: (source, data) => {
+            disconnectSource(source);
+            if (source !== power + " waiting") {
+                return;
+            }
+            if (String(data.stdout).trim() === "yes") {
+                connectSource(power + " restart");
+            } else {
+                updates.session.requestReboot(Sessions.SessionManagement.ConfirmationMode.Skip);
+            }
+        }
+    }
+
+    function restartNow(): void {
+        expanded = false;
+        restarter.connectSource(restarter.power + " waiting");
     }
 
     // Settings installs, so the password prompt, progress and any restart

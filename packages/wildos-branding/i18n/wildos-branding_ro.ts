@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Se declară tastatură</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Mouse</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Dispozitiv de intrare</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>Unitate USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Adaptor de rețea</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Adaptor wireless</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Cameră</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon sau cameră</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Dispozitiv audio</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Imprimantă</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>Hub USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>Dispozitiv USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Dispozitiv USB fără nume</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Se așteaptă permisiunea</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Permiteți-l numai dacă îl cunoașteți.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Permitere o dată</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Permitere %1 o dată</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Permiteți acest dispozitiv o dată</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Menținere blocat</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Menținere %1 blocat</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Mențineți acest dispozitiv blocat</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Sau trageți o fereastră la marginea ecranului.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Este necesară o acțiune</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Se verifică protecția</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Computerul dvs. este protejat</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Verificați acum pentru a vedea dacă așteaptă actualizări de securitate.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>Aplicațiile pe 32 de biți sunt activate, la alegerea dvs.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Nimic nu necesită atenția dvs.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 element necesită atenția dvs.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 elemente necesită atenția dvs.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 actualizare pregătită</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 actualizări pregătite</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Se verifică acum</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Se instalează acum</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Actualizări de sistem</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Se verifică</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Încercați din nou</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Deschidere în Fișiere</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Actualizările sunt întrerupte</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Aranjarea acestui desktop</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Setări hotspot</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 element necesită atenția dvs</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 elemente necesită atenția dvs</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nimic nu necesită atenția dvs</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Ați ales să ignorați 1 avertisment.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Avertismente ignorate: %1.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 dispozitive USB sunt blocate</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Permiteți numai dispozitivele pe care le recunoașteți.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Examinare</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Tot restul arată bine</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Tot restul</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Puteți continua să lucrați.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 este o corecție de securitate.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>Dintre acestea, corecții de securitate: %1.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Puteți continua să lucrați cât timp se instalează.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Aplicațiilor deschise li se cere să salveze mai întâi.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mai târziu</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Dezactivat</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Folder</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Ați ignorat acest lucru. Nu mai contează ca ceva de făcut.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Afișare din nou</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2569,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Înapoi la setările rapide</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Înapoi la securitate</translation>
         </message>
     </context>
     <context>
@@ -3411,96 +3536,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Se declară tastatură</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Mouse</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Dispozitiv de intrare</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>Unitate USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Adaptor de rețea</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Adaptor wireless</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Cameră</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon sau cameră</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Dispozitiv audio</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Imprimantă</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>Hub USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>Dispozitiv USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Înapoi la securitate</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Dispozitive USB blocate</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS reține dispozitivele USB noi până spuneți că sunt în regulă. Permiteți doar dispozitive pe care le recunoașteți.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Dispozitiv USB fără nume</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Se așteaptă permisiunea</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Permitere o dată</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Permitere %1 o dată</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Permiteți acest dispozitiv o dată</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Menținere blocat</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Menținere %1 blocat</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Mențineți acest dispozitiv blocat</translation>
         </message>
     </context>
     <context>
@@ -4444,10 +4485,6 @@
             <translation>Căutare actualizări</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Protejat</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Actualizările nu au fost încă verificate</translation>
         </message>
@@ -4528,10 +4565,6 @@
             <translation>Neverificat încă</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Verificare acum</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Protecția aplicațiilor</translation>
         </message>
@@ -4558,10 +4591,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 dispozitive USB sunt blocate</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Examinare</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4600,14 +4629,6 @@
             <translation>Cum se activează</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignorat</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Afișare din nou</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Verificat chiar acum</translation>
         </message>
@@ -4634,10 +4655,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Se verifică protecția</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Computerul dvs. este protejat</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5371,6 +5388,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Ascundere din Start</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nimic nu necesită atenția dvs</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Alte computere pot ajunge la aplicații de pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Oricine ia acest PC v-ar putea citi fișierele.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>După instalare</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Actualizat</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Neverificat</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>O aplicație ar putea ajunge la fișiere și setări care nu îi aparțin.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Verificare malware</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Regulile nu s-au încărcat</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Programele malware cunoscute nu vor fi recunoscute până când nu se încarcă.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programele din afara Store nu sunt verificate</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 potrivire astăzi</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Potriviri astăzi: %1</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programele din afara Store sunt verificate</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Un dispozitiv conectat funcționează imediat.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Unele aplicații deschise</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Software modificat ar putea rula înainte de pornirea Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignorat</translation>
         </message>
     </context>
     <context>

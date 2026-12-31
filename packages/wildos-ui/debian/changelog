@@ -1,3 +1,12 @@
+wildos-ui (0.1.130) trixie; urgency=medium
+
+  * Rows in one list move their buttons or status under the words together,
+    never one row alone.
+  * New shared parts: a bar of equal buttons that stacks when a label
+    doesn't fit, and the heading and scrolling middle of a taskbar drawer.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 00:10:26 +0000
+
 wildos-ui (0.1.129) trixie; urgency=medium
 
   * A drop-down list opens at its full height the first time (#821).

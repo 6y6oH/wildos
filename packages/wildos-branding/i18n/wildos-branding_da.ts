@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Siger, at det er et tastatur</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Mus</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Inputenhed</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-drev</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Netværksadapter</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Trådløs adapter</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon eller kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Lydenhed</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Printer</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-hub</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-enhed</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB-enhed uden navn</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Venter på tilladelse</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Tillad den kun, hvis du kender den.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Tillad én gang</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Tillad %1 én gang</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Tillad denne enhed én gang</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Hold blokeret</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Hold %1 blokeret</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Hold denne enhed blokeret</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Eller træk et vindue til en skærmkant.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Handling påkrævet</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Kontrollerer din beskyttelse</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Din computer er beskyttet</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Kontrollér nu for at se, om der venter sikkerhedsopdateringer.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bit-apps er slået til efter dit valg.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Intet kræver din opmærksomhed.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 ting kræver din opmærksomhed.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 ting kræver din opmærksomhed.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 opdatering er klar</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 opdateringer er klar</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Kontrollerer nu</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Installerer nu</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Systemopdateringer</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Kontrollerer</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Prøv igen</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Åbn i Filer</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Opdateringer er sat på pause</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Arranger dette skrivebord</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Indstillinger for hotspot</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 ting kræver din opmærksomhed</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 ting kræver din opmærksomhed</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Intet kræver din opmærksomhed</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Du har valgt at ignorere 1 advarsel.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Du har valgt at ignorere %1 advarsler.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-enheder er blokeret</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Tillad kun enheder, du genkender.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Gennemgå</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Alt andet ser fint ud</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Alt andet</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Du kan arbejde videre.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 er en sikkerhedsrettelse.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 er sikkerhedsrettelser.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Du kan blive ved med at arbejde, mens de installeres.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Åbne apps bliver bedt om at gemme først.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Senere</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Genstart nu</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Til</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Fra</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Mappe</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Du har ignoreret dette. Det tæller ikke længere som noget, der skal gøres.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Vis igen</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Tilbage til hurtige indstillinger</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Tilbage til sikkerhed</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Siger, at det er et tastatur</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Mus</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Inputenhed</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-drev</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Netværksadapter</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Trådløs adapter</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon eller kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Lydenhed</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Printer</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-hub</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-enhed</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Tilbage til sikkerhed</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Blokerede USB-enheder</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS tilbageholder nye USB-enheder, indtil du siger, at de er i orden. Tillad kun enheder, du genkender.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB-enhed uden navn</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Venter på tilladelse</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Tillad én gang</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Tillad %1 én gang</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Tillad denne enhed én gang</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Hold blokeret</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Hold %1 blokeret</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Hold denne enhed blokeret</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Søg efter opdateringer</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Beskyttet</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Opdateringer er endnu ikke kontrolleret</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Endnu ikke kontrolleret</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Kontrollér nu</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Appbeskyttelse</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-enheder er blokeret</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Gennemgå</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Sådan slår du det til</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignoreret</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Vis igen</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Kontrolleret lige nu</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Kontrollerer din beskyttelse</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Din computer er beskyttet</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Skjul fra Start</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Intet kræver din opmærksomhed</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Til</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Fra</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Andre computere kan nå apps på denne pc.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Den, der tager denne pc, kan læse dine filer.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Efter installation</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Ajour</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Ikke kontrolleret</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>En app kan nå filer og indstillinger, der ikke er dens egne.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Malwarekontrol</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Reglerne blev ikke indlæst</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Kendt malware genkendes ikke, før de er indlæst.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programmer uden for Store kontrolleres ikke</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 match i dag</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 match i dag</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programmer uden for Store kontrolleres</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>En enhed, du tilslutter, virker med det samme.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Nogle apps er åbne</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Ændret software kan køre, før Wild OS starter.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignoreret</translation>
         </message>
     </context>
     <context>

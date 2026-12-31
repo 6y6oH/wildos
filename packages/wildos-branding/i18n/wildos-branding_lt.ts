@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Teigia esanti klaviatūra</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Pelė</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Įvesties įrenginys</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB diskas</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Tinklo adapteris</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Belaidis adapteris</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefonas arba kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Garso įrenginys</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Spausdintuvas</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB šakotuvas</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB įrenginys</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB įrenginys be pavadinimo</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Laukiama leidimo</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Leiskite tik tada, jei jį pažįstate.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Leisti vieną kartą</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Leisti %1 vieną kartą</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Leisti šį įrenginį vieną kartą</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Palikti užblokuotą</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Palikti %1 užblokuotą</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Palikti šį įrenginį užblokuotą</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Arba nuvilkite langą prie ekrano krašto.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Reikia veiksmo</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Tikrinama jūsų apsauga</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Jūsų kompiuteris apsaugotas</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Patikrinkite dabar, ar nelaukia saugos naujinimų.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32 bitų programos įjungtos jūsų pasirinkimu.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Nieko, kam reikėtų jūsų dėmesio.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 dalykui reikia jūsų dėmesio.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>Dalykų, kuriems reikia jūsų dėmesio: %1.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 naujinimas paruoštas</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>Paruoštų naujinimų: %1</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Tikrinama dabar</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Diegiama dabar</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Sistemos naujinimai</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Tikrinama</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Bandyti dar kartą</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Atidaryti Failuose</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Naujinimai pristabdyti</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Išdėstyti šį darbalaukį</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Prieigos taško nustatymai</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 dalykui reikia jūsų dėmesio</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>Dalykų, kuriems reikia jūsų dėmesio: %1</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nieko, kam reikėtų jūsų dėmesio</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Pasirinkote nepaisyti 1 įspėjimo.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Nepaisomų įspėjimų: %1.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>Užblokuotų USB įrenginių: %1</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Leiskite tik pažįstamus įrenginius.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Peržiūrėti</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Visa kita atrodo gerai</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Visa kita</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Galite dirbti toliau.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 yra saugos pataisa.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>Iš jų saugos pataisų: %1.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Diegiant galite toliau dirbti.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Atidarytų programų paprašoma pirmiausia įrašyti.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vėliau</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Paleisti iš naujo dabar</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Išjungta</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Aplankas</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>To nepaisote. Tai nebelaikoma darbu, kurį reikia atlikti.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Rodyti vėl</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2569,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Atgal į sparčiuosius nustatymus</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Atgal į saugą</translation>
         </message>
     </context>
     <context>
@@ -3411,96 +3536,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Teigia esanti klaviatūra</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Pelė</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Įvesties įrenginys</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB diskas</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Tinklo adapteris</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Belaidis adapteris</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefonas arba kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Garso įrenginys</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Spausdintuvas</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB šakotuvas</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB įrenginys</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Atgal į saugą</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Užblokuoti USB įrenginiai</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS sulaiko naujus USB įrenginius, kol pasakysite, kad jie tinka. Leiskite tik pažįstamus įrenginius.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB įrenginys be pavadinimo</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Laukiama leidimo</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Leisti vieną kartą</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Leisti %1 vieną kartą</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Leisti šį įrenginį vieną kartą</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Palikti užblokuotą</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Palikti %1 užblokuotą</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Palikti šį įrenginį užblokuotą</translation>
         </message>
     </context>
     <context>
@@ -4444,10 +4485,6 @@
             <translation>Tikrinti naujinimus</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Apsaugota</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Naujinimai dar netikrinti</translation>
         </message>
@@ -4528,10 +4565,6 @@
             <translation>Dar netikrinta</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Tikrinti dabar</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Programų apsauga</translation>
         </message>
@@ -4558,10 +4591,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>Užblokuotų USB įrenginių: %1</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Peržiūrėti</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4600,14 +4629,6 @@
             <translation>Kaip įjungti</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Nepaisoma</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Rodyti vėl</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Ką tik patikrinta</translation>
         </message>
@@ -4634,10 +4655,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Tikrinama jūsų apsauga</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Jūsų kompiuteris apsaugotas</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5371,6 +5388,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Slėpti iš Pradžios</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nieko, kam reikėtų jūsų dėmesio</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Kiti kompiuteriai gali pasiekti šio kompiuterio programas.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Paėmęs šį kompiuterį asmuo galėtų skaityti jūsų failus.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Įdiegus</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Naujausia</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Netikrinta</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Programa galėtų pasiekti ne savo failus ir nustatymus.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kenkėjiškų programų tikrinimas</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Taisyklės neįkeltos</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Kol jos neįkeltos, žinomos kenkėjiškos programos nebus atpažintos.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programos ne iš Store netikrinamos</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Šiandien 1 atitiktis</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Atitikčių šiandien: %1</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programos ne iš Store tikrinamos</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Prijungtas įrenginys veikia iš karto.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Kai kurios programos atviros</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Pakeista programinė įranga galėtų pasileisti prieš Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Nepaisoma</translation>
         </message>
     </context>
     <context>

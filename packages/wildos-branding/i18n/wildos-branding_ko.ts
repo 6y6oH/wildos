@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>키보드라고 표시됨</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>마우스</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>입력 장치</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB 드라이브</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>네트워크 어댑터</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>무선 어댑터</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>카메라</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>휴대폰 또는 카메라</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>오디오 장치</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>프린터</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB 허브</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB 장치</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>이름 없는 USB 장치</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>허용 대기 중</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>아는 장치인 경우에만 허용하세요.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>한 번 허용</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 한 번 허용</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>이 장치를 한 번 허용</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>계속 차단</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 계속 차단</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>이 장치를 계속 차단</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>또는 창을 화면 가장자리로 끌어 놓으세요.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>조치 필요</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>보호 상태 확인 중</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>컴퓨터가 보호되고 있습니다</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>지금 확인하여 대기 중인 보안 업데이트가 있는지 확인하세요.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32비트 앱이 켜져 있습니다. 사용자가 선택한 설정입니다.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>확인할 항목이 없습니다.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>확인할 항목이 1개 있습니다.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>확인할 항목이 %1개 있습니다.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>업데이트 1개 준비됨</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>업데이트 %1개 준비됨</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>지금 확인하는 중</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>지금 설치하는 중</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>시스템 업데이트</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>확인 중</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>다시 시도</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>파일에서 열기</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>업데이트가 일시 중지됨</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>이 바탕 화면 정렬</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>핫스팟 설정</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>확인할 항목이 1개 있습니다</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>확인할 항목이 %1개 있습니다</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>확인할 항목이 없습니다</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>경고 1개를 무시하도록 선택했습니다.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>경고 %1개를 무시하도록 선택했습니다.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>USB 장치 %1개가 차단되었습니다</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>알고 있는 장치만 허용하세요.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>검토</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>나머지는 모두 괜찮습니다</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>나머지 모두</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>계속 작업할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1개는 보안 수정입니다.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1개는 보안 수정입니다.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>설치하는 동안 계속 작업할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>열려 있는 앱은 먼저 저장하라는 요청을 받습니다.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>나중에</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>끔</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>폴더</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>이 항목을 무시했습니다. 더 이상 할 일로 계산되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>다시 표시</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>빠른 설정으로 돌아가기</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>보안으로 돌아가기</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>키보드라고 표시됨</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>마우스</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>입력 장치</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB 드라이브</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>네트워크 어댑터</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>무선 어댑터</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>카메라</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>휴대폰 또는 카메라</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>오디오 장치</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>프린터</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB 허브</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB 장치</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>보안으로 돌아가기</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>차단된 USB 장치</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS는 허용하기 전까지 새 USB 장치를 차단합니다. 알고 있는 장치만 허용하세요.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>이름 없는 USB 장치</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>허용 대기 중</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>한 번 허용</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 한 번 허용</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>이 장치를 한 번 허용</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>계속 차단</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 계속 차단</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>이 장치를 계속 차단</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>업데이트 확인</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>보호됨</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>아직 업데이트를 확인하지 않았습니다</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>아직 확인하지 않음</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>지금 확인</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>앱 보호</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>USB 장치 %1개가 차단되었습니다</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>검토</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>켜는 방법</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. 무시됨</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>다시 표시</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>방금 확인함</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>보호 상태 확인 중</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>컴퓨터가 보호되고 있습니다</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>시작에서 숨기기</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>확인할 항목이 없습니다</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>끔</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>다른 컴퓨터가 이 PC의 앱에 접근할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>이 PC를 가져간 사람이 파일을 읽을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>설치 후</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>최신 상태</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>확인 안 됨</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>앱이 자신의 것이 아닌 파일과 설정에 접근할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>맬웨어 검사</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>규칙을 불러오지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>규칙을 불러올 때까지 알려진 맬웨어가 인식되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store 외부의 프로그램을 검사하지 않습니다</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>오늘 1개 일치</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>오늘 %1개 일치</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store 외부의 프로그램을 검사합니다</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>연결한 장치가 바로 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>일부 앱 열림</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Wild OS가 시작되기 전에 변경된 소프트웨어가 실행될 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>무시됨</translation>
         </message>
     </context>
     <context>

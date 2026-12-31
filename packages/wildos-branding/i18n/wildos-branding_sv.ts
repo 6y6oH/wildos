@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Utger sig för att vara ett tangentbord</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Mus</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Inmatningsenhet</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB-minne</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Nätverkskort</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Trådlöst kort</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon eller kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Ljudenhet</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Skrivare</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB-hubb</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB-enhet</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Namnlös USB-enhet</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Väntar på tillstånd</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Tillåt den bara om du känner igen den.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Tillåt en gång</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Tillåt %1 en gång</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Tillåt den här enheten en gång</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Håll blockerad</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Håll %1 blockerad</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Håll den här enheten blockerad</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Eller dra ett fönster till en skärmkant.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Åtgärd krävs</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Kontrollerar ditt skydd</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Din dator är skyddad</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Kontrollera nu om det väntar några säkerhetsuppdateringar.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bitarsappar är aktiverade, på ditt val.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Inget kräver din uppmärksamhet.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 sak kräver din uppmärksamhet.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 saker kräver din uppmärksamhet.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 uppdatering klar</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 uppdateringar klara</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Söker nu</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Installerar nu</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Systemuppdateringar</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Söker</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Försök igen</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Öppna i Filer</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Uppdateringar är pausade</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Ordna det här skrivbordet</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Inställningar för surfzon</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 sak kräver din uppmärksamhet</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 saker kräver din uppmärksamhet</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Inget kräver din uppmärksamhet</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Du har valt att ignorera 1 varning.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Du har valt att ignorera %1 varningar.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB-enheter är blockerade</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Tillåt bara enheter du känner igen.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Granska</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Allt annat ser bra ut</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Allt annat</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Du kan fortsätta arbeta.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 är en säkerhetskorrigering.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 är säkerhetskorrigeringar.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Du kan fortsätta arbeta medan de installeras.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Öppna appar ombeds spara först.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Senare</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Starta om nu</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Av</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Mapp</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Du har ignorerat detta. Det räknas inte längre som något att göra.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Visa igen</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Tillbaka till snabbinställningar</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Tillbaka till säkerhet</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Utger sig för att vara ett tangentbord</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Mus</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Inmatningsenhet</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB-minne</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Nätverkskort</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Trådlöst kort</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon eller kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Ljudenhet</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Skrivare</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB-hubb</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB-enhet</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Tillbaka till säkerhet</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Blockerade USB-enheter</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS håller tillbaka nya USB-enheter tills du säger att de är OK. Tillåt bara enheter som du känner igen.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Namnlös USB-enhet</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Väntar på tillstånd</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Tillåt en gång</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Tillåt %1 en gång</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Tillåt den här enheten en gång</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Håll blockerad</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Håll %1 blockerad</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Håll den här enheten blockerad</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Sök efter uppdateringar</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Skyddad</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Uppdateringar har inte sökts än</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Inte kontrollerat än</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Kontrollera nu</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Appskydd</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB-enheter är blockerade</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Granska</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Så aktiverar du det</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Ignorerad</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Visa igen</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Kontrollerat just nu</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Kontrollerar ditt skydd</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Din dator är skyddad</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Dölj från Start</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Inget kräver din uppmärksamhet</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Andra datorer kan nå appar på den här datorn.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Den som tar den här datorn kan läsa dina filer.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Efter installationen</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Uppdaterad</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Inte kontrollerat</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>En app kan nå filer och inställningar som inte är dess egna.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kontroll av skadlig kod</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Reglerna lästes inte in</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Känd skadlig kod känns inte igen förrän de har lästs in.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Program utanför Store kontrolleras inte</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 träff i dag</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 träffar i dag</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Program utanför Store kontrolleras</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>En enhet du ansluter fungerar direkt.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Vissa appar är öppna</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Ändrad programvara kan köras innan Wild OS startar.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Ignorerad</translation>
         </message>
     </context>
     <context>

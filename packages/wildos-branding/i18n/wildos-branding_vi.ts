@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Tự nhận là bàn phím</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Chuột</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Thiết bị nhập</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>Ổ USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Bộ điều hợp mạng</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Bộ điều hợp không dây</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Camera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Điện thoại hoặc camera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Thiết bị âm thanh</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Máy in</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>Bộ chia USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>Thiết bị USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Thiết bị USB không tên</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Đang chờ cấp quyền</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Chỉ cho phép nếu bạn biết thiết bị này.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Cho phép một lần</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Cho phép %1 một lần</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Cho phép thiết bị này một lần</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Tiếp tục chặn</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Tiếp tục chặn %1</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Tiếp tục chặn thiết bị này</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Hoặc kéo cửa sổ đến cạnh màn hình.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Cần thực hiện</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Đang kiểm tra mức bảo vệ của bạn</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Máy tính của bạn được bảo vệ</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Hãy kiểm tra ngay để xem có bản cập nhật bảo mật nào đang chờ không.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>Ứng dụng 32 bit đang bật, theo lựa chọn của bạn.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Không có gì cần bạn chú ý.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 mục cần bạn chú ý.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 mục cần bạn chú ý.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 bản cập nhật sẵn sàng</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 bản cập nhật sẵn sàng</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Đang kiểm tra</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Đang cài đặt</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Bản cập nhật hệ thống</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Đang kiểm tra</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Thử lại</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Mở trong Tệp</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Cập nhật đang tạm dừng</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Sắp xếp màn hình nền này</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Cài đặt điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 mục cần bạn chú ý</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 mục cần bạn chú ý</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Không có gì cần bạn chú ý</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Bạn đã chọn bỏ qua 1 cảnh báo.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Bạn đã chọn bỏ qua %1 cảnh báo.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 thiết bị USB bị chặn</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Chỉ cho phép thiết bị bạn nhận ra.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Xem lại</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Mọi thứ khác đều ổn</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Mọi thứ khác</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Bạn có thể tiếp tục làm việc.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 bản là bản sửa lỗi bảo mật.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 bản là bản sửa lỗi bảo mật.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Bạn có thể tiếp tục làm việc trong khi cài đặt.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Các ứng dụng đang mở sẽ được yêu cầu lưu trước.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Để sau</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Tắt</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Thư mục</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Bạn đã bỏ qua mục này. Mục này không còn được tính là việc cần làm.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Hiện lại</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Quay lại cài đặt nhanh</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Quay lại bảo mật</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Tự nhận là bàn phím</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Chuột</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Thiết bị nhập</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>Ổ USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Bộ điều hợp mạng</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Bộ điều hợp không dây</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Camera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Điện thoại hoặc camera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Thiết bị âm thanh</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Máy in</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>Bộ chia USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>Thiết bị USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Quay lại bảo mật</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Thiết bị USB bị chặn</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS giữ các thiết bị USB mới cho đến khi bạn cho phép. Chỉ cho phép thiết bị mà bạn nhận ra.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Thiết bị USB không tên</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Đang chờ cấp quyền</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Cho phép một lần</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Cho phép %1 một lần</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Cho phép thiết bị này một lần</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Tiếp tục chặn</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Tiếp tục chặn %1</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Tiếp tục chặn thiết bị này</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>Kiểm tra bản cập nhật</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Đã được bảo vệ</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Chưa kiểm tra bản cập nhật</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>Chưa kiểm tra</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Kiểm tra ngay</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Bảo vệ ứng dụng</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 thiết bị USB bị chặn</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Xem lại</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>Cách bật</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Đã bỏ qua</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Hiện lại</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Vừa kiểm tra</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Đang kiểm tra mức bảo vệ của bạn</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Máy tính của bạn được bảo vệ</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Ẩn khỏi Bắt đầu</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Không có gì cần bạn chú ý</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Máy tính khác có thể truy cập ứng dụng trên PC này.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Bất kỳ ai lấy PC này đều có thể đọc tệp của bạn.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Sau khi cài đặt</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Đã cập nhật</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Chưa kiểm tra</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Một ứng dụng có thể truy cập tệp và cài đặt không phải của nó.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kiểm tra phần mềm độc hại</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Không tải được quy tắc</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Phần mềm độc hại đã biết sẽ không được nhận ra cho đến khi tải được quy tắc.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Chương trình ngoài Store không được kiểm tra</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 kết quả trùng khớp hôm nay</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 kết quả trùng khớp hôm nay</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Chương trình ngoài Store được kiểm tra</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Thiết bị bạn cắm vào hoạt động ngay.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Một số ứng dụng đang mở</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Phần mềm đã bị thay đổi có thể chạy trước khi Wild OS khởi động.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Đã bỏ qua</translation>
         </message>
     </context>
     <context>

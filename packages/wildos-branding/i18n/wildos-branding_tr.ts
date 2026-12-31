@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Klavye olduğunu söylüyor</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Fare</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Giriş cihazı</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB sürücü</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Ağ bağdaştırıcısı</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Kablosuz bağdaştırıcı</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon veya kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Ses cihazı</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Yazıcı</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB hub</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB cihazı</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Adsız USB cihazı</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>İzin bekleniyor</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Yalnızca tanıyorsanız izin verin.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Bir kez izin ver</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 için bir kez izin ver</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Bu cihaza bir kez izin ver</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Engelli tut</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 cihazını engelli tut</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Bu cihazı engelli tut</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Ya da bir pencereyi ekran kenarına sürükleyin.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>İşlem gerekli</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Korumanız denetleniyor</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Bilgisayarınız korunuyor</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Bekleyen güvenlik güncelleştirmesi olup olmadığını görmek için şimdi denetleyin.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32 bit uygulamalar sizin tercihinizle açık.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Dikkatinizi gerektiren bir şey yok.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>Dikkatinizi gerektiren 1 şey var.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>Dikkatinizi gerektiren %1 şey var.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 güncelleştirme hazır</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 güncelleştirme hazır</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Şimdi denetleniyor</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Şimdi yükleniyor</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Sistem güncelleştirmeleri</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Denetleniyor</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Yeniden dene</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Dosyalar'da aç</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Güncelleştirmeler duraklatıldı</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Bu masaüstünü yerleştir</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Erişim noktası ayarları</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>Dikkatinizi gerektiren 1 şey var</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>Dikkatinizi gerektiren %1 şey var</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Dikkatinizi gerektiren bir şey yok</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>1 uyarıyı yok saymayı seçtiniz.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>%1 uyarıyı yok saymayı seçtiniz.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB cihazı engellendi</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Yalnızca tanıdığınız cihazlara izin verin.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>İncele</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Diğer her şey iyi görünüyor</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Diğer her şey</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Çalışmaya devam edebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 tanesi güvenlik düzeltmesi.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 tanesi güvenlik düzeltmesi.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Yüklenirken çalışmaya devam edebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Açık uygulamalardan önce kaydetmeleri istenir.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Daha sonra</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Kapalı</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Klasör</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Bunu yok saydınız. Artık yapılacak bir iş sayılmıyor.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Yeniden göster</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Hızlı ayarlara dön</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Güvenliğe dön</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Klavye olduğunu söylüyor</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Fare</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Giriş cihazı</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB sürücü</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Ağ bağdaştırıcısı</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Kablosuz bağdaştırıcı</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon veya kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Ses cihazı</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Yazıcı</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB hub</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB cihazı</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Güvenliğe dön</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Engellenen USB cihazları</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS, siz uygun olduklarını söyleyene kadar yeni USB cihazlarını bekletir. Yalnızca tanıdığınız cihazlara izin verin.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Adsız USB cihazı</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>İzin bekleniyor</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Bir kez izin ver</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 için bir kez izin ver</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Bu cihaza bir kez izin ver</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Engelli tut</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 cihazını engelli tut</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Bu cihazı engelli tut</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>Güncelleştirmeleri denetle</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Korunuyor</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Güncelleştirmeler henüz denetlenmedi</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>Henüz denetlenmedi</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Şimdi denetle</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Uygulama koruması</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB cihazı engellendi</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>İncele</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>Nasıl açılır</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Yoksayıldı</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Yeniden göster</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Az önce denetlendi</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Korumanız denetleniyor</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Bilgisayarınız korunuyor</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Başlat'tan gizle</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Dikkatinizi gerektiren bir şey yok</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Diğer bilgisayarlar bu bilgisayardaki uygulamalara erişebilir.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Bu bilgisayarı alan herkes dosyalarınızı okuyabilir.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Yüklemeden sonra</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Güncel</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Denetlenmedi</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Bir uygulama kendisine ait olmayan dosya ve ayarlara erişebilir.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kötü amaçlı yazılım denetimi</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Kurallar yüklenmedi</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Yüklenene kadar bilinen kötü amaçlı yazılımlar tanınmaz.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store dışındaki programlar denetlenmiyor</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Bugün 1 eşleşme</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Bugün %1 eşleşme</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store dışındaki programlar denetleniyor</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Taktığınız cihaz hemen çalışır.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Bazı uygulamalar açık</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Değiştirilmiş yazılım Wild OS başlamadan önce çalışabilir.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Yok sayıldı</translation>
         </message>
     </context>
     <context>

@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>キーボードと名乗っています</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>マウス</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>入力デバイス</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB ドライブ</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>ネットワーク アダプター</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>ワイヤレス アダプター</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>カメラ</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>電話またはカメラ</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>オーディオ デバイス</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>プリンター</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB ハブ</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB デバイス</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>名前のない USB デバイス</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>許可を待っています</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>心当たりがある場合だけ許可してください。</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>1 回だけ許可</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>%1 を 1 回だけ許可</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>このデバイスを 1 回だけ許可</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>ブロックしたままにする</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>%1 をブロックしたままにする</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>このデバイスをブロックしたままにする</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>またはウィンドウを画面の端にドラッグします。</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>対応が必要です</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>保護を確認しています</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>PC は保護されています</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>今すぐ確認して、セキュリティ更新プログラムが待機していないか確認します。</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32 ビット アプリは、ご自身の選択でオンになっています。</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>対応が必要な項目はありません。</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>対応が必要な項目が 1 件あります。</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>対応が必要な項目が %1 件あります。</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2。</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1。</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 件の更新プログラムの準備ができました</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 件の更新プログラムの準備ができました</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>確認しています</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>インストールしています</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>システムの更新</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>確認中</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>再試行</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>ファイルで開く</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>更新は一時停止中です</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>このデスクトップを配置</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>ホットスポットの設定</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>対応が必要な項目が 1 件あります</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>対応が必要な項目が %1 件あります</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>対応が必要な項目はありません</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>1 件の警告を無視しています。</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>%1 件の警告を無視しています。</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 台の USB デバイスがブロックされています</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>心当たりのあるデバイスだけを許可してください。</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>確認</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>その他は問題ありません</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>その他</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>作業を続けられます。</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 件はセキュリティ修正です。</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 件はセキュリティ修正です。</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>インストール中も作業を続けられます。</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>開いているアプリには、先に保存するよう確認されます。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>後で</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>今すぐ再起動</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>オフ</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>フォルダー</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>この警告は無視しています。対応が必要な項目には数えられません。</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>再表示</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>クイック設定に戻る</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>セキュリティに戻る</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>キーボードと名乗っています</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>マウス</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>入力デバイス</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB ドライブ</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>ネットワーク アダプター</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>ワイヤレス アダプター</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>カメラ</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>電話またはカメラ</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>オーディオ デバイス</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>プリンター</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB ハブ</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB デバイス</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>セキュリティに戻る</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>ブロックされた USB デバイス</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS は、新しい USB デバイスを許可するまで保留にします。見覚えのあるデバイスだけを許可してください。</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>名前のない USB デバイス</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>許可を待っています</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>1 回だけ許可</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>%1 を 1 回だけ許可</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>このデバイスを 1 回だけ許可</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>ブロックしたままにする</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>%1 をブロックしたままにする</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>このデバイスをブロックしたままにする</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>更新プログラムをチェック</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>保護されています</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>更新プログラムはまだ確認されていません</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>まだ確認されていません</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>今すぐ確認</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>アプリの保護</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 台の USB デバイスがブロックされています</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>確認</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>オンにする方法</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1。無視されています</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>再表示</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>たった今確認しました</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>保護を確認しています</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>PC は保護されています</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>スタートに表示しない</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>対応が必要な項目はありません</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>ほかのコンピューターがこの PC のアプリに接続できます。</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>この PC を持ち去った人がファイルを読める可能性があります。</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>インストール後</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>最新の状態</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>未確認</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>アプリが自分のものではないファイルや設定に触れる可能性があります。</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>マルウェアチェック</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>ルールを読み込めませんでした</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>読み込まれるまで、既知のマルウェアは検出されません。</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Store 以外のプログラムはチェックされません</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>今日の一致 1 件</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>今日の一致 %1 件</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Store 以外のプログラムをチェックします</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>接続したデバイスはすぐに使えます。</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>一部のアプリが公開中</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Wild OS の起動前に、改変されたソフトウェアが動く可能性があります。</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>無視</translation>
         </message>
     </context>
     <context>

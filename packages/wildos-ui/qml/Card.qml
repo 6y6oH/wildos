@@ -8,13 +8,16 @@ import QtQuick.Templates as T
 // shape, so the first and last row's hover no longer paints square corners
 // over the edge (RowGroup clipped to a rectangle). `padding` defaults to 0
 // for lists of rows; use 16 or 18 for content. `tinted` is the accent
-// banner (protected, status cards).
+// banner (protected, status cards). The rows in it move their controls under
+// their words together (see ListRow).
 T.Pane {
     id: control
 
     property real radius: Style.radiusMd
     property bool tinted: false
     property bool clipContent: true
+    property bool rowGroup: true
+    property int tightRows: 0
 
     padding: 0
     implicitWidth: implicitContentWidth + leftPadding + rightPadding

@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Predstavlja se kot tipkovnica</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Miška</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Vhodna naprava</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>Pogon USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Omrežni vmesnik</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Brezžični vmesnik</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon ali kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Zvočna naprava</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Tiskalnik</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>Zvezdišče USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>Naprava USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Neimenovana naprava USB</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Čaka na dovoljenje</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Dovolite jo le, če jo poznate.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Dovoli enkrat</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Dovoli %1 enkrat</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Dovoli to napravo enkrat</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Ohrani blokirano</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Ohrani %1 blokiran</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Ohrani to napravo blokirano</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Ali povlecite okno na rob zaslona.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Potrebno je ukrepanje</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Preverjanje zaščite</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Vaš računalnik je zaščiten</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Preverite zdaj, ali čakajo kakšne varnostne posodobitve.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-bitne aplikacije so vklopljene po vaši izbiri.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Nič ne zahteva vaše pozornosti.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 stvar zahteva vašo pozornost.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>Stvari, ki zahtevajo vašo pozornost: %1.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 posodobitev je pripravljena</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>Pripravljenih posodobitev: %1</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Preverjanje</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Nameščanje</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Posodobitve sistema</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Preverjanje</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Poskusi znova</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Odpri v Datotekah</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Posodobitve so začasno ustavljene</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Razporedi to namizje</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Nastavitve dostopne točke</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 stvar zahteva vašo pozornost</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>Stvari, ki zahtevajo vašo pozornost: %1</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nič ne zahteva vaše pozornosti</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Odločili ste se prezreti 1 opozorilo.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Število prezrtih opozoril: %1.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>Blokiranih naprav USB: %1</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Dovolite le naprave, ki jih prepoznate.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Preglej</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Vse drugo je videti v redu</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Vse drugo</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Lahko nadaljujete z delom.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 je varnostni popravek.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>Od tega varnostnih popravkov: %1.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Med nameščanjem lahko nadaljujete z delom.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Odprte aplikacije bodo najprej zaprošene za shranjevanje.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Pozneje</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Znova zaženi zdaj</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Vklopljeno</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Izklopljeno</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Mapa</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>To ste prezrli. Ne šteje več kot opravilo.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Pokaži znova</translation>
         </message>
     </context>
     <context>
@@ -2453,6 +2571,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Nazaj na hitre nastavitve</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Nazaj na varnost</translation>
         </message>
     </context>
     <context>
@@ -3414,96 +3539,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Predstavlja se kot tipkovnica</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Miška</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Vhodna naprava</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>Pogon USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Omrežni vmesnik</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Brezžični vmesnik</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon ali kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Zvočna naprava</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Tiskalnik</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>Zvezdišče USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>Naprava USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Nazaj na varnost</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Blokirane naprave USB</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS zadrži nove naprave USB, dokler ne potrdite, da so v redu. Dovolite samo naprave, ki jih prepoznate.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Neimenovana naprava USB</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Čaka na dovoljenje</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Dovoli enkrat</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Dovoli %1 enkrat</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Dovoli to napravo enkrat</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Ohrani blokirano</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Ohrani %1 blokiran</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Ohrani to napravo blokirano</translation>
         </message>
     </context>
     <context>
@@ -4447,10 +4488,6 @@
             <translation>Preveri posodobitve</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Zaščiteno</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Posodobitve še niso preverjene</translation>
         </message>
@@ -4531,10 +4568,6 @@
             <translation>Še ni preverjeno</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Preveri zdaj</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Zaščita aplikacij</translation>
         </message>
@@ -4561,10 +4594,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>Blokiranih naprav USB: %1</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Preglej</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4603,14 +4632,6 @@
             <translation>Kako ga vklopiti</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Prezrto</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Pokaži znova</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Pravkar preverjeno</translation>
         </message>
@@ -4637,10 +4658,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Preverjanje zaščite</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Vaš računalnik je zaščiten</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5374,6 +5391,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Skrij z Začetka</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Nič ne zahteva vaše pozornosti</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Vklopljeno</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Izklopljeno</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Drugi računalniki lahko dosežejo aplikacije v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Kdor vzame ta računalnik, bi lahko bral vaše datoteke.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Po namestitvi</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Posodobljeno</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Ni preverjeno</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Aplikacija bi lahko dosegla datoteke in nastavitve, ki niso njene.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Preverjanje zlonamerne programske opreme</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Pravila se niso naložila</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Dokler se ne naložijo, znana zlonamerna programska oprema ne bo prepoznana.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Programi zunaj aplikacije Store se ne preverjajo</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>Danes 1 ujemanje</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>Ujemanja danes: %1</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Programi zunaj aplikacije Store se preverjajo</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Priključena naprava deluje takoj.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Nekatere aplikacije odprte</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Spremenjena programska oprema bi se lahko zagnala pred sistemom Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Prezrto</translation>
         </message>
     </context>
     <context>

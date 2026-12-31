@@ -197,6 +197,8 @@ FocusScope {
             Layout.fillWidth: true
             spacing: 2
             visible: flyout.link.recentFiles.length > 0
+            property bool rowGroup: true
+            property int tightRows: 0
 
             RowLayout {
                 Layout.fillWidth: true

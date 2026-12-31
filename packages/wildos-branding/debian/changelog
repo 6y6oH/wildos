@@ -1,3 +1,15 @@
+wildos-branding (0.1.372) trixie; urgency=medium
+
+  * The security and updates panels on the taskbar are redrawn: a heading
+    without a box, a card with its own buttons for each thing to decide and
+    one tidy list. They scroll when the screen is too short for them.
+  * The security panel says that nothing needs your attention instead of
+    that your computer is protected.
+  * A single blocked USB device can be allowed or kept blocked right on the
+    security panel, and Restart now is on the updates panel.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 00:10:26 +0000
+
 wildos-branding (0.1.371) trixie; urgency=medium
 
   * Windows app packages (.msix, .appx and the bundles of them) open in

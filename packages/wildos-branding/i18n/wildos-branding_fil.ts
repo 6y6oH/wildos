@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Nagsasabing keyboard ito</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Mouse</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Input device</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB drive</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Network adapter</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Wireless adapter</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Camera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telepono o camera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Audio device</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Printer</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB hub</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB device</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB device na walang pangalan</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Naghihintay ng pahintulot</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Payagan lang ito kung kilala mo.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Payagan nang isang beses</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Payagan ang %1 nang isang beses</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Payagan ang device na ito nang isang beses</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Panatilihing naka-block</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Panatilihing naka-block ang %1</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Panatilihing naka-block ang device na ito</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>O i-drag ang isang window sa gilid ng screen.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Kailangan ng aksyon</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Sinusuri ang proteksyon mo</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Protektado ang computer mo</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Suriin ngayon para makita kung may naghihintay na mga security update.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>Naka-on ang mga 32-bit app, ayon sa pinili mo.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Walang kailangang pansinin.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 bagay ang kailangang pansinin.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 bagay ang kailangang pansinin.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 update ang handa na</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 update ang handa na</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Sinusuri ngayon</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Ini-install ngayon</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Mga update ng system</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Sinusuri</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Subukan ulit</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Buksan sa Files</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Naka-pause ang mga update</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Ayusin ang desktop na ito</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Mga setting ng hotspot</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 bagay ang kailangang pansinin</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 bagay ang kailangang pansinin</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Walang kailangang pansinin</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Pinili mong balewalain ang 1 babala.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Pinili mong balewalain ang %1 babala.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB device ang naka-block</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Payagan lang ang mga device na kilala mo.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Suriin</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Mukhang maayos ang lahat ng iba pa</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Lahat ng iba pa</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Maaari kang magpatuloy sa trabaho.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 ay security fix.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 ay mga security fix.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Maaari kang magpatuloy sa trabaho habang ini-install ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Hihilingan munang mag-save ang mga nakabukas na app.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mamaya</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Naka-off</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Folder</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Binalewala mo ito. Hindi na ito binibilang na dapat gawin.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Ipakita ulit</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Bumalik sa mga mabilisang setting</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Bumalik sa seguridad</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Nagsasabing keyboard ito</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Mouse</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Input device</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB drive</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Network adapter</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Wireless adapter</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Camera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telepono o camera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Audio device</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Printer</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB hub</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB device</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Bumalik sa seguridad</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Mga naka-block na USB device</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Pinipigilan ng Wild OS ang mga bagong USB device hanggang sabihin mong OK ang mga ito. Payagan lang ang mga device na kilala mo.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB device na walang pangalan</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Naghihintay ng pahintulot</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Payagan nang isang beses</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Payagan ang %1 nang isang beses</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Payagan ang device na ito nang isang beses</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Panatilihing naka-block</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Panatilihing naka-block ang %1</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Panatilihing naka-block ang device na ito</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Tingnan ang mga update</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Protektado</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Hindi pa nasusuri ang mga update</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Hindi pa nasusuri</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Suriin ngayon</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Proteksyon ng app</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB device ang naka-block</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Suriin</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Paano ito i-on</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Hindi pinansin</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Ipakita ulit</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Kasusuri lang</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Sinusuri ang proteksyon mo</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Protektado ang computer mo</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Itago sa Start</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Walang kailangang pansinin</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Naaabot ng ibang computer ang mga app sa PC na ito.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Mababasa ng sinumang kumuha sa PC na ito ang mga file mo.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Pagka-install</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Updated</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Hindi pa nasuri</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Maaaring maabot ng app ang mga file at setting na hindi sa kanya.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Pagsusuri sa malware</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Hindi na-load ang mga panuntunan</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Hindi makikilala ang kilalang malware hangga't hindi na-load ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Hindi sinusuri ang mga program mula sa labas ng Store</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 tugma ngayong araw</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 tugma ngayong araw</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Sinusuri ang mga program mula sa labas ng Store</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Gumagana agad ang device na isinaksak mo.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Bukas ang ilang app</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Maaaring tumakbo ang binagong software bago magsimula ang Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Binalewala</translation>
         </message>
     </context>
     <context>

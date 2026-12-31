@@ -123,7 +123,7 @@ MouseArea {
         anchors.centerIn: parent
         width: Math.round(14 * button.s)
         height: Math.round(14 * button.s)
-        path: "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8M21 3v5h-5M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16M8 16H3v5"
+        path: UpdateArrows.path
         // The shield's line weight at 16 px, drawn at 14.
         strokeWidth: 2.3
         color: button.ink

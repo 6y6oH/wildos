@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Mendakwa ia papan kekunci</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Tetikus</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Peranti input</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>Pemacu USB</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Penyesuai rangkaian</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Penyesuai wayarles</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Kamera</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Telefon atau kamera</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Peranti audio</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Pencetak</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>Hab USB</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>Peranti USB</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>Peranti USB tanpa nama</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Menunggu kebenaran</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Benarkan hanya jika anda mengenalinya.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Benarkan sekali</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Benarkan %1 sekali</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Benarkan peranti ini sekali</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Kekalkan disekat</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Kekalkan %1 disekat</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Kekalkan peranti ini disekat</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Atau seret tetingkap ke tepi skrin.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Tindakan diperlukan</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Menyemak perlindungan anda</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Komputer anda dilindungi</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Semak sekarang untuk melihat sama ada ada kemas kini keselamatan yang menunggu.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>Apl 32-bit dihidupkan, atas pilihan anda.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Tiada apa-apa yang memerlukan perhatian anda.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 perkara memerlukan perhatian anda.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 perkara memerlukan perhatian anda.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 kemas kini sedia</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 kemas kini sedia</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Menyemak sekarang</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Memasang sekarang</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Kemas kini sistem</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Menyemak</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Cuba lagi</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Buka dalam Fail</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Kemas kini dijeda</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Susun desktop ini</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Tetapan titik panas</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 perkara memerlukan perhatian anda</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 perkara memerlukan perhatian anda</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Tiada apa-apa yang memerlukan perhatian anda</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Anda memilih untuk mengabaikan 1 amaran.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Anda memilih untuk mengabaikan %1 amaran.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 peranti USB disekat</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Benarkan hanya peranti yang anda kenali.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Semak</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Yang lain kelihatan baik</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Yang lain</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Anda boleh terus bekerja.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 ialah pembaikan keselamatan.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 ialah pembaikan keselamatan.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Anda boleh terus bekerja semasa ia dipasang.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Apl yang terbuka diminta menyimpan dahulu.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Nanti</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulakan semula sekarang</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Mati</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Folder</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Anda mengabaikan ini. Ia tidak lagi dikira sebagai perkara yang perlu dibuat.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Tunjukkan semula</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Kembali ke tetapan pantas</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Kembali ke keselamatan</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Mendakwa ia papan kekunci</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Tetikus</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Peranti input</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>Pemacu USB</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Penyesuai rangkaian</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Penyesuai wayarles</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Kamera</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Telefon atau kamera</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Peranti audio</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Pencetak</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>Hab USB</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>Peranti USB</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Kembali ke keselamatan</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Peranti USB disekat</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS menahan peranti USB baharu sehingga anda menyatakan ia OK. Benarkan peranti yang anda kenali sahaja.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>Peranti USB tanpa nama</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Menunggu kebenaran</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Benarkan sekali</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Benarkan %1 sekali</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Benarkan peranti ini sekali</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Kekalkan disekat</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Kekalkan %1 disekat</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Kekalkan peranti ini disekat</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>Semak kemas kini</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Dilindungi</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Kemas kini belum disemak lagi</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>Belum disemak lagi</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Semak sekarang</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Perlindungan apl</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 peranti USB disekat</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Semak</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>Cara menghidupkannya</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Diabaikan</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Tunjukkan semula</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Baru disemak</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Menyemak perlindungan anda</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Komputer anda dilindungi</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Sembunyikan daripada Mula</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Tiada apa-apa yang memerlukan perhatian anda</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Komputer lain boleh mencapai aplikasi pada PC ini.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Sesiapa yang mengambil PC ini boleh membaca fail anda.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>Selepas memasang</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Terkini</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Belum disemak</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Aplikasi boleh mencapai fail dan tetapan yang bukan miliknya.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Semakan perisian hasad</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Peraturan tidak dimuatkan</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Perisian hasad yang diketahui tidak akan dikenali sehingga ia dimuatkan.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Program dari luar Store tidak disemak</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 padanan hari ini</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 padanan hari ini</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Program dari luar Store disemak</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Peranti yang anda pasang terus berfungsi.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Sesetengah aplikasi terbuka</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Perisian yang diubah boleh berjalan sebelum Wild OS bermula.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Diabaikan</translation>
         </message>
     </context>
     <context>

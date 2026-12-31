@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>自稱是鍵盤</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>滑鼠</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>輸入裝置</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB 磁碟機</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>網路介面卡</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>無線介面卡</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>相機</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>手機或相機</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>音訊裝置</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>印表機</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB 集線器</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB 裝置</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>未命名的 USB 裝置</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>等待許可</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>只有在您認得它時才允許。</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>允許一次</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>允許 %1 一次</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>允許此裝置一次</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>保持封鎖</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>讓 %1 保持封鎖</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>讓此裝置保持封鎖</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>或將視窗拖曳到螢幕邊緣。</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>需要採取動作</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>正在檢查您的保護狀態</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>您的電腦受到保護</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>立即檢查是否有待安裝的安全性更新。</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32 位元應用程式已依照您的選擇開啟。</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>沒有需要您注意的事項。</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>有 1 件事需要您注意。</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>有 %1 件事需要您注意。</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2。</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1。</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 個更新已就緒</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 個更新已就緒</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>正在檢查</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>正在安裝</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>系統更新</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>正在檢查</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>再試一次</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>在檔案中開啟</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>更新已暫停</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>排列此桌面</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>熱點設定</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>有 1 件事需要您注意</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>有 %1 件事需要您注意</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>沒有需要您注意的事項</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>您選擇忽略了 1 則警告。</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>您選擇忽略了 %1 則警告。</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>已封鎖 %1 個 USB 裝置</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>只允許您認得的裝置。</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>檢閱</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>其他一切正常</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>其他項目</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>您可以繼續工作。</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>其中 1 個是安全性修正。</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>其中 %1 個是安全性修正。</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>安裝期間您可以繼續工作。</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>系統會要求開啟的應用程式先儲存。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>稍後</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重新啟動</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>開</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>關</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>資料夾</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>您已忽略此項目。它不再算是待辦事項。</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>再次顯示</translation>
         </message>
     </context>
     <context>
@@ -2447,6 +2565,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>返回快速設定</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>返回安全性</translation>
         </message>
     </context>
     <context>
@@ -3405,96 +3530,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>自稱是鍵盤</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>滑鼠</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>輸入裝置</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB 磁碟機</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>網路介面卡</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>無線介面卡</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>相機</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>手機或相機</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>音訊裝置</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>印表機</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB 集線器</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB 裝置</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>返回安全性</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>已封鎖的 USB 裝置</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS 會先擋下新的 USB 裝置，直到您確認可以使用。請只允許您認得的裝置。</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>未命名的 USB 裝置</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>等待許可</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>允許一次</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>允許 %1 一次</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>允許此裝置一次</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>保持封鎖</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>讓 %1 保持封鎖</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>讓此裝置保持封鎖</translation>
         </message>
     </context>
     <context>
@@ -4438,10 +4479,6 @@
             <translation>檢查更新</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>受到保護</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>尚未檢查更新</translation>
         </message>
@@ -4522,10 +4559,6 @@
             <translation>尚未檢查</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>立即檢查</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>應用程式保護</translation>
         </message>
@@ -4552,10 +4585,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>已封鎖 %1 個 USB 裝置</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>檢閱</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4594,14 +4623,6 @@
             <translation>如何開啟</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1。已忽略</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>再次顯示</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>剛剛已檢查</translation>
         </message>
@@ -4628,10 +4649,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>正在檢查您的保護狀態</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>您的電腦受到保護</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5365,6 +5382,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>從「開始」隱藏</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>沒有需要您注意的事項</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>開</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>關</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>其他電腦可以存取這台電腦上的應用程式。</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>拿走這台電腦的人可能會讀取您的檔案。</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>安裝後可用</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>已是最新狀態</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>未檢查</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>應用程式可能會存取不屬於它的檔案和設定。</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>惡意軟體檢查</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>規則未能載入</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>在規則載入之前，無法辨識已知的惡意軟體。</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>不檢查來自 Store 以外的程式</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>今天有 1 個相符項目</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>今天有 %1 個相符項目</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>檢查來自 Store 以外的程式</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>您插入的裝置會立即運作。</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>部分應用程式已開放</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>遭變更的軟體可能會在 Wild OS 啟動之前執行。</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>已忽略</translation>
         </message>
     </context>
     <context>

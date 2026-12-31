@@ -803,6 +803,93 @@
         </message>
     </context>
     <context>
+        <name>DeviceCard</name>
+        <message>
+            <source>Says it's a keyboard</source>
+            <translation>Казва, че е клавиатура</translation>
+        </message>
+        <message>
+            <source>Mouse</source>
+            <translation>Мишка</translation>
+        </message>
+        <message>
+            <source>Input device</source>
+            <translation>Входно устройство</translation>
+        </message>
+        <message>
+            <source>USB drive</source>
+            <translation>USB устройство</translation>
+        </message>
+        <message>
+            <source>Network adapter</source>
+            <translation>Мрежов адаптер</translation>
+        </message>
+        <message>
+            <source>Wireless adapter</source>
+            <translation>Безжичен адаптер</translation>
+        </message>
+        <message>
+            <source>Camera</source>
+            <translation>Камера</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation>Телефон или камера</translation>
+        </message>
+        <message>
+            <source>Audio device</source>
+            <translation>Аудио устройство</translation>
+        </message>
+        <message>
+            <source>Printer</source>
+            <translation>Принтер</translation>
+        </message>
+        <message>
+            <source>USB hub</source>
+            <translation>USB хъб</translation>
+        </message>
+        <message>
+            <source>USB device</source>
+            <translation>USB устройство</translation>
+        </message>
+        <message>
+            <source>Unnamed USB device</source>
+            <translation>USB устройство без име</translation>
+        </message>
+        <message>
+            <source>Waiting for permission</source>
+            <translation>Изчаква разрешение</translation>
+        </message>
+        <message>
+            <source>Only allow it if you know it.</source>
+            <translation>Разрешете го само ако го познавате.</translation>
+        </message>
+        <message>
+            <source>Allow once</source>
+            <translation>Разрешаване веднъж</translation>
+        </message>
+        <message>
+            <source>Allow %1 once</source>
+            <translation>Разрешаване на %1 веднъж</translation>
+        </message>
+        <message>
+            <source>Allow this device once</source>
+            <translation>Разрешаване на това устройство веднъж</translation>
+        </message>
+        <message>
+            <source>Keep blocked</source>
+            <translation>Оставяне блокирано</translation>
+        </message>
+        <message>
+            <source>Keep %1 blocked</source>
+            <translation>Оставяне на %1 блокирано</translation>
+        </message>
+        <message>
+            <source>Keep this device blocked</source>
+            <translation>Оставяне на това устройство блокирано</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
@@ -852,16 +939,8 @@
             <translation>Или плъзнете прозорец до края на екрана.</translation>
         </message>
         <message>
-            <source>Action needed</source>
-            <translation>Нужно е действие</translation>
-        </message>
-        <message>
             <source>Checking your protection</source>
             <translation>Проверка на защитата ви</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Компютърът ви е защитен</translation>
         </message>
         <message>
             <source>This only takes a moment.</source>
@@ -870,28 +949,6 @@
         <message>
             <source>Check now to see whether any security updates are waiting.</source>
             <translation>Проверете сега дали чакат актуализации за защита.</translation>
-        </message>
-        <message>
-            <source>32-bit apps are on, by your choice.</source>
-            <translation>32-битовите приложения са включени по ваш избор.</translation>
-        </message>
-        <message>
-            <source>Nothing needs your attention.</source>
-            <translation>Нищо не изисква вниманието ви.</translation>
-        </message>
-        <message>
-            <source>1 thing needs your attention.</source>
-            <translation>1 нещо изисква вниманието ви.</translation>
-        </message>
-        <message>
-            <source>%1 things need your attention.</source>
-            <translation>%1 неща изискват вниманието ви.</translation>
-        </message>
-        <message>
-            <source>%1
-%2.</source>
-            <translation>%1
-%2.</translation>
         </message>
         <message>
             <source>Ignore</source>
@@ -1130,30 +1187,6 @@
             <translation>%1.</translation>
         </message>
         <message>
-            <source>1 update ready</source>
-            <translation>1 актуализация е готова</translation>
-        </message>
-        <message>
-            <source>%1 updates ready</source>
-            <translation>%1 актуализации са готови</translation>
-        </message>
-        <message>
-            <source>Checking now</source>
-            <translation>Проверява се</translation>
-        </message>
-        <message>
-            <source>Installing now</source>
-            <translation>Инсталира се</translation>
-        </message>
-        <message>
-            <source>System updates</source>
-            <translation>Системни актуализации</translation>
-        </message>
-        <message>
-            <source>Checking</source>
-            <translation>Проверка</translation>
-        </message>
-        <message>
             <source>Try again</source>
             <translation>Опитайте отново</translation>
         </message>
@@ -1238,10 +1271,6 @@
             <translation>Отваряне във Файлове</translation>
         </message>
         <message>
-            <source>Updates are paused</source>
-            <translation>Актуализациите са на пауза</translation>
-        </message>
-        <message>
             <source>Arrange this desktop</source>
             <translation>Подреждане на този работен плот</translation>
         </message>
@@ -1312,6 +1341,84 @@
         <message>
             <source>Hotspot settings</source>
             <translation>Настройки на точката за достъп</translation>
+        </message>
+        <message>
+            <source>1 thing needs your attention</source>
+            <translation>1 нещо изисква вниманието ви</translation>
+        </message>
+        <message>
+            <source>%1 things need your attention</source>
+            <translation>%1 неща изискват вниманието ви</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Нищо не изисква вниманието ви</translation>
+        </message>
+        <message>
+            <source>You chose to ignore 1 thing.</source>
+            <translation>Избрахте да игнорирате 1 предупреждение.</translation>
+        </message>
+        <message>
+            <source>You chose to ignore %1 things.</source>
+            <translation>Избрахте да игнорирате %1 предупреждения.</translation>
+        </message>
+        <message>
+            <source>%1 USB devices are blocked</source>
+            <translation>%1 USB устройства са блокирани</translation>
+        </message>
+        <message>
+            <source>Only allow devices you recognise.</source>
+            <translation>Разрешавайте само устройства, които познавате.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Преглед</translation>
+        </message>
+        <message>
+            <source>Everything else looks fine</source>
+            <translation>Всичко останало изглежда наред</translation>
+        </message>
+        <message>
+            <source>Everything else</source>
+            <translation>Всичко останало</translation>
+        </message>
+        <message>
+            <source>You can keep working.</source>
+            <translation>Можете да продължите да работите.</translation>
+        </message>
+        <message>
+            <source>1 is a security fix.</source>
+            <translation>1 е корекция за защита.</translation>
+        </message>
+        <message>
+            <source>%1 are security fixes.</source>
+            <translation>%1 са корекции за защита.</translation>
+        </message>
+        <message>
+            <source>You can keep working while they install.</source>
+            <translation>Можете да продължите да работите, докато се инсталират.</translation>
+        </message>
+        <message>
+            <source>Open apps are asked to save first.</source>
+            <translation>Отворените приложения се молят първо да запазят.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>По-късно</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Рестартиране сега</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Изкл.</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +1603,17 @@
         <message>
             <source>Folder</source>
             <translation>Папка</translation>
+        </message>
+    </context>
+    <context>
+        <name>IgnoredPage</name>
+        <message>
+            <source>You ignored this. It no longer counts as something to do.</source>
+            <translation>Игнорирахте това. Вече не се брои за нещо, което трябва да се направи.</translation>
+        </message>
+        <message>
+            <source>Show again</source>
+            <translation>Показване отново</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +2567,13 @@
         <message>
             <source>Back to quick settings</source>
             <translation>Обратно към бързите настройки</translation>
+        </message>
+    </context>
+    <context>
+        <name>PageHeading</name>
+        <message>
+            <source>Back to security</source>
+            <translation>Обратно към защитата</translation>
         </message>
     </context>
     <context>
@@ -3408,96 +3533,12 @@
     <context>
         <name>UsbPage</name>
         <message>
-            <source>Says it's a keyboard</source>
-            <translation>Казва, че е клавиатура</translation>
-        </message>
-        <message>
-            <source>Mouse</source>
-            <translation>Мишка</translation>
-        </message>
-        <message>
-            <source>Input device</source>
-            <translation>Входно устройство</translation>
-        </message>
-        <message>
-            <source>USB drive</source>
-            <translation>USB устройство</translation>
-        </message>
-        <message>
-            <source>Network adapter</source>
-            <translation>Мрежов адаптер</translation>
-        </message>
-        <message>
-            <source>Wireless adapter</source>
-            <translation>Безжичен адаптер</translation>
-        </message>
-        <message>
-            <source>Camera</source>
-            <translation>Камера</translation>
-        </message>
-        <message>
-            <source>Phone or camera</source>
-            <translation>Телефон или камера</translation>
-        </message>
-        <message>
-            <source>Audio device</source>
-            <translation>Аудио устройство</translation>
-        </message>
-        <message>
-            <source>Printer</source>
-            <translation>Принтер</translation>
-        </message>
-        <message>
-            <source>USB hub</source>
-            <translation>USB хъб</translation>
-        </message>
-        <message>
-            <source>USB device</source>
-            <translation>USB устройство</translation>
-        </message>
-        <message>
-            <source>Back to security</source>
-            <translation>Обратно към защитата</translation>
-        </message>
-        <message>
             <source>Blocked USB devices</source>
             <translation>Блокирани USB устройства</translation>
         </message>
         <message>
             <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
             <translation>Wild OS задържа новите USB устройства, докато не кажете, че са наред. Разрешавайте само устройства, които разпознавате.</translation>
-        </message>
-        <message>
-            <source>Unnamed USB device</source>
-            <translation>USB устройство без име</translation>
-        </message>
-        <message>
-            <source>Waiting for permission</source>
-            <translation>Изчаква разрешение</translation>
-        </message>
-        <message>
-            <source>Allow once</source>
-            <translation>Разрешаване веднъж</translation>
-        </message>
-        <message>
-            <source>Allow %1 once</source>
-            <translation>Разрешаване на %1 веднъж</translation>
-        </message>
-        <message>
-            <source>Allow this device once</source>
-            <translation>Разрешаване на това устройство веднъж</translation>
-        </message>
-        <message>
-            <source>Keep blocked</source>
-            <translation>Оставяне блокирано</translation>
-        </message>
-        <message>
-            <source>Keep %1 blocked</source>
-            <translation>Оставяне на %1 блокирано</translation>
-        </message>
-        <message>
-            <source>Keep this device blocked</source>
-            <translation>Оставяне на това устройство блокирано</translation>
         </message>
     </context>
     <context>
@@ -4441,10 +4482,6 @@
             <translation>Проверка за актуализации</translation>
         </message>
         <message>
-            <source>Protected</source>
-            <translation>Защитено</translation>
-        </message>
-        <message>
             <source>Updates not checked yet</source>
             <translation>Актуализациите още не са проверявани</translation>
         </message>
@@ -4525,10 +4562,6 @@
             <translation>Още не е проверявано</translation>
         </message>
         <message>
-            <source>Check now</source>
-            <translation>Проверка сега</translation>
-        </message>
-        <message>
             <source>App protection</source>
             <translation>Защита на приложенията</translation>
         </message>
@@ -4555,10 +4588,6 @@
         <message>
             <source>%1 USB devices are blocked</source>
             <translation>%1 USB устройства са блокирани</translation>
-        </message>
-        <message>
-            <source>Review</source>
-            <translation>Преглед</translation>
         </message>
         <message>
             <source>New USB devices need your OK</source>
@@ -4597,14 +4626,6 @@
             <translation>Как да го включите</translation>
         </message>
         <message>
-            <source>%1. Ignored</source>
-            <translation>%1. Игнорирано</translation>
-        </message>
-        <message>
-            <source>Show again</source>
-            <translation>Показване отново</translation>
-        </message>
-        <message>
             <source>Checked just now</source>
             <translation>Проверено току-що</translation>
         </message>
@@ -4631,10 +4652,6 @@
         <message>
             <source>Checking your protection</source>
             <translation>Проверка на защитата ви</translation>
-        </message>
-        <message>
-            <source>Your computer is protected</source>
-            <translation>Компютърът ви е защитен</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -5368,6 +5385,88 @@
         <message>
             <source>Hide from Start</source>
             <translation>Скриване от Старт</translation>
+        </message>
+        <message>
+            <source>Nothing needs your attention</source>
+            <translation>Нищо не изисква вниманието ви</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <comment>a protection</comment>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <comment>a protection</comment>
+            <translation>Изкл.</translation>
+        </message>
+        <message>
+            <source>Other computers can reach apps on this PC.</source>
+            <translation>Други компютри имат достъп до приложения на този компютър.</translation>
+        </message>
+        <message>
+            <source>Anyone who takes this PC could read your files.</source>
+            <translation>Всеки, който вземе този компютър, може да прочете файловете ви.</translation>
+        </message>
+        <message>
+            <source>After installing</source>
+            <translation>След инсталиране</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Актуално</translation>
+        </message>
+        <message>
+            <source>Not checked</source>
+            <translation>Не е проверено</translation>
+        </message>
+        <message>
+            <source>An app could reach files and settings that aren't its own.</source>
+            <translation>Приложение може да достигне до чужди файлове и настройки.</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Проверка за зловреден софтуер</translation>
+        </message>
+        <message>
+            <source>The rules did not load</source>
+            <translation>Правилата не се заредиха</translation>
+        </message>
+        <message>
+            <source>Known malware won't be recognised until they do.</source>
+            <translation>Познатият зловреден софтуер няма да се разпознава, докато не се заредят.</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store aren't checked</source>
+            <translation>Програмите извън Store не се проверяват</translation>
+        </message>
+        <message>
+            <source>1 match today</source>
+            <translation>1 съвпадение днес</translation>
+        </message>
+        <message>
+            <source>%1 matches today</source>
+            <translation>%1 съвпадения днес</translation>
+        </message>
+        <message>
+            <source>Programs from outside the Store are checked</source>
+            <translation>Програмите извън Store се проверяват</translation>
+        </message>
+        <message>
+            <source>A device you plug in works straight away.</source>
+            <translation>Включеното устройство работи веднага.</translation>
+        </message>
+        <message>
+            <source>Some apps open</source>
+            <translation>Някои приложения са отворени</translation>
+        </message>
+        <message>
+            <source>Changed software could run before Wild OS starts.</source>
+            <translation>Променен софтуер може да се изпълни преди Wild OS.</translation>
+        </message>
+        <message>
+            <source>Ignored</source>
+            <translation>Игнорирано</translation>
         </message>
     </context>
     <context>
