@@ -14,6 +14,13 @@ Description: Smooth wheel and touchpad scrolling in Write and Slides
  Writer (outside web view) and Impress (when zoomed in, not at a size that
  turns pages) opt in; Calc and everything else keep line steps. With
  animations off a notch jumps and there is no fling.
+ The scroll bar is drawn together with the page. It was left to VCL's
+ repaint idle, which never ran while the touchpad kept the main loop busy, so
+ on a slower PC the bar stood still until the fingers stopped, and on a fast
+ one it cost a second picture for every step. Writer also moved the page in
+ jumps of eight pixels, which a slow finger shows as a stutter, and now goes
+ to the pixel. Views that keep line steps, Calc above all, drew for every
+ touchpad event; the steps of a frame are now added up and drawn once.
  The functions are extern "C" and declared where they are used, so no public
  header changes.
 Author: Wild OS Developers <dev@wildos.io>
@@ -93,7 +100,33 @@ Forwarded: not-needed
  
  #include <com/sun/star/accessibility/AccessibleRelation.hpp>
  #include <com/sun/star/accessibility/AccessibleRole.hpp>
-@@ -2111,3 +2119,279 @@
+@@ -613,6 +621,11 @@
+     return nP;
+ }
+ 
++// Wild OS: gathers a touchpad's line steps, defined with the smooth scrolling
++// at the end of this file.
++static bool lcl_wildosGatherLines(vcl::Window* pWin, Scrollable* pScrl, bool bHorz,
++                                  double* pPartialScroll, double fLines);
++
+ // returns how much was actually scrolled (so that abs(retval) <= abs(nN))
+ static double lcl_HandleScrollHelper( Scrollable* pScrl, double nN, bool isMultiplyByLineSize )
+ {
+@@ -704,6 +717,13 @@
+                             else
+                                 nLines = double(LONG_MAX);
+                         }
++                        else if (lcl_wildosGatherLines(this, pData->IsHorz() ? pHScrl : pVScrl,
++                                                       pData->IsHorz(), partialScroll,
++                                                       pData->GetNotchDelta() * nScrollLines))
++                        {
++                            bRet = true;
++                            break;
++                        }
+                         else
+                             nLines = *partialScroll + pData->GetNotchDelta() * nScrollLines;
+                         if ( nLines )
+@@ -2111,3 +2131,414 @@
  }
  
  /* vim:set shiftwidth=4 softtabstop=4 expandtab: */
@@ -120,8 +153,45 @@ Forwarded: not-needed
 +
 +WildOSWheel g_aWildOSWheel;
 +
++// While a smooth scroll moves the view.
++bool g_bWildOSSmooth = false;
++
 +// Qt::ScrollPhase
 +constexpr int WILDOS_SCROLL_BEGIN = 1;
++
++// When the view was last scrolled, so that it happens once per frame.
++class WildOSFrame
++{
++public:
++    // A frame's time since the last one began, and a moment since it was
++    // done, so what the fingers did meanwhile is heard first.
++    static bool Due(sal_uInt64 nNow) { return nNow - mnStart >= 14 && nNow - mnEnd >= 3; }
++
++    static void Begin() { mnStart = tools::Time::GetSystemTicks(); }
++
++    // Scrolling draws the page at once, but leaves the scroll bar and whatever
++    // else it uncovered to an idle task, which only runs when nothing else
++    // waits. While the fingers move, something always does, so the bar stood
++    // still until they stopped. Drawn here it also reaches the screen in the
++    // same picture as the page instead of in one of its own.
++    static void End(vcl::Window* pWin)
++    {
++        if (pWin && !pWin->isDisposed())
++        {
++            if (ImplFrameData* pFrame = pWin->ImplGetWindowImpl()->mpFrameData;
++                pFrame && pFrame->maPaintIdle.IsActive())
++            {
++                pFrame->maPaintIdle.Stop();
++                pFrame->maPaintIdle.Invoke(nullptr);
++            }
++        }
++        mnEnd = tools::Time::GetSystemTicks();
++    }
++
++private:
++    static inline sal_uInt64 mnStart = 0;
++    static inline sal_uInt64 mnEnd = 0;
++};
 +
 +class WildOSSmoothScroll
 +{
@@ -169,7 +239,7 @@ Forwarded: not-needed
 +                maSamples.pop_front();
 +            mnLastTouch = nNow;
 +            mfPos = mfTarget = Clamp(mfPos + fDelta);
-+            if (FrameDue(nNow))
++            if (WildOSFrame::Due(nNow))
 +            {
 +                meMode = Mode::Idle;
 +                maTimer.Stop();
@@ -255,21 +325,18 @@ Forwarded: not-needed
 +        return std::clamp<double>(fPos, mpScrl->GetRangeMin(), fMax);
 +    }
 +
-+    // A frame's time since the last one began, and a moment since it was
-+    // done, so what the fingers did meanwhile is heard first.
-+    bool FrameDue(sal_uInt64 nNow) const
-+    {
-+        return nNow - mnFrameStart >= 14 && nNow - mnFrameEnd >= 3;
-+    }
-+
 +    void Apply()
 +    {
 +        const tools::Long nPos = std::lround(mfPos);
 +        if (nPos != mpScrl->GetThumbPos())
 +        {
-+            mnFrameStart = tools::Time::GetSystemTicks();
++            WildOSFrame::Begin();
++            g_bWildOSSmooth = true;
 +            mpScrl->DoScroll(nPos);
-+            mnFrameEnd = tools::Time::GetSystemTicks();
++            g_bWildOSSmooth = false;
++            WildOSFrame::End(mxWin.get());
++            if (!mxScrlWin || mxScrlWin->isDisposed())
++                return;
 +        }
 +        mnSet = mpScrl->GetThumbPos();
 +    }
@@ -288,8 +355,6 @@ Forwarded: not-needed
 +    tools::Long mnSet = -1;
 +    sal_uInt64 mnLastTick = 0;
 +    sal_uInt64 mnLastTouch = 0;
-+    sal_uInt64 mnFrameStart = 0;
-+    sal_uInt64 mnFrameEnd = 0;
 +    std::deque<std::pair<sal_uInt64, double>> maSamples;
 +};
 +
@@ -306,7 +371,7 @@ Forwarded: not-needed
 +    const sal_uInt64 nNow = tools::Time::GetSystemTicks();
 +    if (meMode == Mode::Follow)
 +    {
-+        if (!FrameDue(nNow))
++        if (!WildOSFrame::Due(nNow))
 +            return;
 +        meMode = Mode::Idle;
 +        maTimer.Stop();
@@ -345,6 +410,107 @@ Forwarded: not-needed
 +    static tools::DeleteOnDeinit<WildOSSmoothScroll> aScroll;
 +    return aScroll.get();
 +}
++
++// Views that scroll by lines, such as Tables. A touchpad sends more steps than
++// the screen shows pictures, and drawing for each of them left no time to put
++// any on the screen. The steps of a frame are added up and drawn once.
++class WildOSLineScroll
++{
++public:
++    WildOSLineScroll()
++        : maTimer("WildOSLineScroll")
++    {
++        maTimer.SetTimeout(4);
++        maTimer.SetInvokeHandler(LINK(this, WildOSLineScroll, Tick));
++    }
++
++    bool Add(vcl::Window* pWin, Scrollable* pScrl, bool bHorz, double* pPartialScroll,
++             double fLines)
++    {
++        vcl::Window* pScrlWin = dynamic_cast<vcl::Window*>(pScrl);
++        if (!pScrlWin || pScrl->Inactive())
++            return false;
++        if (pWin != mxWin.get())
++            Flush();
++        mxWin = pWin;
++        Axis& rAxis = maAxes[bHorz ? 1 : 0];
++        if (rAxis.mpScrl != pScrl)
++            rAxis.Flush(mxWin);
++        rAxis.mpScrl = pScrl;
++        rAxis.mxScrlWin = pScrlWin;
++        rAxis.mpPartial = pPartialScroll;
++        rAxis.mfLines += fLines;
++        if (WildOSFrame::Due(tools::Time::GetSystemTicks()))
++            Flush();
++        else if (!maTimer.IsActive())
++            maTimer.Start();
++        return true;
++    }
++
++private:
++    struct Axis
++    {
++        Scrollable* mpScrl = nullptr;
++        VclPtr<vcl::Window> mxScrlWin;
++        double* mpPartial = nullptr; // belongs to the window that scrolls
++        double mfLines = 0.0;
++
++        void Flush(const VclPtr<vcl::Window>& rWin)
++        {
++            const double fLines = std::exchange(mfLines, 0.0);
++            if (!fLines || !rWin || rWin->isDisposed() || !mxScrlWin || mxScrlWin->isDisposed())
++                return;
++            const double fAll = *mpPartial + fLines;
++            const double fDone = vcl::lcl_HandleScrollHelper(mpScrl, fAll, true);
++            if (!rWin->isDisposed())
++                *mpPartial = fAll - fDone;
++        }
++    };
++
++    void Flush()
++    {
++        maTimer.Stop();
++        const VclPtr<vcl::Window> xWin(mxWin);
++        if (!maAxes[0].mfLines && !maAxes[1].mfLines)
++            return;
++        WildOSFrame::Begin();
++        for (Axis& rAxis : maAxes)
++            rAxis.Flush(xWin);
++        WildOSFrame::End(xWin.get());
++    }
++
++    DECL_LINK(Tick, Timer*, void);
++
++    AutoTimer maTimer;
++    VclPtr<vcl::Window> mxWin;
++    Axis maAxes[2];
++};
++
++IMPL_LINK_NOARG(WildOSLineScroll, Tick, Timer*, void)
++{
++    if (WildOSFrame::Due(tools::Time::GetSystemTicks()))
++        Flush();
++}
++
++WildOSLineScroll* lcl_wildosLineScroll()
++{
++    static tools::DeleteOnDeinit<WildOSLineScroll> aScroll;
++    return aScroll.get();
++}
++}
++
++namespace vcl
++{
++static bool lcl_wildosGatherLines(vcl::Window* pWin, Scrollable* pScrl, bool bHorz,
++                                  double* pPartialScroll, double fLines)
++{
++    // Only a touchpad knows its distance in pixels. A wheel's notch is drawn
++    // when it turns, as before.
++    if (!g_aWildOSWheel.bValid || (g_aWildOSWheel.fPixelX == 0.0 && g_aWildOSWheel.fPixelY == 0.0))
++        return false;
++    WildOSLineScroll* pScroll = lcl_wildosLineScroll();
++    return pScroll && pScroll->Add(pWin, pScrl, bHorz, pPartialScroll, fLines);
++}
 +}
 +
 +extern "C" SAL_DLLPUBLIC_EXPORT void wildos_vcl_set_wheel(bool bValid, double fPixelX,
@@ -353,6 +519,8 @@ Forwarded: not-needed
 +{
 +    g_aWildOSWheel = WildOSWheel{ bValid, fPixelX, fPixelY, fAngleX, fAngleY, nPhase };
 +}
++
++extern "C" SAL_DLLPUBLIC_EXPORT bool wildos_vcl_is_smooth_scrolling() { return g_bWildOSSmooth; }
 +
 +extern "C" SAL_DLLPUBLIC_EXPORT void wildos_vcl_wheel_end()
 +{
@@ -375,7 +543,28 @@ Forwarded: not-needed
 +}
 --- a/sw/source/uibase/uiview/viewport.cxx
 +++ b/sw/source/uibase/uiview/viewport.cxx
-@@ -1215,6 +1215,10 @@
+@@ -284,6 +284,9 @@
+ 
+ // Set Pos VisArea
+ 
++// Wild OS: whether a smooth scroll moves the view, in vcl (window2.cxx).
++extern "C" bool wildos_vcl_is_smooth_scrolling();
++
+ void SwView::SetVisArea( const Point &rPt, bool bUpdateScrollbar )
+ {
+     // Align once, so brushes will be inserted correctly.
+@@ -294,7 +297,9 @@
+     // Let's see how far we get with half BrushSize.
+     Point aPt = GetEditWin().LogicToPixel( rPt );
+ #if HAVE_FEATURE_DESKTOP
+-    const tools::Long nTmp = 8;
++    // Steps of eight pixels are what a slow finger on the touchpad sees as a
++    // stutter, so a smooth scroll goes to the very pixel.
++    const tools::Long nTmp = wildos_vcl_is_smooth_scrolling() ? 1 : 8;
+     aPt.AdjustX( -(aPt.X() % nTmp) );
+     aPt.AdjustY( -(aPt.Y() % nTmp) );
+ #endif
+@@ -1215,6 +1220,10 @@
      SfxViewShell::Move();
  }
  
@@ -386,7 +575,7 @@ Forwarded: not-needed
  bool SwView::HandleWheelCommands( const CommandEvent& rCEvt )
  {
      bool bOk = false;
-@@ -1247,6 +1251,9 @@
+@@ -1247,6 +1256,9 @@
                  PhyPageUp();
              bOk = true;
          }
