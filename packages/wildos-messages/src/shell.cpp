@@ -59,29 +59,15 @@ void Shell::setShown(bool shown)
         return;
     }
     m_shown = shown;
-    rest();
-    Q_EMIT shownChanged();
-}
-
-void Shell::setStay(bool stay)
-{
-    if (m_stay != stay) {
-        m_stay = stay;
-        rest();
-        Q_EMIT stayChanged();
-    }
-}
-
-void Shell::rest()
-{
-    // An update put another version in place: opening it again has to bring
-    // that one and not this. The moment is for the panel to leave.
-    const bool replaced = QFile::symLinkTarget(u"/proc/self/exe"_s).endsWith(" (deleted)"_L1);
-    if (m_shown || (m_stay && !replaced)) {
+    if (shown) {
         m_end.stop();
     } else {
+        // An update put another version in place: opening it again has to
+        // bring that one and not this. The moment is for the panel to leave.
+        const bool replaced = QFile::symLinkTarget(u"/proc/self/exe"_s).endsWith(" (deleted)"_L1);
         m_end.start(replaced ? std::chrono::seconds(1) : std::chrono::minutes(2));
     }
+    Q_EMIT shownChanged();
 }
 
 void Shell::prepare(QQuickWindow *panel)

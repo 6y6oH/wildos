@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Архивировать</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>Непрочитанных: %1</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1093,26 +1089,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Ваши чаты здесь. Старые изображения приходят с телефона, когда вы их смотрите.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Собственная страница WhatsApp, встроенная в «Сообщения». Вы входите с помощью телефона, один раз.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Не закрывать WhatsApp</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Новые сообщения всплывают, даже когда приложение «Сообщения» закрыто, с момента включения компьютера. Занимает около половины гигабайта памяти.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Вход будет удалён с этого компьютера. На телефоне тоже удалите его в разделе «Связанные устройства».</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Приложение «Сообщения» создано не WhatsApp, а WhatsApp может ограничивать аккаунты, которые используются в чужих приложениях.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1228,10 +1204,6 @@
             <source>Connect</source>
             <translation>Подключить</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>В отдельной вкладке</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1342,45 +1314,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Воспроизвести голосовое сообщение</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Чаты WhatsApp остаются в этой вкладке. Это собственная страница WhatsApp, и приложение «Сообщения» её не читает, поэтому их нельзя показать во вкладке «Все» и в поиске.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Понятно</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp хочет использовать микрофон.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp хочет использовать камеру.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Разрешить</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Не разрешать</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Не удалось открыть WhatsApp. Проверьте подключение к Интернету.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Повторить</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Новое сообщение</translation>
         </message>
     </context>
 </TS>

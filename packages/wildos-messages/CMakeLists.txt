@@ -40,7 +40,6 @@ qt_add_qml_module(wildos-messages
         src/pictures.cpp src/pictures.h
         src/shell.cpp src/shell.h
         src/source.h
-        src/whatsapp.cpp src/whatsapp.h
 )
 
 target_include_directories(wildos-messages PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

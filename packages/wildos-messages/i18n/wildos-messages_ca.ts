@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Arxiva</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 sense llegir</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,26 +1085,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Els teus xats ja són aquí. Les imatges més antigues arriben del telèfon quan les mires.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>La pàgina del mateix WhatsApp, adaptada a Missatges. Inicies la sessió amb el telèfon, només una vegada.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Mantén WhatsApp en marxa</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Els missatges nous apareixen encara que Missatges estigui tancat, des que s'engega el PC. Fa servir aproximadament mig gigabyte de memòria.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Això suprimeix l'inici de sessió d'aquest PC. Al telèfon, elimina'l també a Dispositius enllaçats.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Missatges no és un producte de WhatsApp, que pot limitar els comptes que es fan servir en aplicacions que no són seves.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1224,10 +1200,6 @@
             <source>Connect</source>
             <translation>Connecta</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>A la seva pròpia pestanya</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1338,45 +1310,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Reprodueix el missatge de veu</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Els xats de WhatsApp es queden en aquesta pestanya. Aquesta és la pàgina del mateix WhatsApp i Missatges no la llegeix, així que no es poden mostrar a Tot ni a la cerca.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Entesos</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp vol fer servir el micròfon.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp vol fer servir la càmera.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Permet</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>No permetis</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>No s'ha pogut obrir WhatsApp. Comprova la connexió a Internet.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Torna-ho a provar</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Missatge nou</translation>
         </message>
     </context>
 </TS>

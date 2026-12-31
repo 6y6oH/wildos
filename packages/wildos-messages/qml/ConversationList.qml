@@ -9,9 +9,6 @@ Item {
 
     property bool wide: false
     property string pane: "chat"
-    // A messenger's page covers all but the row of filters.
-    property bool web: false
-    property int webUnread: 0
     readonly property bool searching: search.text.trim().length > 0
     property var people: []
     property var hits: []
@@ -22,7 +19,6 @@ Item {
     signal hitPicked(string conversation, string message)
     signal composeWanted()
     signal settingsWanted()
-    signal filterPicked()
 
     function clearSearch(): void {
         search.clear();
@@ -64,8 +60,7 @@ Item {
         x: 12
         y: 2
         width: parent.width - 24
-        height: list.web ? 0 : 44
-        visible: !list.web
+        height: 44
         spacing: 6
 
         UI.SearchField {
@@ -125,13 +120,12 @@ Item {
                 width: Math.max(38, modelData.id === "all" ? word.implicitWidth + 26 : 38)
                 hoverEnabled: true
                 Accessible.role: Accessible.RadioButton
-                Accessible.name: modelData.web === true && list.webUnread > 0 ? modelData.title + ", " + qsTr("%1 unread").arg(list.webUnread) : modelData.title
+                Accessible.name: modelData.title
                 Accessible.checked: on
                 onClicked: {
                     Phone.filter = modelData.id;
                     list.toTop();
                     list.look();
-                    list.filterPicked();
                 }
                 background: Rectangle {
                     radius: 8
@@ -160,16 +154,6 @@ Item {
                         anchors.centerIn: parent
                         service: choice.modelData.id
                     }
-                    Rectangle {
-                        visible: choice.modelData.web === true && list.webUnread > 0
-                        anchors.right: parent.right
-                        anchors.rightMargin: 5
-                        y: 4
-                        width: 8
-                        height: 8
-                        radius: 4
-                        color: UI.Style.accent
-                    }
                 }
                 UI.LazyTooltip {
                     shown: choice.hovered && text.length > 0
@@ -177,21 +161,6 @@ Item {
                 }
             }
         }
-    }
-
-    UI.IconButton {
-        visible: list.web
-        anchors.right: parent.right
-        anchors.rightMargin: 10
-        anchors.verticalCenter: filters.verticalCenter
-        anchors.verticalCenterOffset: -4
-        compact: true
-        iconName: "cog"
-        iconSize: 17
-        stroke: 1.7
-        iconColor: UI.Style.inkMuted
-        tip: qsTr("Settings")
-        onClicked: list.settingsWanted()
     }
 
     component Empty: Column {

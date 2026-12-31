@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Arhiviraj</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>Nepročitano: %1</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1093,26 +1089,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Vaši su razgovori ovdje. Starije slike dolaze s telefona dok ih gledate.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsAppova vlastita stranica, prilagođena aplikaciji Poruke. Prijavljujete se telefonom, samo jednom.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Neka WhatsApp ostane pokrenut</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Obavijesti o novim porukama pojavljuju se i kad je aplikacija Poruke zatvorena, čim se računalo pokrene. Koristi oko pola gigabajta memorije.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Ovo briše prijavu s ovog računala. Na telefonu je uklonite i u odjeljku Povezani uređaji.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Aplikaciju Poruke nije izradio WhatsApp, koji može ograničiti račune koji se koriste u aplikacijama koje nije sam izradio.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1228,10 +1204,6 @@
             <source>Connect</source>
             <translation>Poveži</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>U vlastitoj kartici</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1342,45 +1314,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Reproduciraj glasovnu poruku</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>WhatsApp razgovori ostaju u ovoj kartici. Ovo je WhatsAppova vlastita stranica i aplikacija Poruke je ne čita, pa se razgovori ne mogu prikazati pod Sve ni u pretraživanju.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Razumijem</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp želi koristiti mikrofon.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp želi koristiti kameru.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Dopusti</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Ne dopusti</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Nije moguće otvoriti WhatsApp. Provjerite internetsku vezu.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Pokušaj ponovno</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Nova poruka</translation>
         </message>
     </context>
 </TS>

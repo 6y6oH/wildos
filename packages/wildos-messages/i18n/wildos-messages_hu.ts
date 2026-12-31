@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Archiválás</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 olvasatlan</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,26 +1081,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>A csevegései itt vannak. A régebbi képek a telefonjáról érkeznek, amikor megnézi őket.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>A WhatsApp saját oldala, az Üzenetekhez igazítva. A telefonjával kell bejelentkeznie, egyszer.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>A WhatsApp fusson folyamatosan</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Az új üzenetek akkor is felugranak, ha az Üzenetek be van zárva, már a számítógép indulásától. Körülbelül fél gigabájt memóriát használ.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Ez törli a bejelentkezést erről a számítógépről. A telefonján is távolítsa el az Összekapcsolt eszközök alatt.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Az Üzenetek alkalmazást nem a WhatsApp készíti, és a WhatsApp korlátozhatja azokat a fiókokat, amelyeket nem általa készített alkalmazásokban használnak.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1220,10 +1196,6 @@
             <source>Connect</source>
             <translation>Csatlakoztatás</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Saját lapon</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1334,45 +1306,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Hangüzenet lejátszása</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>A WhatsApp-csevegések ezen a lapon maradnak. Ez a WhatsApp saját oldala, és az Üzenetek nem olvassa, ezért a csevegések nem jelenhetnek meg a Mind alatt és a keresésben sem.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Értem</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>A WhatsApp használni szeretné a mikrofont.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>A WhatsApp használni szeretné a kamerát.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Engedélyezés</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Nem engedélyezem</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Nem sikerült megnyitni a WhatsAppot. Ellenőrizze az internetkapcsolatot.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Próbálja újra</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Új üzenet</translation>
         </message>
     </context>
 </TS>

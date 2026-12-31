@@ -228,6 +228,11 @@ if(WILDOS_UI_TESTS)
     set_tests_properties(spring PROPERTIES ENVIRONMENT
         "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-0.75")
 
+    # When submenus open, stay and go.
+    add_test(NAME submenus COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/menu/tst_submenus.qml)
+    set_tests_properties(submenus PROPERTIES ENVIRONMENT
+        "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-0.75")
+
     # Answers from the search service, which a stand-in plays, Show me and the
     # way into Help. Needs python3-gi.
     add_test(NAME help COMMAND dbus-run-session -- sh -c "python3 ${CMAKE_CURRENT_SOURCE_DIR}/tests/search_standin.py ${CMAKE_CURRENT_SOURCE_DIR}/tests/help/answers.json & sleep 1; exec ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/help/tst_help.qml")

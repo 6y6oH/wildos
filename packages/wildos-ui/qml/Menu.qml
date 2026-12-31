@@ -125,6 +125,33 @@ T.Menu {
         markColumn: control.markColumn
     }
 
+    // A submenu goes once the pointer has been off it and off the row it came
+    // from for a moment, long enough for a slip past the edge to be put right.
+    // One opened from the keyboard or by touch was never pointed at, so it
+    // stays until it is closed.
+    readonly property T.MenuItem opener: parent instanceof T.MenuItem && parent.subMenu === control ? parent : null
+    property bool submenuPointed: false
+    readonly property bool pointed: overRows.hovered || overPanel.hovered || submenuPointed || (opener?.hovered ?? false)
+    property bool wasPointed: false
+    onPointedChanged: {
+        wasPointed = wasPointed || pointed;
+        tellOpener();
+    }
+    onVisibleChanged: {
+        wasPointed = visible && pointed;
+        tellOpener();
+    }
+    function tellOpener(): void {
+        if (opener?.menu?.submenuPointed !== undefined) {
+            opener.menu.submenuPointed = visible && pointed;
+        }
+    }
+    readonly property Timer leaving: Timer {
+        interval: 400
+        running: control.visible && control.opener !== null && control.wasPointed && !control.pointed
+        onTriggered: control.close()
+    }
+
     // What a row does can change the rows, as archiving a message does. The row
     // clicked has to last until the menu has closed itself, so the new ones
     // wait for that.
@@ -353,6 +380,9 @@ T.Menu {
         T.ScrollBar.vertical: ScrollBar {}
         header: control.quickActions.length > 0 ? quickRow : null
         transform: drop
+        HoverHandler {
+            id: overRows
+        }
 
         // Moving, the rows are one picture. Drawn straight onto the window
         // their words jump from one pixel to the next while the panel
@@ -433,6 +463,10 @@ T.Menu {
     background: Item {
         implicitWidth: control.minimumWidth
         transform: drop
+
+        HoverHandler {
+            id: overPanel
+        }
 
         DeviceScale {
             onRatioChanged: {

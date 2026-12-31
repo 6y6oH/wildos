@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Arşivle</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 okunmamış</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,26 +1081,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Sohbetleriniz burada. Eski resimler siz baktıkça telefonunuzdan gelir.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp'ın Mesajlar'a uyarlanmış kendi sayfası. Telefonunuzla yalnızca bir kez oturum açarsınız.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>WhatsApp'ı çalışır durumda tut</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Bilgisayar açıldığı andan itibaren, Mesajlar kapalıyken de yeni mesajlar ekranda belirir. Yaklaşık yarım gigabayt bellek kullanır.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Bu işlem oturum bilgilerini bu bilgisayardan siler. Telefonunuzda da Bağlı cihazlar bölümünden kaldırın.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Mesajlar, WhatsApp tarafından yapılmamıştır. WhatsApp, kendi yapmadığı uygulamalarda kullanılan hesapları kısıtlayabilir.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1220,10 +1196,6 @@
             <source>Connect</source>
             <translation>Bağlan</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Kendi sekmesinde</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1334,45 +1306,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Sesli iletiyi oynat</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>WhatsApp sohbetleri bu sekmede kalır. Bu, WhatsApp'ın kendi sayfasıdır ve Mesajlar bu sayfayı okumaz, bu yüzden sohbetler Tümü sekmesinde veya aramada görünemez.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Anladım</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp mikrofonu kullanmak istiyor.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp kamerayı kullanmak istiyor.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>İzin ver</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>İzin verme</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>WhatsApp açılamadı. İnternet bağlantınızı denetleyin.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Yeniden dene</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Yeni ileti</translation>
         </message>
     </context>
 </TS>

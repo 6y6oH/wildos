@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Arkibkan</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 belum dibaca</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,26 +1081,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Sembang anda ada di sini. Gambar lama datang daripada telefon apabila anda melihatnya.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Halaman WhatsApp sendiri, disesuaikan dengan apl Mesej. Anda daftar masuk dengan telefon anda, sekali sahaja.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Pastikan WhatsApp terus berjalan</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Mesej baharu muncul walaupun apl Mesej ditutup, sejak PC dihidupkan. Menggunakan kira-kira setengah gigabait memori.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Tindakan ini memadamkan maklumat daftar masuk daripada PC ini. Pada telefon anda, alih keluar juga di bawah Peranti terpaut.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Apl Mesej bukan buatan WhatsApp, dan WhatsApp boleh mengehadkan akaun yang digunakan dalam apl yang bukan buatannya.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1220,10 +1196,6 @@
             <source>Connect</source>
             <translation>Sambung</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Dalam tabnya sendiri</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1334,45 +1306,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Mainkan mesej suara</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Sembang WhatsApp kekal dalam tab ini. Ini halaman WhatsApp sendiri dan apl Mesej tidak membacanya, jadi sembang itu tidak boleh dipaparkan dalam Semua atau dalam carian.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Faham</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp mahu menggunakan mikrofon.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp mahu menggunakan kamera.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Benarkan</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Jangan benarkan</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Tidak dapat membuka WhatsApp. Semak sambungan internet anda.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Cuba lagi</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Mesej baharu</translation>
         </message>
     </context>
 </TS>

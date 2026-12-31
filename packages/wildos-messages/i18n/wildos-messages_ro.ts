@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>Arhivați</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>Necitite: %1</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1093,26 +1089,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Conversațiile dvs. sunt aici. Imaginile mai vechi vin de pe telefon când le priviți.</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>Pagina proprie a WhatsApp, adaptată la Mesaje. Vă conectați cu telefonul, o singură dată.</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Menține WhatsApp în funcțiune</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Mesajele noi apar chiar și când aplicația Mesaje este închisă, de la pornirea PC-ului. Folosește aproximativ o jumătate de gigabyte de memorie.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Se șterge conectarea de pe acest PC. Pe telefon, eliminați-o și din Dispozitive conectate.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Aplicația Mesaje nu este făcută de WhatsApp, care poate limita conturile folosite în aplicații pe care nu le-a făcut.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1228,10 +1204,6 @@
             <source>Connect</source>
             <translation>Conectare</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>În propria filă</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1342,45 +1314,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Redare mesaj vocal</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Conversațiile WhatsApp rămân în această filă. Aceasta este pagina proprie a WhatsApp, iar Mesaje nu o citește, așa că ele nu pot apărea în Toate sau în căutare.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Am înțeles</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp vrea să folosească microfonul.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp vrea să folosească camera.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Permitere</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Nu permite</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>WhatsApp nu a putut fi deschis. Verificați conexiunea la internet.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Încercați din nou</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Mesaj nou</translation>
         </message>
     </context>
 </TS>

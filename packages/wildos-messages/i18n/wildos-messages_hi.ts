@@ -476,10 +476,6 @@
             <source>Archive</source>
             <translation>संग्रहित करें</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 अपठित</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,26 +1085,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>आपकी चैट यहाँ हैं। पुरानी तस्वीरें देखते समय आपके फ़ोन से आती हैं।</translation>
         </message>
-        <message>
-            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
-            <translation>WhatsApp का अपना पेज, संदेश ऐप के हिसाब से ढाला गया। आपको अपने फ़ोन से बस एक बार साइन इन करना होता है।</translation>
-        </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>WhatsApp को चालू रखें</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>PC चालू होते ही नए संदेश दिखने लगते हैं, भले ही संदेश ऐप बंद हो। लगभग आधा गीगाबाइट मेमोरी इस्तेमाल होती है।</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>इससे इस PC से साइन-इन हट जाएगा। अपने फ़ोन पर भी इसे "लिंक किए गए डिवाइस" में जाकर हटाएँ।</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>संदेश ऐप को WhatsApp ने नहीं बनाया है। WhatsApp उन खातों को सीमित कर सकता है जो ऐसे ऐप्स में इस्तेमाल होते हैं जिन्हें उसने नहीं बनाया।</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1224,10 +1200,6 @@
             <source>Connect</source>
             <translation>कनेक्ट करें</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>अपने अलग टैब में</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1338,45 +1310,6 @@
         <message>
             <source>Play voice message</source>
             <translation>वॉइस संदेश चलाएँ</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>WhatsApp की चैट इसी टैब में रहती हैं। यह WhatsApp का अपना पेज है और संदेश ऐप इसे नहीं पढ़ता, इसलिए वे "सभी" में या खोज में नहीं दिख सकतीं।</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>ठीक है</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp माइक्रोफ़ोन का इस्तेमाल करना चाहता है।</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp कैमरे का इस्तेमाल करना चाहता है।</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>अनुमति दें</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>अनुमति न दें</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>WhatsApp नहीं खुल सका। अपना इंटरनेट कनेक्शन जाँचें।</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>दोबारा कोशिश करें</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>नया संदेश</translation>
         </message>
     </context>
 </TS>
