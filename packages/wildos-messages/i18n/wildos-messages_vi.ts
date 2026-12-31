@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Lưu trữ</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 tin chưa đọc</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Chưa kết nối</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,22 +1081,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Các cuộc trò chuyện của bạn đã ở đây. Ảnh cũ hơn đến từ điện thoại khi bạn xem chúng.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Giữ WhatsApp luôn chạy</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Tin nhắn mới sẽ hiện lên cả khi ứng dụng Tin nhắn đã đóng, ngay từ khi PC khởi động. Dùng khoảng nửa gigabyte bộ nhớ.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Thao tác này sẽ xóa thông tin đăng nhập khỏi PC này. Trên điện thoại, hãy xóa cả trong mục Thiết bị đã liên kết.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Ứng dụng Tin nhắn không phải do WhatsApp làm ra. WhatsApp có thể hạn chế các tài khoản được dùng trong ứng dụng không phải của họ.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1220,10 +1196,6 @@
             <source>Connect</source>
             <translation>Kết nối</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Trong thẻ riêng</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1334,57 +1306,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Phát tin nhắn thoại</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Các cuộc trò chuyện WhatsApp chỉ nằm trong thẻ này. Đây là trang của chính WhatsApp và ứng dụng Tin nhắn không đọc trang này, nên chúng không thể hiện trong Tất cả hoặc trong tìm kiếm.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Đã hiểu</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp muốn dùng micrô.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp muốn dùng camera.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Cho phép</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Không cho phép</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Không mở được WhatsApp. Hãy kiểm tra kết nối internet.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Thử lại</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Tin nhắn mới</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Ứng dụng Tin nhắn không phải do WhatsApp làm ra. WhatsApp có thể hạn chế các tài khoản được dùng trong ứng dụng không phải của họ.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 hiện không hoạt động</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Hãy thử lại sau bản cập nhật tiếp theo.</translation>
         </message>
     </context>
 </TS>

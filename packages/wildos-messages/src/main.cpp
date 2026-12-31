@@ -30,9 +30,6 @@ int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
     // platform theme hand the file dialog to the Wild OS one.
-    // For WhatsApp's page: the web engine draws with the
-    // window, and this has to be said before there is an app.
-    QCoreApplication::setAttribute(Qt::AA_ShareOpenGLContexts);
     QApplication app(argc, argv);
     app.setOrganizationDomain(u"wildos.org"_s);
     app.setOrganizationName(u"wildos"_s);

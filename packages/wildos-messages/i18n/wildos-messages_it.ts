@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Archivia</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 da leggere</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Non connesso</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1093,22 +1085,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Le tue chat sono qui. Le immagini più vecchie arrivano dal telefono quando le guardi.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Tieni WhatsApp in esecuzione</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>I nuovi messaggi compaiono anche con Messaggi chiuso, fin dall'avvio del PC. Usa circa mezzo gigabyte di memoria.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Questo elimina l'accesso da questo PC. Sul telefono, rimuovilo anche da Dispositivi collegati.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Messaggi non è un'app di WhatsApp, che può limitare gli account usati in app non sue.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1224,10 +1200,6 @@
             <source>Connect</source>
             <translation>Connetti</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>In una scheda a parte</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1338,57 +1310,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Riproduci messaggio vocale</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Le chat di WhatsApp restano in questa scheda. Questa è la pagina di WhatsApp e Messaggi non la legge, quindi le chat non possono comparire in Tutte né nella ricerca.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Ho capito</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp vuole usare il microfono.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp vuole usare la fotocamera.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Consenti</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Non consentire</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Impossibile aprire WhatsApp. Controlla la connessione a Internet.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Riprova</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Nuovo messaggio</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Messaggi non è un'app di WhatsApp, che può limitare gli account usati in app non sue.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 al momento non funziona</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Riprova dopo il prossimo aggiornamento.</translation>
         </message>
     </context>
 </TS>

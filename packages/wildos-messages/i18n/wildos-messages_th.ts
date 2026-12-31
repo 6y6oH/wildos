@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>เก็บถาวร</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>ยังไม่ได้อ่าน %1 ข้อความ</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>ไม่ได้เชื่อมต่อ</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,22 +1081,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>แชทของคุณอยู่ที่นี่แล้ว รูปภาพเก่าจะมาจากโทรศัพท์เมื่อคุณดู</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>ให้ WhatsApp ทำงานอยู่ตลอด</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>ข้อความใหม่จะเด้งขึ้นมาแม้ปิดแอปข้อความอยู่ ตั้งแต่พีซีเริ่มทำงาน ใช้หน่วยความจำประมาณครึ่งกิกะไบต์</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>การดำเนินการนี้จะลบการลงชื่อเข้าใช้ออกจากพีซีเครื่องนี้ บนโทรศัพท์ของคุณ ให้ลบออกในอุปกรณ์ที่เชื่อมโยงด้วย</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>แอปข้อความไม่ได้สร้างโดย WhatsApp ซึ่งอาจจำกัดบัญชีที่ใช้ในแอปที่ WhatsApp ไม่ได้สร้าง</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1220,10 +1196,6 @@
             <source>Connect</source>
             <translation>เชื่อมต่อ</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>ในแท็บของตัวเอง</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1334,57 +1306,6 @@
         <message>
             <source>Play voice message</source>
             <translation>เล่นข้อความเสียง</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>แชท WhatsApp จะอยู่ในแท็บนี้ นี่คือหน้าเว็บของ WhatsApp เองและแอปข้อความไม่ได้อ่านหน้านี้ แชทจึงแสดงใน "ทั้งหมด" หรือในการค้นหาไม่ได้</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>เข้าใจแล้ว</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp ต้องการใช้ไมโครโฟน</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp ต้องการใช้กล้อง</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>อนุญาต</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>ไม่อนุญาต</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>เปิด WhatsApp ไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>ลองอีกครั้ง</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>ข้อความใหม่</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>แอปข้อความไม่ได้สร้างโดย WhatsApp ซึ่งอาจจำกัดบัญชีที่ใช้ในแอปที่ WhatsApp ไม่ได้สร้าง</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 ใช้งานไม่ได้ในขณะนี้</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>ลองอีกครั้งหลังการอัปเดตครั้งถัดไป</translation>
         </message>
     </context>
 </TS>

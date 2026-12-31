@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Αρχειοθέτηση</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 μη αναγνωσμένα</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Χωρίς σύνδεση</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1093,22 +1085,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Οι συνομιλίες σας είναι εδώ. Οι παλαιότερες εικόνες έρχονται από το τηλέφωνό σας καθώς τις βλέπετε.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Να μένει το WhatsApp σε λειτουργία</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Τα νέα μηνύματα εμφανίζονται ακόμη και με την εφαρμογή Μηνύματα κλειστή, από την εκκίνηση του υπολογιστή. Χρησιμοποιεί περίπου μισό gigabyte μνήμης.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Έτσι διαγράφεται η σύνδεση από αυτόν τον υπολογιστή. Καταργήστε την και στο τηλέφωνό σας, από τις Συνδεδεμένες συσκευές.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Τα Μηνύματα δεν είναι εφαρμογή του WhatsApp, το οποίο μπορεί να περιορίσει λογαριασμούς που χρησιμοποιούνται σε εφαρμογές που δεν είναι δικές του.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1224,10 +1200,6 @@
             <source>Connect</source>
             <translation>Σύνδεση</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Σε δική του καρτέλα</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1338,57 +1310,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Αναπαραγωγή φωνητικού μηνύματος</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Οι συνομιλίες του WhatsApp μένουν σε αυτήν την καρτέλα. Αυτή είναι η σελίδα του ίδιου του WhatsApp και τα Μηνύματα δεν τη διαβάζουν, οπότε οι συνομιλίες δεν μπορούν να εμφανιστούν στα «Όλα» ή στην αναζήτηση.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Το κατάλαβα</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>Το WhatsApp θέλει να χρησιμοποιήσει το μικρόφωνο.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>Το WhatsApp θέλει να χρησιμοποιήσει την κάμερα.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Να επιτρέπεται</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Να μην επιτραπεί</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Δεν ήταν δυνατό το άνοιγμα του WhatsApp. Ελέγξτε τη σύνδεσή σας στο Διαδίκτυο.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Δοκιμάστε ξανά</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Νέο μήνυμα</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Τα Μηνύματα δεν είναι εφαρμογή του WhatsApp, το οποίο μπορεί να περιορίσει λογαριασμούς που χρησιμοποιούνται σε εφαρμογές που δεν είναι δικές του.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>Το %1 δεν λειτουργεί αυτήν τη στιγμή</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Δοκιμάστε ξανά μετά την επόμενη ενημέρωση.</translation>
         </message>
     </context>
 </TS>

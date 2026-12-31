@@ -5,7 +5,6 @@
 #include "emoji.h"
 #include "installer.h"
 #include "source.h"
-#include "whatsapp.h"
 
 #include <QClipboard>
 #include <QDBusConnection>
@@ -45,8 +44,6 @@ namespace
 constexpr int Most = 10000;
 // Two messages by the same person closer than this share one time.
 constexpr qint64 Together = 5 * 60 * 1000;
-// Not one of the accounts service's: it is a page, with a tab of its own.
-const QString WebChats = u"whatsapp"_s;
 
 template<typename Then>
 void when(const QDBusPendingCall &call, QObject *context, Then then)
@@ -234,18 +231,11 @@ void Phone::loadServices()
             return;
         }
         m_services = listOf(reply.value());
-        const bool web = WhatsApp::instance()->connected();
-        m_services.append(QVariantMap{{u"id"_s, WebChats}, {u"title"_s, u"WhatsApp"_s}, {u"installed"_s, true},
-                                      {u"connected"_s, web}, {u"state"_s, web ? u"ready"_s : u"begin"_s}, {u"online"_s, true}, {u"web"_s, true}});
         if (m_open.contains(u':') && m_conversation.isEmpty()) {
             loadThread();
         }
         Q_EMIT servicesChanged();
-        // The tab of one that is not connected has no chats to show.
-        if (std::any_of(m_services.cbegin(), m_services.cend(), [this](const QVariant &value) {
-                const QVariantMap service = value.toMap();
-                return service.value(u"id"_s) == m_filter && !service.value(u"connected"_s).toBool();
-            })) {
+        if (!mixed()) {
             setFilter(u"all"_s);
         }
     });
@@ -923,10 +913,7 @@ void Phone::connectService(const QString &service)
         if (one.value(u"id"_s) != service) {
             continue;
         }
-        if (service == WebChats) {
-            WhatsApp::instance()->setConnected(true);
-            loadServices();
-        } else if (one.value(u"installed"_s).toBool()) {
+        if (one.value(u"installed"_s).toBool()) {
             ask(MessengerSource, u"Connect"_s, {service}, true);
         } else {
             m_installer->install(service, u"wildos-messages-"_s + service);
@@ -941,11 +928,6 @@ void Phone::signIn(const QString &service, const QString &step, const QString &v
 
 void Phone::disconnectService(const QString &service)
 {
-    if (service == WebChats) {
-        WhatsApp::instance()->setConnected(false);
-        loadServices();
-        return;
-    }
     if (m_open.startsWith(service + u':')) {
         setOpen({});
     }

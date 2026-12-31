@@ -5512,10 +5512,6 @@
             <source>Ignored</source>
             <translation>புறக்கணிக்கப்பட்டது</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>மேலும் அறிக</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

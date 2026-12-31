@@ -76,42 +76,10 @@ Item {
         }
         function newTab(url, background) {
         }
-        // The drag as FilesView runs it.
-        property bool dragWanted: false
-        function prepareDrag(mime, imageSize, image) {
-            dragSource.Drag.mimeData = mime;
-            dragSource.Drag.imageSourceSize = imageSize;
-            dragSource.Drag.imageSource = image;
-        }
-        function startDrag() {
-            dragWanted = true;
-            Qt.callLater(runDrag);
-        }
-        function cancelDrag() {
-            dragWanted = false;
-        }
-        function runDrag() {
-            if (dragWanted) {
-                dragWanted = false;
-                dragSource.Drag.active = true;
-            }
-        }
         function dropUrls(drop, target) {
             drops.push({ right: drop.formats.indexOf(rightDragFormat) >= 0, urls: drop.urls.map(u => u.toString()), target: target.toString() });
             drop.accept(Qt.CopyAction);
         }
-    }
-
-    Item {
-        id: dragSource
-        width: 1
-        height: 1
-        Drag.dragType: Drag.Automatic
-        Drag.supportedActions: Qt.CopyAction | Qt.MoveAction | Qt.LinkAction
-        Drag.proposedAction: Qt.MoveAction
-        Drag.hotSpot.x: 24
-        Drag.hotSpot.y: 24
-        Drag.onDragFinished: Drag.active = false
     }
 
     Component {

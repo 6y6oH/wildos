@@ -31,6 +31,7 @@ const QList<Part> &all()
         {QStringLiteral("capture"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Capture")), {QStringLiteral("wildos-capture"), QStringLiteral("wildos-screenshot")},
          QStringLiteral("wildos-capture")},
         {QStringLiteral("music"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Music")), {QStringLiteral("wildos-music")}, QStringLiteral("wildos-music")},
+        {QStringLiteral("pictures"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Pictures")), {QStringLiteral("wildos-pictures")}, QStringLiteral("wildos-pictures")},
         {QStringLiteral("videos"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Videos")), {QStringLiteral("wildos-videos")}, QStringLiteral("wildos-videos")},
         {QStringLiteral("taskmanager"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Task Manager")), {QStringLiteral("wildos-taskmanager")}, QStringLiteral("wildos-taskmanager")},
         {QStringLiteral("terminal"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Terminal")), {QStringLiteral("wildos-terminal")}, QStringLiteral("wildos-terminal")},

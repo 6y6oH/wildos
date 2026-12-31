@@ -9,11 +9,6 @@ Item {
 
     property bool wide: false
     property string pane: "chat"
-    // A messenger's page covers all but the row of filters.
-    property bool web: false
-    property int webUnread: 0
-    // The messenger that is being set up beside the list.
-    property string settingUp
     readonly property bool searching: search.text.trim().length > 0
     property var people: []
     property var hits: []
@@ -24,8 +19,6 @@ Item {
     signal hitPicked(string conversation, string message)
     signal composeWanted()
     signal settingsWanted()
-    signal serviceWanted(string service)
-    signal filterPicked()
 
     function clearSearch(): void {
         search.clear();
@@ -67,8 +60,7 @@ Item {
         x: 12
         y: 2
         width: parent.width - 24
-        height: list.web ? 0 : 44
-        visible: !list.web
+        height: 44
         spacing: 6
 
         UI.SearchField {
@@ -109,38 +101,31 @@ Item {
         }
     }
 
-    // Which of them to show. One that is not connected is there too, and
-    // sets it up.
+    // Which of them to show, once there is more than the phone's texts.
     Row {
         id: filters
-        readonly property bool shown: Phone.services.length > 0
+        readonly property bool shown: Phone.mixed
         anchors.top: top.bottom
         x: 12
         height: shown ? 40 : 0
         visible: shown
         spacing: 2
         Repeater {
-            model: [{ id: "all", title: qsTr("All") }, { id: "sms", title: qsTr("Texts") }].concat(Phone.services)
+            model: [{ id: "all", title: qsTr("All") }, { id: "sms", title: qsTr("Texts") }].concat(Phone.services.filter(s => s.connected))
             delegate: T.AbstractButton {
                 id: choice
                 required property var modelData
-                readonly property bool unset: modelData.connected === false
-                readonly property bool on: list.settingUp.length > 0 ? list.settingUp === modelData.id : Phone.filter === modelData.id
+                readonly property bool on: Phone.filter === modelData.id
                 height: 32
                 width: Math.max(38, modelData.id === "all" ? word.implicitWidth + 26 : 38)
                 hoverEnabled: true
                 Accessible.role: Accessible.RadioButton
-                Accessible.name: unset ? modelData.title + ", " + qsTr("Not connected") : modelData.web === true && list.webUnread > 0 ? modelData.title + ", " + qsTr("%1 unread").arg(list.webUnread) : modelData.title
+                Accessible.name: modelData.title
                 Accessible.checked: on
                 onClicked: {
-                    if (unset) {
-                        list.serviceWanted(modelData.id);
-                        return;
-                    }
                     Phone.filter = modelData.id;
                     list.toTop();
                     list.look();
-                    list.filterPicked();
                 }
                 background: Rectangle {
                     radius: 8
@@ -168,17 +153,6 @@ Item {
                     ServiceLogo {
                         anchors.centerIn: parent
                         service: choice.modelData.id
-                        opacity: choice.unset && !choice.hovered && !choice.on ? 0.45 : 1
-                    }
-                    Rectangle {
-                        visible: choice.modelData.web === true && list.webUnread > 0
-                        anchors.right: parent.right
-                        anchors.rightMargin: 5
-                        y: 4
-                        width: 8
-                        height: 8
-                        radius: 4
-                        color: UI.Style.accent
                     }
                 }
                 UI.LazyTooltip {
@@ -187,21 +161,6 @@ Item {
                 }
             }
         }
-    }
-
-    UI.IconButton {
-        visible: list.web
-        anchors.right: parent.right
-        anchors.rightMargin: 10
-        anchors.verticalCenter: filters.verticalCenter
-        anchors.verticalCenterOffset: -4
-        compact: true
-        iconName: "cog"
-        iconSize: 17
-        stroke: 1.7
-        iconColor: UI.Style.inkMuted
-        tip: qsTr("Settings")
-        onClicked: list.settingsWanted()
     }
 
     component Empty: Column {

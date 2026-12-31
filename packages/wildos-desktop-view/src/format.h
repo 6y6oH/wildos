@@ -11,9 +11,6 @@
 namespace Format
 {
 QString visibleName(const QString &fileName, bool isDir, bool showExtensions);
-// The name given to a shortcut that is a link to an app's own entry, or
-// empty while it has none and shows the app's name.
-QString linkName(const QString &path);
 QString typeName(const QMimeType &mime, bool isDir);
 QString date(const QDateTime &when);
 QString longDate(const QDateTime &when);

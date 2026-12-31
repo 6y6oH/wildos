@@ -1267,40 +1267,8 @@
             <translation>Kitą kartą paleidžiant bus prašoma disko slaptažodžio</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>Paleidimo PIN kodas</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Paleidžiant šį kompiuterį vietoj disko slaptažodžio įveskite trumpą PIN kodą. Jis veikia tik šiame kompiuteryje.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Keisti PIN kodą</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Nustatyti PIN kodą</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Jei norite naudoti PIN kodą, pasirinkite „Nustatyti PIN kodą“ dalyje „Paleidimo PIN kodas“.</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>Nuo 6 iki 20 skaitmenų. Galima ir raidžių. Jis nesusijęs su PIN kodu, kuriuo prisijungiate.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Diskas nebeatsidarys be slaptažodžio.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Naujas PIN kodas</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Įveskite dar kartą</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Jei vietoj to norite naudoti PIN kodą, šio puslapio viršuje pasirinkite „Nustatyti“.</translation>
         </message>
     </context>
     <context>

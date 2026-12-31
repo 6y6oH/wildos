@@ -1267,40 +1267,8 @@
             <translation>Le prochain démarrage demandera le mot de passe de votre disque</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>Code PIN de démarrage</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Saisissez un code PIN court au démarrage de ce PC, à la place du mot de passe du disque. Il ne fonctionne que sur ce PC.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Modifier le code PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Définir le code PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Pour utiliser un code PIN, choisissez « Définir le code PIN » sous « Code PIN de démarrage ».</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>De 6 à 20 chiffres. Les lettres sont aussi acceptées. Il est distinct du code PIN avec lequel vous vous connectez.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Le disque ne s'ouvre plus sans mot de passe.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Nouveau code PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Saisissez-le de nouveau</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Pour utiliser plutôt un code PIN, choisissez « Configurer » en haut de cette page.</translation>
         </message>
     </context>
     <context>

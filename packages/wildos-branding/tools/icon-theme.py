@@ -934,7 +934,8 @@ DRAWN_APPS = {
     # that asks for the generic web browser.
     "wildos-web.svg": ["web-browser", "internet-web-browser"],
     "wildos-terminal.svg": ["wildos-terminal", "org.wildos.terminal", "utilities-terminal", "org.kde.konsole", "konsole"],
-    "wildos-photos.svg": ["gwenview", "org.kde.gwenview", "multimedia-photo-viewer"],
+    "wildos-pictures.svg": ["wildos-pictures", "org.wildos.pictures", "multimedia-photo-viewer"],
+    "wildos-photos.svg": ["gwenview", "org.kde.gwenview"],
     "wildos-text.svg": ["accessories-text-editor", "org.kde.kwrite", "kwrite", "text-editor"],
     "wildos-calculator.svg": ["wildos-calculator", "accessories-calculator", "org.kde.kcalc", "kcalc"],
     "wildos-calendar.svg": ["org.wildos.calendar", "office-calendar", "x-office-calendar"],
@@ -965,6 +966,7 @@ PACKAGE_COPIES = {
     "wildos-music.svg": "wildos-music/data/wildos-music.svg",
     "wildos-report.svg": "wildos-report/data/wildos-report.svg",
     "wildos-camera.svg": "wildos-camera/data/wildos-camera.svg",
+    "wildos-pictures.svg": "wildos-pictures/data/wildos-pictures.svg",
     "wildos-store.svg": "wildos-store/data/org.wildos.store.svg",
     "wildos-notes.svg": "wildos-notes/data/wildos-notes.svg",
     "wildos-messages.svg": "wildos-messages/data/wildos-messages.svg",

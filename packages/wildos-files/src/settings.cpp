@@ -60,8 +60,7 @@ Settings::Settings(QObject *parent)
     }
     m_sidebarWidth = std::clamp(group.readEntry("SidebarWidth", 196), 140, 420);
     m_restoreTabs = group.readEntry("RestoreTabs", false);
-    // Written empty, it is Home; never written, nobody has chosen.
-    m_startPlace = QUrl(group.readEntry("StartPlace", QStringLiteral("wildos:computer")));
+    m_startPlace = QUrl(group.readEntry("StartPlace", QString()));
     m_startPlaceName = group.readEntry("StartPlaceName", QString());
     m_itemCheckBoxes = group.readEntry("ItemCheckBoxes", false);
     m_hideCloudDrives = group.readEntry("HideCloudDrives", false);
@@ -165,11 +164,8 @@ void Settings::setStartPlace(const QUrl &url, const QString &name)
 
 QUrl Settings::startUrl() const
 {
-    if (m_startPlace.isEmpty()) {
+    if (m_startPlace.isEmpty() || (m_startPlace.isLocalFile() && !QFileInfo(m_startPlace.toLocalFile()).isDir())) {
         return Home::pageUrl();
-    }
-    if (m_startPlace.isLocalFile() && !QFileInfo(m_startPlace.toLocalFile()).isDir()) {
-        return QUrl(QStringLiteral("wildos:computer"));
     }
     return m_startPlace;
 }

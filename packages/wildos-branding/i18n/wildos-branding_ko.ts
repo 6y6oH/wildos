@@ -5509,10 +5509,6 @@
             <source>Ignored</source>
             <translation>무시됨</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>자세히 알아보기</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

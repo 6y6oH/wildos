@@ -14,8 +14,6 @@ Item {
     readonly property string step: Phone.installing === service && service.length > 0 ? "installing" : !about.installed ? "get"
         : about.connected && about.state === "ready" ? "ready" : about.state ?? "begin"
     readonly property bool telegram: service === "telegram"
-    // A page of its own, which does its own signing in.
-    readonly property bool web: about.web === true
     // Signal's older chats, which only the phone has and hands over once.
     readonly property string history: about.history ?? ""
     readonly property bool coming: step === "ready" && (history === "waiting" || history === "coming")
@@ -256,32 +254,6 @@ Item {
                 onClicked: Phone.signIn(pane.service, "resend")
             }
 
-            Row {
-                visible: pane.web && pane.step === "ready"
-                width: parent.width
-                spacing: 12
-                Column {
-                    width: parent.width - stay.width - 12
-                    UI.Label {
-                        width: parent.width
-                        wrapMode: Text.Wrap
-                        text: qsTr("Keep WhatsApp running")
-                    }
-                    UI.Label {
-                        width: parent.width
-                        wrapMode: Text.Wrap
-                        size: 12.5
-                        color: Look.sub
-                        text: qsTr("New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.")
-                    }
-                }
-                UI.Toggle {
-                    id: stay
-                    accessibleName: qsTr("Keep WhatsApp running")
-                    checked: WhatsApp.keep
-                    onToggled: WhatsApp.keep = checked
-                }
-            }
             UI.Button {
                 anchors.horizontalCenter: parent.horizontalCenter
                 visible: pane.step === "ready"
@@ -299,13 +271,13 @@ Item {
                 visible: pane.step === "ready" && pane.leaving
                 size: 13
                 color: UI.Style.inkMuted
-                text: pane.web ? qsTr("This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.") : qsTr("This signs out here and deletes the chats from this PC. They stay on your phone.")
+                text: qsTr("This signs out here and deletes the chats from this PC. They stay on your phone.")
             }
             Words {
                 size: 12.5
                 color: Look.sub
                 topPadding: 10
-                text: pane.web ? qsTr("Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.") : pane.telegram ? qsTr("Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.") : qsTr("Messages is not made by Signal. Calls need Signal's own app.")
+                text: pane.telegram ? qsTr("Messages is an unofficial app that uses the Telegram API. Calls need Telegram's own app.") : qsTr("Messages is not made by Signal. Calls need Signal's own app.")
             }
         }
     }

@@ -5509,10 +5509,6 @@
             <source>Ignored</source>
             <translation>Đã bỏ qua</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Tìm hiểu thêm</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

@@ -1,16 +1,9 @@
-wildos-desktop (0.1.96) trixie; urgency=medium
-
-  * An empty password on the sign-in screen, which only asks for a finger,
-    isn't counted as a wrong one.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 15:59:10 +0000
-
 wildos-desktop (0.1.95) trixie; urgency=medium
 
-  * Screen recordings on a PC with an NVIDIA card are made by the card
-    instead of the processor
+  * Pictures takes over from Gwenview: pins and default apps move over, and
+    Gwenview stays in the Store.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 13:40:04 +0000
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 18:00:00 +0000
 
 wildos-desktop (0.1.94) trixie; urgency=medium
 

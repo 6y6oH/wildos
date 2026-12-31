@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Archiwizuj</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>Nieprzeczytane: %1</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Brak połączenia</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1097,22 +1089,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Twoje czaty są tutaj. Starsze zdjęcia przychodzą z telefonu, gdy je oglądasz.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Nie wyłączaj WhatsAppa</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Nowe wiadomości pojawiają się nawet przy zamkniętej aplikacji Wiadomości, od chwili włączenia komputera. Zużywa około pół gigabajta pamięci.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Spowoduje to usunięcie logowania z tego komputera. W telefonie usuń je także w sekcji Połączone urządzenia.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Aplikacja Wiadomości nie jest dziełem twórców WhatsAppa. WhatsApp może ograniczać konta używane w aplikacjach, których sam nie stworzył.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1228,10 +1204,6 @@
             <source>Connect</source>
             <translation>Połącz</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>We własnej karcie</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1342,57 +1314,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Odtwórz wiadomość głosową</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Czaty z WhatsAppa zostają w tej karcie. To własna strona WhatsAppa i aplikacja Wiadomości jej nie odczytuje, więc czaty nie mogą pojawiać się w sekcji Wszystkie ani w wyszukiwaniu.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Rozumiem</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp chce użyć mikrofonu.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp chce użyć kamery.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Zezwól</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Nie zezwalaj</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Nie udało się otworzyć WhatsAppa. Sprawdź połączenie z Internetem.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Spróbuj ponownie</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Nowa wiadomość</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Aplikacja Wiadomości nie jest dziełem twórców WhatsAppa. WhatsApp może ograniczać konta używane w aplikacjach, których sam nie stworzył.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 teraz nie działa</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Spróbuj ponownie po następnej aktualizacji.</translation>
         </message>
     </context>
 </TS>

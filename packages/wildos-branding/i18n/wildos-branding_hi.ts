@@ -5512,10 +5512,6 @@
             <source>Ignored</source>
             <translation>अनदेखा</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>और जानें</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

@@ -27,7 +27,7 @@ diff -ruN a/src/CMakeLists.txt b/src/CMakeLists.txt
 diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
 --- a/src/crashtrace.cpp
 +++ b/src/crashtrace.cpp
-@@ -0,0 +1,493 @@
+@@ -0,0 +1,372 @@
 +/*
 +    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
 +
@@ -54,12 +54,6 @@ diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
 +#include <link.h>
 +#include <sys/stat.h>
 +#include <unistd.h>
-+
-+#ifdef __x86_64__
-+#include <sys/uio.h>
-+#include <ucontext.h>
-+#include <unwind.h>
-+#endif
 +
 +namespace
 +{
@@ -232,107 +226,6 @@ diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
 +    return 1;
 +}
 +
-+#ifdef __x86_64__
-+// Through the kernel, so that an address with nothing behind it is an error
-+// rather than another crash.
-+size_t readOwn(uintptr_t from, void *to, size_t size)
-+{
-+    iovec local{to, size};
-+    iovec remote{reinterpret_cast<void *>(from), size};
-+    const ssize_t n = process_vm_readv(getpid(), &local, 1, &remote, 1, 0);
-+    return n > 0 ? size_t(n) : 0;
-+}
-+
-+bool isCode(uintptr_t address)
-+{
-+    Module module;
-+    module.pc = address;
-+    return dl_iterate_phdr(
-+               [](dl_phdr_info *info, size_t, void *data) {
-+                   const uintptr_t pc = static_cast<Module *>(data)->pc;
-+                   for (int i = 0; i < info->dlpi_phnum; ++i) {
-+                       const auto &header = info->dlpi_phdr[i];
-+                       const uintptr_t start = info->dlpi_addr + header.p_vaddr;
-+                       if (header.p_type == PT_LOAD && (header.p_flags & PF_X) && pc >= start && pc - start < header.p_memsz) {
-+                           return 1;
-+                       }
-+                   }
-+                   return 0;
-+               },
-+               &module)
-+        != 0;
-+}
-+
-+// Whether the instruction before this address is a call.
-+bool followsCall(uintptr_t address)
-+{
-+    unsigned char b[7];
-+    if (readOwn(address - sizeof(b), b, sizeof(b)) != sizeof(b)) {
-+        return false;
-+    }
-+    // call through a register or memory: FF /2, 2 to 7 bytes long.
-+    const auto indirect = [&b](int length) {
-+        return b[7 - length] == 0xff && (b[8 - length] & 0x38) == 0x10;
-+    };
-+    return b[2] == 0xe8 || indirect(2) || indirect(3) || indirect(4) || indirect(6) || indirect(7);
-+}
-+
-+// Where the kernel's signal frame returns to: mov $15,%rax; syscall.
-+bool isTrampoline(uintptr_t address)
-+{
-+    constexpr unsigned char expected[] = {0x48, 0xc7, 0xc0, 0x0f, 0, 0, 0, 0x0f, 0x05};
-+    unsigned char code[sizeof(expected)];
-+    return readOwn(address, code, sizeof(code)) == sizeof(code) && memcmp(code, expected, sizeof(code)) == 0;
-+}
-+
-+struct Walk {
-+    void **frames;
-+    int count = 0;
-+    // The stack of a program that jumped to an address with no code in it.
-+    uintptr_t strayStack = 0;
-+    bool stray = false;
-+};
-+
-+// As backtrace() does, but looks at where the program was before stepping
-+// there. A jump through an object already gone, or into a library already
-+// unloaded, leaves an address the unwinder would read and crash on.
-+_Unwind_Reason_Code step(_Unwind_Context *context, void *data)
-+{
-+    auto *walk = static_cast<Walk *>(data);
-+    const auto pc = uintptr_t(_Unwind_GetIP(context));
-+    if (!pc || walk->count == maxFrames) {
-+        return _URC_END_OF_STACK;
-+    }
-+    walk->frames[walk->count++] = reinterpret_cast<void *>(pc);
-+    if (isTrampoline(pc)) {
-+        // The kernel leaves its ucontext where the handler returns to.
-+        ucontext_t at;
-+        if (readOwn(_Unwind_GetCFA(context), &at, sizeof(at)) == sizeof(at) && !isCode(uintptr_t(at.uc_mcontext.gregs[REG_RIP]))) {
-+            walk->stray = true;
-+            walk->strayStack = uintptr_t(at.uc_mcontext.gregs[REG_RSP]);
-+            return _URC_END_OF_STACK;
-+        }
-+    }
-+    return _URC_NO_REASON;
-+}
-+
-+// Who made a stray jump is still on the stack, as return addresses. Only
-+// addresses of code are kept, nothing else that is there.
-+void addFromStack(Walk *walk, int most)
-+{
-+    const int end = walk->count + most < maxFrames ? walk->count + most : maxFrames;
-+    for (int i = 0; i < 512 && walk->count < end; ++i) {
-+        uintptr_t word = 0;
-+        if (readOwn(walk->strayStack + i * sizeof(word), &word, sizeof(word)) != sizeof(word)) {
-+            break;
-+        }
-+        if (isCode(word) && followsCall(word)) {
-+            walk->frames[walk->count++] = reinterpret_cast<void *>(word);
-+        }
-+    }
-+}
-+#endif
-+
 +void append(char *to, size_t size, size_t *at, const char *s)
 +{
 +    while (*s && *at + 1 < size) {
@@ -428,18 +321,7 @@ diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
 +    fchmod(fd, 0600);
 +
 +    void *frames[maxFrames];
-+#ifdef __x86_64__
-+    Walk walk{frames};
-+    _Unwind_Backtrace(step, &walk);
-+    const bool stray = walk.stray;
-+    if (stray) {
-+        addFromStack(&walk, 24);
-+    }
-+    const int count = walk.count;
-+#else
-+    const bool stray = false;
 +    const int count = backtrace(frames, maxFrames);
-+#endif
 +
 +    // The handler's own frames come first, then the kernel's signal frame
 +    // (libc's return trampoline); the trace starts where the program was
@@ -453,10 +335,7 @@ diff -ruN a/src/crashtrace.cpp b/src/crashtrace.cpp
 +            break;
 +        }
 +    }
-+    // After a stray jump the signal frame stays as the first line: what
-+    // follows it is read off the stack and may hold a call that had
-+    // already returned.
-+    if (!stray && first + 1 < count) {
++    if (first + 1 < count) {
 +        ++first;
 +    }
 +

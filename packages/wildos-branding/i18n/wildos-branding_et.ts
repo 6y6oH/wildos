@@ -5512,10 +5512,6 @@
             <source>Ignored</source>
             <translation>Eiratud</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Lisateave</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

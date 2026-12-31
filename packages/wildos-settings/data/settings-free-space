@@ -110,6 +110,7 @@ WILDOS_APP_FOLDERS = {
     "wildos-videos": [".config/wildos/videos.conf", ".local/share/wildos-videos", ".cache/wildos-videos"],
     "wildos-voice": [".config/wildos/voice.conf", ".local/share/wildos-voice"],
     "wildos-camera": [".config/wildos/camera.conf"],
+    "wildos-pictures": [".config/wildos-pictures.conf", ".cache/wildos-pictures"],
     "wildos-archive": [".config/wildos/archive.conf", ".cache/wildos/archive"],
     "wildos-backup": [".config/wildos/backup.conf", ".local/state/wildos-backup", ".cache/wildos-backup",
                       ".config/systemd/user/wildos-backup.timer.d"],

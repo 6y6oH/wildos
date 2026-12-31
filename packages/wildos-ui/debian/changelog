@@ -1,11 +1,8 @@
 wildos-ui (0.1.136) trixie; urgency=medium
 
-  * A submenu closes when the pointer leaves the menus (#878).
-  * App icons are sharp at 125% and 150% (#881).
-  * Menus no longer move by a pixel as they come to rest, and their words sit
-    straight at 125% and 150% (#851).
+  * Side by side choices can share the whole width of a panel.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 14:25:00 +0000
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 18:00:00 +0000
 
 wildos-ui (0.1.135) trixie; urgency=medium
 

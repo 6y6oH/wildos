@@ -261,26 +261,6 @@ QtObject {
             }
         }
     }
-    property Connections pageAsks: Connections {
-        target: WhatsApp
-        function onPopUpClicked() {
-            if (!app.open) {
-                app.openPanel("");
-            } else if (app.handed) {
-                window.show();
-                Shell.activate(window);
-            } else {
-                Shell.activate(panel);
-            }
-            view.openWeb();
-        }
-    }
-    property Binding stays: Binding {
-        target: Shell
-        property: "stay"
-        // It would not hear how an install ended if it left before that.
-        value: WhatsApp.keep || Phone.installing.length > 0
-    }
     // The one conversation with something new, if it is only one.
     function onlyUnread(): string {
         let found = "";

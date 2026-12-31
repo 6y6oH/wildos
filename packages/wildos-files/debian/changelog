@@ -1,28 +1,3 @@
-wildos-files (0.1.119) trixie; urgency=medium
-
-  * New tabs open at the right-hand end. Duplicated tabs, and folders opened
-    in a new tab, still open beside the tab they came from.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 16:30:00 +0000
-
-wildos-files (0.1.118) trixie; urgency=medium
-
-  * Opens on This computer unless another place has been chosen.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 16:15:00 +0000
-
-wildos-files (0.1.117) trixie; urgency=medium
-
-  * A renamed shortcut to an app shows the name it was given (#870).
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 15:45:00 +0000
-
-wildos-files (0.1.116) trixie; urgency=medium
-
-  * A click on the name of a file already selected renames it.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 14:35:00 +0000
-
 wildos-files (0.1.115) trixie; urgency=medium
 
   * Previews of sound and video play through the speakers or headset you pick,

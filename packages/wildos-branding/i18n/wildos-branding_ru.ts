@@ -5515,10 +5515,6 @@
             <source>Ignored</source>
             <translation>Игнорируется</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Подробнее</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

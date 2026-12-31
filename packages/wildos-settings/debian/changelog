@@ -1,9 +1,8 @@
 wildos-settings (0.1.394) trixie; urgency=medium
 
-  * Advanced protection has a row for the start-up PIN, which was only in
-    the guided set-up.
+  * Default apps shows Pictures for photos.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 15:50:00 +0000
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 18:00:00 +0000
 
 wildos-settings (0.1.393) trixie; urgency=medium
 

@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Arkiver</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>%1 uleste</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Ikke tilkoblet</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1093,22 +1085,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Samtalene dine er her. Eldre bilder kommer fra telefonen når du ser på dem.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>La WhatsApp kjøre hele tiden</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Nye meldinger dukker opp selv om Meldinger er lukket, fra PC-en starter. Bruker omtrent en halv gigabyte minne.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Dette sletter påloggingen fra denne PC-en. Fjern den også på telefonen, under Tilknyttede enheter.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Meldinger er ikke laget av WhatsApp, som kan begrense kontoer som brukes i apper de ikke har laget selv.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1224,10 +1200,6 @@
             <source>Connect</source>
             <translation>Koble til</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>I sin egen fane</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1338,57 +1310,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Spill av talemelding</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>WhatsApp-chatter blir værende i denne fanen. Dette er WhatsApps egen side, og Meldinger leser den ikke, så chattene kan ikke vises i Alle eller i søk.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Greit</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp vil bruke mikrofonen.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp vil bruke kameraet.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Tillat</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Ikke tillat</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Kunne ikke åpne WhatsApp. Kontroller Internett-tilkoblingen.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Prøv igjen</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Ny melding</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Meldinger er ikke laget av WhatsApp, som kan begrense kontoer som brukes i apper de ikke har laget selv.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 fungerer ikke akkurat nå</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Prøv igjen etter neste oppdatering.</translation>
         </message>
     </context>
 </TS>

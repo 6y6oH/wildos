@@ -1267,40 +1267,8 @@
             <translation>سيطلب بدء التشغيل التالي كلمة مرور القرص</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>رمز PIN لبدء التشغيل</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>اكتب رقم PIN قصيرًا عند بدء تشغيل هذا الكمبيوتر بدلًا من كلمة مرور القرص. لا يعمل إلا على هذا الكمبيوتر.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>تغيير رمز PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>تعيين رمز PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>لاستخدام رقم PIN بدلًا من ذلك، اختر «تعيين رمز PIN» ضمن «رمز PIN لبدء التشغيل».</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>من 6 إلى 20 رقمًا، ويُسمح بالحروف أيضًا. وهو منفصل عن رقم PIN الذي تسجّل الدخول به.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>لن يُفتح القرص بعد ذلك دون كلمة مرور.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>رقم التعريف الشخصي (PIN) الجديد</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>اكتبها مرة أخرى</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>لاستخدام رمز PIN بدلاً من ذلك، اختر «إعداد» في أعلى هذه الصفحة.</translation>
         </message>
     </context>
     <context>

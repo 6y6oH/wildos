@@ -3,7 +3,7 @@
 #include <QIcon>
 #include <QImage>
 #include <QMutex>
-#include <QQuickItem>
+#include <QQuickPaintedItem>
 #include <QQmlEngine>
 #include <QTimer>
 #include <QVariant>
@@ -19,7 +19,7 @@
 // same size; `contentScale` then leaves the share of the box the design's
 // own icons leave (40 of 48 for the app icon grid).
 //
-// The icon is drawn into a picture on the GUI thread and the scene only shows
+// The icon is drawn into a picture on the GUI thread and paint() only copies
 // that picture. Qt binds a theme icon to the icon loader of the thread that
 // first draws it after a theme change, and under Plasma that loader is
 // per thread: drawn on a window's render thread, the icon was bound to that
@@ -29,7 +29,7 @@
 //
 // An icon that draws as nothing at all, or a name whose lookup comes back
 // empty, is read again from its own file, so it never stays blank.
-class ThemeIcon : public QQuickItem
+class ThemeIcon : public QQuickPaintedItem
 {
     Q_OBJECT
     QML_ELEMENT
@@ -56,6 +56,7 @@ public:
     qreal contentScale() const { return m_contentScale; }
     void setContentScale(qreal scale);
 
+    void paint(QPainter *painter) override;
     // Draws the icon again at the next frame.
     void refresh();
     // Draws it now, ahead of a window that is built but not shown yet.
@@ -65,7 +66,6 @@ protected:
     void itemChange(ItemChange change, const ItemChangeData &data) override;
     void geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry) override;
     void updatePolish() override;
-    QSGNode *updatePaintNode(QSGNode *old, UpdatePaintNodeData *data) override;
 
 Q_SIGNALS:
     void nameChanged();
@@ -97,7 +97,7 @@ private:
     int m_retries = 0;
     QTimer m_retry;
     QMetaObject::Connection m_windowShown;
-    // What updatePaintNode() shows, in device pixels, made by updatePolish().
+    // What paint() copies, in device pixels, made by updatePolish().
     QImage m_frame;
     qreal m_frameDpr = 1.0;
     // The item size m_frame was drawn ahead for, empty when it was not or

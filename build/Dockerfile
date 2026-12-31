@@ -236,3 +236,10 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libonnxruntime-dev libseccomp-dev \
     && rm -rf /var/lib/apt/lists/*
+
+# wildos-pictures reads and writes what cameras put in a photo with Exiv2,
+# and its tests save every kind of picture there is a plugin for. Last, so
+# no layer above is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libexiv2-dev kimageformat6-plugins qt6-image-formats-plugins \
+    && rm -rf /var/lib/apt/lists/*

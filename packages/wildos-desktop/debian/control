@@ -148,12 +148,12 @@ Recommends:
  wildos-archive,
  wildos-voice,
  wildos-camera,
+ wildos-pictures,
  wildos-backup,
  wildos-terminal,
  dolphin,
  kwrite,
  okular,
- gwenview,
  kde-spectacle,
  kcalc,
 # Solitaire (Klondike, FreeCell, Spider and more): the card game people

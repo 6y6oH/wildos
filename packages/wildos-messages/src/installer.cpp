@@ -6,7 +6,6 @@
 #include <memory>
 
 using namespace PackageKit;
-using namespace Qt::StringLiterals;
 
 void Installer::install(const QString &service, const QString &package)
 {
@@ -16,8 +15,6 @@ void Installer::install(const QString &service, const QString &package)
     m_service = service;
     m_percent = -1;
     Q_EMIT changed();
-    // Without this PackageKit does not ask for the password and refuses at once.
-    Daemon::global()->setHints(QStringList{u"interactive=true"_s});
     const auto id = std::make_shared<QString>();
     const auto there = std::make_shared<bool>(false);
     Transaction *resolve = Daemon::resolve(package, Transaction::FilterArch | Transaction::FilterNewest);

@@ -1267,40 +1267,8 @@
             <translation>การเริ่มเครื่องครั้งถัดไปจะถามรหัสผ่านดิสก์ของคุณ</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN เริ่มเครื่อง</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>พิมพ์ PIN สั้น ๆ เมื่อพีซีเครื่องนี้เริ่มทำงาน แทนรหัสผ่านดิสก์ ใช้ได้เฉพาะบนพีซีเครื่องนี้</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>เปลี่ยน PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>ตั้ง PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>หากต้องการใช้ PIN แทน ให้เลือก “ตั้ง PIN” ใต้ “PIN เริ่มเครื่อง”</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>ตัวเลข 6 ถึง 20 หลัก ใช้ตัวอักษรได้ด้วย แยกจาก PIN ที่คุณใช้ลงชื่อเข้าใช้</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>ดิสก์จะไม่เปิดโดยไม่ใช้รหัสผ่านอีกต่อไป</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>PIN ใหม่</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>พิมพ์อีกครั้ง</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>หากต้องการใช้ PIN แทน ให้เลือก "ตั้งค่า" ที่ด้านบนของหน้านี้</translation>
         </message>
     </context>
     <context>

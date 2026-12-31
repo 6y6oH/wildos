@@ -452,11 +452,9 @@ Window {
             property rect start
             property string zone
             property string hoverZone
-            // The drag began on the toolbar, which has handed it over.
-            property bool fromBar: false
 
             cursorShape: overlay.mode === "window" || overlay.mode === "screen" ? Qt.PointingHandCursor
-                : overlay.mode === "rectangle" ? overlay.cursorFor(pressed || fromBar ? zone : hoverZone) : Qt.CrossCursor
+                : overlay.mode === "rectangle" ? overlay.cursorFor(pressed ? zone : hoverZone) : Qt.CrossCursor
 
             // Inside the desktop, which reaches past this screen when there
             // are others: a drag goes on over them.
@@ -473,13 +471,12 @@ Window {
                 return Math.max(overlay.desktop.y, Math.min(overlay.desktop.y + overlay.desktop.height, y));
             }
 
-            onPositionChanged: mouse => moved(mouse.x, mouse.y)
-            function moved(x: real, y: real): void {
-                overlay.pointer = Qt.point(x, y);
-                if (!pressed && !fromBar) {
-                    hoverZone = overlay.mode === "rectangle" ? overlay.zoneAt(x, y) : "";
+            onPositionChanged: mouse => {
+                overlay.pointer = Qt.point(mouse.x, mouse.y);
+                if (!pressed) {
+                    hoverZone = overlay.mode === "rectangle" ? overlay.zoneAt(mouse.x, mouse.y) : "";
                     if (overlay.mode === "window") {
-                        const w = overlay.windowAt(x, y);
+                        const w = overlay.windowAt(mouse.x, mouse.y);
                         if (w !== overlay.hoveredWindow) {
                             overlay.hoveredWindow = w;
                             if (w) {
@@ -492,18 +489,18 @@ Window {
                 if (overlay.mode === "freehand") {
                     const points = overlay.freehandPoints;
                     const end = points[points.length - 1];
-                    if (!end || Math.abs(end.x - x) + Math.abs(end.y - y) >= 2) {
-                        overlay.freehandPoints = points.concat([Qt.point(x, y)]);
+                    if (!end || Math.abs(end.x - mouse.x) + Math.abs(end.y - mouse.y) >= 2) {
+                        overlay.freehandPoints = points.concat([Qt.point(mouse.x, mouse.y)]);
                     }
                     return;
                 }
-                const dx = x - last.x;
-                const dy = y - last.y;
-                last = Qt.point(x, y);
+                const dx = mouse.x - last.x;
+                const dy = mouse.y - last.y;
+                last = Qt.point(mouse.x, mouse.y);
                 if (overlay.mode === "window" && overlay.dragKind.length === 0) {
                     // A drag in window mode, as in Snipping Tool, picks an
                     // area instead.
-                    if (Math.abs(x - origin.x) + Math.abs(y - origin.y) < 6) {
+                    if (Math.abs(mouse.x - origin.x) + Math.abs(mouse.y - origin.y) < 6) {
                         return;
                     }
                     overlay.dragKind = "new";
@@ -511,8 +508,8 @@ Window {
                 }
                 // The pointer stays with the screen the drag began on even
                 // over the next one, so the area can reach across.
-                const mx = clampX(x);
-                const my = clampY(y);
+                const mx = clampX(mouse.x);
+                const my = clampY(mouse.y);
                 if (overlay.dragKind === "new") {
                     // Space held moves the area being drawn instead of
                     // growing it.
@@ -522,7 +519,7 @@ Window {
                     overlay.select(Qt.rect(Math.min(origin.x, mx), Math.min(origin.y, my),
                                            Math.abs(mx - origin.x), Math.abs(my - origin.y)));
                 } else if (overlay.dragKind === "move") {
-                    overlay.select(clamp(Qt.rect(start.x + x - origin.x, start.y + y - origin.y, start.width, start.height)));
+                    overlay.select(clamp(Qt.rect(start.x + mouse.x - origin.x, start.y + mouse.y - origin.y, start.width, start.height)));
                 } else if (overlay.dragKind === "resize") {
                     let l = start.x, t = start.y, r = start.x + start.width, b = start.y + start.height;
                     if (zone.indexOf("l") >= 0) l = mx;
@@ -536,19 +533,18 @@ Window {
                 overlay.pointer = Qt.point(-1, -1);
                 hoverZone = "";
             }
-            onPressed: mouse => begin(mouse.x, mouse.y)
-            function begin(x: real, y: real): void {
-                origin = Qt.point(x, y);
+            onPressed: mouse => {
+                origin = Qt.point(mouse.x, mouse.y);
                 last = origin;
                 overlay.dragKind = "";
                 if (overlay.mode === "freehand") {
-                    overlay.freehandPoints = [Qt.point(x, y)];
+                    overlay.freehandPoints = [Qt.point(mouse.x, mouse.y)];
                     return;
                 }
                 if (overlay.mode !== "rectangle") {
                     return;
                 }
-                zone = overlay.zoneAt(x, y);
+                zone = overlay.zoneAt(mouse.x, mouse.y);
                 start = overlay.area;
                 if (zone === "inside") {
                     overlay.selection = start;
@@ -558,11 +554,10 @@ Window {
                     overlay.dragKind = "resize";
                 } else {
                     overlay.dragKind = "new";
-                    overlay.select(Qt.rect(x, y, 0, 0));
+                    overlay.select(Qt.rect(mouse.x, mouse.y, 0, 0));
                 }
             }
-            onReleased: mouse => finish(mouse.x, mouse.y)
-            function finish(x: real, y: real): void {
+            onReleased: mouse => {
                 if (overlay.mode === "freehand") {
                     if (overlay.freehandPoints.length > 2) {
                         CaptureApp.takeFreehand(overlay.screenName, overlay.freehandPoints);
@@ -577,7 +572,7 @@ Window {
                 const r = overlay.selection;
                 overlay.dragKind = "";
                 if (overlay.mode === "window" && kind.length === 0) {
-                    const w = overlay.windowAt(x, y);
+                    const w = overlay.windowAt(mouse.x, mouse.y);
                     if (w) {
                         CaptureApp.takeWindow(w.id, Qt.rect(w.x, w.y, w.width, w.height));
                     }
@@ -594,7 +589,7 @@ Window {
                 } else if (kind === "new") {
                     CaptureApp.pickArea("", Qt.rect(0, 0, 0, 0));
                 }
-                hoverZone = overlay.zoneAt(x, y);
+                hoverZone = overlay.zoneAt(mouse.x, mouse.y);
             }
             onDoubleClicked: mouse => {
                 if (overlay.mode === "rectangle" && overlay.zoneAt(mouse.x, mouse.y) === "inside") {
@@ -631,41 +626,9 @@ Window {
                 && overlay.area.y < 24 + height + 40
                 && overlay.area.x < x + width && overlay.area.x + overlay.area.width > x
             visible: overlay.primary && !picker.pressed
-            // Out of sight rather than gone while a drag that began on it goes
-            // on, or it would lose the pointer.
-            opacity: picker.fromBar ? 0 : 1
             keyTarget: surface
             anchors.horizontalCenter: parent.horizontalCenter
-            // Where it was when a drag began on it, until that is over.
-            property real heldY: 24
-            y: picker.fromBar ? heldY : underArea ? parent.height - height - 64 : 24
-
-            // A click is the bar's. A drag that begins on it picks what is
-            // under it, which could not be started from there otherwise.
-            DragHandler {
-                property point at
-                target: null
-                enabled: overlay.mode !== "screen"
-                acceptedButtons: Qt.LeftButton
-                dragThreshold: 6
-                onActiveChanged: {
-                    if (active) {
-                        toolbar.heldY = toolbar.y;
-                        picker.fromBar = true;
-                        at = picker.mapFromItem(null, centroid.scenePressPosition);
-                        picker.begin(at.x, at.y);
-                    } else if (picker.fromBar) {
-                        picker.fromBar = false;
-                        picker.finish(at.x, at.y);
-                    }
-                }
-                onCentroidChanged: {
-                    if (active && picker.fromBar) {
-                        at = picker.mapFromItem(null, centroid.scenePosition);
-                        picker.moved(at.x, at.y);
-                    }
-                }
-            }
+            y: underArea ? parent.height - height - 64 : 24
         }
 
         Rectangle {

@@ -5512,10 +5512,6 @@
             <source>Ignored</source>
             <translation>Ohitettu</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Lisätietoja</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

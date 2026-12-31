@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Archivovať</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>Neprečítané: %1</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Nepripojené</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1097,22 +1089,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Vaše čety sú tu. Staršie obrázky prichádzajú z telefónu, keď si ich prezeráte.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Nechať WhatsApp spustený</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Nové správy sa zobrazia, aj keď je aplikácia Správy zatvorená, a to od spustenia počítača. Využíva približne pol gigabajtu pamäte.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Týmto sa prihlásenie odstráni z tohto počítača. Odstráňte ho aj v telefóne v časti Prepojené zariadenia.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Aplikáciu Správy nevytvoril WhatsApp, ktorý môže obmedziť účty používané v aplikáciách, ktoré nevytvoril.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1228,10 +1204,6 @@
             <source>Connect</source>
             <translation>Pripojiť</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Na vlastnej karte</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1342,57 +1314,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Prehrať hlasovú správu</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>Čety z WhatsAppu zostávajú na tejto karte. Toto je vlastná stránka WhatsAppu a aplikácia Správy ju nečíta, preto sa nemôžu zobraziť v časti Všetky ani vo vyhľadávaní.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Rozumiem</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>WhatsApp chce použiť mikrofón.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>WhatsApp chce použiť kameru.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Povoliť</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Nepovoliť</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>WhatsApp sa nepodarilo otvoriť. Skontrolujte internetové pripojenie.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Skúsiť znova</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Nová správa</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Aplikáciu Správy nevytvoril WhatsApp, ktorý môže obmedziť účty používané v aplikáciách, ktoré nevytvoril.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 momentálne nefunguje</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Skúste to znova po ďalšej aktualizácii.</translation>
         </message>
     </context>
 </TS>

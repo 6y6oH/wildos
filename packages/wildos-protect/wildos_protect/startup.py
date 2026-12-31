@@ -106,32 +106,22 @@ def grub_environment() -> dict[str, str]:
 
 
 def next_start(cfg: str = GRUB_CFG, env: dict[str, str] | None = None) -> tuple[str, str, list[str]]:
-    """The kernel, its command line and the start-up images of the entry the
-    menu starts by itself, as GRUB will pass them on."""
+    """The kernel, its command line and the start-up images of the menu's
+    first entry, as GRUB will pass them on."""
     env = grub_environment() if env is None else env
     linux = initrd = None
     with open(cfg, encoding="utf-8") as f:
-        lines = f.readlines()
-    # With the start-up manager set to show at every start, GRUB goes by the
-    # manager's entry (wildos-startup's 16_wildos_startup), which starts the
-    # same system with one more option (#865). Otherwise it is the first.
-    wanted = "menuentry "
-    if env.get("wsm_mode") == "always":
-        manager = [line for line in lines if re.match(r"menuentry .*'wildos-manager-(?!previous-)", line)]
-        if manager:
-            wanted = manager[0]
-            env = env | {"wsm_how": "always"}
-    inside = False
-    for line in lines:
-        words = line.split()
-        if line.startswith("menuentry "):
-            if inside:
-                break
-            inside = line.startswith(wanted)
-        elif inside and words[:1] == ["linux"]:
-            linux = words[1:]
-        elif inside and words[:1] == ["initrd"]:
-            initrd = words[1:]
+        inside = False
+        for line in f:
+            words = line.split()
+            if line.startswith("menuentry "):
+                if inside:
+                    break
+                inside = True
+            elif inside and words[:1] == ["linux"]:
+                linux = words[1:]
+            elif inside and words[:1] == ["initrd"]:
+                initrd = words[1:]
     if not linux or not initrd:
         raise Unknown("no start-up entry")
     if any(c in " ".join(linux) for c in "\"'\\"):
@@ -195,11 +185,6 @@ def recipe() -> dict:
                 steps.append(["file", path])
             elif pcr == 9 and digest == images_hash(images):
                 steps.append(["images"])
-            elif pcr == 9 and b"LoadOptions" in data:
-                with open("/proc/cmdline", encoding="utf-8") as f:
-                    now = f.read().split()
-                raise Unknown("this start's options aren't the menu's: "
-                              + " ".join(sorted(set(now) ^ set(command_line.split())))[:400])
             elif pcr == 9:
                 raise Unknown(f"entry {len(steps)} of PCR 9 isn't known: {data[:120]}")
             else:

@@ -14,10 +14,6 @@
 #include <QPixmap>
 #include <QPointer>
 #include <QQuickWindow>
-#include <QSGGeometryNode>
-#include <QSGImageNode>
-#include <QSGMaterial>
-#include <QSGTexture>
 #include <QSet>
 #include <QStandardPaths>
 #include <QUrl>
@@ -25,94 +21,11 @@
 
 #include <array>
 #include <climits>
-#include <cstring>
 #include <dlfcn.h>
-#include <memory>
 #include <utility>
 
 namespace
 {
-// The picture on the screen's own pixels (shaders/pixelicon.frag).
-class PictureMaterial : public QSGMaterial
-{
-public:
-    PictureMaterial() { setFlag(Blending); }
-    QSGMaterialType *type() const override
-    {
-        static QSGMaterialType type;
-        return &type;
-    }
-    QSGMaterialShader *createShader(QSGRendererInterface::RenderMode) const override;
-    int compare(const QSGMaterial *other) const override
-    {
-        const auto *that = static_cast<const PictureMaterial *>(other);
-        const qint64 mine = picture ? picture->comparisonKey() : 0;
-        const qint64 its = that->picture ? that->picture->comparisonKey() : 0;
-        return mine == its ? 0 : mine < its ? -1 : 1;
-    }
-
-    std::unique_ptr<QSGTexture> picture;
-    QSize size;
-};
-
-class PictureShader : public QSGMaterialShader
-{
-public:
-    PictureShader()
-    {
-        setShaderFileName(VertexStage, QStringLiteral(":/qt/qml/WildOS/UI/shaders/pixelicon.vert.qsb"));
-        setShaderFileName(FragmentStage, QStringLiteral(":/qt/qml/WildOS/UI/shaders/pixelicon.frag.qsb"));
-    }
-
-    bool updateUniformData(RenderState &state, QSGMaterial *next, QSGMaterial *) override
-    {
-        char *data = state.uniformData()->data();
-        if (state.isMatrixDirty()) {
-            const QMatrix4x4 matrix = state.combinedMatrix();
-            memcpy(data, matrix.constData(), 64);
-        }
-        const QSize size = static_cast<PictureMaterial *>(next)->size;
-        const float picture[2] = {float(size.width()), float(size.height())};
-        memcpy(data + 64, picture, 8);
-        const float opacity = state.opacity();
-        memcpy(data + 72, &opacity, 4);
-        return true;
-    }
-
-    void updateSampledImage(RenderState &state, int binding, QSGTexture **texture, QSGMaterial *next, QSGMaterial *) override
-    {
-        if (binding != 1) {
-            return;
-        }
-        QSGTexture *picture = static_cast<PictureMaterial *>(next)->picture.get();
-        picture->setFiltering(QSGTexture::Linear);
-        picture->setHorizontalWrapMode(QSGTexture::ClampToEdge);
-        picture->setVerticalWrapMode(QSGTexture::ClampToEdge);
-        picture->commitTextureOperations(state.rhi(), state.resourceUpdateBatch());
-        *texture = picture;
-    }
-};
-
-QSGMaterialShader *PictureMaterial::createShader(QSGRendererInterface::RenderMode) const
-{
-    return new PictureShader;
-}
-
-class PictureNode : public QSGGeometryNode
-{
-public:
-    PictureNode()
-        : geometry(QSGGeometry::defaultAttributes_TexturedPoint2D(), 4)
-    {
-        setGeometry(&geometry);
-        setMaterial(&material);
-    }
-
-    QSGGeometry geometry;
-    PictureMaterial material;
-    qint64 key = 0;
-};
-
 // Visible bounds as a share of the icon's square, per icon. Measuring means
 // drawing the icon once and reading its alpha, so it is done once per icon
 // for the whole process, not once per item.
@@ -459,10 +372,10 @@ QImage renderSquare(const QIcon &icon, int side, qreal dpr, bool fit)
 }
 
 ThemeIcon::ThemeIcon(QQuickItem *parent)
-    : QQuickItem(parent)
+    : QQuickPaintedItem(parent)
 {
     setImplicitSize(24, 24);
-    setFlag(ItemHasContents);
+    setAntialiasing(true);
     m_retry.setSingleShot(true);
     connect(&m_retry, &QTimer::timeout, this, &ThemeIcon::reload);
 }
@@ -718,7 +631,7 @@ void ThemeIcon::itemChange(ItemChange change, const ItemChangeData &data)
     } else if (change == ItemDevicePixelRatioHasChanged) {
         refresh();
     }
-    QQuickItem::itemChange(change, data);
+    QQuickPaintedItem::itemChange(change, data);
 }
 
 void ThemeIcon::refresh()
@@ -757,7 +670,7 @@ void ThemeIcon::drawAhead()
 
 void ThemeIcon::geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry)
 {
-    QQuickItem::geometryChange(newGeometry, oldGeometry);
+    QQuickPaintedItem::geometryChange(newGeometry, oldGeometry);
     if (newGeometry.size() != oldGeometry.size()) {
         refresh();
     }
@@ -765,7 +678,7 @@ void ThemeIcon::geometryChange(const QRectF &newGeometry, const QRectF &oldGeome
 
 void ThemeIcon::updatePolish()
 {
-    QQuickItem::updatePolish();
+    QQuickPaintedItem::updatePolish();
     const qreal dpr = window() ? window()->effectiveDevicePixelRatio() : 1.0;
     lastDpr() = dpr;
     if (!m_aheadSize.isEmpty() && m_aheadSize == size() && qFuzzyCompare(m_frameDpr, dpr) && m_aheadLook == currentLook()) {
@@ -841,37 +754,16 @@ QImage ThemeIcon::render(qreal dpr, bool *blank)
     return frame;
 }
 
-QSGNode *ThemeIcon::updatePaintNode(QSGNode *old, UpdatePaintNodeData *)
+void ThemeIcon::paint(QPainter *painter)
 {
     // On the render thread: only the picture updatePolish() made is used
     // here, never the icon itself.
     QMutexLocker locker(&m_frameLock);
     if (m_frame.isNull()) {
-        delete old;
-        return nullptr;
+        return;
     }
-    const QRectF rect(QPointF(0, 0), QSizeF(m_frame.size()) / m_frameDpr);
-    if (window()->rendererInterface()->graphicsApi() == QSGRendererInterface::Software) {
-        auto *node = static_cast<QSGImageNode *>(old);
-        if (!node) {
-            node = window()->createImageNode();
-            node->setOwnsTexture(true);
-        }
-        node->setTexture(window()->createTextureFromImage(m_frame));
-        node->setRect(rect);
-        return node;
-    }
-    auto *node = static_cast<PictureNode *>(old);
-    if (!node) {
-        node = new PictureNode;
-    }
-    if (node->key != m_frame.cacheKey()) {
-        node->key = m_frame.cacheKey();
-        node->material.picture.reset(window()->createTextureFromImage(m_frame));
-        node->material.size = m_frame.size();
-        node->markDirty(QSGNode::DirtyMaterial);
-    }
-    QSGGeometry::updateTexturedRectGeometry(&node->geometry, rect, QRectF(0, 0, 1, 1));
-    node->markDirty(QSGNode::DirtyGeometry);
-    return node;
+    painter->save();
+    painter->scale(1 / m_frameDpr, 1 / m_frameDpr);
+    painter->drawImage(QPoint(0, 0), m_frame);
+    painter->restore();
 }

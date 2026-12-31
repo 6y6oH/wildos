@@ -79,11 +79,11 @@ public:
     // had when it closed.
     bool restoreTabs() const { return m_restoreTabs; }
     void setRestoreTabs(bool on);
-    // An empty address is Home. Nobody having chosen is This computer. The name is the folder's as Files titled it.
+    // An empty address is Home. The name is the folder's as Files titled it.
     QUrl startPlace() const { return m_startPlace; }
     QString startPlaceName() const { return m_startPlaceName; }
     Q_INVOKABLE void setStartPlace(const QUrl &url, const QString &name);
-    // Where to open now: This computer when the chosen folder has gone, such as one
+    // Where to open now: Home when the chosen folder has gone, such as one
     // on a drive that isn't plugged in.
     Q_INVOKABLE QUrl startUrl() const;
     // Show > Item check boxes: a box on each item to tick it, as on Windows.

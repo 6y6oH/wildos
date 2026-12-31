@@ -14,6 +14,7 @@ set -eu
 SRC=${WILDOS_APPS_SRC:-/usr/share/applications}
 DST=${WILDOS_APPS_DST:-/usr/share/wildos/applications}
 KEYWORDS=${WILDOS_APP_KEYWORDS:-/usr/share/wildos/app-keywords}
+REPLACED=${WILDOS_REPLACED_APPS:-/var/lib/wildos/replaced-apps}
 
 rename() {
     id=$1
@@ -86,6 +87,26 @@ redirect() {
         -e '}' \
         -e 's|^\[Desktop Entry\]$|[Desktop Entry]\nNoDisplay=true|' \
         "$SRC/$id.desktop" > "$DST/$id.desktop.new"
+    mv "$DST/$id.desktop.new" "$DST/$id.desktop"
+}
+
+# An app that one of Wild OS's own has taken over from. Pins and default apps
+# from before still ask for the old launcher, so there is one, kept out of
+# menus, that opens the new app. Start, the taskbar and Settings read
+# X-WildOS-ReplacedBy to move their own lists over. Succeeds when the old app
+# is out of the way. One that its owner has put back from the Store since
+# new-apps took it away is left alone, under its own name.
+replaced() {
+    id=$1
+    new=$2
+    package=$3
+    if [ -f "$SRC/$id.desktop" ] && grep -qsxF "$package" "$REPLACED"; then
+        return 0
+    fi
+    [ -f "$SRC/$new.desktop" ] || return 1
+    sed -e "s|^\[Desktop Entry\]\$|[Desktop Entry]\nNoDisplay=true\nX-WildOS-ReplacedBy=$new.desktop|" \
+        -e '/^NoDisplay=/d' -e '/^MimeType=/d' -e '/^X-DBUS-/d' -e '/^X-KDE-Shortcuts=/d' \
+        "$SRC/$new.desktop" > "$DST/$id.desktop.new"
     mv "$DST/$id.desktop.new" "$DST/$id.desktop"
 }
 
@@ -181,7 +202,7 @@ for f in "$SRC"/okularApplication_*.desktop; do
     id=$(basename "$f" .desktop)
     rename "$id" "Documents" "Document viewer"
 done
-rename org.kde.gwenview "Pictures" "Picture viewer"
+replaced org.kde.gwenview org.wildos.pictures gwenview || rename org.kde.gwenview "Pictures" "Picture viewer"
 rename org.keepassxc.KeePassXC "Password manager" "Password manager"
 rename org.kde.ark "Archives" "Archive manager"
 # Wild OS Capture replaces Spectacle, which stays installed but out of

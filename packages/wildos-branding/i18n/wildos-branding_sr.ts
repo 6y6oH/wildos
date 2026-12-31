@@ -5515,10 +5515,6 @@
             <source>Ignored</source>
             <translation>Занемарено</translation>
         </message>
-        <message>
-            <source>Learn more</source>
-            <translation>Сазнајте више</translation>
-        </message>
     </context>
     <context>
         <name>messages</name>

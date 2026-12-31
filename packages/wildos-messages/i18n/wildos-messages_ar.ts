@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>أرشفة</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>غير مقروء: %1</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>غير متصل</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1109,22 +1101,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>محادثاتك هنا. تأتي الصور الأقدم من هاتفك عندما تشاهدها.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>إبقاء WhatsApp قيد التشغيل</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>تظهر الرسائل الجديدة حتى عندما يكون تطبيق الرسائل مغلقًا، منذ بدء تشغيل الكمبيوتر. يستهلك نحو نصف غيغابايت من الذاكرة.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>سيؤدي هذا إلى حذف تسجيل الدخول من هذا الكمبيوتر. أزِله أيضًا على هاتفك من الأجهزة المرتبطة.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>تطبيق الرسائل ليس من إنتاج WhatsApp، وقد يفرض WhatsApp قيودًا على الحسابات المستخدمة في تطبيقات ليست من إنتاجه.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1240,10 +1216,6 @@
             <source>Connect</source>
             <translation>اتصال</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>في علامة تبويب خاصة به</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1354,57 +1326,6 @@
         <message>
             <source>Play voice message</source>
             <translation>تشغيل الرسالة الصوتية</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>تبقى محادثات WhatsApp في علامة التبويب هذه. هذه صفحة WhatsApp نفسها ولا يقرؤها تطبيق الرسائل، لذا لا يمكن أن تظهر المحادثات في "الكل" أو في البحث.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>فهمت</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>يريد WhatsApp استخدام الميكروفون.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>يريد WhatsApp استخدام الكاميرا.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>سماح</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>عدم السماح</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>تعذر فتح WhatsApp. تحقق من اتصالك بالإنترنت.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>حاول مرة أخرى</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>رسالة جديدة</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>تطبيق الرسائل ليس من إنتاج WhatsApp، وقد يفرض WhatsApp قيودًا على الحسابات المستخدمة في تطبيقات ليست من إنتاجه.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>%1 لا يعمل حاليًا</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>حاول مرة أخرى بعد التحديث التالي.</translation>
         </message>
     </context>
 </TS>

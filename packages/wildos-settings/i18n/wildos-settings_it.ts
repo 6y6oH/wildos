@@ -1267,40 +1267,8 @@
             <translation>Il prossimo avvio chiederà la password del disco</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN di avvio</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Digita un PIN breve all'avvio di questo PC, invece della password del disco. Funziona solo su questo PC.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Cambia PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Imposta PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Per usare un PIN, scegli "Imposta PIN" in "PIN di avvio".</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>Da 6 a 20 cifre. Sono ammesse anche le lettere. È diverso dal PIN con cui accedi.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Il disco non si apre più senza password.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Nuovo PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Digitala di nuovo</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Per usare invece un PIN, scegli "Configura" nella parte superiore di questa pagina.</translation>
         </message>
     </context>
     <context>

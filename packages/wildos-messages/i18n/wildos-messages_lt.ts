@@ -476,14 +476,6 @@
             <source>Archive</source>
             <translation>Archyvuoti pokalbį</translation>
         </message>
-        <message>
-            <source>%1 unread</source>
-            <translation>Neskaitytų: %1</translation>
-        </message>
-        <message>
-            <source>Not connected</source>
-            <translation>Neprijungta</translation>
-        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1097,22 +1089,6 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Jūsų pokalbiai čia. Senesni paveikslėliai ateina iš telefono, kai į juos žiūrite.</translation>
         </message>
-        <message>
-            <source>Keep WhatsApp running</source>
-            <translation>Laikyti „WhatsApp“ paleistą</translation>
-        </message>
-        <message>
-            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
-            <translation>Naujos žinutės iššoka ir tada, kai programa Žinutės uždaryta, vos įjungus kompiuterį. Naudoja apie pusę gigabaito atminties.</translation>
-        </message>
-        <message>
-            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
-            <translation>Prisijungimas bus panaikintas iš šio kompiuterio. Telefone jį taip pat pašalinkite skiltyje Susieti įrenginiai.</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Programą Žinutės sukūrė ne „WhatsApp“, o ji gali apriboti paskyras, naudojamas ne jos sukurtose programose.</translation>
-        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1228,10 +1204,6 @@
             <source>Connect</source>
             <translation>Prijungti</translation>
         </message>
-        <message>
-            <source>In its own tab</source>
-            <translation>Atskiroje kortelėje</translation>
-        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1342,57 +1314,6 @@
         <message>
             <source>Play voice message</source>
             <translation>Leisti balso žinutę</translation>
-        </message>
-    </context>
-    <context>
-        <name>WebTab</name>
-        <message>
-            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
-            <translation>„WhatsApp“ pokalbiai lieka šioje kortelėje. Tai pačios „WhatsApp“ puslapis ir programa Žinutės jo neskaito, todėl pokalbiai negali būti rodomi nei skiltyje Visi, nei paieškoje.</translation>
-        </message>
-        <message>
-            <source>Got it</source>
-            <translation>Supratau</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the microphone.</source>
-            <translation>„WhatsApp“ nori naudoti mikrofoną.</translation>
-        </message>
-        <message>
-            <source>WhatsApp wants to use the camera.</source>
-            <translation>„WhatsApp“ nori naudoti kamerą.</translation>
-        </message>
-        <message>
-            <source>Allow</source>
-            <translation>Leisti</translation>
-        </message>
-        <message>
-            <source>Don't allow</source>
-            <translation>Neleisti</translation>
-        </message>
-        <message>
-            <source>Could not open WhatsApp. Check your internet connection.</source>
-            <translation>Nepavyko atidaryti „WhatsApp“. Patikrinkite interneto ryšį.</translation>
-        </message>
-        <message>
-            <source>Try again</source>
-            <translation>Bandyti dar kartą</translation>
-        </message>
-        <message>
-            <source>New message</source>
-            <translation>Nauja žinutė</translation>
-        </message>
-        <message>
-            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
-            <translation>Programą Žinutės sukūrė ne „WhatsApp“, o ji gali apriboti paskyras, naudojamas ne jos sukurtose programose.</translation>
-        </message>
-        <message>
-            <source>%1 is not working right now</source>
-            <translation>„%1“ šiuo metu neveikia</translation>
-        </message>
-        <message>
-            <source>Try again after the next update.</source>
-            <translation>Bandykite dar kartą po kito naujinimo.</translation>
         </message>
     </context>
 </TS>

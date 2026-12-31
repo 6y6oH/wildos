@@ -40,7 +40,6 @@ qt_add_qml_module(wildos-messages
         src/pictures.cpp src/pictures.h
         src/shell.cpp src/shell.h
         src/source.h
-        src/whatsapp.cpp src/whatsapp.h
 )
 
 target_include_directories(wildos-messages PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
@@ -73,9 +72,6 @@ install(FILES data/org.wildos.messages.metainfo.xml DESTINATION ${CMAKE_INSTALL_
 # Also in the Wild OS icon theme (wildos-branding); here too so Messages has
 # its icon under any theme.
 install(FILES data/wildos-messages.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
-
-# WhatsApp's page, made when its tab is opened: the web engine is only read then.
-install(FILES web/WhatsApp.qml web/fit.js DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/messages/web)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.

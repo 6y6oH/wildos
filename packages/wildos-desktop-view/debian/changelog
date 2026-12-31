@@ -1,10 +1,3 @@
-wildos-desktop-view (0.1.51) trixie; urgency=medium
-
-  * A shortcut to an app can be renamed: the link takes the name, and one
-    with a name in your language shows the new one (#870).
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 15:45:00 +0000
-
 wildos-desktop-view (0.1.50) trixie; urgency=medium
 
   * Icons reach as near the right edge as the left (#795).

@@ -1267,40 +1267,8 @@
             <translation>次回の起動時にディスクのパスワードの入力が必要です</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>起動 PIN</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>この PC の起動時に、ディスクのパスワードの代わりに短い PIN を入力します。この PC でのみ使えます。</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>PIN の変更</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>PIN を設定</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>代わりに PIN を使うには、「起動 PIN」の「PIN を設定」を選んでください。</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>6 ～ 20 桁の数字です。文字も使えます。サインインに使う PIN とは別のものです。</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>ディスクはパスワードなしでは開かなくなります。</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>新しい PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>もう一度入力</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>代わりに PIN を使うには、このページの上部にある「セットアップ」を選んでください。</translation>
         </message>
     </context>
     <context>

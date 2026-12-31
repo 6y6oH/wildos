@@ -1151,23 +1151,11 @@ QString DeskOps::editableName(const QString &fileName, bool isDir) const
     return Format::visibleName(fileName, isDir, m_showExtensions);
 }
 
-// The name in the person's own language is read before the plain one, and
-// KConfig can't say whether the file has one, so both are written.
-static void writeName(KDesktopFile &desktop, const QString &name)
-{
-    KConfigGroup group = desktop.desktopGroup();
-    group.writeEntry("Name", name);
-    group.writeEntry("Name", name, KConfigGroup::Persistent | KConfigGroup::Localized);
-}
-
 void DeskOps::rename(const QUrl &url, const QString &fileName, bool isDir, const QString &typed)
 {
     // A shortcut shows the name written inside it, so renaming one changes
-    // that name and leaves the file as it is. One that is a link to an app's
-    // own entry is the system's to write, so the link takes the name.
-    const bool shortcut = url.isLocalFile() && !isDir && fileName.endsWith(QLatin1String(".desktop"));
-    const bool link = shortcut && QFileInfo(url.toLocalFile()).isSymLink();
-    if (shortcut && !link) {
+    // that name and leaves the file as it is.
+    if (url.isLocalFile() && !isDir && fileName.endsWith(QLatin1String(".desktop"))) {
         const QString name = typed.trimmed();
         KDesktopFile desktop(url.toLocalFile());
         if (name.isEmpty() || name == desktop.readName()) {
@@ -1178,7 +1166,7 @@ void DeskOps::rename(const QUrl &url, const QString &fileName, bool isDir, const
             return;
         }
         const QString before = desktop.readName();
-        writeName(desktop, name);
+        desktop.desktopGroup().writeEntry("Name", name);
         desktop.sync();
         if (!before.isEmpty()) {
             remember(QStringLiteral("rename"), {std::make_pair(url, url)}, before);
@@ -1188,9 +1176,9 @@ void DeskOps::rename(const QUrl &url, const QString &fileName, bool isDir, const
         Q_EMIT created(KIO::upUrl(url), {url}, false);
         return;
     }
-    const QString visible = link ? fileName.chopped(QStringLiteral(".desktop").size()) : Format::visibleName(fileName, isDir, m_showExtensions);
+    const QString visible = Format::visibleName(fileName, isDir, m_showExtensions);
     QString name = typed.trimmed();
-    if (name.isEmpty() || name == visible || (link && Format::linkName(url.toLocalFile()).isEmpty() && name == KDesktopFile(url.toLocalFile()).readName())) {
+    if (name.isEmpty() || name == visible) {
         return;
     }
     if (name.contains(QLatin1Char('/')) || name == QStringLiteral(".") || name == QStringLiteral("..")) {
@@ -1310,7 +1298,7 @@ void DeskOps::undo()
             return;
         }
         KDesktopFile desktop(url.toLocalFile());
-        writeName(desktop, name);
+        desktop.desktopGroup().writeEntry("Name", name);
         desktop.sync();
         Q_EMIT created(KIO::upUrl(url), {url}, false);
         return;
