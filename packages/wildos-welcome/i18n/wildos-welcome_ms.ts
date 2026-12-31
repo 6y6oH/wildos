@@ -714,14 +714,6 @@
             <translation>Penyemak kemas kini tidak dipasang pada komputer ini.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Hantar laporan ranap</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Pelapor ranap tidak dipasang pada komputer ini.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Lokasi untuk cuaca dan peta</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Mendaftarkan anda masuk.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Hanya apabila apl ranap, tanpa apa-apa maklumat peribadi di dalamnya.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Apl masih mesti meminta izin anda sebelum menggunakannya.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Perkhidmatan lokasi tidak dipasang pada komputer ini.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Tiada apa-apa yang anda taip dalam menu Mula keluar daripada PC ini.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Anda memilih apl yang boleh menggunakannya, dalam Tetapan.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Laporan ranap tidak sekali-kali dihantar sendiri</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Jika apl tertutup tanpa dijangka, anda yang memutuskan sama ada mahu melaporkannya.</translation>
         </message>
     </context>
     <context>

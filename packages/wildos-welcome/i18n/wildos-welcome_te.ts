@@ -714,14 +714,6 @@
             <translation>నవీకరణ తనిఖీ ఈ కంప్యూటర్‌లో ఇన్‌స్టాల్ చేయబడలేదు.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>క్రాష్ రిపోర్ట్‌లను పంపు</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>క్రాష్ రిపోర్టర్ ఈ కంప్యూటర్‌లో ఇన్‌స్టాల్ చేయబడలేదు.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>వాతావరణం మరియు మ్యాప్‌ల కోసం స్థానం</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>మిమ్మల్ని సైన్ ఇన్ చేస్తోంది.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>యాప్ క్రాష్ అయినప్పుడు మాత్రమే, అందులో వ్యక్తిగతమైనది ఏదీ ఉండదు.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>దాన్ని ఉపయోగించే ముందు యాప్‌లు ఇప్పటికీ మిమ్మల్ని అడగాలి.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>ఈ కంప్యూటర్‌లో స్థాన సేవ ఇన్‌స్టాల్ చేయబడలేదు.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>“ప్రారంభం”లో మీరు టైప్ చేసేది ఏదీ దీన్ని దాటి వెళ్లదు.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>ఏ యాప్‌లు దీన్ని ఉపయోగించవచ్చో మీరు సెట్టింగ్‌లలో ఎంచుకుంటారు.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>క్రాష్ రిపోర్ట్‌లు ఎప్పుడూ వాటంతట అవే పంపబడవు</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>ఏదైనా యాప్ అనుకోకుండా మూసుకుపోతే, దాన్ని నివేదించాలా వద్దా అనేది మీరే నిర్ణయిస్తారు.</translation>
         </message>
     </context>
     <context>

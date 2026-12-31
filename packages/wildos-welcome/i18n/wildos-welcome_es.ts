@@ -714,14 +714,6 @@
             <translation>El buscador de actualizaciones no está instalado en este equipo.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Enviar informes de errores</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>El informe de errores no está instalado en este equipo.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Ubicación para el tiempo y los mapas</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Iniciando tu sesión.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Solo cuando una aplicación falla y sin ningún dato personal.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Las aplicaciones deben pedirte permiso igualmente antes de usarla.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>El servicio de ubicación no está instalado en este equipo.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nada de lo que escribes en Inicio sale de este PC.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Tú eliges qué aplicaciones pueden usarla, en Configuración.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Los informes de errores nunca se envían solos</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Si una aplicación se cierra inesperadamente, tú decides si quieres informar de ello.</translation>
         </message>
     </context>
     <context>

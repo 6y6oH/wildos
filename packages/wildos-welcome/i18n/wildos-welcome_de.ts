@@ -714,14 +714,6 @@
             <translation>Die Updateprüfung ist auf diesem Computer nicht installiert.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Absturzberichte senden</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Die Absturzberichterstattung ist auf diesem Computer nicht installiert.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Standort für Wetter und Karten</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Sie werden angemeldet.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Nur wenn eine App abstürzt, und ohne persönliche Daten.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Apps müssen Sie trotzdem fragen, bevor sie ihn verwenden.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Der Standortdienst ist auf diesem Computer nicht installiert.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nichts, was Sie in Start eingeben, verlässt ihn.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Welche Apps ihn verwenden dürfen, wählen Sie in den Einstellungen.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Absturzberichte werden nie von selbst gesendet</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Wenn eine App unerwartet geschlossen wird, entscheiden Sie, ob Sie es melden.</translation>
         </message>
     </context>
     <context>

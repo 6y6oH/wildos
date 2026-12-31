@@ -714,14 +714,6 @@
             <translation>Trình kiểm tra cập nhật chưa được cài trên máy tính này.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Gửi báo cáo sự cố</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Trình báo cáo sự cố chưa được cài trên máy tính này.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Vị trí cho thời tiết và bản đồ</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Đang đăng nhập cho bạn.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Chỉ khi ứng dụng gặp sự cố, và không chứa thông tin cá nhân.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Ứng dụng vẫn phải hỏi bạn trước khi dùng.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Dịch vụ vị trí chưa được cài đặt trên máy tính này.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Không có gì bạn nhập trong menu Bắt đầu rời khỏi PC này.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Bạn chọn ứng dụng nào được dùng, trong Cài đặt.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Báo cáo sự cố không bao giờ tự gửi đi</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Nếu một ứng dụng đóng đột ngột, bạn quyết định có báo cáo hay không.</translation>
         </message>
     </context>
     <context>

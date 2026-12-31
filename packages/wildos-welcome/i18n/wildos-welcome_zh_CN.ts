@@ -714,14 +714,6 @@
             <translation>此电脑上未安装更新检查程序。</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>发送崩溃报告</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>此电脑上未安装崩溃报告程序。</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>用于天气和地图的位置</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>正在让你登录。</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>仅在应用崩溃时发送，不含任何个人信息。</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>应用在使用前仍必须征得你的同意。</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>这台电脑上未安装定位服务。</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>你在“开始”中输入的任何内容都不会离开这台电脑。</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>你可以在“设置”中选择哪些应用能使用它。</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>崩溃报告绝不会自行发送</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>如果应用意外关闭，由你决定是否报告。</translation>
         </message>
     </context>
     <context>

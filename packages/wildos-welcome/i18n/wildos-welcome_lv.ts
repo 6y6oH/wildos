@@ -714,14 +714,6 @@
             <translation>Atjauninājumu pārbaudītājs šajā datorā nav instalēts.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Sūtīt avāriju pārskatus</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Avāriju ziņotājs šajā datorā nav instalēts.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Atrašanās vieta laikapstākļiem un kartēm</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Notiek pierakstīšana.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Tikai tad, ja lietotne avarē, un bez personiskas informācijas.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Lietotnēm joprojām jāprasa jums atļauja, pirms tās to izmanto.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Atrašanās vietas pakalpojums šajā datorā nav instalēts.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nekas, ko ierakstāt sadaļā Sākums, to neatstāj.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Iestatījumos jūs izvēlaties, kuras lietotnes to drīkst izmantot.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Avāriju pārskati nekad netiek nosūtīti paši</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Ja lietotne negaidīti aizveras, jūs izlemjat, vai par to ziņot.</translation>
         </message>
     </context>
     <context>

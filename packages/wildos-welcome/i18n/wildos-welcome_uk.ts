@@ -714,14 +714,6 @@
             <translation>Засіб перевірки оновлень не встановлено на цьому комп'ютері.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Надсилати звіти про збої</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Засіб звітування про збої не встановлено на цьому комп'ютері.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Розташування для погоди й карт</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Виконується вхід.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Лише в разі збою програми й без особистих даних.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Програми однаково мають питати у вас дозволу на його використання.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Службу визначення місцезнаходження не встановлено на цьому комп'ютері.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Те, що ви вводите в «Пуску», не залишає комп'ютер.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Ви самі вибираєте в Параметрах, які програми можуть його використовувати.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Звіти про збої ніколи не надсилаються самі</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Якщо програма неочікувано закриється, ви самі вирішите, чи повідомляти про це.</translation>
         </message>
     </context>
     <context>

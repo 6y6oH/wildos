@@ -714,14 +714,6 @@
             <translation>Güncelleştirme denetleyicisi bu bilgisayarda yüklü değil.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Kilitlenme raporları gönder</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Kilitlenme raporlayıcısı bu bilgisayarda yüklü değil.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Hava durumu ve haritalar için konum</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Oturumunuz açılıyor.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Yalnızca bir uygulama çöktüğünde, içinde kişisel hiçbir şey olmadan.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Uygulamalar kullanmadan önce yine de size sormak zorundadır.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Konum hizmeti bu bilgisayarda yüklü değil.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Başlat'a yazdığınız hiçbir şey bu bilgisayardan çıkmaz.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Hangi uygulamaların kullanabileceğini Ayarlar'da siz seçersiniz.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Kilitlenme raporları asla kendiliğinden gönderilmez</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Bir uygulama beklenmedik şekilde kapanırsa bildirip bildirmemeye siz karar verirsiniz.</translation>
         </message>
     </context>
     <context>

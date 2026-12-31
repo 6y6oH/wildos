@@ -714,14 +714,6 @@
             <translation>Pemeriksa pembaruan tidak terinstal di komputer ini.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Kirim laporan kerusakan</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Pelapor kerusakan tidak terinstal di komputer ini.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Lokasi untuk cuaca dan peta</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Memasukkan Anda.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Hanya saat aplikasi mengalami crash, tanpa data pribadi di dalamnya.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Aplikasi tetap harus meminta izin Anda sebelum menggunakannya.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Layanan lokasi tidak diinstal di komputer ini.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Tidak ada yang Anda ketik di menu Mulai keluar dari PC ini.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Anda memilih aplikasi mana yang boleh menggunakannya, di Pengaturan.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Laporan kerusakan tidak pernah terkirim sendiri</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Jika sebuah aplikasi tertutup tiba-tiba, Anda yang memutuskan apakah akan melaporkannya.</translation>
         </message>
     </context>
     <context>

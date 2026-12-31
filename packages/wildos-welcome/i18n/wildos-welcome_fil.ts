@@ -714,14 +714,6 @@
             <translation>Hindi naka-install sa computer na ito ang update checker.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Magpadala ng mga ulat ng crash</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Hindi naka-install sa computer na ito ang crash reporter.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Lokasyon para sa panahon at mga mapa</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Sina-sign in ka.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Kapag nag-crash lang ang isang app, at walang anumang personal dito.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Kailangan pa ring magtanong sa iyo ang mga app bago ito gamitin.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Hindi naka-install ang serbisyo ng lokasyon sa computer na ito.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Walang tina-type mo sa Start ang lumalabas dito.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Ikaw ang pumipili sa Mga Setting kung aling mga app ang puwedeng gumamit nito.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Hindi kailanman kusang ipinapadala ang mga ulat ng crash</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Kung biglang magsara ang isang app, ikaw ang magpapasya kung iuulat ito.</translation>
         </message>
     </context>
     <context>
