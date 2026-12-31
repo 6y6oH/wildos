@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>보관</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>읽지 않음 %1개</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1081,6 +1085,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>채팅을 모두 가져왔습니다. 오래된 사진은 볼 때 휴대폰에서 가져옵니다.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>WhatsApp 자체 페이지를 메시지 앱에 맞춘 것입니다. 휴대폰으로 한 번만 로그인하면 됩니다.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>WhatsApp 계속 실행</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>PC가 켜질 때부터 메시지 앱을 닫아 두어도 새 메시지 알림이 표시됩니다. 메모리를 약 0.5GB 사용합니다.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>이 PC에서 로그인 정보를 삭제합니다. 휴대폰의 연결된 기기에서도 삭제하세요.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>메시지는 WhatsApp에서 만든 앱이 아닙니다. WhatsApp은 자사가 만들지 않은 앱에서 사용되는 계정을 제한할 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1196,6 +1220,10 @@
             <source>Connect</source>
             <translation>연결</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>별도의 탭에 표시</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1306,6 +1334,45 @@
         <message>
             <source>Play voice message</source>
             <translation>음성 메시지 재생</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp 채팅은 이 탭에만 있습니다. 이 탭은 WhatsApp 자체 페이지이고 메시지 앱은 그 내용을 읽지 않으므로, 채팅이 모두 탭이나 검색에 표시될 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>확인</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp에서 마이크를 사용하려고 합니다.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp에서 카메라를 사용하려고 합니다.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>허용</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>허용 안 함</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsApp을 열 수 없습니다. 인터넷 연결을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>다시 시도</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>새 메시지</translation>
         </message>
     </context>
 </TS>

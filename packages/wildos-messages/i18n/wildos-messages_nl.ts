@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Archiveren</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>%1 ongelezen</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Je chats zijn er. Oudere afbeeldingen komen van je telefoon als je ze bekijkt.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>De eigen pagina van WhatsApp, aangepast aan Berichten. Je meldt je één keer aan met je telefoon.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>WhatsApp actief houden</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Nieuwe berichten verschijnen ook als Berichten gesloten is, vanaf het moment dat de pc start. Gebruikt ongeveer een halve gigabyte geheugen.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Hiermee wordt de aanmelding van deze pc verwijderd. Verwijder die ook op je telefoon, onder Gekoppelde apparaten.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Berichten is niet gemaakt door WhatsApp. WhatsApp kan accounts beperken die worden gebruikt in apps die het niet zelf heeft gemaakt.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>Verbinden</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>Op een eigen tabblad</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Spraakbericht afspelen</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp-chats blijven op dit tabblad. Dit is de eigen pagina van WhatsApp en Berichten leest die niet, dus de chats kunnen niet in Alle of in zoekresultaten verschijnen.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Begrepen</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp wil de microfoon gebruiken.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp wil de camera gebruiken.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Toestaan</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Niet toestaan</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>Kan WhatsApp niet openen. Controleer je internetverbinding.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Opnieuw proberen</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Nieuw bericht</translation>
         </message>
     </context>
 </TS>

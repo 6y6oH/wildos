@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>アーカイブ</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>未読 %1 件</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1081,6 +1085,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>チャットが届きました。古い画像は、表示するときにスマートフォンから届きます。</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>WhatsApp の公式ページを「メッセージ」に合わせて表示します。スマートフォンでのサインインは一度だけです。</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>WhatsApp を実行したままにする</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>PC の起動時から、「メッセージ」を閉じていても新着メッセージが通知されます。メモリを約 0.5 GB 使用します。</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>この PC からサインイン情報を削除します。スマートフォンの [リンク済みデバイス] からも削除してください。</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>「メッセージ」は WhatsApp が提供するアプリではありません。WhatsApp は、自社製以外のアプリで使われているアカウントを制限することがあります。</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1196,6 +1220,10 @@
             <source>Connect</source>
             <translation>接続</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>専用のタブに表示</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1306,6 +1334,45 @@
         <message>
             <source>Play voice message</source>
             <translation>ボイスメッセージを再生</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp のチャットはこのタブにだけ表示されます。これは WhatsApp の公式ページで、「メッセージ」は内容を読み取らないため、「すべて」や検索には表示できません。</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp がマイクの使用を求めています。</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp がカメラの使用を求めています。</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>許可</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>許可しない</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsApp を開けませんでした。インターネット接続を確認してください。</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試行</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>新しいメッセージ</translation>
         </message>
     </context>
 </TS>

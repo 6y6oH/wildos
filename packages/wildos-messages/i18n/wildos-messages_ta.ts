@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>காப்பகப்படுத்து</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>படிக்காதவை: %1</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>உங்கள் உரையாடல்கள் இங்கே உள்ளன. பழைய படங்கள் நீங்கள் பார்க்கும்போது உங்கள் ஃபோனிலிருந்து வரும்.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>செய்திகள் பயன்பாட்டுக்கு ஏற்ப அமைக்கப்பட்ட WhatsApp இன் சொந்தப் பக்கம். உங்கள் ஃபோன் மூலம் ஒருமுறை மட்டும் உள்நுழைந்தால் போதும்.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>WhatsApp ஐ இயங்க விடு</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>கணினி தொடங்கியதிலிருந்து, செய்திகள் பயன்பாடு மூடப்பட்டிருந்தாலும் புதிய செய்திகள் தோன்றும். சுமார் அரை ஜிகாபைட் நினைவகத்தைப் பயன்படுத்தும்.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>இது இந்தக் கணினியிலிருந்து உள்நுழைவை நீக்கும். உங்கள் ஃபோனிலும் இணைக்கப்பட்ட சாதனங்கள் என்பதில் அதை அகற்றவும்.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>செய்திகள் பயன்பாடு WhatsApp உருவாக்கியது அல்ல. தான் உருவாக்காத பயன்பாடுகளில் பயன்படுத்தப்படும் கணக்குகளை WhatsApp கட்டுப்படுத்தக்கூடும்.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>இணை</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>அதன் சொந்தத் தாவலில்</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>குரல் செய்தியை இயக்கு</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp அரட்டைகள் இந்தத் தாவலிலேயே இருக்கும். இது WhatsApp இன் சொந்தப் பக்கம், செய்திகள் பயன்பாடு இதைப் படிப்பதில்லை. எனவே அவை அனைத்தும் என்பதிலோ தேடலிலோ தோன்றாது.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>புரிந்தது</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp மைக்ரோஃபோனைப் பயன்படுத்த விரும்புகிறது.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp கேமராவைப் பயன்படுத்த விரும்புகிறது.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>அனுமதி</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>அனுமதிக்காதே</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsApp ஐத் திறக்க முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>மீண்டும் முயல்</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>புதிய செய்தி</translation>
         </message>
     </context>
 </TS>

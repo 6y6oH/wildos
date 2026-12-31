@@ -261,6 +261,25 @@ QtObject {
             }
         }
     }
+    property Connections pageAsks: Connections {
+        target: WhatsApp
+        function onPopUpClicked() {
+            if (!app.open) {
+                app.openPanel("");
+            } else if (app.handed) {
+                window.show();
+                Shell.activate(window);
+            } else {
+                Shell.activate(panel);
+            }
+            view.openWeb();
+        }
+    }
+    property Binding stays: Binding {
+        target: Shell
+        property: "stay"
+        value: WhatsApp.keep
+    }
     // The one conversation with something new, if it is only one.
     function onlyUnread(): string {
         let found = "";

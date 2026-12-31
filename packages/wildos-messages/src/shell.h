@@ -19,6 +19,8 @@ class Shell : public QObject
     Q_PROPERTY(QString last READ last WRITE setLast NOTIFY lastChanged)
     // Something is on the screen. Hidden for a while, the app ends.
     Q_PROPERTY(bool shown READ shown WRITE setShown NOTIFY shownChanged)
+    // Something in it goes on while it is hidden, so it does not end.
+    Q_PROPERTY(bool stay READ stay WRITE setStay NOTIFY stayChanged)
 
 public:
     static Shell *create(QQmlEngine *, QJSEngine *);
@@ -28,6 +30,8 @@ public:
     void setLast(const QString &last);
     bool shown() const { return m_shown; }
     void setShown(bool shown);
+    bool stay() const { return m_stay; }
+    void setStay(bool stay);
 
     // Covers the work area above the windows. To be called before the
     // window is first shown.
@@ -47,6 +51,7 @@ public:
 Q_SIGNALS:
     void lastChanged();
     void shownChanged();
+    void stayChanged();
     // The app was started or its taskbar button clicked.
     void toggled();
     void conversationWanted(const QString &conversation);
@@ -55,6 +60,8 @@ private:
     // Not public, or QML makes one of its own instead of asking create().
     explicit Shell(QObject *parent);
     QString m_last;
+    void rest();
     bool m_shown = false;
+    bool m_stay = false;
     QTimer m_end;
 };

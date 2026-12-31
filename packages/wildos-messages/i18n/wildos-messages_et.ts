@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Arhiivi</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>%1 lugemata</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Su vestlused on siin. Vanemad pildid tulevad telefonist, kui neid vaatad.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>WhatsAppi enda leht, kohandatud rakendusele Sõnumid. Logid telefoniga sisse vaid ühe korra.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>Hoia WhatsApp töös</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Uued sõnumid ilmuvad ka siis, kui rakendus Sõnumid on suletud, alates arvuti käivitumisest. Kasutab umbes pool gigabaiti mälu.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>See kustutab sisselogimise sellest arvutist. Eemalda see ka telefonis jaotisest Lingitud seadmed.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Sõnumid ei ole WhatsAppi tehtud. WhatsApp võib piirata kontosid, mida kasutatakse rakendustes, mis pole tema tehtud.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>Ühenda</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>Omaette kaardil</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Esita häälsõnum</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsAppi vestlused jäävad sellele kaardile. See on WhatsAppi enda leht ja Sõnumid ei loe seda, seega ei saa vestlusi näidata jaotises Kõik ega otsingus.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Selge</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp soovib kasutada mikrofoni.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp soovib kasutada kaamerat.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Luba</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Ära luba</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsAppi ei saanud avada. Kontrolli oma internetiühendust.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Proovi uuesti</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Uus sõnum</translation>
         </message>
     </context>
 </TS>

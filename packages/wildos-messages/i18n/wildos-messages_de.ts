@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Archivieren</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>%1 ungelesen</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Ihre Chats sind da. Ältere Bilder kommen von Ihrem Telefon, wenn Sie sie ansehen.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>Die eigene Seite von WhatsApp, angepasst an Nachrichten. Sie melden sich einmal mit Ihrem Telefon an.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>WhatsApp weiterlaufen lassen</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Neue Nachrichten erscheinen ab dem Start des PCs, auch wenn die App Nachrichten geschlossen ist. Benötigt etwa ein halbes Gigabyte Arbeitsspeicher.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Dadurch wird die Anmeldung von diesem PC gelöscht. Entfernen Sie sie auch auf Ihrem Telefon unter „Verknüpfte Geräte“.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Nachrichten stammt nicht von WhatsApp. WhatsApp kann Konten einschränken, die in fremden Apps verwendet werden.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>Verbinden</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>In einem eigenen Tab</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Sprachnachricht abspielen</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>WhatsApp-Chats bleiben in diesem Tab. Dies ist die eigene Seite von WhatsApp, und die App Nachrichten liest sie nicht. Deshalb können die Chats weder unter „Alle“ noch in der Suche erscheinen.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Verstanden</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp möchte das Mikrofon verwenden.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp möchte die Kamera verwenden.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Zulassen</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Nicht zulassen</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsApp konnte nicht geöffnet werden. Prüfen Sie Ihre Internetverbindung.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Erneut versuchen</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Neue Nachricht</translation>
         </message>
     </context>
 </TS>
