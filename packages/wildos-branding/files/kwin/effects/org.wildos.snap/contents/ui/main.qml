@@ -713,8 +713,7 @@ KWin.SceneEffect {
 
     Timer {
         id: dwellTimer
-        // Long enough to cross the button on the way to Close without it.
-        interval: 200
+        interval: 450
         onTriggered: {
             const p = KWin.Workspace.cursorPos;
             if (effect.eligible(effect.hoverWindow) && effect.inside(p, effect.hoverButton, 0)) {

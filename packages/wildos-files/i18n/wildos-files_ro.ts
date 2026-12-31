@@ -2045,22 +2045,6 @@
             <source>Hide cloud drives</source>
             <translation>Ascundeți unitățile în cloud</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Deschide Fișiere la</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Acasă</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Acest computer</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Acest dosar (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

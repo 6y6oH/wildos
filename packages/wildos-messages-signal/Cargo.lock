@@ -4369,7 +4369,7 @@ checksum = "626c4bac6755d76ffc12cb01b2eac751db1996b9e0041de9aa02c8c211ddc82c"
 
 [[package]]
 name = "wildos-messages-signal"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "aes-gcm",
  "chrono",
@@ -4391,6 +4391,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2 0.11.0",
+ "sqlx",
  "tokio",
  "url",
  "uuid",

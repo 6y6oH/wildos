@@ -2041,22 +2041,6 @@
             <source>Hide cloud drives</source>
             <translation>隐藏云驱动器</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>“文件”打开位置</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>主页</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>这台电脑</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>此文件夹(%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

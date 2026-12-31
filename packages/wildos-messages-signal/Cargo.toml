@@ -1,6 +1,6 @@
 [package]
 name = "wildos-messages-signal"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2024"
 license = "AGPL-3.0-only"
 publish = false
@@ -36,6 +36,7 @@ flate2 = "1"
 hkdf = "0.13"
 sha2 = "0.11"
 uuid = "1"
+sqlx = { version = "0.9.0", default-features = false, features = ["sqlite", "runtime-tokio", "uuid"] }
 
 [build-dependencies]
 prost-build = "0.14"

@@ -2041,22 +2041,6 @@
             <source>Hide cloud drives</source>
             <translation>Ẩn ổ đĩa đám mây</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Mở Tệp tại</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Trang chủ</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Máy tính này</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Thư mục này (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

@@ -2041,22 +2041,6 @@
             <source>Hide cloud drives</source>
             <translation>Bulut sürücülerini gizle</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Dosyalar şurada açılsın</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Ana sayfa</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Bu bilgisayar</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Bu klasör (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

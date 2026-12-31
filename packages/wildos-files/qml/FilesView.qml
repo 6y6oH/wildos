@@ -44,6 +44,8 @@ Item {
     // backup drive answers.
     property int rewindMenuAt: -1
     property url rewindMenuUrl
+    // New windows and tabs open on Home, as File Explorer's do.
+    readonly property url home: "wildos:home"
 
     signal closeWindow()
 
@@ -148,7 +150,7 @@ Item {
     function newTab(url, activate) {
         const model = folderComponent.createObject(root);
         attachTab(model);
-        model.openUrl(url && url.toString().length > 0 ? url : Settings.startUrl());
+        model.openUrl(url && url.toString().length > 0 ? url : root.home);
         const list = tabs.slice();
         const at = tabs.length === 0 ? 0 : currentIndex + 1;
         list.splice(at, 0, model);
@@ -338,7 +340,7 @@ Item {
             first = Math.max(0, Math.min(urls.length - 1, Settings.savedTab()));
         }
         if (urls.length === 0) {
-            urls = [Settings.startUrl()];
+            urls = [home];
         }
         for (const url of urls) {
             newTab(url);
@@ -842,9 +844,7 @@ Item {
         entries.push({ separator: true });
         entries.push({ text: qsTr("Reopen closed tab"), icon: "restore", shortcut: "Ctrl+Shift+T", enabled: closedTabs.length > 0, run: () => root.reopenTab() });
         entries.push({ text: qsTr("Reopen tabs next time"), icon: "new-tab", checked: Settings.restoreTabs, run: () => Settings.restoreTabs = !Settings.restoreTabs });
-        // Folder Options' Open File Explorer to, Click items as follows and
-        // Privacy on Windows.
-        entries.push({ text: qsTr("Open Files on"), icon: "folder", submenu: startEntries(), submenuWidth: 280 });
+        // Folder Options' Click items as follows and Privacy on Windows.
         entries.push({ text: qsTr("Click items as follows"), icon: "pointer", submenu: clickEntries(), submenuWidth: Math.round(440 * Math.max(1, UI.Style.textScale)) });
         entries.push({ text: qsTr("Privacy"), icon: "shield", submenu: privacyEntries() });
         entries.push({ separator: true });
@@ -941,25 +941,6 @@ Item {
             entries.push({ text: qsTr("Connect"), icon: "cloud", run: () => PlacesModel.mount(udi) });
         }
         entries.push({ text: qsTr("Remove"), icon: "delete", run: () => { removeCloudDialog.udi = udi; removeCloudDialog.open(); } });
-    }
-
-    // Where new windows and tabs open. A folder is chosen by going to it.
-    function startEntries() {
-        const computer = "wildos:computer";
-        const chosen = Settings.startPlace.toString();
-        const entries = [
-            { text: qsTr("Home"), radio: true, checked: chosen.length === 0, run: () => Settings.setStartPlace("", "") },
-            { text: qsTr("This computer"), radio: true, checked: chosen === computer, run: () => Settings.setStartPlace(computer, "") }
-        ];
-        if (chosen.length > 0 && chosen !== computer) {
-            entries.push({ text: Settings.startPlaceName, radio: true, checked: true, run: () => {} });
-        }
-        if (folder.kind === "folder" && folder.url.toString() !== chosen) {
-            const url = folder.url;
-            const name = folder.title;
-            entries.push({ text: qsTr("This folder (%1)").arg(name), radio: true, checked: false, run: () => Settings.setStartPlace(url, name) });
-        }
-        return entries;
     }
 
     // The same choice as Settings > Mouse; the desktop and KDE apps follow
@@ -2092,7 +2073,7 @@ Item {
     // never fire while typing in the address bar or a name.
     Shortcut {
         sequences: ["Ctrl+T"]
-        onActivated: root.newTab()
+        onActivated: root.newTab(root.home)
     }
     Shortcut {
         sequences: ["Ctrl+W", "Ctrl+F4"]

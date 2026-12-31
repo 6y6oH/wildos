@@ -27,9 +27,6 @@ class Settings : public QObject
     Q_PROPERTY(QVariantMap columnWidths READ columnWidths WRITE setColumnWidths NOTIFY columnWidthsChanged)
     Q_PROPERTY(int sidebarWidth READ sidebarWidth WRITE setSidebarWidth NOTIFY sidebarWidthChanged)
     Q_PROPERTY(bool restoreTabs READ restoreTabs WRITE setRestoreTabs NOTIFY restoreTabsChanged)
-    // Where new windows and tabs open: Home, This computer or a folder.
-    Q_PROPERTY(QUrl startPlace READ startPlace NOTIFY startPlaceChanged)
-    Q_PROPERTY(QString startPlaceName READ startPlaceName NOTIFY startPlaceChanged)
     Q_PROPERTY(bool itemCheckBoxes READ itemCheckBoxes WRITE setItemCheckBoxes NOTIFY itemCheckBoxesChanged)
     // The Cloud drives row and section, offered until one is added.
     Q_PROPERTY(bool hideCloudDrives READ hideCloudDrives WRITE setHideCloudDrives NOTIFY hideCloudDrivesChanged)
@@ -75,13 +72,6 @@ public:
     // had when it closed.
     bool restoreTabs() const { return m_restoreTabs; }
     void setRestoreTabs(bool on);
-    // An empty address is Home. The name is the folder's as Files titled it.
-    QUrl startPlace() const { return m_startPlace; }
-    QString startPlaceName() const { return m_startPlaceName; }
-    Q_INVOKABLE void setStartPlace(const QUrl &url, const QString &name);
-    // Where to open now: Home when the chosen folder has gone, such as one
-    // on a drive that isn't plugged in.
-    Q_INVOKABLE QUrl startUrl() const;
     // Show > Item check boxes: a box on each item to tick it, as on Windows.
     bool itemCheckBoxes() const { return m_itemCheckBoxes; }
     void setItemCheckBoxes(bool on);
@@ -152,7 +142,7 @@ public:
     Q_INVOKABLE bool windowMaximised() const;
     Q_INVOKABLE void setWindowMaximised(bool on);
     // The tabs to reopen. Given out once, to the first window opened
-    // without a folder of its own; later windows open at startUrl().
+    // without a folder of its own; later windows start at Home.
     Q_INVOKABLE QList<QUrl> takeSavedTabs();
     Q_INVOKABLE int savedTab() const;
     Q_INVOKABLE void saveTabs(const QList<QUrl> &urls, int current);
@@ -169,7 +159,6 @@ Q_SIGNALS:
     void columnWidthsChanged();
     void sidebarWidthChanged();
     void restoreTabsChanged();
-    void startPlaceChanged();
     void itemCheckBoxesChanged();
     void hideCloudDrivesChanged();
     void clickModeChanged();
@@ -194,8 +183,6 @@ private:
     QVariantMap m_columnWidths;
     int m_sidebarWidth = 196;
     bool m_restoreTabs = false;
-    QUrl m_startPlace;
-    QString m_startPlaceName;
     bool m_itemCheckBoxes = false;
     bool m_hideCloudDrives = false;
     bool m_singleClick = false;

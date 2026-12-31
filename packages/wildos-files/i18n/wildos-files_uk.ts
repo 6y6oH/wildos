@@ -2045,22 +2045,6 @@
             <source>Hide cloud drives</source>
             <translation>Сховати хмарні диски</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Відкривати «Файли» в розділі</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Домашня папка</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Цей комп'ютер</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Ця папка (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

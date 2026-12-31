@@ -2041,22 +2041,6 @@
             <source>Hide cloud drives</source>
             <translation>Sembunyikan drive cloud</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Buka Berkas di</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Beranda</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Komputer ini</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Folder ini (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

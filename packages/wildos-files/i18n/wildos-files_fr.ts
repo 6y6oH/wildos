@@ -2043,22 +2043,6 @@
             <source>Hide cloud drives</source>
             <translation>Masquer les lecteurs cloud</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Ouvrir Fichiers sur</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Dossier personnel</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Ce PC</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Ce dossier (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

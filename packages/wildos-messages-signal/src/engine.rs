@@ -86,6 +86,12 @@ struct Account {
     writing: RefCell<HashMap<String, HashMap<AccountId, std::time::Instant>>>,
     // Those Signal has no picture of.
     faceless: RefCell<HashSet<String>>,
+    // When Signal was last asked whether a picture is still the same, and how
+    // often one has changed since, which Messages is told in the picture's name.
+    asked_for_face: RefCell<HashMap<String, i64>>,
+    new_faces: RefCell<HashMap<String, u32>>,
+    one_face: tokio::sync::Mutex<()>,
+    cached: sqlx::SqlitePool,
     // How far the phone's history is, as Messages is told.
     history: RefCell<Value>,
     bringing: Cell<bool>,
@@ -114,6 +120,32 @@ enum Stop {
     /// The phone said no, or Signal did.
     Refused,
     Failed(&'static str),
+}
+
+/// How long a picture is taken to be the same, and how soon Signal is asked
+/// again when it could not be, in milliseconds.
+const FACE_IS_NEW: i64 = 24 * 60 * 60 * 1000;
+const FACE_RETRY: i64 = 10 * 60 * 1000;
+
+fn face_is_due(asked: Option<i64>, now: i64) -> bool {
+    asked.is_none_or(|then| now - then >= FACE_IS_NEW)
+}
+
+/// presage's own database again, for the one thing it can't be asked to do.
+async fn cached(database: &str, key: &str) -> Result<sqlx::SqlitePool, sqlx::Error> {
+    let options = database.parse::<sqlx::sqlite::SqliteConnectOptions>()?.pragma("key", format!("'{}'", key.replace('\'', "''"))).foreign_keys(true);
+    Ok(sqlx::sqlite::SqlitePoolOptions::new().max_connections(1).connect_lazy_with(options))
+}
+
+async fn forget_person(cached: &sqlx::SqlitePool, who: uuid::Uuid) -> Result<(), sqlx::Error> {
+    let mut both = cached.begin_with("BEGIN IMMEDIATE").await?;
+    sqlx::query("DELETE FROM profiles WHERE uuid = ?").bind(who).execute(&mut *both).await?;
+    sqlx::query("DELETE FROM profile_avatars WHERE uuid = ?").bind(who).execute(&mut *both).await?;
+    both.commit().await
+}
+
+async fn forget_group(cached: &sqlx::SqlitePool, key: &[u8]) -> Result<(), sqlx::Error> {
+    sqlx::query("DELETE FROM group_avatars WHERE group_master_key = ?").bind(key).execute(cached).await.map(|_| ())
 }
 
 fn now() -> i64 {
@@ -260,7 +292,7 @@ impl SignalClient<S> for Client {
 }
 
 impl Account {
-    fn new(store: S, files: PathBuf, shelf: Shelf, state: Value) -> Self {
+    fn new(store: S, cached: sqlx::SqlitePool, files: PathBuf, shelf: Shelf, state: Value) -> Self {
         Self {
             store,
             files,
@@ -278,6 +310,10 @@ impl Account {
             expiry: Notify::new(),
             writing: RefCell::default(),
             faceless: RefCell::default(),
+            asked_for_face: RefCell::default(),
+            new_faces: RefCell::default(),
+            one_face: tokio::sync::Mutex::default(),
+            cached,
             history: RefCell::new(json!({})),
             bringing: Cell::new(false),
             read_meanwhile: RefCell::default(),
@@ -372,18 +408,37 @@ impl Account {
         who
     }
 
+    fn face_path(&self, id: &str) -> PathBuf {
+        self.files.join(format!("face-{}", id.replace(':', "-"))).join("face")
+    }
+
+    fn keep_face(&self, id: &str, bytes: &[u8]) -> Option<PathBuf> {
+        let path = self.face_path(id);
+        self.make_room(bytes.len() as u64);
+        std::fs::create_dir_all(path.parent()?).ok()?;
+        std::fs::write(&path, bytes).ok()?;
+        Some(path)
+    }
+
+    fn face_of(&self, id: &str) -> Option<Thread> {
+        self.threads.borrow().get(id).cloned().or_else(|| {
+            let ThreadId::Contact(who) = shown::thread_of(id)? else { return None };
+            self.contacts.borrow().iter().find(|c| c.id.account_id == who).cloned().map(Thread::Contact)
+        })
+    }
+
     /// The picture of a person or a group, in the same folder as other files.
-    async fn face(&self, id: &str) -> Option<String> {
-        let folder = self.files.join(format!("face-{}", id.replace(':', "-")));
-        let path = folder.join("face");
+    async fn face(self: &Rc<Self>, id: &str) -> Option<String> {
+        if face_is_due(self.asked_for_face.borrow().get(id).copied(), now()) {
+            self.asked_for_face.borrow_mut().insert(id.to_owned(), now());
+            tokio::task::spawn_local(self.clone().look_again(id.to_owned()));
+        }
+        let path = self.face_path(id);
         if !path.exists() {
             if self.faceless.borrow().contains(id) {
                 return None;
             }
-            let thread = self.threads.borrow().get(id).cloned().or_else(|| {
-                let ThreadId::Contact(who) = shown::thread_of(id)? else { return None };
-                self.contacts.borrow().iter().find(|c| c.id.account_id == who).cloned().map(Thread::Contact)
-            })?;
+            let thread = self.face_of(id)?;
             let bytes = match self.handle()?.thread_avatar(&thread).await {
                 Ok(Some(bytes)) if !bytes.is_empty() => bytes,
                 Ok(_) => {
@@ -401,11 +456,94 @@ impl Account {
                     return None;
                 }
             };
-            self.make_room(bytes.len() as u64);
-            std::fs::create_dir_all(&folder).ok()?;
-            std::fs::write(&path, bytes).ok()?;
+            self.keep_face(id, &bytes)?;
         }
         Some(path.to_string_lossy().into_owned())
+    }
+
+    /// Asks Signal whether a picture is still the same. presage keeps the
+    /// first one it gets for good and has no way to let go of one, so it is
+    /// taken out of its database here, and put back when Signal can't be
+    /// asked just then.
+    async fn look_again(self: Rc<Self>, id: String) {
+        use presage::store::ContentsStore;
+        // One after another, and after the picture there is now was shown.
+        let _one = self.one_face.lock().await;
+        tokio::time::sleep(Duration::from_secs(2)).await;
+        let (Some(thread), Some(handle)) = (self.face_of(&id), self.handle()) else {
+            self.asked_for_face.borrow_mut().insert(id, now() - FACE_IS_NEW + FACE_RETRY);
+            return;
+        };
+        let mut store = self.store.presage_store();
+        let (before, answer) = match &thread {
+            Thread::Contact(c) => {
+                let (who, Some(key)) = (c.id.account_id.0.raw_uuid(), c.secrets.profile_key) else { return };
+                let profile = store.profile(who, key).await.ok().flatten();
+                let picture = store.profile_avatar(who, key).await.ok().flatten();
+                if let Err(e) = forget_person(&self.cached, who).await {
+                    log::warn!("a kept picture stays: {e}");
+                    return;
+                }
+                let answer = handle.thread_avatar(&thread).await;
+                if answer.is_err() {
+                    if let Some(profile) = profile {
+                        let _ = store.save_profile(who, key, profile).await;
+                    }
+                    if let Some(picture) = &picture {
+                        let _ = store.save_profile_avatar(who, key, picture).await;
+                    }
+                }
+                (picture, answer)
+            }
+            Thread::Group(g) => {
+                let key = g.secrets.master_key;
+                let picture = store.group_avatar(key).await.ok().flatten();
+                if let Err(e) = forget_group(&self.cached, &key).await {
+                    log::warn!("a kept picture stays: {e}");
+                    return;
+                }
+                let answer = handle.thread_avatar(&thread).await;
+                if let (true, Some(picture)) = (answer.is_err(), &picture) {
+                    let _ = store.save_group_avatar(key, picture).await;
+                }
+                (picture, answer)
+            }
+        };
+        match answer {
+            Ok(after) => {
+                let after = after.filter(|a| !a.is_empty());
+                if after == before.filter(|b| !b.is_empty()) {
+                    return;
+                }
+                match after {
+                    Some(bytes) => {
+                        if self.keep_face(&id, &bytes).is_none() {
+                            return;
+                        }
+                        self.faceless.borrow_mut().remove(&id);
+                    }
+                    None => {
+                        let _ = std::fs::remove_file(self.face_path(&id));
+                        self.faceless.borrow_mut().insert(id.clone());
+                    }
+                }
+                *self.new_faces.borrow_mut().entry(id.clone()).or_default() += 1;
+                self.touch(&id);
+            }
+            Err(e) => {
+                log::warn!("a picture was not looked at again: {}", source_of(&e));
+                self.asked_for_face.borrow_mut().insert(id, now() - FACE_IS_NEW + FACE_RETRY);
+            }
+        }
+    }
+
+    /// What Messages asks for a picture by. It keeps a picture under its
+    /// name, so a new one needs another.
+    fn face_name(&self, id: &str) -> String {
+        match self.new_faces.borrow().get(id) {
+            Some(n) => format!("face:{id}?{n}"),
+            None => format!("face:{id}"),
+        }
     }
 
     async fn find(&self, id: &str, message: &str) -> Option<RichMessage> {
@@ -549,7 +687,7 @@ impl Account {
             "muted": chat.muted,
             "archived": chat.archived,
             "locked": locked,
-            "photo": if own_chat || self.faceless.borrow().contains(id) { String::new() } else { format!("face:{id}") },
+            "photo": if own_chat || self.faceless.borrow().contains(id) { String::new() } else { self.face_name(id) },
             "typing": self.writing_in(id),
             "time": last["time"].as_i64().unwrap_or(0),
             "last": if last.is_null() { json!({}) } else { last },
@@ -961,9 +1099,9 @@ impl Account {
         }
     }
 
-    async fn file(&self, id: &str, message: &str, part: &str) -> Option<String> {
+    async fn file(self: &Rc<Self>, id: &str, message: &str, part: &str) -> Option<String> {
         if let Some(who) = part.strip_prefix("face:") {
-            return self.face(who).await;
+            return self.face(who.split('?').next().unwrap_or(who)).await;
         }
         let wanted = shown::message_of(message)?;
         if let Some(n) = part.strip_prefix("unsent-") {
@@ -1674,9 +1812,18 @@ pub async fn run(mut requests: mpsc::UnboundedReceiver<Value>) {
             return;
         }
     };
+    let cached = match cached(&database, key).await {
+        Ok(cached) => cached,
+        Err(e) => {
+            log::error!("the database's name is not one: {e}");
+            say(&json!({"type": "state", "state": "broken", "online": true}));
+            while requests.recv().await.is_some() {}
+            return;
+        }
+    };
     let files = files_folder();
     let _ = std::fs::remove_dir_all(&files);
-    let account = Rc::new(Account::new(store.clone(), files.clone(), Shelf::open(&folder, key), starting));
+    let account = Rc::new(Account::new(store.clone(), cached, files.clone(), Shelf::open(&folder, key), starting));
     tokio::task::spawn_local(account.clone().tell_changes());
     tokio::task::spawn_local(account.clone().expire());
 
@@ -1708,6 +1855,7 @@ pub async fn run(mut requests: mpsc::UnboundedReceiver<Value>) {
         () = receiving => {}
         () = asking => {}
     }
+    account.cached.close().await;
     // Messages has gone, and with it who the open files were for.
     let handle = account.handle();
     if let Some(handle) = handle {
@@ -1771,7 +1919,8 @@ mod tests {
             let folder = std::env::temp_dir().join(format!("wildos-signal-{name}-{}", std::process::id()));
             std::fs::create_dir_all(&folder).unwrap();
             let store = DirectPresageWrapperStore::new(folder.join("signal.db").to_str().unwrap(), Some(&KEY.to_owned())).await.unwrap();
-            let account = Account::new(store, folder.join("files"), Shelf::open(&folder, KEY), json!({"state": "ready"}));
+            let cached = cached(folder.join("signal.db").to_str().unwrap(), KEY).await.unwrap();
+            let account = Account::new(store, cached, folder.join("files"), Shelf::open(&folder, KEY), json!({"state": "ready"}));
             account.own.set(Some(AccountId(who(OWN))));
             Self { account: Rc::new(account), folder }
         }
@@ -1813,6 +1962,55 @@ mod tests {
     }
 
     // The phone's list of contacts comes after the history, without keys.
+    #[test]
+    fn a_picture_is_looked_at_again_after_a_day() {
+        assert!(face_is_due(None, 5));
+        assert!(!face_is_due(Some(0), FACE_IS_NEW - 1));
+        assert!(face_is_due(Some(0), FACE_IS_NEW));
+        assert!(!face_is_due(Some(-FACE_IS_NEW + FACE_RETRY), FACE_RETRY - 1));
+        assert!(face_is_due(Some(-FACE_IS_NEW + FACE_RETRY), FACE_RETRY));
+    }
+
+    // Only the one person's picture and profile go, and both can go back.
+    #[test]
+    fn a_kept_picture_can_be_let_go() {
+        use presage::store::ContentsStore;
+        run(async {
+            let b = Bench::new("face").await;
+            let mut store = b.account.store.presage_store();
+            let (ana, ben): (uuid::Uuid, _) = (ANA.parse().unwrap(), uuid::Uuid::from_u128(77));
+            let key = ProfileKey::create([7; 32]);
+            let profile = || libsignal_service::Profile { avatar: Some("profiles/one".into()), ..Default::default() };
+            for one in [ana, ben] {
+                store.save_profile(one, key, profile()).await.unwrap();
+                store.save_profile_avatar(one, key, &vec![1, 2, 3]).await.unwrap();
+            }
+            forget_person(&b.account.cached, ana).await.unwrap();
+            assert!(store.profile(ana, key).await.unwrap().is_none());
+            assert!(store.profile_avatar(ana, key).await.unwrap().is_none());
+            assert!(store.profile_key(&ServiceId::Aci(ana.into())).await.unwrap().is_some());
+            assert_eq!(store.profile_avatar(ben, key).await.unwrap(), Some(vec![1, 2, 3]));
+            store.save_profile(ana, key, profile()).await.unwrap();
+            store.save_profile_avatar(ana, key, &vec![4]).await.unwrap();
+            assert_eq!(store.profile_avatar(ana, key).await.unwrap(), Some(vec![4]));
+            forget_group(&b.account.cached, &[9; 32]).await.unwrap();
+        });
+    }
+
+    #[test]
+    fn a_new_picture_has_a_new_name() {
+        run(async {
+            let b = Bench::new("face-name").await;
+            let a = &b.account;
+            assert_eq!(a.face_name(&chat()), format!("face:{}", chat()));
+            a.new_faces.borrow_mut().insert(chat(), 2);
+            assert_eq!(a.face_name(&chat()), format!("face:{}?2", chat()));
+            a.asked_for_face.borrow_mut().insert(chat(), now());
+            let kept = a.keep_face(&chat(), b"picture").unwrap();
+            assert_eq!(a.file(&chat(), "", &a.face_name(&chat())).await.as_deref(), kept.to_str());
+        });
+    }
+
     #[test]
     fn keys_outlast_the_list_of_contacts() {
         run(async {
@@ -1870,7 +2068,7 @@ mod tests {
             assert_eq!(b.chat().await["unread"], 1, "marked as unread by hand");
 
             // A new program finds the same without being told.
-            let again = Account::new(b.account.store.clone(), b.folder.join("files"), Shelf::open(&b.folder, KEY), json!({}));
+            let again = Account::new(b.account.store.clone(), b.account.cached.clone(), b.folder.join("files"), Shelf::open(&b.folder, KEY), json!({}));
             again.own.set(b.account.own.get());
             assert_eq!(again.describe(&chat(), false).await.unwrap()["last"]["text"], "m4");
         });

@@ -2045,22 +2045,6 @@
             <source>Hide cloud drives</source>
             <translation>Skryť cloudové jednotky</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Otvárať Súbory na</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Domov</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Tento počítač</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Tento priečinok (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

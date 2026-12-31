@@ -2043,22 +2043,6 @@
             <source>Hide cloud drives</source>
             <translation>Απόκρυψη μονάδων cloud</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Άνοιγμα των Αρχείων σε</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Αρχικός φάκελος</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Αυτός ο υπολογιστής</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Αυτός ο φάκελος (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

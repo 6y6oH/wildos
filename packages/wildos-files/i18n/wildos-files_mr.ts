@@ -2043,22 +2043,6 @@
             <source>Hide cloud drives</source>
             <translation>क्लाउड ड्राइव्ह लपवा</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>फायली येथे उघडा</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>होम</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>हा संगणक</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>हे फोल्डर (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

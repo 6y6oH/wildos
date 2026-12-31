@@ -2043,22 +2043,6 @@
             <source>Hide cloud drives</source>
             <translation>Itago ang mga cloud drive</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Buksan ang Files sa</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Home</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>Itong computer</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>Folder na ito (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>

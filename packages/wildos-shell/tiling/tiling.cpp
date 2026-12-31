@@ -5,7 +5,6 @@
 */
 
 #include "tiling.h"
-#include "sharededges.h"
 #include "tilingbus.h"
 
 #include <core/output.h>
@@ -157,12 +156,6 @@ Tiling::Tiling()
     if (KWin::effects) {
         connect(KWin::effects, SIGNAL(effectsChanged()), this, SLOT(scheduleSync()));
     }
-
-    // Snapped windows are the other half of this: where nothing arranges
-    // them, they still share the edges between them.
-    m_sharedEdges = std::make_unique<SharedEdges>([this](KWin::Window *window) {
-        return takesPart(window);
-    });
 
     m_bus = std::make_unique<TilingBus>(this);
     QDBusConnection::sessionBus().registerObject(busPath, m_bus.get(),

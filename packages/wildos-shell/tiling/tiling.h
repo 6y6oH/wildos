@@ -32,7 +32,6 @@ class Window;
 namespace WildOS
 {
 
-class SharedEdges;
 class TilingBus;
 
 // Arrange windows automatically (Settings > Multitasking): each desktop on
@@ -171,7 +170,6 @@ private:
     QString m_lastActive;
     QTimer m_syncTimer;
     std::unique_ptr<TilingBus> m_bus;
-    std::unique_ptr<SharedEdges> m_sharedEdges;
     std::vector<std::unique_ptr<QAction>> m_actions;
 };
 

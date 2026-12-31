@@ -2043,22 +2043,6 @@
             <source>Hide cloud drives</source>
             <translation>Peida pilvedraivid</translation>
         </message>
-        <message>
-            <source>Open Files on</source>
-            <translation>Failid avaneb kohas</translation>
-        </message>
-        <message>
-            <source>Home</source>
-            <translation>Kodu</translation>
-        </message>
-        <message>
-            <source>This computer</source>
-            <translation>See arvuti</translation>
-        </message>
-        <message>
-            <source>This folder (%1)</source>
-            <translation>See kaust (%1)</translation>
-        </message>
     </context>
     <context>
         <name>FolderLook</name>
