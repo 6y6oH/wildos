@@ -56,6 +56,7 @@ Q_SIGNALS:
 
 private:
     void cannot(const QString &message);
+    void start();
     bool runProgram();
     bool runScript();
 

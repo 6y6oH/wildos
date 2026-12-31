@@ -69,7 +69,7 @@ Window {
             maximumHeight = wantedHeight;
         }
     }
-    visible: true
+    visible: !FileCheck.matched
     color: preview ? UI.Style.lakeNavy : "transparent"
     flags: Qt.Window | Qt.FramelessWindowHint
     title: Bridge.state === "done" ? qsTr("%1 is ready").arg(Bridge.appName) : qsTr("Install %1").arg(Bridge.appName)

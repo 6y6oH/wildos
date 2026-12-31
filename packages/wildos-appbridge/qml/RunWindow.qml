@@ -47,7 +47,7 @@ Window {
             maximumHeight = wantedHeight;
         }
     }
-    visible: true
+    visible: !FileCheck.matched
     color: preview ? UI.Style.lakeNavy : "transparent"
     flags: Qt.Window | Qt.FramelessWindowHint
     title: heading.text
@@ -61,6 +61,14 @@ Window {
     Component.onCompleted: {
         holdSize();
         updateRegion();
+    }
+
+    // Opening a match anyway has already answered this window's question.
+    Connections {
+        target: FileCheck
+        function onOverridden() {
+            RunFile.run();
+        }
     }
 
     Shortcut {
@@ -193,9 +201,9 @@ Window {
             UI.Label {
                 Layout.fillWidth: true
                 visible: root.asking
-                text: (RunFile.kind === "installer" ? qsTr("This is a Linux installer that didn't come from the Store, and nothing has checked it.")
-                        : RunFile.kind === "script" ? qsTr("This is a script that didn't come from the Store, and nothing has checked it.")
-                        : qsTr("This is a Linux program that didn't come from the Store, and nothing has checked it."))
+                text: (RunFile.kind === "installer" ? qsTr("This is a Linux installer that didn't come from the Store.")
+                        : RunFile.kind === "script" ? qsTr("This is a script that didn't come from the Store.")
+                        : qsTr("This is a Linux program that didn't come from the Store."))
                     + " " + qsTr("Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.")
                 size: 14
                 lineHeight: 14 * 1.55 * UI.Style.textScale

@@ -32,6 +32,11 @@ QtObject {
         return qsTr("%1 %2 %3").arg(days[date.getDay()]).arg(date.getDate()).arg(months[date.getMonth()]);
     }
 
+    // "21 October 2026"
+    function fullDate(date) {
+        return qsTr("%1 %2 %3").arg(date.getDate()).arg(months[date.getMonth()]).arg(date.getFullYear());
+    }
+
     function shortDate(date) {
         return pad(date.getDate()) + "/" + pad(date.getMonth() + 1) + "/" + date.getFullYear();
     }

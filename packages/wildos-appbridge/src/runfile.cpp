@@ -1,6 +1,7 @@
 #include "runfile.h"
 #include "appimage.h"
 #include "bridge.h"
+#include "filecheck.h"
 
 #include <KApplicationTrader>
 #include <KIO/ApplicationLauncherJob>
@@ -113,6 +114,13 @@ void RunFile::run()
     if (m_state != QLatin1String("ask")) {
         return;
     }
+    FileCheck::instance()->whenClear([this] {
+        start();
+    });
+}
+
+void RunFile::start()
+{
     // The person has said yes, so their own copy is marked as a program,
     // as a Windows file is unblocked once it has been allowed to run.
     // Someone else's file is left as it is.

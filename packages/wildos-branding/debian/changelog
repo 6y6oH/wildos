@@ -1,3 +1,10 @@
+wildos-branding (0.1.368) trixie; urgency=medium
+
+  * The security panel on the taskbar has a row for Malware check: whether
+    it is on, matches today, and a warning when its rules don't load.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 23:46:48 +0000
+
 wildos-branding (0.1.367) trixie; urgency=medium
 
   * Play works again in Quick Settings, the lock screen, the media pop-up

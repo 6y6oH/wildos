@@ -119,6 +119,19 @@ PlasmoidItem {
             row("apps", "box", qsTr("App protection"), qsTr("Apps are limited in what they can reach"), "ok", "", "privacy");
         }
 
+        // Off is a choice made in Settings, so it is never a warning. Rules
+        // that don't load are: the check is on and finds nothing.
+        if (s.malware === "broken") {
+            row("malware", "document", qsTr("Malware check"), qsTr("The rules did not load"), "warn", qsTr("Check updates"), "updates");
+        } else if (s.malware === "off") {
+            row("malware", "document", qsTr("Malware check"), qsTr("Off"), "quiet", "", "settings:malwarecheck");
+        } else if (s.malware === "on") {
+            const matches = number(s.malware_today);
+            row("malware", "document", qsTr("Malware check"),
+                matches > 0 ? plural(matches, qsTr("1 match today"), qsTr("%1 matches today")) : qsTr("Programs from outside the Store are checked"),
+                matches > 0 ? "quiet" : "ok", "", "settings:malwarecheck");
+        }
+
         if (s.devices === "off") {
             row("devices", "plug", qsTr("Device protection"), qsTr("New USB devices aren't checked"), "warn", qsTr("Learn how"), "help:usb-protection");
         } else if (pending > 0) {
@@ -444,8 +457,8 @@ PlasmoidItem {
             openPrivacy();
         } else if (what === "updates") {
             openUpdates();
-        } else if (what === "settings:firewall") {
-            openSettings("firewall");
+        } else if (what.indexOf("settings:") === 0) {
+            openSettings(what.slice(9));
         } else if (what.indexOf("ignore:") === 0 || what.indexOf("unignore:") === 0) {
             const at = what.indexOf(":");
             const key = what.slice(at + 1);

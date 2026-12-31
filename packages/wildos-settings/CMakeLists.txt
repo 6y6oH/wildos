@@ -131,6 +131,7 @@ qt_add_qml_module(wildos-settings
         src/firewall.cpp src/firewall.h
         src/appsonline.cpp src/appsonline.h
         src/advanced.cpp src/advanced.h
+        src/filecheck.cpp src/filecheck.h
         src/history.cpp src/history.h
         src/devices.cpp src/devices.h
         src/accesscore.cpp src/accesscore.h

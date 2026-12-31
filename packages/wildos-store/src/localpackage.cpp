@@ -1221,6 +1221,37 @@ void LocalPackage::install()
     m_phase = QStringLiteral("prepare");
     m_state = QStringLiteral("working");
     Q_EMIT changed();
+    // App Bridge compares it with known malware and asks only about a match.
+    const QString checker = m_info->kind == QLatin1String("deb") ? QStandardPaths::findExecutable(QStringLiteral("wildos-appbridge")) : QString();
+    if (checker.isEmpty()) {
+        installNow();
+        return;
+    }
+    auto *check = new QProcess(this);
+    connect(check, &QProcess::finished, this, [this, check, generation = m_generation](int code) {
+        check->deleteLater();
+        if (generation != m_generation || m_state != QLatin1String("working")) {
+            return;
+        }
+        if (code != 10) {
+            installNow();
+            return;
+        }
+        // Decided against, and perhaps in the trash by now.
+        m_phase.clear();
+        read();
+    });
+    connect(check, &QProcess::errorOccurred, this, [this, check](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            check->deleteLater();
+            installNow();
+        }
+    });
+    check->start(checker, {QStringLiteral("--check"), m_path});
+}
+
+void LocalPackage::installNow()
+{
     if (isValveSteam()) {
         installSteam();
     } else if (m_info->kind == QLatin1String("deb")) {

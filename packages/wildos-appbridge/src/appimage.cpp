@@ -1,5 +1,6 @@
 #include "appimage.h"
 #include "bridge.h"
+#include "filecheck.h"
 
 #include <KConfigGroup>
 #include <KDesktopFile>
@@ -749,6 +750,13 @@ void AppImageSetup::install()
     m_progress = 0;
     Q_EMIT progressChanged();
     setState(QStringLiteral("installing"));
+    FileCheck::instance()->whenClear([this] {
+        copyIn();
+    });
+}
+
+void AppImageSetup::copyIn()
+{
     const AppImageInfo info = m_info;
     QThread *thread = QThread::create([this, info] {
         QString placed;
@@ -774,6 +782,13 @@ void AppImageSetup::install()
 }
 
 void AppImageSetup::runOnce()
+{
+    FileCheck::instance()->whenClear([this] {
+        runNow();
+    });
+}
+
+void AppImageSetup::runNow()
 {
     const QByteArray encoded = QFile::encodeName(m_path);
     if (::access(encoded.constData(), X_OK) != 0 && QFileInfo(m_path).ownerId() == ::getuid()) {

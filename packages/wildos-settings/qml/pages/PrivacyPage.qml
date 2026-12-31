@@ -154,6 +154,21 @@ PageScroll {
             }
         }
 
+        UI.Card {
+            Layout.fillWidth: true
+            visible: FileCheckSetting.available
+
+            UI.SettingRow {
+                width: parent.width
+                iconName: "document"
+                title: qsTr("Malware check")
+                description: qsTr("Compares programs from outside the Store with known malware")
+                status: FileCheckSetting.on ? qsTr("On") : qsTr("Off")
+                chevron: true
+                onClicked: Navigator.open("malwarecheck")
+            }
+        }
+
         // Screen lock's page sits under Privacy and security, so this page
         // links to it too, not only Lock screen and Sign-in options.
         UI.Card {

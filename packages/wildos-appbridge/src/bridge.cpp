@@ -1,4 +1,5 @@
 #include "bridge.h"
+#include "filecheck.h"
 
 #include <KWindowEffects>
 #include <KWindowSystem>
@@ -221,6 +222,14 @@ QString Bridge::installInWindowsMode()
         return {};
     }
     m_handingOver = true;
+    FileCheck::instance()->whenClear([this] {
+        handOver();
+    });
+    return {};
+}
+
+void Bridge::handOver()
+{
     // The agent copies the installer into the shared Downloads folder if
     // Windows can't already see it, and runs it there. It answers once the
     // installer is starting, which from a saved or stopped Windows takes a
@@ -243,7 +252,6 @@ QString Bridge::installInWindowsMode()
         }
         Q_EMIT windowsModeAnswered(reply.value());
     });
-    return {};
 }
 
 QString Bridge::fileName() const

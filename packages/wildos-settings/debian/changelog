@@ -1,3 +1,10 @@
+wildos-settings (0.1.385) trixie; urgency=medium
+
+  * Privacy and security has a Malware check page: the switch, a check of any
+    file, the files allowed despite a warning and recent matches.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 23:46:48 +0000
+
 wildos-settings (0.1.384) trixie; urgency=medium
 
   * The charge limit also works on Dell laptops that keep it in the BIOS

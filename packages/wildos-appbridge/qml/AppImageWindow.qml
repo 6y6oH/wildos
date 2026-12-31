@@ -50,7 +50,7 @@ Window {
             maximumHeight = wantedHeight;
         }
     }
-    visible: true
+    visible: !FileCheck.matched
     color: preview ? UI.Style.lakeNavy : "transparent"
     flags: Qt.Window | Qt.FramelessWindowHint
     title: heading.text

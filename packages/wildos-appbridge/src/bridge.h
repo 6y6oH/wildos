@@ -128,6 +128,7 @@ Q_SIGNALS:
 private:
     void setState(const QString &state, const QString &message = {});
     void setProgress(int percent, const QString &text);
+    void handOver();
     void readDecision();
     void readCatalogue();
     void checkSignature(bool revocation = true);

@@ -1,3 +1,10 @@
+wildos-store (0.1.87) trixie; urgency=medium
+
+  * A .deb file is compared with known malware before it installs, and only
+    a match asks anything.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 30 Dec 2026 23:30:00 +0000
+
 wildos-store (0.1.86) trixie; urgency=medium
 
   * Screenshots start loading as soon as an app's page opens, instead of

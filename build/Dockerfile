@@ -5,6 +5,7 @@ RUN apt-get update \
         apt-utils \
         build-essential \
         cmake \
+        yara \
         extra-cmake-modules \
         qt6-base-dev \
         qt6-declarative-dev \

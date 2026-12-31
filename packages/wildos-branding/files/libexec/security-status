@@ -26,6 +26,12 @@
 #   apps=on|off              Apps are confined by AppArmor.
 #   devices=on|off           USBGuard holds back new USB devices until allowed.
 #   devices_blocked=N        USB devices plugged in and currently blocked.
+#   malware=on|off|broken    Programs from outside the Store are compared with
+#                            known malware as they open. "broken" when it is
+#                            on but its rules don't load. Printed only where
+#                            wildos-filecheck is installed.
+#   malware_today=N          Matches since midnight, until Recent matches is
+#                            cleared in Settings.
 #   secureboot=on|off|unsupported
 #                            "unsupported" on BIOS machines and UEFI firmware
 #                            without Secure Boot, where it cannot be turned on.
@@ -206,6 +212,29 @@ for dev in /sys/bus/usb/devices/*; do
     [ "$(cat "$dev/authorized" 2>/dev/null)" = "0" ] && blocked=$((blocked + 1))
 done
 echo "devices_blocked=$blocked"
+
+# Loading the rules takes a moment, so the answer is kept until they change.
+if command -v wildos-filecheck >/dev/null 2>&1; then
+    if [ -e "${XDG_CONFIG_HOME:-$HOME/.config}/wildos-filecheck/off" ]; then
+        echo "malware=off"
+    else
+        cache="${XDG_RUNTIME_DIR:-/tmp}/wildos-malware-rules.$(id -u)"
+        key="$(mtime /usr/share/wildos-filecheck/rules.yac) $(mtime /usr/bin/yara) $(mtime /var/lib/dpkg/status)"
+        if [ "$(sed -n 1p "$cache" 2>/dev/null)" = "$key" ]; then
+            malware=$(sed -n 2p "$cache")
+        else
+            malware=broken
+            wildos-filecheck --rules >/dev/null 2>&1 && malware=on
+            tmp="$cache.$$"
+            printf '%s\n%s\n' "$key" "$malware" > "$tmp" 2>/dev/null && mv -f "$tmp" "$cache"
+        fi
+        case $malware in on) ;; *) malware=broken ;; esac
+        echo "malware=$malware"
+    fi
+    midnight=$(date -d "today 00:00" +%s)
+    echo "malware_today=$(sed -n 's/.*"at":\([0-9][0-9]*\).*/\1/p' "${XDG_STATE_HOME:-$HOME/.local/state}/wildos-filecheck/matches" 2>/dev/null \
+        | awk -v since="$midnight" '$1 >= since { n++ } END { print n + 0 }')"
+fi
 
 # The variable's first four bytes are attributes; the fifth is the state.
 # Firmware without Secure Boot has no such variable at all.

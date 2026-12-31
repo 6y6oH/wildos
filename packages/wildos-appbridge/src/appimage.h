@@ -132,6 +132,8 @@ Q_SIGNALS:
 
 private:
     void setState(const QString &state, const QString &message = {});
+    void copyIn();
+    void runNow();
 
     static QString s_path;
     static bool s_safeBox;

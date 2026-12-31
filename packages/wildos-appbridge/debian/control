@@ -31,6 +31,7 @@ Depends:
  qt6-svg-plugins,
  wildos-run,
  wildos-fonts,
+ wildos-filecheck,
 # The AppImage installer reads an app's name and icon out of it with
 # these, without running it: squashfs for today's AppImages, an ISO
 # image for the oldest ones.

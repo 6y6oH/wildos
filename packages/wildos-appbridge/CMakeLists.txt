@@ -29,6 +29,7 @@ qt_add_qml_module(wildos-appbridge
         src/appimage.cpp src/appimage.h
         src/runcheck.cpp src/runcheck.h
         src/runfile.cpp src/runfile.h
+        src/filecheck.cpp src/filecheck.h
 )
 
 target_include_directories(wildos-appbridge PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
