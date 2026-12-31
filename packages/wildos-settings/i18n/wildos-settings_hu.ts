@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Saját mappa</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Jelszóval van védve, ezért a Wild OS nem tudja elolvasni a tartalmát.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>A Wild OS nem tud belenézni az ilyen típusú archívumba. Csomagolja ki, majd ellenőrizze a fájlokat.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Túl nagy az ellenőrzéshez.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Ez egy mappa. Válasszon egyetlen fájlt.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>A szabályok nem töltődtek be. Keressen frissítéseket.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>A Wild OS nem tudja olvasni ezt a fájlt.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Az ellenőrzés nem fejeződött be.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>A Wild OS megnyitáskor összeveti a Store-on kívüli programokat az ismert kártevőkre vonatkozó szabályokkal.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Fájlok ellenőrzése ismert kártevők szempontjából</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Csak akkor kap értesítést, ha egy fájl egyezik. Nem képes mindent észrevenni.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Kikapcsolva. A Store-on kívüli programok ellenőrzés nélkül nyílnak meg.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Fájl ellenőrzése</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Ellenőrizzen bármilyen fájlt anélkül, hogy megnyitná.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Húzzon ide egy fájlt</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Fájl kiválasztása</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Ellenőrzés: %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>A nagy fájlok egy percig is eltarthatnak.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Nem található ismert kártevő</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Ismert kártevővel egyezik</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Ezt a fájlt nem sikerült ellenőrizni</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Az ezen a gépen lévő szabályok egyikével sem egyezik. Egy új kártevő ettől még észrevétlen maradhat.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, itt: %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, leírta: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Másik fájl ellenőrzése</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Az Ön által engedélyezett fájlok</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Találat: %1. Engedélyezve: %2</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 eltávolítása</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Ezek figyelmeztetés nélkül nyílnak meg. Ha eltávolít egyet, a Wild OS újra rákérdez.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Nincs. Egy fájl akkor jelenik meg itt, ha a figyelmeztetés ellenére megnyitja.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Legutóbbi találatok</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Törlés</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Legutóbbi találatok törlése</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Találat: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Megnyitva mégis</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Bezárva</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Nincs. Itt csak a találatok őrződnek meg, nem minden megnyitott fájl.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Szabályok</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Szabályok dátuma: %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Az új szabályok a Wild OS szokásos frissítéseivel érkeznek. Készítette a ReversingLabs és a signature-base projekt.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>A fájlok ellenőrzése ezen a gépen történik. Semmi sem kerül elküldésre.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Ellenőrizendő fájl kiválasztása</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Áthelyezve a Lomtárba</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nem sikerült áthelyezni a Lomtárba. Törölje inkább a Fájlok alkalmazásban.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Áthelyezés a Lomtárba</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Nézd meg, mely alkalmazások csatlakoznak az internetre, és tiltsd le azokat, amelyeknek nem kellene</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kártevő-ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Összeveti a Store-on kívüli programokat az ismert kártevőkkel</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Nézd meg, mely alkalmazások csatlakoznak az internetre, és tiltsd le azokat, amelyeknek nem kellene</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kártevő-ellenőrzés</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Összeveti a Store-on kívüli programokat az ismert kártevőkkel</translation>
         </message>
     </context>
     <context>

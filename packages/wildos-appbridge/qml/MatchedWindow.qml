@@ -267,6 +267,11 @@ Window {
                         id: sure
                         Layout.fillWidth: true
                         text: qsTr("I know what this file is and I want to open it")
+                        // The box's own words stay on one line.
+                        Component.onCompleted: {
+                            contentItem.wrapMode = Text.WordWrap;
+                            contentItem.elide = Text.ElideNone;
+                        }
                     }
 
                     UI.Label {
@@ -298,12 +303,22 @@ Window {
                 elide: Text.ElideNone
             }
 
-            RowLayout {
+            GridLayout {
+                id: actions
+                // In a language with long words the link goes under the
+                // buttons, which would otherwise push past the card.
+                readonly property bool stacked: anyway.visible && anyway.implicitWidth + trash.implicitWidth + shut.implicitWidth + 24 > body.width
                 Layout.fillWidth: true
                 Layout.topMargin: 20
-                spacing: 8
+                columns: 4
+                columnSpacing: 8
+                rowSpacing: 10
 
                 UI.LinkButton {
+                    id: anyway
+                    Layout.row: actions.stacked ? 1 : 0
+                    Layout.column: 0
+                    Layout.columnSpan: actions.stacked ? 4 : 1
                     Layout.leftMargin: -4
                     visible: !root.overriding
                     text: qsTr("Open it anyway")
@@ -314,16 +329,25 @@ Window {
                 }
 
                 Item {
+                    Layout.row: 0
+                    Layout.column: actions.stacked ? 0 : 1
+                    Layout.columnSpan: actions.stacked ? 2 : 1
                     Layout.fillWidth: true
                 }
 
                 UI.Button {
+                    id: trash
+                    Layout.row: 0
+                    Layout.column: 2
                     kind: "primary"
-                    text: qsTr("Move to trash")
+                    text: qsTr("Move to Recycle Bin")
                     onClicked: FileCheck.moveToTrash()
                 }
 
                 UI.Button {
+                    id: shut
+                    Layout.row: 0
+                    Layout.column: 3
                     text: qsTranslate("Main", "Close")
                     onClicked: FileCheck.close()
                 }

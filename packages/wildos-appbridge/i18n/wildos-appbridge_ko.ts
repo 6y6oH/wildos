@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>홈</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>휴지통으로 이동할 수 없습니다. 대신 파일 앱에서 삭제하세요.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>이 파일은 알려진 맬웨어와 일치합니다</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>아직 열리지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>파일</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>폴더</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>일치 항목</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>설명 작성자</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>이 파일이 무엇인지 알고 있으며 열고 싶습니다</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>'허용한 파일'에 추가되므로 다시 묻지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>그래도 열기</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>그래도 열기</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>휴지통으로 이동</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>이 파일은 실행할 수 없습니다</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Store에서 받지 않은 Linux 설치 프로그램으로, 아무런 검사도 거치지 않았습니다.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Store에서 받지 않은 스크립트로, 아무런 검사도 거치지 않았습니다.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Store에서 받지 않은 Linux 프로그램으로, 아무런 검사도 거치지 않았습니다.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>실행되면 계정의 모든 항목을 열고, 변경하고, 삭제할 수 있습니다. 출처를 신뢰할 수 있을 때만 실행하세요.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>실행</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Store에서 받지 않은 Linux 설치 프로그램입니다.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Store에서 받지 않은 스크립트입니다.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Store에서 받지 않은 Linux 프로그램입니다.</translation>
         </message>
     </context>
 </TS>

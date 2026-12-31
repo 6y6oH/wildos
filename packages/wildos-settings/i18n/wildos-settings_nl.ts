@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Persoonlijke map</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Het is vergrendeld met een wachtwoord, dus Wild OS kan de inhoud niet lezen.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS kan niet in dit soort archief kijken. Pak het uit en controleer daarna de bestanden.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Het is te groot om te controleren.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Dat is een map. Kies één bestand.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>De regels zijn niet geladen. Zoek naar updates.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS kan dit bestand niet lezen.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>De controle is niet voltooid.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS vergelijkt programma's van buiten de Store met regels voor bekende malware wanneer je ze opent.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Bestanden controleren op bekende malware</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Je krijgt alleen iets te horen als een bestand overeenkomt. Niet alles kan worden gevonden.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Uit. Programma's van buiten de Store worden zonder controle geopend.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Een bestand controleren</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Controleer zelf een bestand, zonder het te openen.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Zet hier een bestand neer</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Kies een bestand</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 controleren</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Grote bestanden kunnen een minuut duren.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Geen bekende malware gevonden</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Komt overeen met bekende malware</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Dit bestand kon niet worden gecontroleerd</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Het komt met geen van de regels op deze pc overeen. Nieuwe malware kan toch worden gemist.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, in %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, beschreven door %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Een ander bestand controleren</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Bestanden die je hebt toegestaan</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Kwam overeen met %1. Toegestaan op %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 verwijderen</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Deze worden zonder waarschuwing geopend. Verwijder er een en Wild OS vraagt het opnieuw.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Geen. Een bestand staat hier als je het ondanks een waarschuwing opent.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Recente overeenkomsten</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Wissen</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Recente overeenkomsten wissen</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Kwam op %2 overeen met %1</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Toch geopend</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Gesloten</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Geen. Alleen overeenkomsten worden hier bewaard, niet elk bestand dat je opent.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Regels</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Regels van %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Nieuwe regels komen mee met normale updates van Wild OS. Geschreven door ReversingLabs en het project signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Bestanden worden op deze pc gecontroleerd. Er wordt niets verzonden.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Kies een bestand om te controleren</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Verplaatst naar de Prullenbak</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Het kon niet naar de Prullenbak worden verplaatst. Verwijder het in Bestanden.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Naar de Prullenbak verplaatsen</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Zie welke apps online gaan en blokkeer de apps die dat niet horen te doen</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Malwarecontrole</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Vergelijkt programma's van buiten de Store met bekende malware</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Zie welke apps online gaan en blokkeer de apps die dat niet horen te doen</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Malwarecontrole</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Vergelijkt programma's van buiten de Store met bekende malware</translation>
         </message>
     </context>
     <context>

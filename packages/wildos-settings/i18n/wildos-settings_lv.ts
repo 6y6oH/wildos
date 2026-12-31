@@ -5564,6 +5564,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Mājas mape</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11696,6 +11703,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Tas ir bloķēts ar paroli, tāpēc Wild OS nevar nolasīt tā saturu.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS nevar ieskatīties šāda veida arhīvā. Izvelciet to un pēc tam pārbaudiet failus.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Tas ir pārāk liels, lai pārbaudītu.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Tā ir mape. Izvēlieties vienu failu.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Kārtulas netika ielādētas. Pārbaudiet, vai ir atjauninājumi.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS nevar nolasīt šo failu.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Pārbaude netika pabeigta.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Kad atverat programmas ārpus Store, Wild OS salīdzina tās ar zināmas ļaunatūras kārtulām.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Pārbaudīt, vai failos nav zināmas ļaunatūras</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Jūs par to uzzināsiet tikai tad, ja fails atbildīs. Visu atklāt nav iespējams.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Izslēgts. Programmas ārpus Store tiek atvērtas bez pārbaudes.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Pārbaudīt failu</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Pats pārbaudiet jebkuru failu, to neatverot.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Nometiet failu šeit</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Izvēlēties failu</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Notiek pārbaude: %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Lieliem failiem var būt nepieciešama minūte.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Zināma ļaunatūra nav atrasta</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Atbilst zināmai ļaunatūrai</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Šo failu nevarēja pārbaudīt</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Tas neatbilst nevienai šī datora kārtulai. Jauna ļaunatūra tomēr var palikt nepamanīta.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, mape %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, apraksta autors: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Pārbaudīt citu failu</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Jūsu atļautie faili</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Atbilstība: %1. Atļauts %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Noņemt</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Noņemt %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Tie tiek atvērti bez brīdinājuma. Noņemiet kādu, un Wild OS jautās vēlreiz.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Nav. Fails parādās šeit, ja to atverat, neraugoties uz brīdinājumu.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Nesenās atbilstības</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Notīrīt</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Notīrīt nesenās atbilstības</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Atbilstība: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Tomēr atvērts</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Aizvērts</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Nav. Šeit tiek glabātas tikai atbilstības, nevis katrs atvērtais fails.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Kārtulas</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Kārtulu datums: %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Jaunas kārtulas tiek saņemtas ar parastajiem Wild OS atjauninājumiem. Tās uzrakstīja ReversingLabs un projekts signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Faili tiek pārbaudīti šajā datorā. Nekas nekur netiek sūtīts.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Izvēlieties failu, ko pārbaudīt</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Pārvietots uz atkritni</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>To nevarēja pārvietot uz atkritni. Izdzēsiet to lietotnē Faili.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Pārvietot uz atkritni</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14669,6 +14863,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Skatiet, kuras lietotnes iet tiešsaistē, un bloķējiet tās, kurām nevajadzētu</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Ļaunatūras pārbaude</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Salīdzina programmas ārpus Store ar zināmu ļaunatūru</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16986,6 +17188,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Skatiet, kuras lietotnes iet tiešsaistē, un bloķējiet tās, kurām nevajadzētu</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Ļaunatūras pārbaude</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Salīdzina programmas ārpus Store ar zināmu ļaunatūru</translation>
         </message>
     </context>
     <context>

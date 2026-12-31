@@ -1551,16 +1551,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Žiūrėti Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Ne iš Wild OS ir nepatikrinta</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Ne iš Store ir nepatikrinta</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS šio paketo nekūrė ir niekas jo netikrino. Diegiant vykdoma jo paties sąranka su visa prieiga prie jūsų kompiuterio, o įdiegta programa gali atidaryti bet kurį jūsų failą. Wild OS jo nenaujins, nebent paketas prideda savo naujinimų šaltinį. Diekite tik jei pasitikite jo kilme.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>Restart now</source>
             <translation>Paleisti iš naujo dabar</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Ne iš Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS šio paketo nekūrė. Diegiant vykdoma jo paties sąranka su visa prieiga prie jūsų kompiuterio, o įdiegta programa gali atidaryti bet kurį jūsų failą. Wild OS jo nenaujins, nebent paketas prideda savo naujinimų šaltinį. Diekite tik jei pasitikite jo kilme.</translation>
         </message>
     </context>
     <context>

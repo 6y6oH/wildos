@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Store मध्ये पाहा</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS कडून नाही, आणि तपासलेले नाही</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store मधून नाही, आणि तपासलेले नाही</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>हे पॅकेज Wild OS ने बनवलेले नाही आणि कोणीही ते तपासलेले नाही. ते इंस्टॉल केल्याने तुमच्या संगणकावर पूर्ण प्रवेशासह त्याचे स्वतःचे सेटअप चालते, आणि ते इंस्टॉल करणारे ॲप तुमची कोणतीही फाइल उघडू शकते. पॅकेजने स्वतःचा अपडेट स्रोत जोडला नाही तर Wild OS ते अपडेट करणार नाही. ते कुठून आले यावर तुमचा विश्वास असेल तरच ते इंस्टॉल करा.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>आता रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS कडून नाही</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>हे पॅकेज Wild OS ने बनवलेले नाही. ते इंस्टॉल केल्याने तुमच्या संगणकावर पूर्ण प्रवेशासह त्याचे स्वतःचे सेटअप चालते, आणि ते इंस्टॉल करणारे ॲप तुमची कोणतीही फाइल उघडू शकते. पॅकेजने स्वतःचा अपडेट स्रोत जोडला नाही तर Wild OS ते अपडेट करणार नाही. ते कुठून आले यावर तुमचा विश्वास असेल तरच ते इंस्टॉल करा.</translation>
         </message>
     </context>
     <context>

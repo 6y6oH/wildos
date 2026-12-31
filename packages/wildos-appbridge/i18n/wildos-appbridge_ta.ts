@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>முகப்பு</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>இதை மறுசுழற்சி தொட்டிக்கு நகர்த்த முடியவில்லை. பதிலாக இதைக் கோப்புகள் பயன்பாட்டில் நீக்கவும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>இந்தக் கோப்பு அறியப்பட்ட தீம்பொருளுடன் பொருந்துகிறது</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>இது திறக்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>கோப்பு</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>பொருந்துவது</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>விவரித்தவர்</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>இந்தக் கோப்பு என்னவென்று எனக்குத் தெரியும், இதைத் திறக்க விரும்புகிறேன்</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>இது “நீங்கள் அனுமதித்த கோப்புகள்” பட்டியலில் சேர்க்கப்படும், எனவே மீண்டும் கேட்கப்படாது.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>இருந்தாலும் திற</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>இருந்தாலும் திற</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>மறுசுழற்சி தொட்டிக்கு நகர்த்து</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>இந்தக் கோப்பை இயக்க முடியாது</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>இது Store இலிருந்து வராத ஒரு Linux நிறுவி, இதை யாரும் சரிபார்க்கவில்லை.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>இது Store இலிருந்து வராத ஒரு ஸ்கிரிப்ட், இதை யாரும் சரிபார்க்கவில்லை.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>இது Store இலிருந்து வராத ஒரு Linux நிரல், இதை யாரும் சரிபார்க்கவில்லை.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>இயங்கத் தொடங்கியதும், உங்கள் கணக்கில் உள்ள எதையும் இது திறக்கவோ மாற்றவோ நீக்கவோ முடியும். இது எங்கிருந்து வந்தது என்பதை நம்பினால் மட்டுமே இயக்கவும்.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>இயக்கு</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>இது Store இலிருந்து வராத ஒரு Linux நிறுவி.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>இது Store இலிருந்து வராத ஒரு ஸ்கிரிப்ட்.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>இது Store இலிருந்து வராத ஒரு Linux நிரல்.</translation>
         </message>
     </context>
 </TS>

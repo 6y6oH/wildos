@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Δείτε την στο Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Δεν προέρχεται από το Wild OS και δεν έχει ελεγχθεί</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Δεν προέρχεται από το Store και δεν έχει ελεγχθεί</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Το Wild OS δεν δημιούργησε αυτό το πακέτο και δεν το έχει ελέγξει κανείς. Η εγκατάστασή του εκτελεί τη δική του ρύθμιση με πλήρη πρόσβαση στον υπολογιστή σας και η εφαρμογή που εγκαθιστά μπορεί να ανοίξει οποιοδήποτε από τα αρχεία σας. Το Wild OS δεν θα το ενημερώνει, εκτός αν το πακέτο προσθέτει τη δική του πηγή ενημερώσεων. Εγκαταστήστε το μόνο αν εμπιστεύεστε την προέλευσή του.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>Επανεκκίνηση τώρα</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Δεν προέρχεται από το Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Το Wild OS δεν δημιούργησε αυτό το πακέτο. Η εγκατάστασή του εκτελεί τη δική του ρύθμιση με πλήρη πρόσβαση στον υπολογιστή σας και η εφαρμογή που εγκαθιστά μπορεί να ανοίξει οποιοδήποτε από τα αρχεία σας. Το Wild OS δεν θα το ενημερώνει, εκτός αν το πακέτο προσθέτει τη δική του πηγή ενημερώσεων. Εγκαταστήστε το μόνο αν εμπιστεύεστε την προέλευσή του.</translation>
         </message>
     </context>
     <context>

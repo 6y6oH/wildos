@@ -1551,16 +1551,8 @@ Gardez tout ce que vous faites.</translation>
             <translation>La voir dans le Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Ne vient pas de Wild OS et n'a pas été vérifié</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Ne vient pas du Store et n'a pas été vérifiée</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS n'a pas créé ce paquet et rien ne l'a vérifié. L'installer exécute sa propre installation avec un accès complet à votre ordinateur, et l'application qu'il installe peut ouvrir tous vos fichiers. Wild OS ne le mettra pas à jour, sauf si le paquet ajoute sa propre source de mises à jour. Ne l'installez que si vous faites confiance à sa provenance.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Gardez tout ce que vous faites.</translation>
         <message>
             <source>Restart now</source>
             <translation>Redémarrer maintenant</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Ne vient pas de Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS n'a pas créé ce paquet. L'installer exécute sa propre installation avec un accès complet à votre ordinateur, et l'application qu'il installe peut ouvrir tous vos fichiers. Wild OS ne le mettra pas à jour, sauf si le paquet ajoute sa propre source de mises à jour. Ne l'installez que si vous faites confiance à sa provenance.</translation>
         </message>
     </context>
     <context>

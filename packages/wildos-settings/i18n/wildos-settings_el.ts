@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Αρχικός φάκελος</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Είναι κλειδωμένο με κωδικό πρόσβασης, οπότε το Wild OS δεν μπορεί να διαβάσει τι περιέχει.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Το Wild OS δεν μπορεί να δει μέσα σε αυτό το είδος αρχειοθήκης. Αποσυμπιέστε την και μετά ελέγξτε τα αρχεία.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Είναι πολύ μεγάλο για έλεγχο.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Αυτός είναι φάκελος. Επιλέξτε ένα αρχείο.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Οι κανόνες δεν φορτώθηκαν. Ελέγξτε για ενημερώσεις.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Το Wild OS δεν μπορεί να διαβάσει αυτό το αρχείο.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Ο έλεγχος δεν ολοκληρώθηκε.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Το Wild OS συγκρίνει τα προγράμματα εκτός Store με κανόνες για γνωστό κακόβουλο λογισμικό όταν τα ανοίγετε.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Έλεγχος αρχείων για γνωστό κακόβουλο λογισμικό</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Ειδοποιείστε μόνο αν ένα αρχείο ταιριάζει. Δεν μπορεί να εντοπίσει τα πάντα.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Ανενεργό. Τα προγράμματα εκτός Store ανοίγουν χωρίς έλεγχο.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Έλεγχος αρχείου</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Ελέγξτε εσείς οποιοδήποτε αρχείο, χωρίς να το ανοίξετε.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Αποθέστε ένα αρχείο εδώ</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Επιλογή αρχείου</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Έλεγχος: %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Τα μεγάλα αρχεία μπορεί να χρειαστούν ένα λεπτό.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Δεν βρέθηκε γνωστό κακόβουλο λογισμικό</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Ταιριάζει με γνωστό κακόβουλο λογισμικό</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Δεν ήταν δυνατός ο έλεγχος αυτού του αρχείου</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Δεν ταιριάζει με κανέναν από τους κανόνες σε αυτόν τον υπολογιστή. Νέο κακόβουλο λογισμικό μπορεί και πάλι να διαφύγει.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, φάκελος %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, περιγραφή από %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Έλεγχος άλλου αρχείου</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Αρχεία που επιτρέψατε</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Ταίριαξε με %1. Επιτράπηκε στις %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Αφαίρεση του %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Αυτά ανοίγουν χωρίς προειδοποίηση. Αν καταργήσετε κάποιο, το Wild OS θα ρωτήσει ξανά.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Κανένα. Ένα αρχείο εμφανίζεται εδώ αν το ανοίξετε παρά την προειδοποίηση.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Πρόσφατες αντιστοιχίες</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Απαλοιφή</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Απαλοιφή πρόσφατων αντιστοιχιών</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Ταίριαξε με %1 στις %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Ανοίχτηκε ούτως ή άλλως</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Έκλεισε</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Καμία. Εδώ διατηρούνται μόνο οι αντιστοιχίες, όχι κάθε αρχείο που ανοίγετε.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Κανόνες</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Κανόνες της %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Οι νέοι κανόνες έρχονται με τις κανονικές ενημερώσεις του Wild OS. Γράφτηκαν από τη ReversingLabs και το έργο signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Τα αρχεία ελέγχονται σε αυτόν τον υπολογιστή. Τίποτα δεν στέλνεται πουθενά.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Επιλέξτε ένα αρχείο για έλεγχο</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Μεταφέρθηκε στον Κάδο ανακύκλωσης</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Δεν ήταν δυνατή η μεταφορά του στον Κάδο ανακύκλωσης. Διαγράψτε το από τα Αρχεία.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Μεταφορά στον Κάδο ανακύκλωσης</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Δείτε ποιες εφαρμογές συνδέονται στο διαδίκτυο και αποκλείστε όσες δεν θα έπρεπε</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Έλεγχος κακόβουλου λογισμικού</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Συγκρίνει τα προγράμματα εκτός Store με γνωστό κακόβουλο λογισμικό</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Δείτε ποιες εφαρμογές συνδέονται στο διαδίκτυο και αποκλείστε όσες δεν θα έπρεπε</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Έλεγχος κακόβουλου λογισμικού</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Συγκρίνει τα προγράμματα εκτός Store με γνωστό κακόβουλο λογισμικό</translation>
         </message>
     </context>
     <context>

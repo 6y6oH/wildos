@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>होम</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>ती पासवर्डने लॉक आहे, त्यामुळे Wild OS आत काय आहे ते वाचू शकत नाही.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS या प्रकारच्या संग्रहाच्या आत पाहू शकत नाही. तो एक्सट्रॅक्ट करा, मग फायली तपासा.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>ती तपासण्यासाठी खूप मोठी आहे.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>हे फोल्डर आहे. एक फाइल निवडा.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>नियम लोड झाले नाहीत. अपडेट तपासा.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS ही फाइल वाचू शकत नाही.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>तपासणी पूर्ण झाली नाही.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>तुम्ही Store बाहेरील प्रोग्राम उघडता तेव्हा Wild OS त्यांची ज्ञात मालवेअरच्या नियमांशी तुलना करते.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>ज्ञात मालवेअरसाठी फायली तपासा</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>एखादी फाइल जुळली तरच तुम्हाला कळवले जाते. ते सर्व काही पकडू शकत नाही.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>बंद. Store बाहेरील प्रोग्राम तपासणीशिवाय उघडतात.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>फाइल तपासा</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>कोणतीही फाइल न उघडता स्वतः तपासा.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>येथे फाइल सोडा</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>फाइल निवडा</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 तपासत आहे</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>मोठ्या फायलींना एक मिनिट लागू शकतो.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>कोणतेही ज्ञात मालवेअर आढळले नाही</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>ज्ञात मालवेअरशी जुळते</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>ही फाइल तपासता आली नाही</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>ती या पीसीवरील कोणत्याही नियमाशी जुळत नाही. नवीन मालवेअर तरीही सुटू शकते.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, %2 मध्ये</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, वर्णन: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>दुसरी फाइल तपासा</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>तुम्ही परवानगी दिलेल्या फायली</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>%1 शी जुळली. %2 रोजी परवानगी दिली.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>काढा</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 काढून टाका</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>या इशाऱ्याशिवाय उघडतात. एखादी काढल्यास Wild OS पुन्हा विचारेल.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>काहीही नाही. इशारा असूनही फाइल उघडल्यास ती येथे दिसते.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>अलीकडील जुळण्या</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>साफ करा</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>अलीकडील जुळण्या साफ करा</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2 रोजी %1 शी जुळली</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>तरीही उघडली</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>बंद केली</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>काहीही नाही. येथे फक्त जुळण्या ठेवल्या जातात, तुम्ही उघडलेली प्रत्येक फाइल नाही.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>नियम</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1 चे नियम</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>नवीन नियम Wild OS च्या नेहमीच्या अपडेटसोबत येतात. ते ReversingLabs आणि signature-base प्रकल्पाने लिहिले आहेत.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>फायली याच पीसीवर तपासल्या जातात. कुठेही काहीही पाठवले जात नाही.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>तपासण्यासाठी फाइल निवडा</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>रीसायकल बिनमध्ये हलवली</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>ती रीसायकल बिनमध्ये हलवता आली नाही. त्याऐवजी ती फायली ॲपमध्ये हटवा.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>रीसायकल बिनमध्ये हलवा</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>कोणती अॅप्स ऑनलाइन जातात ते पाहा आणि जाऊ नयेत ती ब्लॉक करा</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>मालवेअर तपासणी</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store बाहेरील प्रोग्रामची ज्ञात मालवेअरशी तुलना करते</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>कोणती अॅप्स ऑनलाइन जातात ते पाहा आणि जाऊ नयेत ती ब्लॉक करा</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>मालवेअर तपासणी</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store बाहेरील प्रोग्रामची ज्ञात मालवेअरशी तुलना करते</translation>
         </message>
     </context>
     <context>

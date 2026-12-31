@@ -152,6 +152,14 @@ def is_tar(path):
         return False
 
 
+def is_archive(path, head):
+    # tarfile takes a run of zeros for an archive with nothing in it, and is
+    # slow about it: a part-finished download got no answer within LIMIT.
+    if runs(head) or not head.strip(b"\0"):
+        return False
+    return zipfile.is_zipfile(path) or is_tar(path)
+
+
 def appimage_offset(path):
     """Where the squashfs starts: just past the ELF runtime before it."""
     with open(path, "rb") as f:
@@ -221,7 +229,7 @@ def inside(path, asked):
         targets.append(out)
     elif asked and head.startswith(CLOSED_ARCHIVES):
         why = "archive"
-    elif asked and not runs(head) and (zipfile.is_zipfile(path) or is_tar(path)):
+    elif asked and is_archive(path, head):
         why = unpack_archive(path, out)
         targets.append(out)
     found, finished = scan(targets)

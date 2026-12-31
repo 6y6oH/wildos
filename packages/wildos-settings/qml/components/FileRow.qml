@@ -4,8 +4,8 @@ import WildOS.UI as UI
 
 // A file on the Malware check page. Its words come from the file itself, so
 // they are always plain text: a name with markup in it must not be drawn as
-// such, let alone fetch a picture. In a narrow window what is at the end
-// goes under the words.
+// such, let alone fetch a picture. What is at the end goes under the words
+// when there is no room beside them.
 Item {
     id: row
 
@@ -18,7 +18,8 @@ Item {
     property bool divider: false
     default property alias trailing: end.data
 
-    readonly property bool narrow: width < 560
+    // Also when long words on the buttons would leave the text no room.
+    readonly property bool narrow: width < 560 || width - 88 - end.implicitWidth < 200
     implicitHeight: Math.max(48, grid.implicitHeight + 20)
 
     Rectangle {

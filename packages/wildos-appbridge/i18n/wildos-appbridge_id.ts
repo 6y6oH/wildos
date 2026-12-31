@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Beranda</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Berkas tidak dapat dipindahkan ke Keranjang Sampah. Hapus di aplikasi Berkas.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Berkas ini cocok dengan malware yang dikenal</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Berkas ini belum dibuka.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Berkas</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Cocok dengan</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Dijelaskan oleh</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Saya tahu berkas apa ini dan saya ingin membukanya</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Berkas ini ditambahkan ke “Berkas yang Anda izinkan”, jadi tidak akan ditanyakan lagi.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Tetap buka</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Tetap buka</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Pindahkan ke Keranjang Sampah</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Berkas ini tidak dapat berjalan</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ini adalah penginstal Linux yang tidak berasal dari Store, dan belum ada yang memeriksanya.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ini adalah skrip yang tidak berasal dari Store, dan belum ada yang memeriksanya.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ini adalah program Linux yang tidak berasal dari Store, dan belum ada yang memeriksanya.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Setelah berjalan, berkas ini dapat membuka, mengubah, atau menghapus apa pun di akun Anda. Jalankan hanya jika Anda memercayai asalnya.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Jalankan</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Ini adalah penginstal Linux yang tidak berasal dari Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Ini adalah skrip yang tidak berasal dari Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Ini adalah program Linux yang tidak berasal dari Store.</translation>
         </message>
     </context>
 </TS>

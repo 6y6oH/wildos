@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Αρχικός φάκελος</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Δεν ήταν δυνατή η μεταφορά του στον Κάδο ανακύκλωσης. Διαγράψτε το από τα Αρχεία.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Αυτό το αρχείο ταιριάζει με γνωστό κακόβουλο λογισμικό</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Δεν έχει ανοιχτεί.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Αρχείο</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Φάκελος</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Ταιριάζει με</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Περιγραφή από</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Ξέρω τι είναι αυτό το αρχείο και θέλω να το ανοίξω</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Προστίθεται στα «Αρχεία που επιτρέψατε», οπότε δεν θα ερωτηθείτε ξανά.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Άνοιγμα ούτως ή άλλως</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Άνοιγμα ούτως ή άλλως</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Μεταφορά στον Κάδο ανακύκλωσης</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Αυτό το αρχείο δεν μπορεί να εκτελεστεί</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Αυτό είναι ένα πρόγραμμα εγκατάστασης Linux που δεν προέρχεται από το Store και δεν το έχει ελέγξει τίποτα.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Αυτό είναι ένα σενάριο που δεν προέρχεται από το Store και δεν το έχει ελέγξει τίποτα.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Αυτό είναι ένα πρόγραμμα Linux που δεν προέρχεται από το Store και δεν το έχει ελέγξει τίποτα.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Μόλις εκτελεστεί, μπορεί να ανοίξει, να αλλάξει ή να διαγράψει οτιδήποτε στον λογαριασμό σας. Εκτελέστε το μόνο αν εμπιστεύεστε την προέλευσή του.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Εκτέλεση</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Αυτό είναι ένα πρόγραμμα εγκατάστασης Linux που δεν προέρχεται από το Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Αυτό είναι ένα σενάριο που δεν προέρχεται από το Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Αυτό είναι ένα πρόγραμμα Linux που δεν προέρχεται από το Store.</translation>
         </message>
     </context>
 </TS>

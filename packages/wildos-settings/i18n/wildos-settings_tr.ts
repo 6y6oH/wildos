@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Kişisel klasör</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Parolayla kilitli olduğundan Wild OS içindekileri okuyamıyor.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS bu tür bir arşivin içine bakamıyor. Arşivi ayıklayın, ardından dosyaları denetleyin.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Denetlenemeyecek kadar büyük.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Bu bir klasör. Tek bir dosya seçin.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Kurallar yüklenmedi. Güncelleştirmeleri denetleyin.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS bu dosyayı okuyamıyor.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Denetim tamamlanmadı.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS, Store dışındaki programları açtığınızda bunları bilinen kötü amaçlı yazılım kurallarıyla karşılaştırır.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Dosyaları bilinen kötü amaçlı yazılımlara karşı denetle</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Yalnızca bir dosya eşleşirse haberiniz olur. Her şeyi yakalayamaz.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Kapalı. Store dışındaki programlar denetlenmeden açılır.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Dosya denetle</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>İstediğiniz dosyayı açmadan kendiniz denetleyin.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Dosyayı buraya bırakın</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Dosya seçin</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Denetleniyor: %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Büyük dosyalar bir dakika sürebilir.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Bilinen kötü amaçlı yazılım bulunamadı</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Bilinen kötü amaçlı yazılımla eşleşiyor</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Bu dosya denetlenemedi</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Bu bilgisayardaki kuralların hiçbiriyle eşleşmiyor. Yeni kötü amaçlı yazılımlar yine de gözden kaçabilir.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, klasör: %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, tanımlayan: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Başka bir dosya denetle</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>İzin verdiğiniz dosyalar</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Eşleşme: %1. İzin verildi: %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Kaldır</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 öğesini kaldır</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Bunlar uyarı olmadan açılır. Birini kaldırırsanız Wild OS yeniden sorar.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Yok. Bir dosyayı uyarıya rağmen açarsanız burada listelenir.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Son eşleşmeler</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Temizle</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Son eşleşmeleri temizle</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Eşleşme: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Yine de açıldı</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Kapatıldı</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Yok. Burada açtığınız her dosya değil, yalnızca eşleşmeler tutulur.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Kurallar</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Kural tarihi: %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Yeni kurallar normal Wild OS güncelleştirmeleriyle gelir. ReversingLabs ve signature-base projesi tarafından yazılmıştır.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Dosyalar bu bilgisayarda denetlenir. Hiçbir yere hiçbir şey gönderilmez.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Denetlenecek dosyayı seçin</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Geri Dönüşüm Kutusu'na taşındı</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Geri Dönüşüm Kutusu'na taşınamadı. Bunun yerine Dosyalar'da silin.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Geri Dönüşüm Kutusu'na taşı</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Hangi uygulamaların çevrimiçi olduğunu görün ve olmaması gerekenleri engelleyin</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kötü amaçlı yazılım denetimi</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store dışındaki programları bilinen kötü amaçlı yazılımlarla karşılaştırır</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Hangi uygulamaların çevrimiçi olduğunu görün ve olmaması gerekenleri engelleyin</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kötü amaçlı yazılım denetimi</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store dışındaki programları bilinen kötü amaçlı yazılımlarla karşılaştırır</translation>
         </message>
     </context>
     <context>

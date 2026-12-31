@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Saját mappa</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nem sikerült áthelyezni a Lomtárba. Törölje inkább a Fájlok alkalmazásban.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Ez a fájl ismert kártevővel egyezik</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Nem lett megnyitva.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fájl</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mappa</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Ezzel egyezik</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Leírta</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Tudom, mi ez a fájl, és meg szeretném nyitni</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Felkerül „Az Ön által engedélyezett fájlok” listára, így nem lesz újabb kérdés.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Megnyitás mégis</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Megnyitás mégis</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Áthelyezés a Lomtárba</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Ez a fájl nem futtatható</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ez egy Linux-telepítő, amely nem a Store-ból származik, és semmi sem ellenőrizte.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ez egy parancsfájl, amely nem a Store-ból származik, és semmi sem ellenőrizte.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ez egy Linux-program, amely nem a Store-ból származik, és semmi sem ellenőrizte.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Futás közben bármit megnyithat, módosíthat vagy törölhet a fiókjában. Csak akkor futtassa, ha megbízik a forrásában.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Futtatás</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Ez egy Linux-telepítő, amely nem a Store-ból származik.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Ez egy parancsfájl, amely nem a Store-ból származik.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Ez egy Linux-program, amely nem a Store-ból származik.</translation>
         </message>
     </context>
 </TS>

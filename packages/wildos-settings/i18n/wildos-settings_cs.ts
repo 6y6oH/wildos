@@ -5564,6 +5564,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Domovská složka</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11696,6 +11703,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Je uzamčený heslem, takže Wild OS nemůže přečíst jeho obsah.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Do tohoto druhu archivu se Wild OS nemůže podívat. Rozbalte ho a pak zkontrolujte soubory.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Je příliš velký na kontrolu.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>To je složka. Vyberte jeden soubor.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Pravidla se nenačetla. Zkontrolujte aktualizace.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS nemůže tento soubor přečíst.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Kontrola se nedokončila.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS porovnává programy mimo Store s pravidly pro známý malware, když je otevíráte.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Kontrolovat soubory na známý malware</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Dozvíte se o tom, jen když se soubor shoduje. Nedokáže zachytit všechno.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Vypnuto. Programy mimo Store se otevírají bez kontroly.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Zkontrolovat soubor</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Zkontrolujte sami libovolný soubor, aniž byste ho otevřeli.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Sem přetáhněte soubor</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Vybrat soubor</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Kontroluje se %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Velké soubory mohou trvat minutu.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Nenalezen žádný známý malware</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Shoduje se se známým malwarem</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Tento soubor se nepodařilo zkontrolovat</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Neshoduje se s žádným z pravidel v tomto počítači. Nový malware přesto může uniknout.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, složka %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, popis: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Zkontrolovat jiný soubor</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Soubory, které jste povolili</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Shoda: %1. Povoleno %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odebrat %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Tyto se otevírají bez upozornění. Když některý odeberete, Wild OS se znovu zeptá.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Žádné. Soubor se tu objeví, když ho otevřete navzdory upozornění.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Nedávné shody</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Vymazat</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Vymazat nedávné shody</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Shoda: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Přesto otevřeno</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Zavřeno</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Žádné. Uchovávají se tu jen shody, ne každý soubor, který otevřete.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Pravidla</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Pravidla z %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Nová pravidla přicházejí s běžnými aktualizacemi Wild OS. Jejich autory jsou ReversingLabs a projekt signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Soubory se kontrolují v tomto počítači. Nic se nikam neodesílá.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Vyberte soubor ke kontrole</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Přesunuto do Koše</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nepodařilo se ho přesunout do Koše. Odstraňte ho v aplikaci Soubory.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Přesunout do Koše</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14669,6 +14863,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Podívejte se, které aplikace chodí online, a zablokujte ty, které by neměly</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kontrola malwaru</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Porovnává programy mimo Store se známým malwarem</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16986,6 +17188,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Podívejte se, které aplikace chodí online, a zablokujte ty, které by neměly</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kontrola malwaru</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Porovnává programy mimo Store se známým malwarem</translation>
         </message>
     </context>
     <context>

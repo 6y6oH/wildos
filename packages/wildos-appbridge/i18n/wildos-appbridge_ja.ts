@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>ホーム</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>ごみ箱に移動できませんでした。代わりに「ファイル」で削除してください。</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>このファイルは既知のマルウェアと一致します</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>まだ開かれていません。</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ファイル</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>フォルダー</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>一致したもの</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>説明の作成者</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>このファイルが何かを理解したうえで開きます</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>「許可したファイル」に追加されるため、今後は確認されません。</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>このまま開く</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>このまま開く</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>ごみ箱に移動</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>このファイルは実行できません</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>これは Store から入手したものではない Linux インストーラーで、何のチェックも受けていません。</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>これは Store から入手したものではないスクリプトで、何のチェックも受けていません。</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>これは Store から入手したものではない Linux プログラムで、何のチェックも受けていません。</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>実行すると、アカウント内のあらゆるものを開いたり、変更したり、削除したりできます。入手元を信頼できる場合にのみ実行してください。</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>実行</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>これは Store から入手したものではない Linux インストーラーです。</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>これは Store から入手したものではないスクリプトです。</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>これは Store から入手したものではない Linux プログラムです。</translation>
         </message>
     </context>
 </TS>

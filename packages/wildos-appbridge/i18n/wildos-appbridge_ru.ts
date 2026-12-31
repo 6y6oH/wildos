@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Домашняя папка</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Не удалось переместить его в корзину. Удалите его в приложении «Файлы».</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Этот файл совпадает с известной вредоносной программой</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Он не был открыт.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Файл</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Папка</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Совпадает с</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Автор описания</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Я знаю, что это за файл, и хочу его открыть</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Он добавится в список «Разрешённые вами файлы», и вопрос больше не появится.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Всё равно открыть</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Всё равно открыть</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Переместить в корзину</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Этот файл нельзя запустить</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Это установщик Linux не из Store, и его никто не проверял.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Это скрипт не из Store, и его никто не проверял.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Это программа Linux не из Store, и её никто не проверял.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>После запуска файл сможет открыть, изменить или удалить что угодно в вашей учётной записи. Запускайте его, только если доверяете источнику.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Запустить</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Это установщик Linux не из Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Это скрипт не из Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Это программа Linux не из Store.</translation>
         </message>
     </context>
 </TS>

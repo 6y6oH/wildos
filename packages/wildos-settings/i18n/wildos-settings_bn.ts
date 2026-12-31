@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>হোম</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>এটি পাসওয়ার্ড দিয়ে লক করা, তাই Wild OS ভেতরে কী আছে তা পড়তে পারে না।</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS এই ধরনের আর্কাইভের ভেতরে দেখতে পারে না। এটি এক্সট্র্যাক্ট করুন, তারপর ফাইলগুলো পরীক্ষা করুন।</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>এটি পরীক্ষা করার পক্ষে খুব বড়।</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>এটি একটি ফোল্ডার। একটি ফাইল বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>নিয়মগুলো লোড হয়নি। আপডেট আছে কি না দেখুন।</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS এই ফাইলটি পড়তে পারে না।</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>পরীক্ষাটি শেষ হয়নি।</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>আপনি Store-এর বাইরের প্রোগ্রাম খুললে Wild OS সেগুলোকে পরিচিত ম্যালওয়্যারের নিয়মের সঙ্গে মিলিয়ে দেখে।</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>পরিচিত ম্যালওয়্যারের জন্য ফাইল পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>কোনো ফাইল মিললে তবেই আপনাকে জানানো হয়। এটি সবকিছু ধরতে পারে না।</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>বন্ধ। Store-এর বাইরের প্রোগ্রাম পরীক্ষা ছাড়াই খোলে।</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>একটি ফাইল পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>যেকোনো ফাইল না খুলেই নিজে পরীক্ষা করুন।</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>এখানে একটি ফাইল ছাড়ুন</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>একটি ফাইল বেছে নিন</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 পরীক্ষা করা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>বড় ফাইলে এক মিনিট লাগতে পারে।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>কোনো পরিচিত ম্যালওয়্যার পাওয়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>পরিচিত ম্যালওয়্যারের সঙ্গে মেলে</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>এই ফাইলটি পরীক্ষা করা যায়নি</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>এটি এই পিসির কোনো নিয়মের সঙ্গে মেলে না। নতুন ম্যালওয়্যার তবুও বাদ পড়তে পারে।</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, %2-এ</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, বর্ণনা: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>আরেকটি ফাইল পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>আপনার অনুমতি দেওয়া ফাইল</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>%1-এর সঙ্গে মিলেছে। %2 তারিখে অনুমতি দেওয়া হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 সরান</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>এগুলো সতর্কতা ছাড়াই খোলে। কোনোটি সরিয়ে দিলে Wild OS আবার জিজ্ঞাসা করবে।</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>কিছু নেই। সতর্কতা সত্ত্বেও কোনো ফাইল খুললে সেটি এখানে দেখা যায়।</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>সাম্প্রতিক মিল</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>মুছে দিন</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>সাম্প্রতিক মিল মুছে দিন</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2 তারিখে %1-এর সঙ্গে মিলেছে</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>তবুও খোলা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>বন্ধ করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>কিছু নেই। এখানে শুধু মিলগুলো রাখা হয়, আপনার খোলা প্রতিটি ফাইল নয়।</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>নিয়ম</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1 তারিখের নিয়ম</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>নতুন নিয়ম Wild OS-এর সাধারণ আপডেটের সঙ্গে আসে। এগুলো লিখেছে ReversingLabs এবং signature-base প্রকল্প।</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>ফাইল এই পিসিতেই পরীক্ষা করা হয়। কোথাও কিছু পাঠানো হয় না।</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>পরীক্ষা করার জন্য একটি ফাইল বেছে নিন</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>রিসাইকেল বিনে সরানো হয়েছে</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>এটি রিসাইকেল বিনে সরানো যায়নি। এর বদলে ফাইল অ্যাপে এটি মুছুন।</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>রিসাইকেল বিনে সরান</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>কোন অ্যাপ অনলাইনে যায় দেখুন, আর যেগুলোর যাওয়া উচিত নয় সেগুলো ব্লক করুন</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>ম্যালওয়্যার পরীক্ষা</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store-এর বাইরের প্রোগ্রামকে পরিচিত ম্যালওয়্যারের সঙ্গে মিলিয়ে দেখে</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>কোন অ্যাপ অনলাইনে যায় দেখুন, আর যেগুলোর যাওয়া উচিত নয় সেগুলো ব্লক করুন</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>ম্যালওয়্যার পরীক্ষা</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store-এর বাইরের প্রোগ্রামকে পরিচিত ম্যালওয়্যারের সঙ্গে মিলিয়ে দেখে</translation>
         </message>
     </context>
     <context>

@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>హోమ్</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>ఇది పాస్‌వర్డ్‌తో లాక్ చేయబడింది, కాబట్టి లోపల ఏముందో Wild OS చదవలేదు.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>ఈ రకమైన ఆర్కైవ్ లోపల Wild OS చూడలేదు. దాన్ని ఎక్స్‌ట్రాక్ట్ చేసి, తర్వాత ఫైళ్లను తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>ఇది తనిఖీ చేయడానికి చాలా పెద్దది.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>అది ఫోల్డర్. ఒక ఫైల్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>నియమాలు లోడ్ కాలేదు. నవీకరణల కోసం తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS ఈ ఫైల్‌ను చదవలేదు.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>తనిఖీ పూర్తి కాలేదు.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>మీరు Store వెలుపలి ప్రోగ్రామ్‌లను తెరిచినప్పుడు Wild OS వాటిని తెలిసిన మాల్వేర్ నియమాలతో పోలుస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>తెలిసిన మాల్వేర్ కోసం ఫైళ్లను తనిఖీ చేయి</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>ఫైల్ సరిపోలితేనే మీకు తెలియజేయబడుతుంది. ఇది అన్నింటినీ పట్టుకోలేదు.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>ఆఫ్. Store వెలుపలి ప్రోగ్రామ్‌లు తనిఖీ లేకుండా తెరుచుకుంటాయి.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>ఫైల్‌ను తనిఖీ చేయి</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>ఏ ఫైల్‌నైనా తెరవకుండానే మీరే తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>ఇక్కడ ఫైల్‌ను వదలండి</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>ఫైల్‌ను ఎంచుకోండి</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 తనిఖీ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>పెద్ద ఫైళ్లకు ఒక నిమిషం పట్టవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>తెలిసిన మాల్వేర్ ఏదీ కనుగొనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>తెలిసిన మాల్వేర్‌తో సరిపోలుతుంది</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>ఈ ఫైల్‌ను తనిఖీ చేయడం సాధ్యపడలేదు</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>ఇది ఈ PCలోని ఏ నియమంతోనూ సరిపోలలేదు. కొత్త మాల్వేర్ అయినా తప్పిపోవచ్చు.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, %2లో</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, వివరించినది: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>మరో ఫైల్‌ను తనిఖీ చేయి</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>మీరు అనుమతించిన ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>%1తో సరిపోలింది. %2న అనుమతించబడింది.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1ని తీసివేయి</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>ఇవి హెచ్చరిక లేకుండా తెరుచుకుంటాయి. ఒకదాన్ని తీసివేస్తే Wild OS మళ్లీ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>ఏవీ లేవు. హెచ్చరిక ఉన్నా మీరు ఫైల్‌ను తెరిస్తే అది ఇక్కడ కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>ఇటీవలి సరిపోలికలు</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>ఇటీవలి సరిపోలికలను క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2న %1తో సరిపోలింది</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>అయినా తెరవబడింది</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>మూసివేయబడింది</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>ఏవీ లేవు. ఇక్కడ సరిపోలికలు మాత్రమే ఉంచబడతాయి, మీరు తెరిచే ప్రతి ఫైల్ కాదు.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>నియమాలు</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1 నాటి నియమాలు</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>కొత్త నియమాలు సాధారణ Wild OS నవీకరణలతో వస్తాయి. వీటిని ReversingLabs మరియు signature-base ప్రాజెక్ట్ రాశాయి.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>ఫైళ్లు ఈ PCలోనే తనిఖీ చేయబడతాయి. ఎక్కడికీ ఏదీ పంపబడదు.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>తనిఖీ చేయడానికి ఫైల్‌ను ఎంచుకోండి</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>రీసైకిల్ బిన్‌కు తరలించబడింది</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>దీన్ని రీసైకిల్ బిన్‌కు తరలించలేకపోయాం. బదులుగా దీన్ని ఫైళ్లు యాప్‌లో తొలగించండి.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>రీసైకిల్ బిన్‌కు తరలించు</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>ఏ యాప్‌లు ఆన్‌లైన్‌కు వెళ్తున్నాయో చూసి, వెళ్లకూడని వాటిని బ్లాక్ చేయండి</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>మాల్వేర్ తనిఖీ</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store వెలుపలి ప్రోగ్రామ్‌లను తెలిసిన మాల్వేర్‌తో పోలుస్తుంది</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>ఏ యాప్‌లు ఆన్‌లైన్‌కు వెళ్తున్నాయో చూసి, వెళ్లకూడని వాటిని బ్లాక్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>మాల్వేర్ తనిఖీ</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store వెలుపలి ప్రోగ్రామ్‌లను తెలిసిన మాల్వేర్‌తో పోలుస్తుంది</translation>
         </message>
     </context>
     <context>

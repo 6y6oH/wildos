@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Koti</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Se on lukittu salasanalla, joten Wild OS ei voi lukea sen sisältöä.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS ei näe tällaisen arkiston sisään. Pura se ja tarkista sitten tiedostot.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Se on liian suuri tarkistettavaksi.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Se on kansio. Valitse yksi tiedosto.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Sääntöjä ei ladattu. Tarkista päivitykset.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS ei voi lukea tätä tiedostoa.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Tarkistus ei valmistunut.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Kun avaat Storen ulkopuolisia ohjelmia, Wild OS vertaa niitä tunnettujen haittaohjelmien sääntöihin.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Tarkista tiedostot tunnettujen haittaohjelmien varalta</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Kuulet siitä vain, jos tiedosto täsmää. Kaikkea ei voi havaita.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Pois. Storen ulkopuoliset ohjelmat avautuvat ilman tarkistusta.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Tarkista tiedosto</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Tarkista mikä tahansa tiedosto itse avaamatta sitä.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Pudota tiedosto tähän</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Valitse tiedosto</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Tarkistetaan: %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Suurten tiedostojen kanssa voi mennä minuutti.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Tunnettuja haittaohjelmia ei löytynyt</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Vastaa tunnettua haittaohjelmaa</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Tätä tiedostoa ei voitu tarkistaa</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Se ei vastaa mitään tämän tietokoneen sääntöä. Uusi haittaohjelma voi silti jäädä huomaamatta.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, kansio %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, kuvaus: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Tarkista toinen tiedosto</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Sallimasi tiedostot</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Osuma: %1. Sallittu %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Poista %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Nämä avautuvat ilman varoitusta. Jos poistat jonkin, Wild OS kysyy uudelleen.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Ei mitään. Tiedosto näkyy tässä, jos avaat sen varoituksesta huolimatta.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Viimeaikaiset osumat</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Tyhjennä</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Tyhjennä viimeaikaiset osumat</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Osuma: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Avattu silti</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Suljettu</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Ei mitään. Tässä säilytetään vain osumat, ei jokaista avaamaasi tiedostoa.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Säännöt</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Säännöt, %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Uudet säännöt tulevat tavallisten Wild OS -päivitysten mukana. Ne ovat kirjoittaneet ReversingLabs ja signature-base-projekti.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Tiedostot tarkistetaan tällä tietokoneella. Mitään ei lähetetä minnekään.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Valitse tarkistettava tiedosto</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Siirretty roskakoriin</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Sitä ei voitu siirtää roskakoriin. Poista se Tiedostot-sovelluksessa.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Siirrä roskakoriin</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Katso, mitkä sovellukset käyvät verkossa, ja estä ne, joiden ei pitäisi</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Haittaohjelmien tarkistus</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Vertaa Storen ulkopuolisia ohjelmia tunnettuihin haittaohjelmiin</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Katso, mitkä sovellukset käyvät verkossa, ja estä ne, joiden ei pitäisi</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Haittaohjelmien tarkistus</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Vertaa Storen ulkopuolisia ohjelmia tunnettuihin haittaohjelmiin</translation>
         </message>
     </context>
     <context>

@@ -5564,6 +5564,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Acasă</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11696,6 +11703,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Este blocat cu o parolă, așa că Wild OS nu poate citi conținutul.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS nu poate vedea ce conține acest tip de arhivă. Extrageți-o, apoi verificați fișierele.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Este prea mare pentru a fi verificat.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Acesta este un folder. Alegeți un singur fișier.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Regulile nu s-au încărcat. Căutați actualizări.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS nu poate citi acest fișier.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Verificarea nu s-a terminat.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS compară programele din afara Store cu reguli pentru programe malware cunoscute atunci când le deschideți.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Verifică fișierele pentru malware cunoscut</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Sunteți anunțat numai dacă un fișier corespunde. Nu poate detecta totul.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Dezactivat. Programele din afara Store se deschid fără verificare.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Verificați un fișier</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Verificați dvs. orice fișier, fără să îl deschideți.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Plasați un fișier aici</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Alegeți un fișier</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Se verifică %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Fișierele mari pot dura un minut.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Nu s-a găsit malware cunoscut</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Corespunde unui malware cunoscut</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Acest fișier nu a putut fi verificat</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Nu corespunde niciunei reguli de pe acest PC. Un malware nou poate totuși să scape neobservat.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, în %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, descris de %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Verificați alt fișier</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Fișiere permise de dvs.</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Corespunde cu %1. Permis la %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eliminare %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Acestea se deschid fără avertisment. Eliminați unul și Wild OS vă întreabă din nou.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Niciunul. Un fișier apare aici dacă îl deschideți în ciuda unui avertisment.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Potriviri recente</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Golire</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Golește potrivirile recente</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Potrivire cu %1 la %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Deschis oricum</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Închis</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Niciuna. Aici se păstrează numai potrivirile, nu fiecare fișier pe care îl deschideți.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Reguli</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Reguli din %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Regulile noi vin odată cu actualizările obișnuite Wild OS. Scrise de ReversingLabs și de proiectul signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Fișierele sunt verificate pe acest PC. Nu se trimite nimic nicăieri.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Alegeți un fișier de verificat</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Mutat în Coșul de reciclare</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nu a putut fi mutat în Coșul de reciclare. Ștergeți-l în Fișiere.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Mutare în Coșul de reciclare</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14669,6 +14863,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Vezi ce aplicații se conectează la internet și blochează-le pe cele care nu ar trebui</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Verificare malware</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Compară programele din afara Store cu malware cunoscut</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16986,6 +17188,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Vezi ce aplicații se conectează la internet și blochează-le pe cele care nu ar trebui</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Verificare malware</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Compară programele din afara Store cu malware cunoscut</translation>
         </message>
     </context>
     <context>

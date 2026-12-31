@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Mājas mape</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>To nevarēja pārvietot uz atkritni. Izdzēsiet to lietotnē Faili.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Šis fails atbilst zināmai ļaunatūrai</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Tas nav atvērts.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fails</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mape</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Atbilst</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Apraksta autors</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Es zinu, kas ir šis fails, un vēlos to atvērt</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Tas tiek pievienots sarakstam “Jūsu atļautie faili”, tāpēc vairs netiks jautāts.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Tomēr atvērt</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Tomēr atvērt</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Pārvietot uz atkritni</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Šo failu nevar palaist</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Šis ir Linux instalētājs, kas nav iegūts no Store, un neviens to nav pārbaudījis.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Šis ir skripts, kas nav iegūts no Store, un neviens to nav pārbaudījis.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Šī ir Linux programma, kas nav iegūta no Store, un neviens to nav pārbaudījis.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Kad tā darbojas, tā var atvērt, mainīt vai dzēst jebko jūsu kontā. Palaidiet to tikai tad, ja uzticaties tās avotam.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Palaist</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Šis ir Linux instalētājs, kas nav iegūts no Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Šis ir skripts, kas nav iegūts no Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Šī ir Linux programma, kas nav iegūta no Store.</translation>
         </message>
     </context>
 </TS>

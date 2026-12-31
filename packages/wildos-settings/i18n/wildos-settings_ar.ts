@@ -5573,6 +5573,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>الرئيسية</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11720,6 +11727,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>إنه مقفل بكلمة مرور، لذلك لا يستطيع Wild OS قراءة محتواه.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>لا يستطيع Wild OS النظر داخل هذا النوع من الأرشيفات. استخرجه ثم افحص الملفات.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>إنه أكبر من أن يُفحص.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>هذا مجلد. اختر ملفًا واحدًا.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>لم يتم تحميل القواعد. تحقق من وجود تحديثات.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>لا يستطيع Wild OS قراءة هذا الملف.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>لم يكتمل الفحص.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>يقارن Wild OS البرامج من خارج Store بقواعد البرامج الضارة المعروفة عندما تفتحها.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>فحص الملفات بحثًا عن برامج ضارة معروفة</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>لن تسمع عنه إلا إذا تطابق ملف. لا يمكنه اكتشاف كل شيء.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>متوقف. تُفتح البرامج من خارج Store دون فحص.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>فحص ملف</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>افحص أي ملف بنفسك دون فتحه.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>أفلت ملفًا هنا</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>اختيار ملف</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>جارٍ فحص %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>قد تستغرق الملفات الكبيرة دقيقة.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>لم يتم العثور على برامج ضارة معروفة</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>يطابق برنامجًا ضارًا معروفًا</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>تعذر فحص هذا الملف</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>لا يطابق أيًا من القواعد الموجودة على هذا الكمبيوتر. قد تفلت البرامج الضارة الجديدة رغم ذلك.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1، في %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1، وصفه %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>فحص ملف آخر</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>الملفات التي سمحت بها</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>تطابق مع %1. سُمح به في %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>إزالة</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>إزالة %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>تُفتح هذه الملفات دون تحذير. أزل أحدها وسيسأل Wild OS مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>لا يوجد. يظهر الملف هنا إذا فتحته رغم التحذير.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>التطابقات الأخيرة</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>مسح</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>مسح التطابقات الأخيرة</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>تطابق مع %1 في %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>فُتح على أي حال</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>أُغلق</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>لا يوجد. تُحفظ هنا التطابقات فقط، وليس كل ملف تفتحه.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>القواعد</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>قواعد بتاريخ %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>تصل القواعد الجديدة مع تحديثات Wild OS العادية. كتبتها ReversingLabs ومشروع signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>تُفحص الملفات على هذا الكمبيوتر. لا يُرسل أي شيء إلى أي مكان.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>اختر ملفًا لفحصه</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>تم النقل إلى سلة المحذوفات</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>تعذر نقله إلى سلة المحذوفات. احذفه من تطبيق الملفات بدلًا من ذلك.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>نقل إلى سلة المحذوفات</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14693,6 +14887,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>اعرف أي التطبيقات تتصل بالإنترنت، واحظر ما لا ينبغي له ذلك</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>فحص البرامج الضارة</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>يقارن البرامج من خارج Store بالبرامج الضارة المعروفة</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -17028,6 +17230,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>اعرف أي التطبيقات تتصل بالإنترنت، واحظر ما لا ينبغي له ذلك</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>فحص البرامج الضارة</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>يقارن البرامج من خارج Store بالبرامج الضارة المعروفة</translation>
         </message>
     </context>
     <context>

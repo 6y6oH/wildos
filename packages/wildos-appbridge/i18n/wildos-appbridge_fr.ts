@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Dossier personnel</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Il n'a pas pu être placé dans la Corbeille. Supprimez-le plutôt dans Fichiers.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Ce fichier correspond à un logiciel malveillant connu</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Il n'a pas été ouvert.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fichier</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Dossier</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Correspond à</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Décrit par</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Je sais ce qu'est ce fichier et je veux l'ouvrir</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Il est ajouté aux « Fichiers que vous avez autorisés », la question ne sera donc plus posée.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Ouvrir quand même</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Ouvrir quand même</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Placer dans la Corbeille</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Ce fichier ne peut pas s'exécuter</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Il s'agit d'un programme d'installation Linux qui ne vient pas du Store, et rien ne l'a vérifié.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Il s'agit d'un script qui ne vient pas du Store, et rien ne l'a vérifié.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Il s'agit d'un programme Linux qui ne vient pas du Store, et rien ne l'a vérifié.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Une fois lancé, il peut ouvrir, modifier ou supprimer tout ce qui se trouve dans votre compte. Ne l'exécutez que si vous faites confiance à sa provenance.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Exécuter</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Il s'agit d'un programme d'installation Linux qui ne vient pas du Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Il s'agit d'un script qui ne vient pas du Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Il s'agit d'un programme Linux qui ne vient pas du Store.</translation>
         </message>
     </context>
 </TS>

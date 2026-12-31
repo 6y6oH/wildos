@@ -1,3 +1,12 @@
+wildos-settings (0.1.388) trixie; urgency=medium
+
+  * Malware check says Recycle Bin, as the rest of Wild OS does.
+  * Malware check: the result of a check puts its buttons under the words
+    when they are too long to stand beside them, and dates follow the region.
+  * Malware check in 43 languages.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:30:00 +0000
+
 wildos-settings (0.1.387) trixie; urgency=medium
 
   * Updates that install in the background take only what the desktop leaves

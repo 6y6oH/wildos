@@ -1551,16 +1551,8 @@ Obdržite vse, kar počnete.</translation>
             <translation>Oglejte si jo v trgovini Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Ni iz sistema Wild OS in ni preverjeno</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Ni iz trgovine Store in ni preverjeno</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Tega paketa ni izdelal Wild OS in ga ni nihče preveril. Namestitev zažene njegovo lastno nastavitev s polnim dostopom do vašega računalnika, aplikacija, ki jo namesti, pa lahko odpre katero koli vašo datoteko. Wild OS je ne bo posodabljal, razen če paket doda lasten vir posodobitev. Namestite jo samo, če zaupate viru.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Obdržite vse, kar počnete.</translation>
         <message>
             <source>Restart now</source>
             <translation>Znova zaženi zdaj</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Ni iz sistema Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Tega paketa ni izdelal Wild OS. Namestitev zažene njegovo lastno nastavitev s polnim dostopom do vašega računalnika, aplikacija, ki jo namesti, pa lahko odpre katero koli vašo datoteko. Wild OS je ne bo posodabljal, razen če paket doda lasten vir posodobitev. Namestite jo samo, če zaupate viru.</translation>
         </message>
     </context>
     <context>

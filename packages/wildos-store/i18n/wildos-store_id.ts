@@ -1551,16 +1551,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Lihat di Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Bukan dari Wild OS, dan tidak diperiksa</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Bukan dari Store, dan tidak diperiksa</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS tidak membuat paket ini dan tidak ada yang memeriksanya. Menginstalnya menjalankan penyiapannya sendiri dengan akses penuh ke komputer Anda, dan aplikasi yang diinstalnya dapat membuka berkas Anda mana pun. Wild OS tidak akan memperbaruinya, kecuali paket menambahkan sumber pembaruannya sendiri. Instal hanya jika Anda memercayai asalnya.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Pertahankan semua yang Anda lakukan.</translation>
         <message>
             <source>Restart now</source>
             <translation>Mulai ulang sekarang</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Bukan dari Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS tidak membuat paket ini. Menginstalnya menjalankan penyiapannya sendiri dengan akses penuh ke komputer Anda, dan aplikasi yang diinstalnya dapat membuka berkas Anda mana pun. Wild OS tidak akan memperbaruinya, kecuali paket menambahkan sumber pembaruannya sendiri. Instal hanya jika Anda memercayai asalnya.</translation>
         </message>
     </context>
     <context>

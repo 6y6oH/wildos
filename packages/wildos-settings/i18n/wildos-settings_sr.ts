@@ -5564,6 +5564,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Лична фасцикла</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11696,6 +11703,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Закључана је лозинком, па Wild OS не може да прочита шта је унутра.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS не може да погледа у ову врсту архиве. Распакујте је, а затим проверите датотеке.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Превелика је за проверу.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>То је фасцикла. Изаберите једну датотеку.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Правила се нису учитала. Проверите ажурирања.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS не може да прочита ову датотеку.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Провера није довршена.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS упоређује програме ван Store-а са правилима за познати злонамерни софтвер када их отворите.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Проверавај да ли у датотекама има познатог злонамерног софтвера</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Бићете обавештени само ако се датотека подудара. Не може да открије све.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Искључено. Програми ван Store-а отварају се без провере.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Провери датотеку</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Сами проверите било коју датотеку, без отварања.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Превуците датотеку овде</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Изаберите датотеку</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Проверава се %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Велике датотеке могу да потрају минут.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Није пронађен познати злонамерни софтвер</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Подудара се са познатим злонамерним софтвером</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Ову датотеку није било могуће проверити</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Не подудара се ни са једним правилом на овом рачунару. Нови злонамерни софтвер ипак може да прође незапажено.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, фасцикла %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, опис: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Провери другу датотеку</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Датотеке које сте дозволили</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Подударање: %1. Дозвољено %2</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Уклони %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Ове се отварају без упозорења. Уклоните неку и Wild OS ће поново питати.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Нема их. Датотека се појављује овде ако је отворите упркос упозорењу.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Недавна подударања</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Обриши</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Обриши недавна подударања</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Подударање: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Ипак отворено</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Затворено</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Нема их. Овде се чувају само подударања, а не свака датотека коју отворите.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Правила</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Правила од %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Нова правила стижу са уобичајеним ажурирањима система Wild OS. Написали су их ReversingLabs и пројекат signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Датотеке се проверавају на овом рачунару. Ништа се никуда не шаље.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Изаберите датотеку за проверу</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Премештено у Корпу за отпатке</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Није могла да се премести у Корпу за отпатке. Избришите је у апликацији Датотеке.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Премести у Корпу за отпатке</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14669,6 +14863,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Погледајте које апликације иду на интернет и блокирајте оне које не би требало</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Провера злонамерног софтвера</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Упоређује програме ван Store-а са познатим злонамерним софтвером</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16986,6 +17188,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Погледајте које апликације иду на интернет и блокирајте оне које не би требало</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Провера злонамерног софтвера</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Упоређује програме ван Store-а са познатим злонамерним софтвером</translation>
         </message>
     </context>
     <context>

@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Store で見る</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS 提供ではなく、未確認です</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store 提供ではなく、未確認です</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>このパッケージは Wild OS が作成したものではなく、誰も確認していません。インストールすると、PC へのフル アクセス権で専用のセットアップが実行され、インストールされるアプリはすべてのファイルを開けます。パッケージが独自の更新元を追加しない限り、Wild OS は更新しません。入手元を信頼できる場合にのみインストールしてください。</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>今すぐ再起動</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS 提供ではありません</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>このパッケージは Wild OS が作成したものではありません。インストールすると、PC へのフル アクセス権で専用のセットアップが実行され、インストールされるアプリはすべてのファイルを開けます。パッケージが独自の更新元を追加しない限り、Wild OS は更新しません。入手元を信頼できる場合にのみインストールしてください。</translation>
         </message>
     </context>
     <context>

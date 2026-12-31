@@ -5564,6 +5564,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Домашняя папка</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11696,6 +11703,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Он защищён паролем, поэтому Wild OS не может прочитать его содержимое.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS не может заглянуть в архив такого типа. Распакуйте его и проверьте файлы.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Он слишком большой для проверки.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Это папка. Выберите один файл.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Правила не загрузились. Проверьте наличие обновлений.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS не может прочитать этот файл.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Проверка не завершилась.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Когда вы открываете программы не из Store, Wild OS сравнивает их с правилами для известных вредоносных программ.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Проверять файлы на известные вредоносные программы</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Вы узнаете об этом, только если файл совпадёт. Обнаружить всё невозможно.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Выключено. Программы не из Store открываются без проверки.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Проверить файл</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Проверьте любой файл сами, не открывая его.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Перетащите файл сюда</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Выберите файл</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Проверяется %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Большие файлы могут проверяться около минуты.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Известных вредоносных программ не найдено</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Совпадает с известной вредоносной программой</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Не удалось проверить этот файл</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Он не совпадает ни с одним из правил на этом компьютере. Новая вредоносная программа всё равно может остаться незамеченной.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, папка %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, описание: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Проверить другой файл</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Разрешённые вами файлы</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Совпадение: %1. Разрешён %2</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Удалить</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Удалить «%1»</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Они открываются без предупреждения. Уберите файл из списка, и Wild OS спросит снова.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Нет. Файл появляется здесь, если вы открыли его, несмотря на предупреждение.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Недавние совпадения</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Очистить</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Очистить недавние совпадения</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Совпадение: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Всё равно открыт</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Закрыт</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Нет. Здесь хранятся только совпадения, а не все файлы, которые вы открываете.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Правила</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Правила от %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Новые правила приходят с обычными обновлениями Wild OS. Их авторы: ReversingLabs и проект signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Файлы проверяются на этом компьютере. Ничего никуда не отправляется.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Выберите файл для проверки</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Перемещён в корзину</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Не удалось переместить его в корзину. Удалите его в приложении «Файлы».</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Переместить в корзину</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14669,6 +14863,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Смотрите, какие приложения выходят в интернет, и блокируйте те, которым не следует</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Проверка на вредоносные программы</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Сравнивает программы не из Store с известными вредоносными программами</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16986,6 +17188,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Смотрите, какие приложения выходят в интернет, и блокируйте те, которым не следует</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Проверка на вредоносные программы</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Сравнивает программы не из Store с известными вредоносными программами</translation>
         </message>
     </context>
     <context>

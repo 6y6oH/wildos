@@ -1551,16 +1551,8 @@ Zadržite sve što radite.</translation>
             <translation>Pogledaj u Storeu</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Nije iz sustava Wild OS i nije provjereno</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Nije iz Storea i nije provjereno</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS nije izradio ovaj paket i ništa ga nije provjerilo. Njegova instalacija pokreće vlastito postavljanje s punim pristupom vašem računalu, a aplikacija koju instalira može otvoriti bilo koju vašu datoteku. Wild OS ga neće ažurirati, osim ako paket ne doda vlastiti izvor ažuriranja. Instalirajte ga samo ako vjerujete odakle dolazi.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Zadržite sve što radite.</translation>
         <message>
             <source>Restart now</source>
             <translation>Ponovno pokreni sada</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Nije iz sustava Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS nije izradio ovaj paket. Njegova instalacija pokreće vlastito postavljanje s punim pristupom vašem računalu, a aplikacija koju instalira može otvoriti bilo koju vašu datoteku. Wild OS ga neće ažurirati, osim ako paket ne doda vlastiti izvor ažuriranja. Instalirajte ga samo ako vjerujete odakle dolazi.</translation>
         </message>
     </context>
     <context>

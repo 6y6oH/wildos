@@ -4,6 +4,7 @@ import importlib.machinery
 import importlib.util
 import os
 import subprocess
+import tarfile
 import tempfile
 import unittest
 import zipfile
@@ -59,6 +60,14 @@ class FileCheck(unittest.TestCase):
         data[data.index(b"PK\x01\x02") + 8] |= 1
         locked = self.put("locked.zip", data)
         self.assertEqual(self.tool.unpack_archive(locked, out + "2"), "locked")
+
+    def test_blank_files_are_not_archives(self):
+        self.assertFalse(self.tool.is_archive(self.put("part.iso", bytes(1 << 20)), bytes(8)))
+        path = os.path.join(self.folder.name, "a.tar")
+        with tarfile.open(path, "w") as archive:
+            archive.add(self.put("a.txt", b"hello"), "a.txt")
+        with open(path, "rb") as f:
+            self.assertTrue(self.tool.is_archive(path, f.read(8)))
 
     def test_names_people_can_read(self):
         self.assertEqual(self.tool.plain_name("reversinglabs", "Win32_Ransomware_WannaCry"), "WannaCry ransomware")

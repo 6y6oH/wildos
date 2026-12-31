@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Početna</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nije ju bilo moguće premjestiti u Koš za smeće. Izbrišite je u aplikaciji Datoteke.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Ova se datoteka podudara s poznatim zlonamjernim softverom</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Nije otvorena.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Datoteka</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mapa</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Podudara se s</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Autor opisa</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Znam što je ova datoteka i želim je otvoriti</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Dodaje se na popis „Datoteke koje ste dopustili” pa se pitanje više neće pojaviti.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Svejedno otvori</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Svejedno otvori</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Premjesti u Koš za smeće</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Ova se datoteka ne može pokrenuti</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ovo je instalacijski program za Linux koji nije iz Storea i ništa ga nije provjerilo.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ovo je skripta koja nije iz Storea i ništa je nije provjerilo.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Ovo je program za Linux koji nije iz Storea i ništa ga nije provjerilo.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Kad se pokrene, može otvoriti, promijeniti ili izbrisati bilo što u vašem računu. Pokrenite ga samo ako vjerujete njegovu izvoru.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Pokreni</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Ovo je instalacijski program za Linux koji nije iz Storea.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Ovo je skripta koja nije iz Storea.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Ovo je program za Linux koji nije iz Storea.</translation>
         </message>
     </context>
 </TS>

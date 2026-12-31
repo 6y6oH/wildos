@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Domov</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nepodarilo sa ho presunúť do Koša. Odstráňte ho v aplikácii Súbory.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Tento súbor sa zhoduje so známym malvérom</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Nebol otvorený.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Súbor</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Priečinok</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Zhoduje sa s</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Autor popisu</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Viem, čo je to za súbor, a chcem ho otvoriť</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Pridá sa do zoznamu „Súbory, ktoré ste povolili“, takže sa otázka už neobjaví.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Napriek tomu otvoriť</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Napriek tomu otvoriť</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Presunúť do Koša</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Tento súbor sa nedá spustiť</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Toto je inštalátor pre Linux, ktorý nepochádza zo Storu, a nič ho neskontrolovalo.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Toto je skript, ktorý nepochádza zo Storu, a nič ho neskontrolovalo.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Toto je program pre Linux, ktorý nepochádza zo Storu, a nič ho neskontrolovalo.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Po spustení môže otvoriť, zmeniť alebo odstrániť čokoľvek vo vašom konte. Spúšťajte ho, len ak dôverujete jeho zdroju.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Spustiť</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Toto je inštalátor pre Linux, ktorý nepochádza zo Storu.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Toto je skript, ktorý nepochádza zo Storu.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Toto je program pre Linux, ktorý nepochádza zo Storu.</translation>
         </message>
     </context>
 </TS>

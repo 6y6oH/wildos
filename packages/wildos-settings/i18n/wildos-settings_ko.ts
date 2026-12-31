@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>홈</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>암호로 잠겨 있어 Wild OS가 내용을 읽을 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS는 이 종류의 압축 파일 안을 볼 수 없습니다. 압축을 푼 다음 파일을 검사하세요.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>너무 커서 검사할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>폴더입니다. 파일 하나를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>규칙을 불러오지 못했습니다. 업데이트를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS가 이 파일을 읽을 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>검사가 완료되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Store 외부의 프로그램을 열 때 Wild OS가 알려진 맬웨어 규칙과 비교합니다.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>파일에 알려진 맬웨어가 있는지 검사</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>파일이 일치할 때만 알려 줍니다. 모든 것을 찾아낼 수는 없습니다.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>꺼짐. Store 외부의 프로그램이 검사 없이 열립니다.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>파일 검사</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>어떤 파일이든 열지 않고 직접 검사할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>여기에 파일을 놓으세요</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>파일 선택</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 검사 중</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>큰 파일은 1분 정도 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>알려진 맬웨어를 찾지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>알려진 맬웨어와 일치합니다</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>이 파일을 검사할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>이 PC의 어떤 규칙과도 일치하지 않습니다. 그래도 새로운 맬웨어는 놓칠 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, 설명 작성: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>다른 파일 검사</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>허용한 파일</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>일치: %1. 허용한 날짜: %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 제거</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>이 파일들은 경고 없이 열립니다. 하나를 제거하면 Wild OS가 다시 묻습니다.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>없음. 경고에도 불구하고 파일을 열면 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>최근 일치 항목</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>지우기</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>최근 일치 항목 지우기</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2에 %1과(와) 일치</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>그래도 열었음</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>닫음</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>없음. 여는 모든 파일이 아니라 일치한 항목만 여기에 보관됩니다.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>규칙</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1 규칙</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>새 규칙은 일반 Wild OS 업데이트와 함께 제공됩니다. ReversingLabs와 signature-base 프로젝트에서 작성했습니다.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>파일은 이 PC에서 검사합니다. 어디로도 전송되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>검사할 파일 선택</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>휴지통으로 이동했습니다</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>휴지통으로 이동할 수 없습니다. 대신 파일 앱에서 삭제하세요.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>휴지통으로 이동</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>어떤 앱이 온라인에 접속하는지 보고, 그러면 안 되는 앱을 차단하세요</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>맬웨어 검사</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store 외부의 프로그램을 알려진 맬웨어와 비교합니다</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>어떤 앱이 온라인에 접속하는지 보고, 그러면 안 되는 앱을 차단하세요</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>맬웨어 검사</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store 외부의 프로그램을 알려진 맬웨어와 비교합니다</translation>
         </message>
     </context>
     <context>

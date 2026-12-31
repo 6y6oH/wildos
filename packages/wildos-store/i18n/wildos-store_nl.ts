@@ -1551,16 +1551,8 @@ Houd alles wat je doet.</translation>
             <translation>Bekijken in de Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Niet van Wild OS en niet gecontroleerd</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Niet uit de Store en niet gecontroleerd</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS heeft dit pakket niet gemaakt en niemand heeft het gecontroleerd. Bij de installatie wordt de eigen installatieroutine uitgevoerd met volledige toegang tot je computer, en de geïnstalleerde app kan al je bestanden openen. Wild OS werkt het niet bij, tenzij het pakket zelf een bron voor updates toevoegt. Installeer het alleen als je de herkomst vertrouwt.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Houd alles wat je doet.</translation>
         <message>
             <source>Restart now</source>
             <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Niet van Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS heeft dit pakket niet gemaakt. Bij de installatie wordt de eigen installatieroutine uitgevoerd met volledige toegang tot je computer, en de geïnstalleerde app kan al je bestanden openen. Wild OS werkt het niet bij, tenzij het pakket zelf een bron voor updates toevoegt. Installeer het alleen als je de herkomst vertrouwt.</translation>
         </message>
     </context>
     <context>

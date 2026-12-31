@@ -1551,16 +1551,8 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <translation>Tingnan ito sa Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Hindi mula sa Wild OS, at hindi nasuri</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Hindi mula sa Store, at hindi nasuri</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Hindi ginawa ng Wild OS ang package na ito at wala pang nakasuri nito. Ang pag-install nito ay magpapatakbo ng sarili nitong setup na may buong access sa computer mo, at mabubuksan ng app na ini-install nito ang alinman sa mga file mo. Hindi ito ia-update ng Wild OS, maliban kung nagdagdag ang package ng sarili nitong pinagmulan ng mga update. I-install lang ito kung pinagkakatiwalaan mo ang pinanggalingan nito.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>Restart now</source>
             <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Hindi mula sa Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Hindi ginawa ng Wild OS ang package na ito. Ang pag-install nito ay magpapatakbo ng sarili nitong setup na may buong access sa computer mo, at mabubuksan ng app na ini-install nito ang alinman sa mga file mo. Hindi ito ia-update ng Wild OS, maliban kung nagdagdag ang package ng sarili nitong pinagmulan ng mga update. I-install lang ito kung pinagkakatiwalaan mo ang pinanggalingan nito.</translation>
         </message>
     </context>
     <context>

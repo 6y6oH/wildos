@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Inici</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>No s'ha pogut moure a la Paperera de reciclatge. Suprimeix-lo a Fitxers.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Aquest fitxer coincideix amb programari maliciós conegut</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>No s'ha obert.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fitxer</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Carpeta</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Coincideix amb</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Descrit per</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Sé què és aquest fitxer i vull obrir-lo</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>S'afegeix a «Fitxers que has permès», així que no es tornarà a preguntar.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Obre igualment</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Obre igualment</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Mou a la Paperera de reciclatge</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Aquest fitxer no es pot executar</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>És un instal·lador de Linux que no ve del Store, i ningú no l'ha comprovat.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>És un script que no ve del Store, i ningú no l'ha comprovat.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>És un programa de Linux que no ve del Store, i ningú no l'ha comprovat.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Un cop s'executi, pot obrir, canviar o suprimir qualsevol cosa del teu compte. Executa'l només si confies en el lloc d'on ve.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Executa</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>És un instal·lador de Linux que no ve del Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>És un script que no ve del Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>És un programa de Linux que no ve del Store.</translation>
         </message>
     </context>
 </TS>

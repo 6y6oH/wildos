@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>หน้าแรก</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>ย้ายไฟล์ไปที่ถังรีไซเคิลไม่ได้ ให้ลบในแอปไฟล์แทน</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>ไฟล์นี้ตรงกับมัลแวร์ที่รู้จัก</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>ไฟล์นี้ยังไม่ถูกเปิด</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ไฟล์</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>โฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>ตรงกับ</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>อธิบายโดย</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>ฉันรู้ว่าไฟล์นี้คืออะไรและต้องการเปิด</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>ไฟล์จะถูกเพิ่มใน “ไฟล์ที่คุณอนุญาต” จึงจะไม่มีการถามอีก</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>เปิดต่อไป</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>เปิดต่อไป</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>ย้ายไปที่ถังรีไซเคิล</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>ไฟล์นี้เรียกใช้ไม่ได้</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>นี่คือตัวติดตั้ง Linux ที่ไม่ได้มาจาก Store และยังไม่มีการตรวจสอบใดๆ</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>นี่คือสคริปต์ที่ไม่ได้มาจาก Store และยังไม่มีการตรวจสอบใดๆ</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>นี่คือโปรแกรม Linux ที่ไม่ได้มาจาก Store และยังไม่มีการตรวจสอบใดๆ</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>เมื่อทำงานแล้ว จะเปิด เปลี่ยนแปลง หรือลบทุกอย่างในบัญชีของคุณได้ เรียกใช้เฉพาะเมื่อคุณเชื่อถือแหล่งที่มาเท่านั้น</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>เรียกใช้</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>นี่คือตัวติดตั้ง Linux ที่ไม่ได้มาจาก Store</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>นี่คือสคริปต์ที่ไม่ได้มาจาก Store</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>นี่คือโปรแกรม Linux ที่ไม่ได้มาจาก Store</translation>
         </message>
     </context>
 </TS>

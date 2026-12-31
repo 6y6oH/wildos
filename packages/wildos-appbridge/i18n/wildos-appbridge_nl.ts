@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Persoonlijke map</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Het kon niet naar de Prullenbak worden verplaatst. Verwijder het in Bestanden.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Dit bestand komt overeen met bekende malware</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Het is niet geopend.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Bestand</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Map</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Komt overeen met</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Beschreven door</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Ik weet wat dit bestand is en ik wil het openen</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Het wordt toegevoegd aan 'Bestanden die je hebt toegestaan', dus het wordt niet opnieuw gevraagd.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Toch openen</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Toch openen</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Naar de Prullenbak verplaatsen</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Dit bestand kan niet worden uitgevoerd</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Dit is een Linux-installatieprogramma dat niet uit de Store komt, en niets heeft het gecontroleerd.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Dit is een script dat niet uit de Store komt, en niets heeft het gecontroleerd.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Dit is een Linux-programma dat niet uit de Store komt, en niets heeft het gecontroleerd.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Zodra het draait, kan het alles in je account openen, wijzigen of verwijderen. Voer het alleen uit als je de bron vertrouwt.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Uitvoeren</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Dit is een Linux-installatieprogramma dat niet uit de Store komt.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Dit is een script dat niet uit de Store komt.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Dit is een Linux-programma dat niet uit de Store komt.</translation>
         </message>
     </context>
 </TS>

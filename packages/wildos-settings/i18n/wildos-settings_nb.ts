@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Hjem</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Den er låst med et passord, så Wild OS kan ikke lese innholdet.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS kan ikke se inn i denne typen arkiv. Pakk det ut, og kontroller deretter filene.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Den er for stor til å kontrolleres.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Det er en mappe. Velg én fil.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Reglene ble ikke lastet inn. Se etter oppdateringer.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS kan ikke lese denne filen.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Kontrollen ble ikke fullført.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS sammenligner programmer utenfor Store med regler for kjent skadevare når du åpner dem.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Kontroller filer for kjent skadevare</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Du får bare beskjed hvis en fil gir treff. Alt kan ikke oppdages.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Av. Programmer utenfor Store åpnes uten kontroll.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Kontroller en fil</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Kontroller en hvilken som helst fil selv, uten å åpne den.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Slipp en fil her</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Velg en fil</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Kontrollerer %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Store filer kan ta et minutt.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Ingen kjent skadevare funnet</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Samsvarer med kjent skadevare</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Denne filen kunne ikke kontrolleres</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Den samsvarer ikke med noen av reglene på denne PC-en. Ny skadevare kan likevel bli oversett.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, i %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, beskrevet av %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Kontroller en annen fil</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Filer du har tillatt</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Samsvarte med %1. Tillatt %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Fjern %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Disse åpnes uten advarsel. Fjern en, så spør Wild OS igjen.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Ingen. En fil vises her hvis du åpner den til tross for en advarsel.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Nylige treff</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Fjern nylige treff</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Samsvarte med %1 %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Åpnet likevel</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Lukket</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Ingen. Bare treff lagres her, ikke alle filer du åpner.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Regler</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Regler fra %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Nye regler kommer med vanlige oppdateringer av Wild OS. Skrevet av ReversingLabs og prosjektet signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Filer kontrolleres på denne PC-en. Ingenting sendes noe sted.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Velg en fil som skal kontrolleres</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Flyttet til papirkurven</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Den kunne ikke flyttes til papirkurven. Slett den i Filer i stedet.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Flytt til papirkurven</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Se hvilke apper som går på nett, og blokker dem som ikke burde</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Skadevarekontroll</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Sammenligner programmer utenfor Store med kjent skadevare</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Se hvilke apper som går på nett, og blokker dem som ikke burde</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Skadevarekontroll</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Sammenligner programmer utenfor Store med kjent skadevare</translation>
         </message>
     </context>
     <context>

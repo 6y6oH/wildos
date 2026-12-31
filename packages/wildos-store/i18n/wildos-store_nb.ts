@@ -1551,16 +1551,8 @@ Behold alt du gjør.</translation>
             <translation>Se den i Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Ikke fra Wild OS, og ikke sjekket</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Ikke fra Store, og ikke sjekket</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS har ikke laget denne pakken, og ingenting har sjekket den. Å installere den kjører dens eget oppsett med full tilgang til datamaskinen din, og appen den installerer, kan åpne alle filene dine. Wild OS oppdaterer den ikke, med mindre pakken legger til sin egen oppdateringskilde. Installer den bare hvis du stoler på hvor den kommer fra.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Behold alt du gjør.</translation>
         <message>
             <source>Restart now</source>
             <translation>Start på nytt nå</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Ikke fra Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS har ikke laget denne pakken. Å installere den kjører dens eget oppsett med full tilgang til datamaskinen din, og appen den installerer, kan åpne alle filene dine. Wild OS oppdaterer den ikke, med mindre pakken legger til sin egen oppdateringskilde. Installer den bare hvis du stoler på hvor den kommer fra.</translation>
         </message>
     </context>
     <context>

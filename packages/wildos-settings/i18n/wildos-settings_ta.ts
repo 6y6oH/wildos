@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>முகப்பு</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>இது கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, எனவே உள்ளே இருப்பதை Wild OS படிக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>இந்த வகை காப்பகத்தின் உள்ளே Wild OS பார்க்க முடியாது. அதைப் பிரித்தெடுத்து, பின் கோப்புகளைச் சோதிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>இது சோதிக்க முடியாத அளவுக்குப் பெரியது.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>இது ஒரு கோப்புறை. ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>விதிகள் ஏற்றப்படவில்லை. புதுப்பிப்புகள் உள்ளதா எனப் பார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>இந்தக் கோப்பை Wild OS படிக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>சோதனை முடிவடையவில்லை.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Store க்கு வெளியே உள்ள நிரல்களை நீங்கள் திறக்கும்போது, Wild OS அவற்றை அறியப்பட்ட தீம்பொருளுக்கான விதிகளுடன் ஒப்பிடுகிறது.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>அறியப்பட்ட தீம்பொருள் உள்ளதா எனக் கோப்புகளைச் சோதி</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>ஒரு கோப்பு பொருந்தினால் மட்டுமே உங்களுக்குத் தெரிவிக்கப்படும். இதனால் எல்லாவற்றையும் கண்டறிய முடியாது.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>முடக்கம். Store க்கு வெளியே உள்ள நிரல்கள் சோதனையின்றித் திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>ஒரு கோப்பைச் சோதி</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>எந்தக் கோப்பையும் திறக்காமலே நீங்களே சோதிக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>ஒரு கோப்பை இங்கே விடவும்</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>ஒரு கோப்பைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 சோதிக்கப்படுகிறது</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>பெரிய கோப்புகளுக்கு ஒரு நிமிடம் ஆகலாம்.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>அறியப்பட்ட தீம்பொருள் எதுவும் இல்லை</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>அறியப்பட்ட தீம்பொருளுடன் பொருந்துகிறது</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>இந்தக் கோப்பைச் சோதிக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>இந்தக் கணினியில் உள்ள எந்த விதியுடனும் இது பொருந்தவில்லை. புதிய தீம்பொருள் இருந்தும் தவறவிடப்படலாம்.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, %2 இல்</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, விவரித்தவர்: %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>வேறொரு கோப்பைச் சோதி</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>நீங்கள் அனுமதித்த கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>%1 உடன் பொருந்தியது. %2 அன்று அனுமதிக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 ஐ நீக்கு</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>இவை எச்சரிக்கையின்றித் திறக்கும். ஒன்றை அகற்றினால் Wild OS மீண்டும் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>எதுவுமில்லை. எச்சரிக்கையை மீறி ஒரு கோப்பைத் திறந்தால் அது இங்கே தோன்றும்.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>சமீபத்திய பொருத்தங்கள்</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>அழி</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>சமீபத்திய பொருத்தங்களை அழி</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2 அன்று %1 உடன் பொருந்தியது</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>இருந்தாலும் திறக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>மூடப்பட்டது</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>எதுவுமில்லை. இங்கே பொருத்தங்கள் மட்டுமே வைக்கப்படும், நீங்கள் திறக்கும் ஒவ்வொரு கோப்பும் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>விதிகள்</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1 தேதியிட்ட விதிகள்</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>புதிய விதிகள் வழக்கமான Wild OS புதுப்பிப்புகளுடன் வரும். ReversingLabs மற்றும் signature-base திட்டம் எழுதியவை.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>கோப்புகள் இந்தக் கணினியிலேயே சோதிக்கப்படுகின்றன. எங்கும் எதுவும் அனுப்பப்படுவதில்லை.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>சோதிக்க ஒரு கோப்பைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>மறுசுழற்சி தொட்டிக்கு நகர்த்தப்பட்டது</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>இதை மறுசுழற்சி தொட்டிக்கு நகர்த்த முடியவில்லை. பதிலாக இதைக் கோப்புகள் பயன்பாட்டில் நீக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>மறுசுழற்சி தொட்டிக்கு நகர்த்து</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>எந்தச் செயலிகள் ஆன்லைன் செல்கின்றன என்று பார்த்து, செல்லக் கூடாதவற்றைத் தடுக்கவும்</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>தீம்பொருள் சோதனை</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store க்கு வெளியே உள்ள நிரல்களை அறியப்பட்ட தீம்பொருளுடன் ஒப்பிடுகிறது</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>எந்தச் செயலிகள் ஆன்லைன் செல்கின்றன என்று பார்த்து, செல்லக் கூடாதவற்றைத் தடுக்கவும்</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>தீம்பொருள் சோதனை</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store க்கு வெளியே உள்ள நிரல்களை அறியப்பட்ட தீம்பொருளுடன் ஒப்பிடுகிறது</translation>
         </message>
     </context>
     <context>

@@ -1551,16 +1551,8 @@ Păstrați tot ce faceți.</translation>
             <translation>Vedeți-o în Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Nu provine de la Wild OS și nu este verificată</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Nu provine din Store și nu este verificată</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS nu a creat acest pachet și nimic nu l-a verificat. Instalarea lui rulează propria configurare cu acces complet la computerul dvs., iar aplicația instalată poate deschide oricare dintre fișierele dvs. Wild OS nu îl va actualiza, decât dacă pachetul adaugă propria sursă de actualizări. Instalați-l doar dacă aveți încredere în sursa lui.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>Restart now</source>
             <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Nu provine de la Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS nu a creat acest pachet. Instalarea lui rulează propria configurare cu acces complet la computerul dvs., iar aplicația instalată poate deschide oricare dintre fișierele dvs. Wild OS nu îl va actualiza, decât dacă pachetul adaugă propria sursă de actualizări. Instalați-l doar dacă aveți încredere în sursa lui.</translation>
         </message>
     </context>
     <context>

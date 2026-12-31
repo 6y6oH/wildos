@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>ホーム</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>パスワードでロックされているため、Wild OS は中身を読み取れません。</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>この種類のアーカイブは、Wild OS では中を確認できません。展開してからファイルをチェックしてください。</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>大きすぎてチェックできません。</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>これはフォルダーです。ファイルを 1 つ選択してください。</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>ルールを読み込めませんでした。更新プログラムを確認してください。</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS はこのファイルを読み取れません。</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>チェックが完了しませんでした。</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Store 以外のプログラムを開くときに、Wild OS が既知のマルウェアのルールと照合します。</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>既知のマルウェアがないかファイルをチェックする</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>ファイルが一致した場合にのみお知らせします。すべてを検出できるわけではありません。</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>オフ。Store 以外のプログラムはチェックなしで開きます。</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>ファイルをチェック</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>どのファイルでも、開かずに自分でチェックできます。</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>ここにファイルをドロップ</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>ファイルを選択</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>%1 をチェックしています</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>大きなファイルは 1 分ほどかかることがあります。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>既知のマルウェアは見つかりませんでした</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>既知のマルウェアと一致します</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>このファイルはチェックできませんでした</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>この PC のどのルールとも一致しません。新しいマルウェアは見逃されることがあります。</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1、%2 内</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1 (説明: %2)</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>別のファイルをチェック</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>許可したファイル</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>%1 と一致。%2に許可。</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 を削除</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>これらは警告なしで開きます。削除すると、Wild OS が再び確認します。</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>なし。警告が出ても開いたファイルがここに表示されます。</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>最近の一致</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>クリア</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>最近の一致をクリア</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2に %1 と一致</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>そのまま開きました</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>閉じました</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>なし。ここに残るのは一致したものだけで、開いたすべてのファイルではありません。</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>ルール</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1のルール</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>新しいルールは Wild OS の通常の更新プログラムに含まれます。作成者は ReversingLabs と signature-base プロジェクトです。</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>ファイルはこの PC でチェックされます。どこにも何も送信されません。</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>チェックするファイルを選択</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>ごみ箱に移動しました</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>ごみ箱に移動できませんでした。代わりに「ファイル」で削除してください。</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>ごみ箱に移動</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>どのアプリがオンラインに接続するかを確認し、不要なものをブロックします</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>マルウェアチェック</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store 以外のプログラムを既知のマルウェアと照合します</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>どのアプリがオンラインに接続するかを確認し、不要なものをブロックします</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>マルウェアチェック</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Store 以外のプログラムを既知のマルウェアと照合します</translation>
         </message>
     </context>
     <context>

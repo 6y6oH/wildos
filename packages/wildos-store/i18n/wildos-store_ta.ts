@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Store இல் பார்</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS இலிருந்து அல்ல, சரிபார்க்கப்படவில்லை</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store இலிருந்து அல்ல, சரிபார்க்கப்படவில்லை</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS இந்தத் தொகுப்பை உருவாக்கவில்லை, எதுவும் இதைச் சரிபார்க்கவில்லை. இதை நிறுவினால் அதன் சொந்த அமைப்பு உங்கள் கணினிக்கு முழு அணுகலுடன் இயங்கும், அது நிறுவும் பயன்பாடு உங்கள் எந்தக் கோப்பையும் திறக்க முடியும். தொகுப்பு தன் சொந்தப் புதுப்பிப்பு மூலத்தைச் சேர்க்காவிட்டால் Wild OS இதைப் புதுப்பிக்காது. இது எங்கிருந்து வந்தது என்பதை நம்பினால் மட்டும் நிறுவவும்.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS இலிருந்து அல்ல</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS இந்தத் தொகுப்பை உருவாக்கவில்லை. இதை நிறுவினால் அதன் சொந்த அமைப்பு உங்கள் கணினிக்கு முழு அணுகலுடன் இயங்கும், அது நிறுவும் பயன்பாடு உங்கள் எந்தக் கோப்பையும் திறக்க முடியும். தொகுப்பு தன் சொந்தப் புதுப்பிப்பு மூலத்தைச் சேர்க்காவிட்டால் Wild OS இதைப் புதுப்பிக்காது. இது எங்கிருந்து வந்தது என்பதை நம்பினால் மட்டும் நிறுவவும்.</translation>
         </message>
     </context>
     <context>

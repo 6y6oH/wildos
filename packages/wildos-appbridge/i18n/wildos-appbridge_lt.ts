@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Pradžia</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Jo perkelti į šiukšlinę nepavyko. Ištrinkite jį programoje „Failai“.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Šis failas atitinka žinomą kenkėjišką programą</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Jis nebuvo atidarytas.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Failas</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Aplankas</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Atitinka</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Aprašė</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Žinau, kas tai per failas, ir noriu jį atidaryti</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Jis įtraukiamas į sąrašą „Jūsų leisti failai“, todėl daugiau nebus klausiama.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Vis tiek atidaryti</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Vis tiek atidaryti</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Perkelti į šiukšlinę</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Šio failo paleisti negalima</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Tai Linux diegimo programa, gauta ne iš Store, ir niekas jos nepatikrino.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Tai scenarijus, gautas ne iš Store, ir niekas jo nepatikrino.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Tai Linux programa, gauta ne iš Store, ir niekas jos nepatikrino.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Paleista ji gali atidaryti, keisti arba naikinti bet ką jūsų paskyroje. Paleiskite ją tik tada, jei pasitikite jos šaltiniu.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Paleisti</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Tai Linux diegimo programa, gauta ne iš Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Tai scenarijus, gautas ne iš Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Tai Linux programa, gauta ne iš Store.</translation>
         </message>
     </context>
 </TS>

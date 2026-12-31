@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>ดูใน Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>ไม่ได้มาจาก Wild OS และไม่ได้ตรวจสอบ</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>ไม่ได้มาจาก Store และไม่ได้ตรวจสอบ</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS ไม่ได้สร้างแพ็กเกจนี้และยังไม่มีใครตรวจสอบ การติดตั้งจะเรียกใช้การตั้งค่าของแพ็กเกจเองด้วยสิทธิ์เต็มบนคอมพิวเตอร์ของคุณ และแอปที่ติดตั้งเปิดไฟล์ใดของคุณก็ได้ Wild OS จะไม่อัปเดตแพ็กเกจนี้ เว้นแต่แพ็กเกจจะเพิ่มแหล่งอัปเดตของตัวเอง ติดตั้งเฉพาะเมื่อคุณเชื่อถือแหล่งที่มา</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>ไม่ได้มาจาก Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS ไม่ได้สร้างแพ็กเกจนี้ การติดตั้งจะเรียกใช้การตั้งค่าของแพ็กเกจเองด้วยสิทธิ์เต็มบนคอมพิวเตอร์ของคุณ และแอปที่ติดตั้งเปิดไฟล์ใดของคุณก็ได้ Wild OS จะไม่อัปเดตแพ็กเกจนี้ เว้นแต่แพ็กเกจจะเพิ่มแหล่งอัปเดตของตัวเอง ติดตั้งเฉพาะเมื่อคุณเชื่อถือแหล่งที่มา</translation>
         </message>
     </context>
     <context>

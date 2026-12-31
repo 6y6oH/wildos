@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>在 Store 中查看</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>不是来自 Wild OS，也未经检查</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>不是来自 Store，也未经检查</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>此软件包不是 Wild OS 制作的，也未经任何检查。安装它会运行它自带的安装程序，并拥有对你电脑的完全访问权限，它安装的应用可以打开你的任何文件。Wild OS 不会更新它，除非该软件包自带更新源。请仅在你信任其来源时才安装。</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>立即重启</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>不是来自 Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>此软件包不是 Wild OS 制作的。安装它会运行它自带的安装程序，并拥有对你电脑的完全访问权限，它安装的应用可以打开你的任何文件。Wild OS 不会更新它，除非该软件包自带更新源。请仅在你信任其来源时才安装。</translation>
         </message>
     </context>
     <context>

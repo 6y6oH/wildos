@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>عرضه في Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>ليس من Wild OS ولم يتم فحصه</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>ليس من Store ولم يتم فحصه</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>لم يصنع Wild OS هذه الحزمة ولم يفحصها أحد. يؤدي تثبيتها إلى تشغيل إعدادها الخاص بصلاحيات كاملة على كمبيوترك، ويمكن للتطبيق الذي تثبّته فتح أي من ملفاتك. لن يحدّثها Wild OS، ما لم تضف الحزمة مصدر تحديثات خاصًا بها. ثبّتها فقط إذا كنت تثق بمصدرها.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>إعادة التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>ليس من Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>لم يصنع Wild OS هذه الحزمة. يؤدي تثبيتها إلى تشغيل إعدادها الخاص بصلاحيات كاملة على كمبيوترك، ويمكن للتطبيق الذي تثبّته فتح أي من ملفاتك. لن يحدّثها Wild OS، ما لم تضف الحزمة مصدر تحديثات خاصًا بها. ثبّتها فقط إذا كنت تثق بمصدرها.</translation>
         </message>
     </context>
     <context>

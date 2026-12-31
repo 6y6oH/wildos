@@ -32,9 +32,9 @@ QtObject {
         return qsTr("%1 %2 %3").arg(days[date.getDay()]).arg(date.getDate()).arg(months[date.getMonth()]);
     }
 
-    // "21 October 2026"
+    // "21 October 2026", in the order and with the words of the region.
     function fullDate(date) {
-        return qsTr("%1 %2 %3").arg(date.getDate()).arg(months[date.getMonth()]).arg(date.getFullYear());
+        return Qt.locale(UI.RegionFormat.time).toString(date, UI.RegionFormat.dayMonthYear);
     }
 
     function shortDate(date) {

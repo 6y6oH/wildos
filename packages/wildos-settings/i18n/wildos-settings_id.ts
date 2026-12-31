@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Beranda</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Berkas ini dikunci dengan kata sandi, jadi Wild OS tidak dapat membaca isinya.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS tidak dapat melihat isi jenis arsip ini. Ekstrak arsipnya, lalu periksa berkasnya.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Berkas ini terlalu besar untuk diperiksa.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Itu folder. Pilih satu berkas.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Aturan tidak dimuat. Periksa pembaruan.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS tidak dapat membaca berkas ini.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Pemeriksaan tidak selesai.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS membandingkan program dari luar Store dengan aturan untuk malware yang dikenal saat Anda membukanya.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Periksa berkas untuk malware yang dikenal</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Anda hanya diberi tahu jika ada berkas yang cocok. Tidak semuanya dapat terdeteksi.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Nonaktif. Program dari luar Store dibuka tanpa pemeriksaan.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Periksa berkas</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Periksa sendiri berkas apa pun, tanpa membukanya.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Letakkan berkas di sini</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Pilih berkas</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Memeriksa %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Berkas besar bisa memakan waktu satu menit.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Tidak ditemukan malware yang dikenal</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Cocok dengan malware yang dikenal</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Berkas ini tidak dapat diperiksa</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Berkas ini tidak cocok dengan aturan mana pun di PC ini. Malware baru masih bisa terlewat.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, di %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, dijelaskan oleh %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Periksa berkas lain</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Berkas yang Anda izinkan</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Cocok dengan %1. Diizinkan pada %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Hapus %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Berkas ini terbuka tanpa peringatan. Jika Anda menghapus salah satu dari daftar, Wild OS akan bertanya lagi.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Tidak ada. Berkas muncul di sini jika Anda membukanya meski ada peringatan.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Kecocokan terbaru</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Hapus kecocokan terbaru</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Cocok dengan %1 pada %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Tetap dibuka</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Ditutup</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Tidak ada. Hanya kecocokan yang disimpan di sini, bukan setiap berkas yang Anda buka.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Aturan</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Aturan dari %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Aturan baru hadir bersama pembaruan Wild OS biasa. Ditulis oleh ReversingLabs dan proyek signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Berkas diperiksa di PC ini. Tidak ada yang dikirim ke mana pun.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Pilih berkas untuk diperiksa</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Dipindahkan ke Keranjang Sampah</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Berkas tidak dapat dipindahkan ke Keranjang Sampah. Hapus di aplikasi Berkas.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Pindahkan ke Keranjang Sampah</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Lihat aplikasi mana yang online, dan blokir yang tidak seharusnya</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Pemeriksaan malware</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Membandingkan program dari luar Store dengan malware yang dikenal</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Lihat aplikasi mana yang online, dan blokir yang tidak seharusnya</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Pemeriksaan malware</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Membandingkan program dari luar Store dengan malware yang dikenal</translation>
         </message>
     </context>
     <context>

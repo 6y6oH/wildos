@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Storeలో చూడండి</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS నుండి కాదు, మరియు తనిఖీ చేయబడలేదు</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store నుండి కాదు, మరియు తనిఖీ చేయబడలేదు</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>ఈ ప్యాకేజీని Wild OS తయారు చేయలేదు మరియు దేనిచేతా తనిఖీ చేయబడలేదు. దీన్ని ఇన్‌స్టాల్ చేస్తే మీ కంప్యూటర్‌కు పూర్తి ప్రాప్యతతో దాని సొంత సెటప్ నడుస్తుంది, మరియు అది ఇన్‌స్టాల్ చేసే యాప్ మీ ఫైళ్లలో దేన్నైనా తెరవగలదు. ప్యాకేజీ తన సొంత నవీకరణ మూలాన్ని జోడిస్తే తప్ప Wild OS దీన్ని నవీకరించదు. ఇది ఎక్కడి నుండి వచ్చిందో మీరు విశ్వసిస్తేనే ఇన్‌స్టాల్ చేయండి.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS నుండి కాదు</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>ఈ ప్యాకేజీని Wild OS తయారు చేయలేదు. దీన్ని ఇన్‌స్టాల్ చేస్తే మీ కంప్యూటర్‌కు పూర్తి ప్రాప్యతతో దాని సొంత సెటప్ నడుస్తుంది, మరియు అది ఇన్‌స్టాల్ చేసే యాప్ మీ ఫైళ్లలో దేన్నైనా తెరవగలదు. ప్యాకేజీ తన సొంత నవీకరణ మూలాన్ని జోడిస్తే తప్ప Wild OS దీన్ని నవీకరించదు. ఇది ఎక్కడి నుండి వచ్చిందో మీరు విశ్వసిస్తేనే ఇన్‌స్టాల్ చేయండి.</translation>
         </message>
     </context>
     <context>

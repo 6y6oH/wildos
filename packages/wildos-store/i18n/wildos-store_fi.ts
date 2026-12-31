@@ -1551,16 +1551,8 @@ Säilytä kaikki, mitä teet.</translation>
             <translation>Näytä Storessa</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Ei Wild OS:ltä, eikä tarkistettu</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Ei Storesta, eikä tarkistettu</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS ei tehnyt tätä pakettia, eikä mikään ole tarkistanut sitä. Sen asentaminen suorittaa sen oman asennuksen täydellä pääsyllä tietokoneeseesi, ja asennettu sovellus voi avata mitä tahansa tiedostojasi. Wild OS ei päivitä sitä, ellei paketti lisää omaa päivityslähdettään. Asenna se vain, jos luotat sen alkuperään.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>Restart now</source>
             <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Ei Wild OS:ltä</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS ei tehnyt tätä pakettia. Sen asentaminen suorittaa sen oman asennuksen täydellä pääsyllä tietokoneeseesi, ja asennettu sovellus voi avata mitä tahansa tiedostojasi. Wild OS ei päivitä sitä, ellei paketti lisää omaa päivityslähdettään. Asenna se vain, jos luotat sen alkuperään.</translation>
         </message>
     </context>
     <context>

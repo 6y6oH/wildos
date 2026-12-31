@@ -1551,16 +1551,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Megtekintés a Store-ban</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Nem a Wild OS-től származik, és nincs ellenőrizve</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Nem a Store-ból származik, és nincs ellenőrizve</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>A Wild OS nem ezt a csomagot készítette, és semmi sem ellenőrizte. A telepítés lefuttatja a saját telepítőjét a számítógéphez való teljes hozzáféréssel, és a telepített alkalmazás bármelyik fájlt megnyithatja. A Wild OS nem frissíti, hacsak a csomag nem ad hozzá saját frissítési forrást. Csak akkor telepítse, ha megbízik a forrásában.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Tartsa meg mindent, amit csinál.</translation>
         <message>
             <source>Restart now</source>
             <translation>Újraindítás most</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Nem a Wild OS-től származik</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Ezt a csomagot nem a Wild OS készítette. A telepítés lefuttatja a saját telepítőjét a számítógéphez való teljes hozzáféréssel, és a telepített alkalmazás bármelyik fájlt megnyithatja. A Wild OS nem frissíti, hacsak a csomag nem ad hozzá saját frissítési forrást. Csak akkor telepítse, ha megbízik a forrásában.</translation>
         </message>
     </context>
     <context>

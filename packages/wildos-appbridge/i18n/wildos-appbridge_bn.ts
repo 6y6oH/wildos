@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>হোম</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>এটি রিসাইকেল বিনে সরানো যায়নি। এর বদলে ফাইল অ্যাপে এটি মুছুন।</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>এই ফাইলটি পরিচিত ম্যালওয়্যারের সঙ্গে মেলে</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>এটি খোলা হয়নি।</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ফাইল</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>যার সঙ্গে মেলে</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>বর্ণনা দিয়েছে</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>আমি জানি এই ফাইলটি কী এবং আমি এটি খুলতে চাই</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>এটি “আপনার অনুমতি দেওয়া ফাইল”-এ যোগ হয়, তাই আর জিজ্ঞাসা করা হবে না।</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>তবুও খুলুন</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>তবুও খুলুন</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>রিসাইকেল বিনে সরান</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>এই ফাইলটি চলতে পারে না</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>এটি একটি Linux ইনস্টলার যা Store থেকে আসেনি, এবং কেউ এটি যাচাই করেনি।</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>এটি একটি স্ক্রিপ্ট যা Store থেকে আসেনি, এবং কেউ এটি যাচাই করেনি।</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>এটি একটি Linux প্রোগ্রাম যা Store থেকে আসেনি, এবং কেউ এটি যাচাই করেনি।</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>একবার চললে এটি আপনার অ্যাকাউন্টের যেকোনো কিছু খুলতে, বদলাতে বা মুছতে পারে। এটি কোথা থেকে এসেছে সে বিষয়ে ভরসা থাকলে তবেই চালান।</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>চালান</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>এটি একটি Linux ইনস্টলার যা Store থেকে আসেনি।</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>এটি একটি স্ক্রিপ্ট যা Store থেকে আসেনি।</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>এটি একটি Linux প্রোগ্রাম যা Store থেকে আসেনি।</translation>
         </message>
     </context>
 </TS>

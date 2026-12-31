@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Лична папка</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Не можа да бъде преместен в кошчето. Изтрийте го във „Файлове“.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Този файл съвпада с познат зловреден софтуер</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Не е отварян.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Файл</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Папка</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Съвпада с</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Автор на описанието</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Знам какъв е този файл и искам да го отворя</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Добавя се към „Разрешени от вас файлове“, така че няма да бъдете попитани отново.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Отваряне въпреки това</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Отваряне въпреки това</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Преместване в кошчето</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Този файл не може да се стартира</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Това е инсталатор за Linux, който не е от Store, и никой не го е проверил.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Това е скрипт, който не е от Store, и никой не го е проверил.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Това е програма за Linux, която не е от Store, и никой не я е проверил.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Щом се стартира, той може да отваря, променя или изтрива всичко във вашия акаунт. Стартирайте го само ако имате доверие на източника му.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Стартиране</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Това е инсталатор за Linux, който не е от Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Това е скрипт, който не е от Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Това е програма за Linux, която не е от Store.</translation>
         </message>
     </context>
 </TS>

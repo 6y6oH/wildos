@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>首頁</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>它已用密碼鎖定，因此 Wild OS 無法讀取其中的內容。</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS 無法查看這類壓縮檔的內容。請先解壓縮，再檢查裡面的檔案。</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>它太大，無法檢查。</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>這是一個資料夾。請選擇一個檔案。</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>規則未能載入。請檢查更新。</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS 無法讀取這個檔案。</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>檢查未能完成。</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>當您開啟來自 Store 以外的程式時，Wild OS 會將它與已知惡意軟體的規則比對。</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>檢查檔案是否為已知惡意軟體</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>只有檔案相符時您才會收到通知。它無法發現所有惡意軟體。</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>已關閉。來自 Store 以外的程式不經檢查就會開啟。</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>檢查檔案</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>不必開啟，就能自行檢查任何檔案。</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>將檔案拖放到這裡</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>選擇檔案</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>正在檢查 %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>大型檔案可能需要一分鐘。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>找不到已知惡意軟體</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>與已知惡意軟體相符</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>無法檢查這個檔案</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>它與這台電腦上的任何規則都不相符。新的惡意軟體仍可能被漏掉。</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1，位於 %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1，描述者：%2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>檢查其他檔案</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>您允許的檔案</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>與 %1 相符。允許日期：%2。</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>移除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>移除 %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>這些檔案開啟時不會有警告。移除其中一個後，Wild OS 會再次詢問。</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>無。如果您不顧警告開啟某個檔案，它就會列在這裡。</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>最近的相符項目</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>清除最近的相符項目</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>%2 與 %1 相符</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>仍然開啟了</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>已關閉</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>無。這裡只保留相符項目，而不是您開啟的每個檔案。</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>規則</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>%1 的規則</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>新規則會隨 Wild OS 的一般更新一起提供。由 ReversingLabs 和 signature-base 專案撰寫。</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>檔案在這台電腦上檢查。不會將任何內容傳送到任何地方。</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>選擇要檢查的檔案</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>已移到資源回收筒</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>無法將它移到資源回收筒。請改在「檔案」中刪除。</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>移到資源回收筒</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>查看哪些應用程式會上網，並封鎖不該上網的應用程式</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>惡意軟體檢查</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>將來自 Store 以外的程式與已知惡意軟體比對</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>查看哪些應用程式會上網，並封鎖不該上網的應用程式</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>惡意軟體檢查</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>將來自 Store 以外的程式與已知惡意軟體比對</translation>
         </message>
     </context>
     <context>

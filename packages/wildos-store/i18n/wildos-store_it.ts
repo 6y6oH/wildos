@@ -1551,16 +1551,8 @@ Mantieni tutto ciò che fai.</translation>
             <translation>Vedila nello Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Non proviene da Wild OS e non è verificata</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Non proviene dallo Store e non è verificata</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS non ha creato questo pacchetto e nessuno lo ha verificato. L'installazione esegue una configurazione propria con accesso completo al computer, e l'app installata può aprire tutti i tuoi file. Wild OS non lo aggiornerà, a meno che il pacchetto non aggiunga una propria origine di aggiornamenti. Installalo solo se ti fidi della sua provenienza.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Mantieni tutto ciò che fai.</translation>
         <message>
             <source>Restart now</source>
             <translation>Riavvia ora</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Non proviene da Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS non ha creato questo pacchetto. L'installazione esegue una configurazione propria con accesso completo al computer, e l'app installata può aprire tutti i tuoi file. Wild OS non lo aggiornerà, a meno che il pacchetto non aggiunga una propria origine di aggiornamenti. Installalo solo se ti fidi della sua provenienza.</translation>
         </message>
     </context>
     <context>

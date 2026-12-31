@@ -1551,16 +1551,8 @@ Paturiet visu, ko darāt.</translation>
             <translation>Skatīt Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Nav no Wild OS un nav pārbaudīta</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Nav no Store un nav pārbaudīta</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS šo pakotni nav izveidojis, un neviens to nav pārbaudījis. Instalējot tiek palaists tās pašas iestatīšanas process ar pilnu piekļuvi jūsu datoram, un tās instalētā lietotne var atvērt jebkuru jūsu failu. Wild OS to neatjauninās, ja vien pakotne nepievieno savu atjauninājumu avotu. Instalējiet to tikai tad, ja uzticaties tās izcelsmei.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Paturiet visu, ko darāt.</translation>
         <message>
             <source>Restart now</source>
             <translation>Restartēt tagad</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Nav no Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS šo pakotni nav izveidojis. Instalējot tiek palaists tās pašas iestatīšanas process ar pilnu piekļuvi jūsu datoram, un tās instalētā lietotne var atvērt jebkuru jūsu failu. Wild OS to neatjauninās, ja vien pakotne nepievieno savu atjauninājumu avotu. Instalējiet to tikai tad, ja uzticaties tās izcelsmei.</translation>
         </message>
     </context>
     <context>

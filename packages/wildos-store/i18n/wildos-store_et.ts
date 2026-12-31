@@ -1551,16 +1551,8 @@ Säilita kõik, mida teed.</translation>
             <translation>Vaata seda Store'is</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Pole Wild OS-ist ega kontrollitud</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Pole Store'ist ega kontrollitud</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS ei teinud seda paketti ja miski pole seda kontrollinud. Installimine käivitab selle enda seadistuse täieliku juurdepääsuga sinu arvutile ning installitav rakendus saab avada kõiki sinu faile. Wild OS seda ei värskenda, kui pakett ei lisa oma värskendusallikat. Installi see ainult siis, kui usaldad, kust see pärineb.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Säilita kõik, mida teed.</translation>
         <message>
             <source>Restart now</source>
             <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Pole Wild OS-ist</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS ei teinud seda paketti. Installimine käivitab selle enda seadistuse täieliku juurdepääsuga sinu arvutile ning installitav rakendus saab avada kõiki sinu faile. Wild OS seda ei värskenda, kui pakett ei lisa oma värskendusallikat. Installi see ainult siis, kui usaldad, kust see pärineb.</translation>
         </message>
     </context>
     <context>

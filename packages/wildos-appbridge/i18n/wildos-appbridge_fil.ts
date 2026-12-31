@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Home</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Hindi ito nailipat sa Recycle Bin. I-delete na lang ito sa Mga File.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Tumutugma ang file na ito sa kilalang malware</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Hindi pa ito nabubuksan.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>File</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Tumutugma sa</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Inilarawan ng</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Alam ko kung ano ang file na ito at gusto ko itong buksan</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Idinaragdag ito sa “Mga file na pinayagan mo”, kaya hindi na ito itatanong ulit.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Buksan pa rin</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Buksan pa rin</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Ilipat sa Recycle Bin</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Hindi mapapatakbo ang file na ito</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Isa itong Linux installer na hindi galing sa Store, at walang sumuri rito.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Isa itong script na hindi galing sa Store, at walang sumuri rito.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Isa itong Linux program na hindi galing sa Store, at walang sumuri rito.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Kapag tumakbo ito, puwede nitong buksan, baguhin o tanggalin ang kahit ano sa account mo. Patakbuhin lang ito kung pinagkakatiwalaan mo ang pinanggalingan nito.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Patakbuhin</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Isa itong Linux installer na hindi galing sa Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Isa itong script na hindi galing sa Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Isa itong Linux program na hindi galing sa Store.</translation>
         </message>
     </context>
 </TS>

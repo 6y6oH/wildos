@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>หน้าแรก</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>ไฟล์นี้ล็อกด้วยรหัสผ่าน Wild OS จึงอ่านสิ่งที่อยู่ข้างในไม่ได้</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS ดูข้างในไฟล์บีบอัดชนิดนี้ไม่ได้ แตกไฟล์ก่อน แล้วจึงตรวจไฟล์ข้างใน</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>ไฟล์ใหญ่เกินกว่าจะตรวจได้</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>นี่คือโฟลเดอร์ เลือกไฟล์เดียว</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>โหลดกฎไม่สำเร็จ ตรวจหาการอัปเดต</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS อ่านไฟล์นี้ไม่ได้</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>การตรวจไม่เสร็จสมบูรณ์</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS เทียบโปรแกรมจากนอก Store กับกฎของมัลแวร์ที่รู้จักเมื่อคุณเปิดโปรแกรมนั้น</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>ตรวจไฟล์เพื่อหามัลแวร์ที่รู้จัก</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>คุณจะได้รับแจ้งเมื่อมีไฟล์ที่ตรงกันเท่านั้น และไม่สามารถตรวจพบได้ทุกอย่าง</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>ปิดอยู่ โปรแกรมจากนอก Store จะเปิดโดยไม่มีการตรวจ</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>ตรวจไฟล์</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>ตรวจไฟล์ใดก็ได้ด้วยตัวเองโดยไม่ต้องเปิด</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>วางไฟล์ที่นี่</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>เลือกไฟล์</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>กำลังตรวจ %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>ไฟล์ขนาดใหญ่อาจใช้เวลาหนึ่งนาที</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>ไม่พบมัลแวร์ที่รู้จัก</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>ตรงกับมัลแวร์ที่รู้จัก</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>ตรวจไฟล์นี้ไม่ได้</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>ไฟล์นี้ไม่ตรงกับกฎใดในพีซีเครื่องนี้ แต่มัลแวร์ใหม่ก็ยังอาจหลุดรอดได้</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1 ใน %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1 อธิบายโดย %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>ตรวจไฟล์อื่น</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>ไฟล์ที่คุณอนุญาต</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>ตรงกับ %1 อนุญาตเมื่อ %2</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>ลบ %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>ไฟล์เหล่านี้เปิดโดยไม่มีคำเตือน หากนำไฟล์ใดออก Wild OS จะถามอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>ไม่มี ไฟล์จะแสดงที่นี่หากคุณเปิดทั้งที่มีคำเตือน</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>รายการที่ตรงกันล่าสุด</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>ล้าง</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>ล้างรายการที่ตรงกันล่าสุด</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>ตรงกับ %1 เมื่อ %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>เปิดต่อไป</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>ปิดแล้ว</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>ไม่มี ที่นี่เก็บเฉพาะรายการที่ตรงกัน ไม่ใช่ทุกไฟล์ที่คุณเปิด</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>กฎ</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>กฎวันที่ %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>กฎใหม่มาพร้อมกับการอัปเดต Wild OS ตามปกติ เขียนโดย ReversingLabs และโครงการ signature-base</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>ตรวจไฟล์ในพีซีเครื่องนี้ ไม่มีการส่งข้อมูลใดออกไป</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>เลือกไฟล์ที่จะตรวจ</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>ย้ายไปที่ถังรีไซเคิลแล้ว</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>ย้ายไฟล์ไปที่ถังรีไซเคิลไม่ได้ ให้ลบในแอปไฟล์แทน</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>ย้ายไปที่ถังรีไซเคิล</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>ดูว่าแอปใดออนไลน์ และบล็อกแอปที่ไม่ควรออนไลน์</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>การตรวจหามัลแวร์</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>เทียบโปรแกรมจากนอก Store กับมัลแวร์ที่รู้จัก</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>ดูว่าแอปใดออนไลน์ และบล็อกแอปที่ไม่ควรออนไลน์</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>การตรวจหามัลแวร์</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>เทียบโปรแกรมจากนอก Store กับมัลแวร์ที่รู้จัก</translation>
         </message>
     </context>
     <context>

@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>首頁</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>無法將它移到資源回收筒。請改在「檔案」中刪除。</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>這個檔案與已知惡意軟體相符</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>它尚未被開啟。</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>檔案</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>資料夾</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>相符項目</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>描述者</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>我知道這是什麼檔案，並且想要開啟它</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>它會加入「您允許的檔案」，因此不會再次詢問。</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>仍要開啟</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>仍要開啟</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>移到資源回收筒</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>此檔案無法執行</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>這是並非來自 Store 的 Linux 安裝程式，且未經過任何檢查。</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>這是並非來自 Store 的指令碼，且未經過任何檢查。</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>這是並非來自 Store 的 Linux 程式，且未經過任何檢查。</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>執行後，它可以開啟、變更或刪除您帳戶中的任何內容。只有在信任其來源時才執行。</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>執行</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>這是並非來自 Store 的 Linux 安裝程式。</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>這是並非來自 Store 的指令碼。</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>這是並非來自 Store 的 Linux 程式。</translation>
         </message>
     </context>
 </TS>

@@ -179,7 +179,7 @@ void FileCheck::moveToTrash()
         close();
         return;
     }
-    m_problem = tr("It couldn't be moved to the trash. Delete it in Files instead.");
+    m_problem = tr("It couldn't be moved to the Recycle Bin. Delete it in Files instead.");
     Q_EMIT changed();
 }
 

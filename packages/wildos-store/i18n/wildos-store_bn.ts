@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Store-এ দেখুন</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS-এর নয়, এবং যাচাই করা নয়</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store-এর নয়, এবং যাচাই করা নয়</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>এই প্যাকেজ Wild OS বানায়নি এবং কেউ এটি যাচাই করেনি। এটি ইনস্টল করলে আপনার কম্পিউটারে পূর্ণ অধিকার নিয়ে এর নিজস্ব সেটআপ চলে, আর ইনস্টল হওয়া অ্যাপ আপনার যেকোনো ফাইল খুলতে পারে। প্যাকেজ নিজের আপডেটের সোর্স না যোগ করলে Wild OS এটি আপডেট করবে না। কোথা থেকে এসেছে তা বিশ্বাস করলেই শুধু ইনস্টল করুন।</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS-এর নয়</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>এই প্যাকেজ Wild OS বানায়নি। এটি ইনস্টল করলে আপনার কম্পিউটারে পূর্ণ অধিকার নিয়ে এর নিজস্ব সেটআপ চলে, আর ইনস্টল হওয়া অ্যাপ আপনার যেকোনো ফাইল খুলতে পারে। প্যাকেজ নিজের আপডেটের সোর্স না যোগ করলে Wild OS এটি আপডেট করবে না। কোথা থেকে এসেছে তা বিশ্বাস করলেই শুধু ইনস্টল করুন।</translation>
         </message>
     </context>
     <context>

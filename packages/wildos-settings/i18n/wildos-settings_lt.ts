@@ -5564,6 +5564,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Pradžia</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11696,6 +11703,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Jis užrakintas slaptažodžiu, todėl Wild OS negali perskaityti jo turinio.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS negali pažvelgti į tokio tipo archyvą. Išskleiskite jį ir patikrinkite failus.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Jis per didelis tikrinti.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Tai aplankas. Pasirinkite vieną failą.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Taisyklės neįkeltos. Patikrinkite, ar yra naujinimų.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS negali perskaityti šio failo.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Tikrinimas nebaigtas.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Kai atidarote programas ne iš Store, Wild OS palygina jas su žinomų kenkėjiškų programų taisyklėmis.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Tikrinti, ar failuose nėra žinomų kenkėjiškų programų</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Apie tai sužinosite tik tada, jei failas atitiks. Visko aptikti neįmanoma.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Išjungta. Programos ne iš Store atidaromos netikrinant.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Tikrinti failą</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Patys patikrinkite bet kurį failą jo neatidarydami.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Numeskite failą čia</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Pasirinkite failą</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Tikrinama: %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Dideli failai gali užtrukti minutę.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Žinomų kenkėjiškų programų nerasta</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Atitinka žinomą kenkėjišką programą</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Šio failo patikrinti nepavyko</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Jis neatitinka nė vienos šiame kompiuteryje esančios taisyklės. Nauja kenkėjiška programa vis tiek gali likti nepastebėta.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, aplankas %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, aprašė %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Tikrinti kitą failą</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Jūsų leisti failai</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Atitiko: %1. Leista %2</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Pašalinti</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Pašalinti „%1“</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Jie atidaromi be įspėjimo. Pašalinkite kurį nors ir Wild OS vėl paklaus.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Nėra. Failas čia rodomas, jei jį atidarote nepaisydami įspėjimo.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Naujausios atitiktys</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Išvalyti</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Išvalyti naujausias atitiktis</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Atitiko: %1, %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Vis tiek atidaryta</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Uždaryta</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Nėra. Čia saugomos tik atitiktys, o ne kiekvienas atidarytas failas.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Taisyklės</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Taisyklių data: %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Naujos taisyklės gaunamos su įprastais Wild OS naujinimais. Jas parašė ReversingLabs ir projektas signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Failai tikrinami šiame kompiuteryje. Niekas niekur nesiunčiama.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Pasirinkite failą, kurį norite patikrinti</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Perkelta į šiukšlinę</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Jo perkelti į šiukšlinę nepavyko. Ištrinkite jį programoje „Failai“.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Perkelti į šiukšlinę</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14669,6 +14863,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Matykite, kurios programos jungiasi prie interneto, ir užblokuokite tas, kurios neturėtų</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kenkėjiškų programų tikrinimas</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Lygina programas ne iš Store su žinomomis kenkėjiškomis programomis</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16986,6 +17188,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Matykite, kurios programos jungiasi prie interneto, ir užblokuokite tas, kurios neturėtų</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kenkėjiškų programų tikrinimas</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Lygina programas ne iš Store su žinomomis kenkėjiškomis programomis</translation>
         </message>
     </context>
     <context>

@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Trang chủ</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Không thể chuyển tệp vào Thùng rác. Hãy xóa tệp trong ứng dụng Tệp.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Tệp này trùng khớp với phần mềm độc hại đã biết</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Tệp chưa được mở.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Tệp</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Thư mục</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Trùng khớp với</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Mô tả bởi</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Tôi biết tệp này là gì và muốn mở tệp</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Tệp được thêm vào “Tệp bạn đã cho phép” nên sẽ không hỏi lại.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Vẫn mở</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Vẫn mở</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Chuyển vào Thùng rác</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Không thể chạy tệp này</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Đây là trình cài đặt Linux không đến từ Store, và chưa được kiểm tra.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Đây là tập lệnh không đến từ Store, và chưa được kiểm tra.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Đây là chương trình Linux không đến từ Store, và chưa được kiểm tra.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Khi chạy, nó có thể mở, thay đổi hoặc xóa mọi thứ trong tài khoản của bạn. Chỉ chạy nếu bạn tin cậy nguồn gốc của nó.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Chạy</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Đây là trình cài đặt Linux không đến từ Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Đây là tập lệnh không đến từ Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Đây là chương trình Linux không đến từ Store.</translation>
         </message>
     </context>
 </TS>

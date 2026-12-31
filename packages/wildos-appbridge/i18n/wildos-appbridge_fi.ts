@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Koti</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Sitä ei voitu siirtää roskakoriin. Poista se Tiedostot-sovelluksessa.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Tämä tiedosto vastaa tunnettua haittaohjelmaa</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Sitä ei ole avattu.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Tiedosto</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Kansio</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Vastaa</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Kuvaus</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Tiedän, mikä tämä tiedosto on, ja haluan avata sen</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Se lisätään kohtaan ”Sallimasi tiedostot”, joten asiaa ei kysytä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Avaa silti</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Avaa silti</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Siirrä roskakoriin</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Tätä tiedostoa ei voi suorittaa</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Tämä on Linux-asennusohjelma, joka ei tullut Storesta, eikä mikään ole tarkistanut sitä.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Tämä on komentosarja, joka ei tullut Storesta, eikä mikään ole tarkistanut sitä.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Tämä on Linux-ohjelma, joka ei tullut Storesta, eikä mikään ole tarkistanut sitä.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Kun se on käynnissä, se voi avata, muuttaa tai poistaa mitä tahansa tililläsi. Suorita se vain, jos luotat sen lähteeseen.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Suorita</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Tämä on Linux-asennusohjelma, joka ei tullut Storesta.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Tämä on komentosarja, joka ei tullut Storesta.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Tämä on Linux-ohjelma, joka ei tullut Storesta.</translation>
         </message>
     </context>
 </TS>

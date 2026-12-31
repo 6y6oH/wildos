@@ -5561,6 +5561,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Inici</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11688,6 +11695,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Està protegit amb una contrasenya, així que Wild OS no en pot llegir el contingut.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS no pot mirar dins d'aquest tipus d'arxiu. Extreu-lo i després comprova els fitxers.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>És massa gran per comprovar-lo.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Això és una carpeta. Tria un sol fitxer.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Les regles no s'han carregat. Cerca actualitzacions.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS no pot llegir aquest fitxer.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>La comprovació no ha acabat.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS compara els programes de fora de Store amb regles de programari maliciós conegut quan els obres.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Comprova si els fitxers contenen programari maliciós conegut</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Només reps un avís si un fitxer coincideix. No ho pot detectar tot.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Desactivat. Els programes de fora de Store s'obren sense comprovar-se.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Comprova un fitxer</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Comprova tu mateix qualsevol fitxer, sense obrir-lo.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Deixa anar un fitxer aquí</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Tria un fitxer</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>S'està comprovant %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Els fitxers grans poden tardar un minut.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>No s'ha trobat programari maliciós conegut</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Coincideix amb programari maliciós conegut</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>No s'ha pogut comprovar aquest fitxer</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>No coincideix amb cap de les regles d'aquest PC. Tot i així, el programari maliciós nou pot passar desapercebut.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, a %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, descrit per %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Comprova un altre fitxer</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Fitxers que has permès</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Coincideix amb %1. Permès el %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Elimina</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Elimina %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Aquests s'obren sense cap avís. Elimina'n un i Wild OS ho tornarà a preguntar.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Cap. Un fitxer apareix aquí si l'obres malgrat un avís.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Coincidències recents</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Esborra</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Esborra les coincidències recents</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Va coincidir amb %1 el %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Obert igualment</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Tancat</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Cap. Aquí només es desen les coincidències, no tots els fitxers que obres.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Regles</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Regles del %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Les regles noves arriben amb les actualitzacions normals de Wild OS. Escrites per ReversingLabs i el projecte signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Els fitxers es comproven en aquest PC. No s'envia res enlloc.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Tria un fitxer per comprovar</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>S'ha mogut a la Paperera de reciclatge</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>No s'ha pogut moure a la Paperera de reciclatge. Suprimeix-lo a Fitxers.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Mou a la Paperera de reciclatge</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14661,6 +14855,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Mira quines aplicacions es connecten i bloqueja les que no haurien de fer-ho</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Comprovació de programari maliciós</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Compara els programes de fora de Store amb programari maliciós conegut</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16972,6 +17174,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Mira quines aplicacions es connecten i bloqueja les que no haurien de fer-ho</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Comprovació de programari maliciós</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Compara els programes de fora de Store amb programari maliciós conegut</translation>
         </message>
     </context>
     <context>

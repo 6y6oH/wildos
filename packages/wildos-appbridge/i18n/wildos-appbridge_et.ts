@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Kodu</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Seda ei saanud prügikasti teisaldada. Kustuta see rakenduses Failid.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>See fail vastab tuntud pahavarale</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Seda pole avatud.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fail</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Kaust</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Vastab</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Kirjeldas</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Ma tean, mis fail see on, ja tahan selle avada</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>See lisatakse loendisse „Sinu lubatud failid“, nii et rohkem ei küsita.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Ava ikkagi</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Ava ikkagi</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Teisalda prügikasti</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Seda faili ei saa käivitada</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>See on Linuxi installer, mis ei tulnud Store'ist, ja keegi pole seda kontrollinud.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>See on skript, mis ei tulnud Store'ist, ja keegi pole seda kontrollinud.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>See on Linuxi programm, mis ei tulnud Store'ist, ja keegi pole seda kontrollinud.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Kui see töötab, saab see sinu kontos kõike avada, muuta või kustutada. Käivita see ainult siis, kui usaldad selle päritolu.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Käivita</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>See on Linuxi installer, mis ei tulnud Store'ist.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>See on skript, mis ei tulnud Store'ist.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>See on Linuxi programm, mis ei tulnud Store'ist.</translation>
         </message>
     </context>
 </TS>

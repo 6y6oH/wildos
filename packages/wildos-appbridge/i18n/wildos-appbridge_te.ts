@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>హోమ్</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>దీన్ని రీసైకిల్ బిన్‌కు తరలించలేకపోయాం. బదులుగా దీన్ని ఫైళ్లు యాప్‌లో తొలగించండి.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>ఈ ఫైల్ తెలిసిన మాల్వేర్‌తో సరిపోలుతుంది</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>ఇది తెరవబడలేదు.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ఫైల్</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>దేనితో సరిపోలుతుంది</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>వివరించినది</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>ఈ ఫైల్ ఏమిటో నాకు తెలుసు, దీన్ని తెరవాలనుకుంటున్నాను</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>ఇది “మీరు అనుమతించిన ఫైళ్లు”కు జోడించబడుతుంది, కాబట్టి మళ్లీ అడగదు.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>అయినా తెరువు</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>అయినా తెరువు</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>రీసైకిల్ బిన్‌కు తరలించు</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>ఈ ఫైల్ నడవదు</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>ఇది Store నుండి రాని Linux ఇన్‌స్టాలర్, దీన్ని ఎవరూ తనిఖీ చేయలేదు.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>ఇది Store నుండి రాని స్క్రిప్ట్, దీన్ని ఎవరూ తనిఖీ చేయలేదు.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>ఇది Store నుండి రాని Linux ప్రోగ్రామ్, దీన్ని ఎవరూ తనిఖీ చేయలేదు.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>ఇది నడిచిన తర్వాత, మీ ఖాతాలోని దేనినైనా తెరవగలదు, మార్చగలదు లేదా తొలగించగలదు. ఇది ఎక్కడి నుండి వచ్చిందో మీరు నమ్మితేనే నడపండి.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>నడుపు</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>ఇది Store నుండి రాని Linux ఇన్‌స్టాలర్.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>ఇది Store నుండి రాని స్క్రిప్ట్.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>ఇది Store నుండి రాని Linux ప్రోగ్రామ్.</translation>
         </message>
     </context>
 </TS>

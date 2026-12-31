@@ -1551,16 +1551,8 @@ Yaptığınız her şeyi koruyun.</translation>
             <translation>Store'da gör</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS'tan değil ve denetlenmedi</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store'dan değil ve denetlenmedi</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS bu paketi yapmadı ve hiçbir şey onu denetlemedi. Yüklemek, kendi kurulumunu bilgisayarınıza tam erişimle çalıştırır ve yüklediği uygulama dosyalarınızdan herhangi birini açabilir. Paket kendi güncelleştirme kaynağını eklemedikçe Wild OS onu güncelleştirmez. Yalnızca nereden geldiğine güveniyorsanız yükleyin.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>Restart now</source>
             <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS'tan değil</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS bu paketi yapmadı. Yüklemek, kendi kurulumunu bilgisayarınıza tam erişimle çalıştırır ve yüklediği uygulama dosyalarınızdan herhangi birini açabilir. Paket kendi güncelleştirme kaynağını eklemedikçe Wild OS onu güncelleştirmez. Yalnızca nereden geldiğine güveniyorsanız yükleyin.</translation>
         </message>
     </context>
     <context>

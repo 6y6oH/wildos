@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Trang chủ</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Tệp bị khóa bằng mật khẩu nên Wild OS không đọc được bên trong.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS không xem được bên trong loại tệp nén này. Hãy giải nén rồi kiểm tra các tệp.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Tệp quá lớn để kiểm tra.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Đó là thư mục. Hãy chọn một tệp.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Không tải được quy tắc. Hãy kiểm tra bản cập nhật.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS không đọc được tệp này.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Việc kiểm tra chưa hoàn tất.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS so sánh các chương trình ngoài Store với quy tắc về phần mềm độc hại đã biết khi bạn mở chúng.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Kiểm tra tệp để tìm phần mềm độc hại đã biết</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Bạn chỉ được báo khi có tệp trùng khớp. Tính năng này không thể phát hiện mọi thứ.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Đang tắt. Chương trình ngoài Store được mở mà không kiểm tra.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Kiểm tra một tệp</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Tự kiểm tra bất kỳ tệp nào mà không cần mở.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Thả tệp vào đây</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Chọn tệp</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Đang kiểm tra %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Tệp lớn có thể mất một phút.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Không tìm thấy phần mềm độc hại đã biết</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Trùng khớp với phần mềm độc hại đã biết</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Không thể kiểm tra tệp này</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Tệp không khớp với quy tắc nào trên PC này. Phần mềm độc hại mới vẫn có thể bị bỏ sót.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, trong %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, mô tả bởi %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Kiểm tra tệp khác</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Tệp bạn đã cho phép</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Trùng khớp với %1. Cho phép vào %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Xóa %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Các tệp này mở mà không có cảnh báo. Nếu bạn xóa một tệp khỏi danh sách, Wild OS sẽ hỏi lại.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Không có. Tệp sẽ hiện ở đây nếu bạn mở dù đã có cảnh báo.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Kết quả trùng khớp gần đây</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Xóa kết quả trùng khớp gần đây</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Trùng khớp với %1 vào %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Vẫn mở</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Đã đóng</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Không có. Chỉ các kết quả trùng khớp được lưu ở đây, không phải mọi tệp bạn mở.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Quy tắc</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Quy tắc từ %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Quy tắc mới đi kèm các bản cập nhật Wild OS thông thường. Do ReversingLabs và dự án signature-base viết.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Tệp được kiểm tra trên PC này. Không có gì được gửi đi.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Chọn tệp để kiểm tra</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Đã chuyển vào Thùng rác</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Không thể chuyển tệp vào Thùng rác. Hãy xóa tệp trong ứng dụng Tệp.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Chuyển vào Thùng rác</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Xem ứng dụng nào kết nối mạng và chặn những ứng dụng không nên</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kiểm tra phần mềm độc hại</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>So sánh chương trình ngoài Store với phần mềm độc hại đã biết</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Xem ứng dụng nào kết nối mạng và chặn những ứng dụng không nên</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Kiểm tra phần mềm độc hại</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>So sánh chương trình ngoài Store với phần mềm độc hại đã biết</translation>
         </message>
     </context>
     <context>

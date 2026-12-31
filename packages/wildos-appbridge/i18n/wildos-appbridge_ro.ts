@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Acasă</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Nu a putut fi mutat în Coșul de reciclare. Ștergeți-l în Fișiere.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Acest fișier corespunde unui malware cunoscut</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Nu a fost deschis.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fișier</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Corespunde cu</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Descris de</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Știu ce este acest fișier și vreau să îl deschid</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Este adăugat la „Fișiere permise de dvs.”, așa că nu veți mai fi întrebat.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Deschide oricum</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Deschide oricum</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Mutare în Coșul de reciclare</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Acest fișier nu poate rula</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Acesta este un program de instalare Linux care nu provine din Store și pe care nu l-a verificat nimic.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Acesta este un script care nu provine din Store și pe care nu l-a verificat nimic.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Acesta este un program Linux care nu provine din Store și pe care nu l-a verificat nimic.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Odată pornit, poate deschide, modifica sau șterge orice din contul dvs. Rulați-l doar dacă aveți încredere în sursa lui.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Rulare</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Acesta este un program de instalare Linux care nu provine din Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Acesta este un script care nu provine din Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Acesta este un program Linux care nu provine din Store.</translation>
         </message>
     </context>
 </TS>

@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Переглянути в Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Не від Wild OS і не перевірено</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Не зі Store і не перевірено</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS не створювала цей пакет, і його ніхто не перевіряв. Його встановлення запускає власне налаштування з повним доступом до вашого комп'ютера, а встановлена програма може відкривати будь-які ваші файли. Wild OS не оновлюватиме його, якщо пакет не додає власного джерела оновлень. Встановлюйте його, лише якщо довіряєте тому, звідки він узявся.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>Перезавантажити зараз</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Не від Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS не створювала цей пакет. Його встановлення запускає власне налаштування з повним доступом до вашого комп'ютера, а встановлена програма може відкривати будь-які ваші файли. Wild OS не оновлюватиме його, якщо пакет не додає власного джерела оновлень. Встановлюйте його, лише якщо довіряєте тому, звідки він узявся.</translation>
         </message>
     </context>
     <context>

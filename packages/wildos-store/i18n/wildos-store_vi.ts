@@ -1551,16 +1551,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Xem trong Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Không đến từ Wild OS và chưa được kiểm tra</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Không đến từ Store và chưa được kiểm tra</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS không tạo gói này và chưa có gì kiểm tra nó. Cài đặt sẽ chạy phần thiết lập riêng của gói với toàn quyền trên máy tính của bạn, và ứng dụng được cài có thể mở bất kỳ tệp nào của bạn. Wild OS sẽ không cập nhật nó, trừ khi gói tự thêm nguồn cập nhật riêng. Chỉ cài đặt nếu bạn tin tưởng nguồn gốc của nó.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         <message>
             <source>Restart now</source>
             <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Không đến từ Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS không tạo gói này. Cài đặt sẽ chạy phần thiết lập riêng của gói với toàn quyền trên máy tính của bạn, và ứng dụng được cài có thể mở bất kỳ tệp nào của bạn. Wild OS sẽ không cập nhật nó, trừ khi gói tự thêm nguồn cập nhật riêng. Chỉ cài đặt nếu bạn tin tưởng nguồn gốc của nó.</translation>
         </message>
     </context>
     <context>

@@ -1551,16 +1551,8 @@ Conserva tot el que fas.</translation>
             <translation>Mira-la a Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>No és de Wild OS i no està comprovada</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>No és de Store i no està comprovada</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS no ha fet aquest paquet i res no l'ha comprovat. Instal·lar-lo executa la seva pròpia configuració amb accés total a l'ordinador, i l'aplicació que instal·la pot obrir qualsevol dels fitxers. Wild OS no l'actualitzarà, tret que el paquet afegeixi la seva pròpia font d'actualitzacions. Instal·la'l només si confies en d'on ve.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Conserva tot el que fas.</translation>
         <message>
             <source>Restart now</source>
             <translation>Reinicia ara</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>No és de Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS no ha fet aquest paquet. Instal·lar-lo executa la seva pròpia configuració amb accés total a l'ordinador, i l'aplicació que instal·la pot obrir qualsevol dels fitxers. Wild OS no l'actualitzarà, tret que el paquet afegeixi la seva pròpia font d'actualitzacions. Instal·la'l només si confies en d'on ve.</translation>
         </message>
     </context>
     <context>

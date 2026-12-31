@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>الرئيسية</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>تعذر نقله إلى سلة المحذوفات. احذفه من تطبيق الملفات بدلًا من ذلك.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>هذا الملف يطابق برنامجًا ضارًا معروفًا</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>لم يتم فتحه.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>ملف</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>مجلد</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>يطابق</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>وصفه</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>أعرف ما هو هذا الملف وأريد فتحه</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>يُضاف إلى «الملفات التي سمحت بها»، لذلك لن يُطرح السؤال مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>فتح على أي حال</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>فتح على أي حال</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>نقل إلى سلة المحذوفات</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>لا يمكن تشغيل هذا الملف</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>هذا مثبّت Linux لم يأتِ من Store، ولم يفحصه أي شيء.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>هذا برنامج نصي لم يأتِ من Store، ولم يفحصه أي شيء.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>هذا برنامج Linux لم يأتِ من Store، ولم يفحصه أي شيء.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>بمجرد تشغيله، يمكنه فتح أي شيء في حسابك أو تغييره أو حذفه. لا تشغّله إلا إذا كنت تثق بمصدره.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>هذا مثبّت Linux لم يأتِ من Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>هذا برنامج نصي لم يأتِ من Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>هذا برنامج Linux لم يأتِ من Store.</translation>
         </message>
     </context>
 </TS>

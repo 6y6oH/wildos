@@ -5558,6 +5558,13 @@
         </message>
     </context>
     <context>
+        <name>FileCheckSetting</name>
+        <message>
+            <source>Home</source>
+            <translation>Utama</translation>
+        </message>
+    </context>
+    <context>
         <name>FileSearch</name>
         <message>
             <source>Your home folder</source>
@@ -11680,6 +11687,193 @@
         </message>
     </context>
     <context>
+        <name>MalwareCheckPage</name>
+        <message>
+            <source>It is locked with a password, so Wild OS cannot read what is inside.</source>
+            <translation>Fail ini dikunci dengan kata laluan, jadi Wild OS tidak dapat membaca kandungannya.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot look inside this kind of archive. Extract it, then check the files.</source>
+            <translation>Wild OS tidak dapat melihat ke dalam jenis arkib ini. Ekstrak arkib itu, kemudian semak failnya.</translation>
+        </message>
+        <message>
+            <source>It is too big to check.</source>
+            <translation>Fail ini terlalu besar untuk disemak.</translation>
+        </message>
+        <message>
+            <source>That is a folder. Choose one file.</source>
+            <translation>Itu folder. Pilih satu fail.</translation>
+        </message>
+        <message>
+            <source>The rules did not load. Check for updates.</source>
+            <translation>Peraturan tidak dimuatkan. Semak kemas kini.</translation>
+        </message>
+        <message>
+            <source>Wild OS cannot read this file.</source>
+            <translation>Wild OS tidak dapat membaca fail ini.</translation>
+        </message>
+        <message>
+            <source>The check did not finish.</source>
+            <translation>Semakan tidak selesai.</translation>
+        </message>
+        <message>
+            <source>Wild OS compares programs from outside the Store with rules for known malware when you open them.</source>
+            <translation>Wild OS membandingkan program dari luar Store dengan peraturan untuk perisian hasad yang diketahui apabila anda membukanya.</translation>
+        </message>
+        <message>
+            <source>Check files for known malware</source>
+            <translation>Semak fail untuk perisian hasad yang diketahui</translation>
+        </message>
+        <message>
+            <source>You only hear about it if a file matches. It cannot catch everything.</source>
+            <translation>Anda hanya diberitahu jika ada fail yang sepadan. Tidak semuanya dapat dikesan.</translation>
+        </message>
+        <message>
+            <source>Off. Programs from outside the Store open without a check.</source>
+            <translation>Mati. Program dari luar Store dibuka tanpa semakan.</translation>
+        </message>
+        <message>
+            <source>Check a file</source>
+            <translation>Semak fail</translation>
+        </message>
+        <message>
+            <source>Check any file yourself, without opening it.</source>
+            <translation>Semak sendiri mana-mana fail tanpa membukanya.</translation>
+        </message>
+        <message>
+            <source>Drop a file here</source>
+            <translation>Lepaskan fail di sini</translation>
+        </message>
+        <message>
+            <source>Choose a file</source>
+            <translation>Pilih fail</translation>
+        </message>
+        <message>
+            <source>Checking %1</source>
+            <translation>Menyemak %1</translation>
+        </message>
+        <message>
+            <source>Large files can take a minute.</source>
+            <translation>Fail besar mungkin mengambil masa seminit.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>No known malware found</source>
+            <translation>Tiada perisian hasad yang diketahui ditemui</translation>
+        </message>
+        <message>
+            <source>Matches known malware</source>
+            <translation>Sepadan dengan perisian hasad yang diketahui</translation>
+        </message>
+        <message>
+            <source>This file could not be checked</source>
+            <translation>Fail ini tidak dapat disemak</translation>
+        </message>
+        <message>
+            <source>It matches none of the rules on this PC. New malware can still be missed.</source>
+            <translation>Fail ini tidak sepadan dengan mana-mana peraturan pada PC ini. Perisian hasad baharu masih boleh terlepas.</translation>
+        </message>
+        <message>
+            <source>%1, in %2</source>
+            <translation>%1, dalam %2</translation>
+        </message>
+        <message>
+            <source>%1, described by %2</source>
+            <translation>%1, diterangkan oleh %2</translation>
+        </message>
+        <message>
+            <source>Check another file</source>
+            <translation>Semak fail lain</translation>
+        </message>
+        <message>
+            <source>Files you allowed</source>
+            <translation>Fail yang anda benarkan</translation>
+        </message>
+        <message>
+            <source>Matched %1. Allowed on %2.</source>
+            <translation>Sepadan dengan %1. Dibenarkan pada %2.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alih keluar</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alih keluar %1</translation>
+        </message>
+        <message>
+            <source>These open without a warning. Remove one and Wild OS asks again.</source>
+            <translation>Fail ini dibuka tanpa amaran. Jika anda mengalih keluar satu, Wild OS akan bertanya lagi.</translation>
+        </message>
+        <message>
+            <source>None. A file is listed here if you open it despite a warning.</source>
+            <translation>Tiada. Fail disenaraikan di sini jika anda membukanya walaupun ada amaran.</translation>
+        </message>
+        <message>
+            <source>Recent matches</source>
+            <translation>Padanan terkini</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Kosongkan</translation>
+        </message>
+        <message>
+            <source>Clear recent matches</source>
+            <translation>Kosongkan padanan terkini</translation>
+        </message>
+        <message>
+            <source>Matched %1 on %2</source>
+            <translation>Sepadan dengan %1 pada %2</translation>
+        </message>
+        <message>
+            <source>Opened anyway</source>
+            <translation>Dibuka juga</translation>
+        </message>
+        <message>
+            <source>Closed</source>
+            <translation>Ditutup</translation>
+        </message>
+        <message>
+            <source>None. Only matches are kept here, not every file you open.</source>
+            <translation>Tiada. Hanya padanan disimpan di sini, bukan setiap fail yang anda buka.</translation>
+        </message>
+        <message>
+            <source>Rules</source>
+            <translation>Peraturan</translation>
+        </message>
+        <message>
+            <source>Rules from %1</source>
+            <translation>Peraturan dari %1</translation>
+        </message>
+        <message>
+            <source>New rules come with normal Wild OS updates. Written by ReversingLabs and the signature-base project.</source>
+            <translation>Peraturan baharu datang bersama kemas kini Wild OS yang biasa. Ditulis oleh ReversingLabs dan projek signature-base.</translation>
+        </message>
+        <message>
+            <source>Files are checked on this PC. Nothing is sent anywhere.</source>
+            <translation>Fail disemak pada PC ini. Tiada apa-apa dihantar ke mana-mana.</translation>
+        </message>
+        <message>
+            <source>Choose a file to check</source>
+            <translation>Pilih fail untuk disemak</translation>
+        </message>
+        <message>
+            <source>Moved to the Recycle Bin</source>
+            <translation>Dialihkan ke Tong Kitar Semula</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Fail tidak dapat dialihkan ke Tong Kitar Semula. Padamkannya dalam aplikasi Fail.</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Alihkan ke Tong Kitar Semula</translation>
+        </message>
+    </context>
+    <context>
         <name>MirrorConflictsDialog</name>
         <message>
             <source>Changed on both devices</source>
@@ -14653,6 +14847,14 @@
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Lihat aplikasi yang pergi ke dalam talian, dan sekat yang tidak sepatutnya</translation>
         </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Semakan perisian hasad</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Membandingkan program dari luar Store dengan perisian hasad yang diketahui</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -16958,6 +17160,14 @@
         <message>
             <source>See which apps go online, and block the ones that shouldn't</source>
             <translation>Lihat aplikasi yang pergi ke dalam talian, dan sekat yang tidak sepatutnya</translation>
+        </message>
+        <message>
+            <source>Malware check</source>
+            <translation>Semakan perisian hasad</translation>
+        </message>
+        <message>
+            <source>Compares programs from outside the Store with known malware</source>
+            <translation>Membandingkan program dari luar Store dengan perisian hasad yang diketahui</translation>
         </message>
     </context>
     <context>

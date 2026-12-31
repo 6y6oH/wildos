@@ -1551,16 +1551,8 @@ Zachovejte vše, co děláte.</translation>
             <translation>Zobrazit ve Storu</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Není z Wild OS a nebylo zkontrolováno</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Není ze Storu a nebylo zkontrolováno</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS tento balíček nevytvořil a nic ho nezkontrolovalo. Instalace spustí jeho vlastní nastavení s plným přístupem k vašemu počítači a nainstalovaná aplikace může otevřít kterýkoli z vašich souborů. Wild OS ji nebude aktualizovat, pokud balíček nepřidá vlastní zdroj aktualizací. Instalujte ji, jen když důvěřujete tomu, odkud pochází.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Zachovejte vše, co děláte.</translation>
         <message>
             <source>Restart now</source>
             <translation>Restartovat hned</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Není z Wild OS</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS tento balíček nevytvořil. Instalace spustí jeho vlastní nastavení s plným přístupem k vašemu počítači a nainstalovaná aplikace může otevřít kterýkoli z vašich souborů. Wild OS ji nebude aktualizovat, pokud balíček nepřidá vlastní zdroj aktualizací. Instalujte ji, jen když důvěřujete tomu, odkud pochází.</translation>
         </message>
     </context>
     <context>

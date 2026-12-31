@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Personlig mapp</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Den kunde inte flyttas till Papperskorgen. Ta bort den i Filer i stället.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Den här filen matchar känd skadlig kod</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Den har inte öppnats.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fil</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mapp</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Matchar</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Beskriven av</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Jag vet vad den här filen är och jag vill öppna den</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Den läggs till i ”Filer du har tillåtit”, så frågan ställs inte igen.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Öppna ändå</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Öppna ändå</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Flytta till Papperskorgen</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Den här filen kan inte köras</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Det här är ett installationsprogram för Linux som inte kommer från Store, och ingenting har kontrollerat det.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Det här är ett skript som inte kommer från Store, och ingenting har kontrollerat det.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Det här är ett Linux-program som inte kommer från Store, och ingenting har kontrollerat det.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>När det körs kan det öppna, ändra eller ta bort allt i ditt konto. Kör det bara om du litar på var det kommer ifrån.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Kör</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Det här är ett installationsprogram för Linux som inte kommer från Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Det här är ett skript som inte kommer från Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Det här är ett Linux-program som inte kommer från Store.</translation>
         </message>
     </context>
 </TS>

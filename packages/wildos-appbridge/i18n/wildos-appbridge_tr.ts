@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Kişisel klasör</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Geri Dönüşüm Kutusu'na taşınamadı. Bunun yerine Dosyalar'da silin.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Bu dosya bilinen kötü amaçlı yazılımla eşleşiyor</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Dosya açılmadı.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Dosya</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Klasör</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Eşleştiği yazılım</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Tanımlayan</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Bu dosyanın ne olduğunu biliyorum ve açmak istiyorum</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>“İzin verdiğiniz dosyalar” listesine eklenir, böylece yeniden sorulmaz.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Yine de aç</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Yine de aç</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Geri Dönüşüm Kutusu'na taşı</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Bu dosya çalıştırılamıyor</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Bu, Store'dan gelmeyen ve hiçbir şeyin denetlemediği bir Linux yükleyicisi.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Bu, Store'dan gelmeyen ve hiçbir şeyin denetlemediği bir betik.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Bu, Store'dan gelmeyen ve hiçbir şeyin denetlemediği bir Linux programı.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Çalıştıktan sonra hesabınızdaki her şeyi açabilir, değiştirebilir veya silebilir. Yalnızca nereden geldiğine güveniyorsanız çalıştırın.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Çalıştır</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Bu, Store'dan gelmeyen bir Linux yükleyicisi.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Bu, Store'dan gelmeyen bir betik.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Bu, Store'dan gelmeyen bir Linux programı.</translation>
         </message>
     </context>
 </TS>

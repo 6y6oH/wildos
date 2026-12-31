@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>होम</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>ती रीसायकल बिनमध्ये हलवता आली नाही. त्याऐवजी ती फायली ॲपमध्ये हटवा.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>ही फाइल ज्ञात मालवेअरशी जुळते</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>ती उघडलेली नाही.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>फाइल</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>फोल्डर</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>कशाशी जुळते</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>वर्णन करणारे</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>ही फाइल काय आहे हे मला माहीत आहे आणि मला ती उघडायची आहे</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>ती “तुम्ही परवानगी दिलेल्या फायली” मध्ये जोडली जाते, त्यामुळे पुन्हा विचारले जाणार नाही.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>तरीही उघडा</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>तरीही उघडा</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>रीसायकल बिनमध्ये हलवा</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>ही फाइल चालू शकत नाही</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>हा Store मधून न आलेला Linux इंस्टॉलर आहे, आणि त्याची कोणीही तपासणी केलेली नाही.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>ही Store मधून न आलेली स्क्रिप्ट आहे, आणि तिची कोणीही तपासणी केलेली नाही.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>हा Store मधून न आलेला Linux प्रोग्राम आहे, आणि त्याची कोणीही तपासणी केलेली नाही.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>एकदा चालू झाल्यावर ते तुमच्या खात्यातील काहीही उघडू, बदलू किंवा हटवू शकते. ते कुठून आले यावर विश्वास असेल तरच चालवा.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>चालवा</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>हा Store मधून न आलेला Linux इंस्टॉलर आहे.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>ही Store मधून न आलेली स्क्रिप्ट आहे.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>हा Store मधून न आलेला Linux प्रोग्राम आहे.</translation>
         </message>
     </context>
 </TS>

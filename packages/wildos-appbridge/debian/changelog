@@ -1,3 +1,12 @@
+wildos-appbridge (0.1.18) trixie; urgency=medium
+
+  * The malware warning says Recycle Bin, as the rest of Wild OS does.
+  * The malware warning makes room for longer words: the box to tick wraps,
+    and Open it anyway goes under the buttons when they fill the line.
+  * The malware warning in 43 languages.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:30:00 +0000
+
 wildos-appbridge (0.1.17) trixie; urgency=medium
 
   * App packages (.msix, .appx and the bundles of them) are no longer

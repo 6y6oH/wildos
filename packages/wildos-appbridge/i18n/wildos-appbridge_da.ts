@@ -167,6 +167,17 @@
         </message>
     </context>
     <context>
+        <name>FileCheck</name>
+        <message>
+            <source>Home</source>
+            <translation>Hjem</translation>
+        </message>
+        <message>
+            <source>It couldn't be moved to the Recycle Bin. Delete it in Files instead.</source>
+            <translation>Den kunne ikke flyttes til papirkurven. Slet den i Filer i stedet.</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>%1 is ready</source>
@@ -354,6 +365,53 @@
         </message>
     </context>
     <context>
+        <name>MatchedWindow</name>
+        <message>
+            <source>This file matches known malware</source>
+            <translation>Denne fil matcher kendt malware</translation>
+        </message>
+        <message>
+            <source>It has not been opened.</source>
+            <translation>Den er ikke blevet åbnet.</translation>
+        </message>
+        <message>
+            <source>File</source>
+            <translation>Fil</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mappe</translation>
+        </message>
+        <message>
+            <source>Matches</source>
+            <translation>Matcher</translation>
+        </message>
+        <message>
+            <source>Described by</source>
+            <translation>Beskrevet af</translation>
+        </message>
+        <message>
+            <source>I know what this file is and I want to open it</source>
+            <translation>Jeg ved, hvad denne fil er, og jeg vil åbne den</translation>
+        </message>
+        <message>
+            <source>It is added to Files you allowed, so it will not ask again.</source>
+            <translation>Den føjes til "Filer, du har tilladt", så du bliver ikke spurgt igen.</translation>
+        </message>
+        <message>
+            <source>Open anyway</source>
+            <translation>Åbn alligevel</translation>
+        </message>
+        <message>
+            <source>Open it anyway</source>
+            <translation>Åbn alligevel</translation>
+        </message>
+        <message>
+            <source>Move to Recycle Bin</source>
+            <translation>Flyt til papirkurven</translation>
+        </message>
+    </context>
+    <context>
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
@@ -411,18 +469,6 @@
             <translation>Denne fil kan ikke køre</translation>
         </message>
         <message>
-            <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Dette er et installationsprogram til Linux, som ikke kommer fra Store, og intet har kontrolleret det.</translation>
-        </message>
-        <message>
-            <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Dette er et script, som ikke kommer fra Store, og intet har kontrolleret det.</translation>
-        </message>
-        <message>
-            <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation>Dette er et Linux-program, som ikke kommer fra Store, og intet har kontrolleret det.</translation>
-        </message>
-        <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
             <translation>Når det kører, kan det åbne, ændre eller slette alt på din konto. Kør det kun, hvis du stoler på, hvor det kommer fra.</translation>
         </message>
@@ -457,6 +503,18 @@
         <message>
             <source>Run</source>
             <translation>Kør</translation>
+        </message>
+        <message>
+            <source>This is a Linux installer that didn't come from the Store.</source>
+            <translation>Dette er et installationsprogram til Linux, som ikke kommer fra Store.</translation>
+        </message>
+        <message>
+            <source>This is a script that didn't come from the Store.</source>
+            <translation>Dette er et script, som ikke kommer fra Store.</translation>
+        </message>
+        <message>
+            <source>This is a Linux program that didn't come from the Store.</source>
+            <translation>Dette er et Linux-program, som ikke kommer fra Store.</translation>
         </message>
     </context>
 </TS>

@@ -1551,16 +1551,8 @@ Keep everything you do.</source>
             <translation>Store에서 보기</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS 제공이 아니며 확인되지 않았습니다</translation>
-        </message>
-        <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store 제공이 아니며 확인되지 않았습니다</translation>
-        </message>
-        <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS에서 만든 패키지가 아니며 확인된 적이 없습니다. 설치하면 컴퓨터에 대한 전체 권한으로 자체 설정이 실행되고, 설치된 앱이 모든 파일을 열 수 있습니다. 패키지가 자체 업데이트 소스를 추가하지 않는 한 Wild OS에서 업데이트하지 않습니다. 출처를 신뢰할 때만 설치하세요.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -1653,6 +1645,14 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>Not from Wild OS</source>
+            <translation>Wild OS 제공이 아닙니다</translation>
+        </message>
+        <message>
+            <source>Wild OS didn't make this package. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Wild OS에서 만든 패키지가 아닙니다. 설치하면 컴퓨터에 대한 전체 권한으로 자체 설정이 실행되고, 설치된 앱이 모든 파일을 열 수 있습니다. 패키지가 자체 업데이트 소스를 추가하지 않는 한 Wild OS에서 업데이트하지 않습니다. 출처를 신뢰할 때만 설치하세요.</translation>
         </message>
     </context>
     <context>
