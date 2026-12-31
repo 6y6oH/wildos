@@ -116,10 +116,13 @@ T.MenuItem {
 
         Label {
             id: label
-            x: 38 + control.markWidth
+            // On whole pixels of the screen, as the icons are. Halfway
+            // between two, each letter goes to one or the other by itself
+            // and the word looks bent (#851).
+            x: control.lined(38 + control.markWidth)
+            y: control.lined((parent.height - height) / 2)
             width: parent.width - x - (shortcut.visible ? shortcut.implicitWidth + 26 : 12) - (control.subMenu ? 20 : 0)
                 - (control.tickRight ? 24 : 0)
-            anchors.verticalCenter: parent.verticalCenter
             text: control.underlined ? control.markedText() : control.text
             textFormat: control.underlined ? Text.StyledText : Text.PlainText
             font.weight: control.bold ? Style.weightSemiBold : Style.weightRegular
@@ -129,9 +132,8 @@ T.MenuItem {
         Label {
             id: shortcut
             visible: control.shortcutText.length > 0
-            anchors.right: parent.right
-            anchors.rightMargin: control.subMenu ? 28 : control.tickRight ? 34 : 10
-            anchors.verticalCenter: parent.verticalCenter
+            x: control.lined(parent.width - width - (control.subMenu ? 28 : control.tickRight ? 34 : 10))
+            y: control.lined((parent.height - height) / 2)
             text: control.shortcutText
             size: 12
             color: Style.inkPlaceholder

@@ -363,6 +363,23 @@ T.Menu {
         drop.restY = Math.round(at.y * pixelRatio) / pixelRatio - at.y;
     }
 
+    // Opening, the menu is put in its place after its own x and y are known,
+    // and those stay the same the second time it opens at one button. Lined
+    // up for where it was before, it moved by a pixel as it came to rest
+    // (#851).
+    Connections {
+        target: control.background ? control.background.parent : null
+        function onXChanged() {
+            control.lineUp();
+        }
+        function onYChanged() {
+            control.lineUp();
+        }
+        function onParentChanged() {
+            control.lineUp();
+        }
+    }
+
     // Set where a menu is placed above its button while belonging to
     // something larger, whose edges say nothing of where the button is.
     property bool above: false
