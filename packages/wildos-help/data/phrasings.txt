@@ -5320,27 +5320,6 @@ same files on my laptop and desktop
 sync a folder between two pcs
 copy my documents to the other pc automatically
 
-[using/linked-devices#use-ganger-from-another-device]
-see my agents on my phone
-ganger on my phone
-use ganger on my other computer
-check on my coding agents from the sofa
-answer an agent from my phone
-move a job to my other pc
-carry on a job on my laptop
-ganger on two computers
-what are my agents doing while i'm out
-control claude code from my phone
-ganger doesn't show on my phone
-stop my phone seeing my agents
-take work with you when i shut down
-what happens to my jobs if i turn the pc off
-ganger asks before shutting down
-share agents between two pcs
-my other pc's jobs in ganger
-run an agent on the desktop from the laptop
-follow my agents from another room
-
 [using/linked-devices#away-from-home]
 use my linked pc when i'm not at home
 linked devices over tailscale
