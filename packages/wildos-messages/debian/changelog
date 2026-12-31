@@ -4,6 +4,7 @@ wildos-messages (0.1.11) trixie; urgency=medium
     connected sets it up.
   * The panel stays open while a messenger is being installed. It closed when
     the password was asked for.
+  * Installing a messenger asks for the password. It was refused at once.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 16:00:00 +0000
 
