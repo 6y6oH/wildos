@@ -15734,6 +15734,22 @@
             <source>Get the Android app</source>
             <translation>Preuzmi aplikaciju za Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Povezano putem vašeg VPN-a, baterija %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Povezano putem vašeg VPN-a</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Pregledajte i koristite agente na jednom računalu s drugog</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Pregledajte agente ovog računala i odgovorite im s telefona. Uključite to i u aplikaciji na telefonu</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

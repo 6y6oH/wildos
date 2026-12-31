@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>Dapatkan aplikasi Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Disambungkan melalui VPN anda, bateri %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Disambungkan melalui VPN anda</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Lihat dan gunakan ejen pada satu PC daripada PC yang lain</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Lihat dan jawab ejen PC ini daripada telefon anda. Hidupkan juga dalam aplikasi telefon</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

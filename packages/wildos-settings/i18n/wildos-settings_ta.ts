@@ -15726,6 +15726,22 @@
             <source>Get the Android app</source>
             <translation>Android செயலியைப் பெறுக</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>உங்கள் VPN வழியாக இணைக்கப்பட்டது, பேட்டரி %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>உங்கள் VPN வழியாக இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>ஒரு கணினியின் ஏஜென்ட்களை மற்றொன்றிலிருந்து பார்த்துப் பயன்படுத்துங்கள்</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>இந்தக் கணினியின் ஏஜென்ட்களை உங்கள் ஃபோனிலிருந்து பார்த்துப் பதிலளியுங்கள். ஃபோனின் பயன்பாட்டிலும் இதை இயக்குங்கள்</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

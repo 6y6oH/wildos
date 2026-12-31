@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>Android 앱 받기</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>내 VPN을 통해 연결됨, 배터리 %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>내 VPN을 통해 연결됨</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>한 PC의 에이전트를 다른 PC에서 보고 사용합니다</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>휴대폰에서 이 PC의 에이전트를 보고 답합니다. 휴대폰 앱에서도 켜세요</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

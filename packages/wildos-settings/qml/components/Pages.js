@@ -104,7 +104,7 @@ const all = {
     // which the taskbar, edge widgets and older links open.
     "phone": { title: QT_TR_NOOP("Linked devices"), icon: "phone", component: "PhonePage",
         description: QT_TR_NOOP("Link your phone or another PC for notifications, the clipboard and files"),
-        keywords: "linked devices link a device universal clipboard airdrop send files nearby sharing continuity link pc link computer another pc second pc laptop desktop mirrored folders phone mobile smartphone link phone link your phone phone companion wild os mobile pair phone pairing notifications texts sms messages calls answer calls clipboard shared clipboard copy paste files photos send files hotspot instant hotspot tethering webcam phone as webcam camera ring phone find my phone battery unpair continuity" },
+        keywords: "linked devices link a device universal clipboard airdrop send files nearby sharing continuity link pc link computer another pc second pc laptop desktop mirrored folders phone mobile smartphone link phone link your phone phone companion wild os mobile pair phone pairing notifications texts sms messages calls answer calls clipboard shared clipboard copy paste files photos send files hotspot instant hotspot tethering webcam phone as webcam camera ring phone find my phone battery unpair continuity ganger agents vpn tailscale wireguard away from home" },
     // Opened from a linked device's "Mirrored folders" row; only on a PC
     // with wildos-link and its engine (exists).
     "mirroredfolders": { title: QT_TR_NOOP("Mirrored folders"), parent: "phone", icon: "folder", component: "MirroredFoldersPage",

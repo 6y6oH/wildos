@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>取得 Android 應用程式</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>已透過您的 VPN 連線，電池 %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>已透過您的 VPN 連線</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>從一部電腦查看和使用另一部電腦上的代理程式</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>在手機上查看並回覆這部電腦的代理程式。也請在手機的應用程式中開啟</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

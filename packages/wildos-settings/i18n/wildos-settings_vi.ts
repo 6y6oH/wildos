@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>Tải ứng dụng Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Đã kết nối qua VPN của bạn, pin %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Đã kết nối qua VPN của bạn</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Xem và dùng các tác nhân trên một PC từ PC kia</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Xem và trả lời các tác nhân của PC này từ điện thoại. Hãy bật cả trong ứng dụng trên điện thoại</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

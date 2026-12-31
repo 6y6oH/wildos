@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>รับแอป Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>เชื่อมต่อผ่าน VPN ของคุณ แบตเตอรี่ %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>เชื่อมต่อผ่าน VPN ของคุณ</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>ดูและใช้เอเจนต์บนพีซีเครื่องหนึ่งจากอีกเครื่อง</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>ดูและตอบเอเจนต์ของพีซีเครื่องนี้จากโทรศัพท์ของคุณ เปิดในแอปบนโทรศัพท์ด้วย</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

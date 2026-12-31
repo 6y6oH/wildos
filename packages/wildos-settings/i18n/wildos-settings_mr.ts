@@ -15726,6 +15726,22 @@
             <source>Get the Android app</source>
             <translation>Android ॲप मिळवा</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>तुमच्या VPN द्वारे कनेक्ट केलेला, बॅटरी %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>तुमच्या VPN द्वारे कनेक्ट केलेला</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>एका PC वरील एजंट दुसऱ्या PC वरून पहा आणि वापरा</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>या PC चे एजंट तुमच्या फोनवरून पहा आणि त्यांना उत्तर द्या. हे फोनच्या अ‍ॅपमध्येही चालू करा</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

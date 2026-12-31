@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>获取 Android 应用</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>已通过你的 VPN 连接，电量 %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>已通过你的 VPN 连接</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>从一台电脑查看和使用另一台电脑上的智能体</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>在手机上查看并回复这台电脑的智能体。还需在手机应用中打开此功能</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

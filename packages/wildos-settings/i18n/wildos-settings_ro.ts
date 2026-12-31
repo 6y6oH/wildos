@@ -15734,6 +15734,22 @@
             <source>Get the Android app</source>
             <translation>Obține aplicația Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Conectat prin VPN-ul dvs., baterie %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Conectat prin VPN-ul dvs.</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Vedeți și folosiți agenții de pe un PC de pe celălalt</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Vedeți agenții acestui PC și răspundeți-le de pe telefon. Activați opțiunea și în aplicația de pe telefon</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

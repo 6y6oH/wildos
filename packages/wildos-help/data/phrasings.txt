@@ -5320,6 +5320,45 @@ same files on my laptop and desktop
 sync a folder between two pcs
 copy my documents to the other pc automatically
 
+[using/linked-devices#use-ganger-from-another-device]
+see my agents on my phone
+ganger on my phone
+use ganger on my other computer
+check on my coding agents from the sofa
+answer an agent from my phone
+move a job to my other pc
+carry on a job on my laptop
+ganger on two computers
+what are my agents doing while i'm out
+control claude code from my phone
+ganger doesn't show on my phone
+stop my phone seeing my agents
+take work with you when i shut down
+what happens to my jobs if i turn the pc off
+ganger asks before shutting down
+share agents between two pcs
+my other pc's jobs in ganger
+run an agent on the desktop from the laptop
+follow my agents from another room
+
+[using/linked-devices#away-from-home]
+use my linked pc when i'm not at home
+linked devices over tailscale
+link my pcs over wireguard
+connect my phone to my pc from anywhere
+reach my home pc from work
+phone link on mobile data
+connected over your vpn
+linked devices outside the house
+does it work on another network
+tailscale
+my laptop can't find my desktop when i'm out
+send a file to my home pc while travelling
+linked devices stop working when i leave the house
+get to my desktop from a cafe
+linked phone away from wifi
+use linked devices through my own vpn
+
 [using/linked-devices#copy-photos-with-a-cable]
 phone shows in files but it is empty
 copy photos off my phone with a cable

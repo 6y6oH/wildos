@@ -15726,6 +15726,22 @@
             <source>Get the Android app</source>
             <translation>Baixar o app para Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Conectado pela sua VPN, bateria em %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Conectado pela sua VPN</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Veja e use os agentes de um PC a partir do outro</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Veja os agentes deste PC e responda a eles pelo telefone. Ative também no aplicativo do telefone</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

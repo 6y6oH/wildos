@@ -15734,6 +15734,22 @@
             <source>Get the Android app</source>
             <translation>Скачать приложение для Android</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Подключено через ваш VPN, заряд %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Подключено через ваш VPN</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Просматривайте агентов одного компьютера и работайте с ними с другого</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Просматривайте агентов этого компьютера и отвечайте им с телефона. Включите это и в приложении на телефоне</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

@@ -15734,6 +15734,22 @@
             <source>Get the Android app</source>
             <translation>Iegūt Android lietotni</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Savienots caur jūsu VPN, akumulators %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Savienots caur jūsu VPN</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Skatiet un izmantojiet viena datora aģentus no otra</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Skatiet šī datora aģentus un atbildiet tiem no tālruņa. Ieslēdziet to arī tālruņa lietotnē</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

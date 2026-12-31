@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>Android uygulamasını edinin</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>VPN'iniz üzerinden bağlı, pil %%1</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>VPN'iniz üzerinden bağlı</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Bir bilgisayardaki aracıları diğerinden görün ve kullanın</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Bu bilgisayarın aracılarını telefonunuzdan görün ve yanıtlayın. Telefondaki uygulamada da açın</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

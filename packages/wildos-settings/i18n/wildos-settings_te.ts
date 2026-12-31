@@ -15726,6 +15726,22 @@
             <source>Get the Android app</source>
             <translation>Android యాప్‌ను పొందండి</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>మీ VPN ద్వారా కనెక్ట్ అయింది, బ్యాటరీ %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>మీ VPN ద్వారా కనెక్ట్ అయింది</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>ఒక PCలోని ఏజెంట్‌లను మరో PC నుండి చూసి వాడండి</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>ఈ PC ఏజెంట్‌లను మీ ఫోన్ నుండి చూసి వాటికి సమాధానం ఇవ్వండి. దీన్ని ఫోన్ యాప్‌లో కూడా ఆన్ చేయండి</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

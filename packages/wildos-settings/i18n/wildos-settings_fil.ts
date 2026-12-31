@@ -15726,6 +15726,22 @@
             <source>Get the Android app</source>
             <translation>Kunin ang Android app</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Nakakonekta sa pamamagitan ng VPN mo, baterya %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Nakakonekta sa pamamagitan ng VPN mo</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Tingnan at gamitin ang mga agent sa isang PC mula sa isa pa</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>Tingnan at sagutin ang mga agent ng PC na ito mula sa telepono mo. I-on din ito sa app ng telepono</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>

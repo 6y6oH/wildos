@@ -15718,6 +15718,22 @@
             <source>Get the Android app</source>
             <translation>Az Android-alkalmazás letöltése</translation>
         </message>
+        <message>
+            <source>Connected over your VPN, battery %1%</source>
+            <translation>Csatlakoztatva a saját VPN-en át, akkumulátor: %1%</translation>
+        </message>
+        <message>
+            <source>Connected over your VPN</source>
+            <translation>Csatlakoztatva a saját VPN-en át</translation>
+        </message>
+        <message>
+            <source>See and use the agents on one PC from the other</source>
+            <translation>Az egyik számítógép ügynökeinek megtekintése és használata a másikról</translation>
+        </message>
+        <message>
+            <source>See and answer this PC's agents from your phone. Turn it on in the phone's app too</source>
+            <translation>A számítógép ügynökeinek megtekintése és megválaszolása a telefonról. Kapcsolja be a telefon alkalmazásában is</translation>
+        </message>
     </context>
     <context>
         <name>PictureDialog</name>
