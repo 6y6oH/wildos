@@ -51,8 +51,9 @@ Item {
         // The chosen account's language, as greeter-access last saw it.
         if (UI.Translations !== undefined)
             UI.Translations.useAccount(currentUserName);
+        listenAgain();
     }
-    // An empty password and Enter go to the fingerprint reader for an
+    // An empty password goes to the fingerprint reader for an
     // account with a finger enrolled (wildos-desktop's wildos-fingerprint
     // PAM profile). Whose finger is enrolled can't be seen from here, so the
     // hint follows the reader alone.
@@ -63,6 +64,90 @@ Item {
     readonly property bool fingerprintNow: fingerprintReader && UI.System.fingerprintAllowed !== undefined
         && UI.System.fingerprintAllowed(hasUserList ? currentUserName : usernamePill.text.trim())
     property bool triedFingerprint: false
+
+    // The reader listens by itself while the box waits, and Enter isn't
+    // needed. Only with an SDDM that lets a typed password take over from
+    // the finger (build/patches/sddm, 30-wildos-finger-waits); an older one
+    // would refuse the password until the reader gave up.
+    readonly property bool canListen: sddm.fingerWaits === true && fingerprintNow && hasUserList && currentUserName.length > 0
+        && currentNeedsPassword && boxHere && !signedIn
+    property bool signedIn: false
+    property bool listening: false
+    // Why it isn't listening any more: "idle" until someone is at the PC
+    // again, "off" when the account has no finger or too many didn't match.
+    property string listenStopped: ""
+    property double listenedAt: 0
+    property bool readerSpoke: false
+    property bool fingerMismatch: false
+    property int mismatches: 0
+    property int silences: 0
+    property int waits: 0
+
+    function listen() {
+        blocked = false;
+        blockedMessage = "";
+        readerSpoke = false;
+        fingerMismatch = false;
+        listenedAt = Date.now();
+        listening = true;
+        sddm.login(currentUserName, "", sessionIndex);
+    }
+
+    function listenAgain() {
+        listenStopped = "";
+        mismatches = 0;
+        silences = 0;
+        waits = 0;
+        if (listening && canListen)
+            listen();
+    }
+
+    // Whose finger is enrolled can't be asked from here. An attempt that
+    // ends at once without a word from the reader had nothing to wait for;
+    // it gets a second go in case the reader was only just let go.
+    function listeningEnded() {
+        listening = false;
+        if (blocked) {
+            listenStopped = "off";
+            failureMessage = blockedMessage.length > 0 ? blockedMessage : Messages.unavailable();
+        } else if (fingerMismatch) {
+            mismatches += 1;
+            silences = 0;
+            if (passwordPill.text.length === 0)
+                failureMessage = Messages.fingerprintFailed();
+            if (mismatches >= 5)
+                listenStopped = "off";
+        } else if (!readerSpoke && Date.now() - listenedAt < 3000) {
+            silences += 1;
+            if (silences >= 2)
+                listenStopped = "off";
+        } else {
+            // About ten minutes with nobody here.
+            waits += 1;
+            if (waits >= 20)
+                listenStopped = "idle";
+        }
+        if (listenStopped.length > 0)
+            infoMessage = "";
+    }
+
+    function someoneHere() {
+        waits = 0;
+        if (listenStopped === "idle")
+            listenStopped = "";
+    }
+
+    Timer {
+        interval: root.silences > 0 ? 1500 : 300
+        running: root.canListen && !root.listening && !root.busy && root.listenStopped.length === 0
+        onTriggered: root.listen()
+    }
+
+    HoverHandler {
+        onPointChanged: root.someoneHere()
+    }
+
+    onSessionIndexChanged: listenAgain()
 
     // Values for the chosen user, read through a Repeater because SDDM's
     // models only expose their roles to delegates.
@@ -154,6 +239,10 @@ Item {
             usernamePill.field.forceActiveFocus();
             return;
         }
+        // Enter on its own while the reader is already listening.
+        if (listening && passwordPill.visible && passwordPill.text.length === 0)
+            return;
+        listening = false;
         failureMessage = "";
         infoMessage = "";
         // Not when the failure arrives: SDDM can report one failure twice.
@@ -177,6 +266,12 @@ Item {
         target: sddm
 
         function onLoginFailed() {
+            // SDDM tells every display, and can report one failure twice.
+            if (!root.busy) {
+                if (root.listening)
+                    root.listeningEnded();
+                return;
+            }
             root.busy = false;
             root.failureMessage = root.blocked ? (root.blockedMessage.length > 0 ? root.blockedMessage : Messages.unavailable())
                 : root.triedFingerprint ? Messages.fingerprintFailed() : root.pinMode ? Messages.wrongPin() : Messages.wrongPassword();
@@ -192,6 +287,7 @@ Item {
         }
 
         function onLoginSucceeded() {
+            root.signedIn = true;
             fadeOut.start();
         }
 
@@ -200,15 +296,20 @@ Item {
         function onInformationMessage(message) {
             // pam_u2f, waiting for a security key added in Settings.
             if (/touch the device/i.test(String(message || ""))) {
+                root.readerSpoke = true;
                 root.infoMessage = qsTr("Touch your security key");
                 return;
             }
             const finger = Messages.fingerprint(message);
             if (finger !== null) {
-                root.infoMessage = finger;
+                root.readerSpoke = true;
+                if (finger.length === 0)
+                    root.fingerMismatch = true;
+                else
+                    root.infoMessage = finger;
                 return;
             }
-            if (root.triedFingerprint && Messages.readerGaveUp(message))
+            if ((root.triedFingerprint || root.listening) && Messages.readerGaveUp(message))
                 return;
             const plain = Messages.translate(message);
             if (plain.length > 0) {
@@ -458,6 +559,7 @@ Item {
                 busy: root.busy
                 onSubmitted: root.signIn()
                 onTextChanged: {
+                    root.someoneHere();
                     if (text.length > 0) {
                         root.failureMessage = "";
                         // Typing always shows, even should the keyboard be
@@ -509,7 +611,7 @@ Item {
                 }
                 Notice {
                     id: fingerprintNotice
-                    shown: root.fingerprintNow && passwordPill.visible && !root.busy && passwordPill.text.length === 0
+                    shown: root.fingerprintNow && passwordPill.visible && !root.busy && !(root.canListen && root.listenStopped.length === 0) && passwordPill.text.length === 0
                         && root.failureMessage.length === 0 && root.infoMessage.length === 0
                     text: qsTr("Or press Enter and touch the fingerprint reader")
                     muted: true

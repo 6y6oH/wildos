@@ -74,7 +74,7 @@ TerminalWindow::TerminalWindow(const QString &directory, const QStringList &comm
     setupShortcuts();
 
     Tab *tab = new Tab(false, new QWidget, this);
-    addTab(tab, 0);
+    addTab(tab);
     TerminalView *view = createView(config->defaultProfile(), directory, command);
     tab->addFirst(view);
     setCurrentIndex(0);
@@ -237,18 +237,14 @@ void TerminalWindow::watchView(Tab *tab, TerminalView *view)
     });
 }
 
-void TerminalWindow::addTab(Tab *tab, int at)
+void TerminalWindow::addTab(Tab *tab)
 {
-    at = std::clamp(at, 0, int(m_tabs.size()));
-    m_tabs.insert(at, tab);
+    m_tabs.append(tab);
     m_stack->addWidget(tab->page());
     connect(tab, &Tab::viewAdded, this, [this, tab](TerminalView *view) {
         watchView(tab, view);
     });
     connect(tab, &Tab::changed, this, &TerminalWindow::updateTitle);
-    if (m_current >= at && m_current >= 0) {
-        ++m_current;
-    }
     Q_EMIT tabsChanged();
 }
 
@@ -295,7 +291,7 @@ void TerminalWindow::closeView(Tab *tab, TerminalView *view)
 void TerminalWindow::newTab(const QString &profileId)
 {
     Tab *tab = new Tab(false, new QWidget, this);
-    addTab(tab, m_current + 1);
+    addTab(tab);
     tab->addFirst(createView(profileId.isEmpty() ? Config::instance()->defaultProfile() : profileId, QString(), {}));
     setCurrentIndex(m_tabs.indexOf(tab));
 }
@@ -316,7 +312,7 @@ void TerminalWindow::duplicateTab(int index)
     }
     TerminalView *source = from->current();
     Tab *tab = new Tab(false, new QWidget, this);
-    addTab(tab, index + 1);
+    addTab(tab);
     tab->addFirst(createView(source->profileId(), source->currentDirectory(), {}));
     setCurrentIndex(m_tabs.indexOf(tab));
 }
@@ -378,7 +374,7 @@ void TerminalWindow::openSettings()
         }
     }
     Tab *tab = new Tab(true, new QWidget, this);
-    addTab(tab, m_current + 1);
+    addTab(tab);
     setCurrentIndex(m_tabs.indexOf(tab));
 }
 

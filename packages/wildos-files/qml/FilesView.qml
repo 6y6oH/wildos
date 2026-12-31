@@ -145,12 +145,14 @@ Item {
         tabHooks.set(model, hooks);
     }
 
-    function newTab(url, activate) {
+    // A new tab goes on the right-hand end. One opened from something in the
+    // current tab (every background tab, and those that ask) goes beside it.
+    function newTab(url, activate, beside) {
         const model = folderComponent.createObject(root);
         attachTab(model);
         model.openUrl(url && url.toString().length > 0 ? url : Settings.startUrl());
         const list = tabs.slice();
-        const at = tabs.length === 0 ? 0 : currentIndex + 1;
+        const at = tabs.length > 0 && (beside || activate === false) ? currentIndex + 1 : tabs.length;
         list.splice(at, 0, model);
         tabs = list;
         if (activate !== false) {
@@ -286,7 +288,7 @@ Item {
     function duplicateTab(index) {
         if (index >= 0 && index < tabs.length) {
             currentIndex = index;
-            newTab(tabs[index].url);
+            newTab(tabs[index].url, true, true);
         }
     }
 
