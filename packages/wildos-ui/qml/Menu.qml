@@ -359,8 +359,21 @@ T.Menu {
     function lineUp(): void {
         const holder = background ? background.parent : null;
         const at = holder && popupType !== T.Popup.Window ? holder.mapToItem(null, 0, 0) : Qt.point(0, 0);
-        drop.x = Math.round(at.x * pixelRatio) / pixelRatio - at.x;
-        drop.restY = Math.round(at.y * pixelRatio) / pixelRatio - at.y;
+        const rest = holder && popupType !== T.Popup.Window ? unpressed(at) : at;
+        drop.x = Math.round(rest.x * pixelRatio) / pixelRatio - at.x;
+        drop.restY = Math.round(rest.y * pixelRatio) / pixelRatio - at.y;
+    }
+    // A button gives a little under the pointer and is still springing back
+    // when its menu opens. Qt places the menu by the button as it is drawn
+    // at that moment, and moves it once the menu has opened; this is where
+    // it ends up, for the whole of the way (#851).
+    function unpressed(at: point): point {
+        const over = parent ? parent.parent : null;
+        if (!over) {
+            return at;
+        }
+        const own = over.mapToItem(null, parent.x + x, parent.y + y);
+        return Qt.point(Math.abs(own.x - at.x) < 4 ? own.x : at.x, Math.abs(own.y - at.y) < 4 ? own.y : at.y);
     }
 
     // Opening, the menu is put in its place after its own x and y are known,
