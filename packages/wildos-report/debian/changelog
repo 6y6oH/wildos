@@ -1,6 +1,6 @@
 wildos-report (0.1.48) trixie; urgency=medium
 
-  * Pictures is in the list of apps, and PDF is called Reader.
+  * Pictures and Disks are in the list of apps, and PDF is called Reader.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
 

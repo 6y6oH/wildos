@@ -842,6 +842,19 @@
             "icon": "org.wildos.pictures"
         },
         {
+            "key": "org.wildos.disks",
+            "ids": [
+                "org.wildos.disks"
+            ],
+            "packages": [
+                "wildos-disks"
+            ],
+            "desktop": "org.wildos.disks",
+            "name": "Disks",
+            "tagline": "What is on your drives, and room to change it.",
+            "icon": "org.wildos.disks"
+        },
+        {
             "key": "org.wildos.backup",
             "ids": [
                 "org.wildos.backup"

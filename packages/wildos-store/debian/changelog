@@ -1,7 +1,7 @@
 wildos-store (0.1.89) trixie; urgency=medium
 
-  * Pictures and Reader among the Wild OS apps. Gwenview and Okular can still
-    be installed.
+  * Pictures, Reader and Disks among the Wild OS apps. Gwenview, Okular and
+    KDE Partition Manager can still be installed.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
 

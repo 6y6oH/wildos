@@ -145,5 +145,13 @@ names; has 'Exec=wildos-pictures %U' "Gwenview's pin is lost once it is removed"
 mv "$tmp/kept" "$tmp/src/org.kde.gwenview.desktop"; echo gwenview > "$tmp/replaced"
 names; [ ! -e "$old" ] || { echo "FAIL: Gwenview put back from the Store is changed"; failed=1; }
 
+# KDE Partition Manager's pin opens Disks the same way.
+old="$tmp/dst/org.kde.partitionmanager.desktop"
+printf '[Desktop Entry]\nType=Application\nName=KDE Partition Manager\nExec=partitionmanager\n' > "$tmp/src/org.kde.partitionmanager.desktop"
+names; has 'Name=Disks' "the partition manager lost its Start name"
+printf '[Desktop Entry]\nType=Application\nName=Disks\nExec=wildos-disks\n' > "$tmp/src/org.wildos.disks.desktop"
+names; has 'Exec=wildos-disks' "the partition manager's pin doesn't open Disks"
+has 'NoDisplay=true' "the partition manager still shows beside Disks"
+
 [ "$failed" = 0 ] && echo "app-names: all checks passed"
 exit "$failed"

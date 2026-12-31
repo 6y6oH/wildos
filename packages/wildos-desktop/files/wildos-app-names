@@ -223,7 +223,7 @@ if [ -f "$SRC/org.wildos.taskmanager.desktop" ]; then
 else
     rename org.kde.plasma-systemmonitor "System monitor" "System monitor"
 fi
-rename org.kde.partitionmanager "Disks" "Disk manager"
+replaced org.kde.partitionmanager org.wildos.disks partitionmanager || rename org.kde.partitionmanager "Disks" "Disk manager"
 rename org.kde.kinfocenter "About this computer" "System information"
 rename brave-browser "Brave" "Web browser"
 rename mullvad-browser "Mullvad Browser" "Private web browser"

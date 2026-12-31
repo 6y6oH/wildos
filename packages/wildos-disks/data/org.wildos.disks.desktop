@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Disks
+GenericName=Drives and volumes
+Comment=See and change what is on your drives
+Exec=wildos-disks
+TryExec=wildos-disks
+Icon=wildos-disks
+Terminal=false
+StartupNotify=true
+StartupWMClass=org.wildos.disks
+Categories=Qt;KDE;System;Utility;
+Keywords=disk;disks;drive;drives;partition;volume;format;erase;resize;USB stick;SSD;hard drive;disk management;
+SingleMainWindow=true
+X-DBUS-ServiceName=org.wildos.disks

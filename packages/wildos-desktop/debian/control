@@ -159,7 +159,7 @@ Recommends:
 # look for first on a new PC, as Windows has it pinned.
  kpat,
  plasma-systemmonitor,
- partitionmanager,
+ wildos-disks,
  ffmpegthumbs,
  kwalletmanager,
  kde-config-flatpak,
