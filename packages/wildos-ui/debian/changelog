@@ -1,6 +1,7 @@
 wildos-ui (0.1.136) trixie; urgency=medium
 
   * A submenu closes when the pointer leaves the menus (#878).
+  * App icons are sharp at 125% and 150% (#881).
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 14:25:00 +0000
 

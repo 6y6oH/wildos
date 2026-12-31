@@ -81,6 +81,17 @@ qt_add_shaders(wildosui "wildosui-shaders"
         shaders/roundclip.vert
         shaders/roundclip.frag
 )
+# Drawn from C++ rather than a ShaderEffect, so Qt may draw it in batches.
+qt_add_shaders(wildosui "wildosui-icon-shaders"
+    PREFIX /qt/qml/WildOS/UI
+    BATCHABLE
+    GLSL "100es,120,150,300es"
+    NOHLSL
+    NOMSL
+    FILES
+        shaders/pixelicon.vert
+        shaders/pixelicon.frag
+)
 
 target_include_directories(wildosui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildosui PRIVATE
