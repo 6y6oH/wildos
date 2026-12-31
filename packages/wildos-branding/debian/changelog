@@ -1,3 +1,10 @@
+wildos-branding (0.1.385) trixie; urgency=medium
+
+  * Search in Start: a page of Settings whose name starts with what was typed
+    comes before apps that only match on a keyword (#893).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 21:00:00 +0000
+
 wildos-branding (0.1.384) trixie; urgency=medium
 
   * Text on the top bar's Clear look turns dark on a pale wallpaper (#891),
