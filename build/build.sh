@@ -120,6 +120,9 @@ python3 "$SRC/tools/check-apps.py"
 # and never runs on Wayland.
 python3 "$SRC/tools/check-wheels.py"
 
+# Show me in Start, Settings and Help points at rows by their names.
+python3 "$SRC/tools/check-showme.py"
+
 log "Building Wild OS packages"
 cp -r "$SRC/packages/." "$WORK/pkgsrc/"
 # Artwork has one master copy at the repo root; packages that ship it build
@@ -132,6 +135,10 @@ cp -r "$SRC/branding" "$WORK/pkgsrc/wildos-branding/branding"
 rm -rf "$WORK/pkgsrc/wildos-remote/rdp-engine"
 mkdir -p "$WORK/pkgsrc/wildos-remote/rdp-engine"
 cp -r "$SRC/packages/wildos-rdp/engine.cmake" "$SRC/packages/wildos-rdp/src" "$WORK/pkgsrc/wildos-remote/rdp-engine/"
+# Search answers with Settings' pages, and its own copy of their list
+# changes the package's hash whenever a page does.
+mkdir -p "$WORK/pkgsrc/wildos-help/settings"
+cp "$SRC/packages/wildos-settings/qml/components/Pages.js" "$WORK/pkgsrc/wildos-help/settings/"
 # Windows bind mounts report every file as executable. debhelper treats an
 # executable debian/install as a script and installs its output instead of its
 # contents, which silently produces empty packages.

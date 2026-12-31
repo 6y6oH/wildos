@@ -22,7 +22,9 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-ui (>= 0.1.112),
+ wildos-ui (>= 0.1.134),
+# Opens the guide in Start and on the desktop.
+ wildos-help,
  ffmpeg,
  systemd-coredump,
  pkexec,
@@ -57,5 +59,4 @@ Description: Wild OS Report a problem
  memory, and Wild OS's crash handler notes the functions it stopped in,
  which the report's crash details show.
  .
- Wild OS guide in Start opens the help centre's quick guide to Wild OS in
- the person's language.
+ Wild OS guide in Start opens the quick guide to Wild OS in Help.
