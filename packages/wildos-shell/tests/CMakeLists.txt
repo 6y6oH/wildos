@@ -35,6 +35,12 @@ target_include_directories(tilingarrangetest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}
 target_link_libraries(tilingarrangetest PRIVATE Qt6::Core Qt6::Test)
 add_test(NAME tilingarrange COMMAND tilingarrangetest)
 
+add_executable(snapedgestest snapedgestest.cpp ../tiling/snapedges.cpp ../tiling/snapedges.h)
+set_target_properties(snapedgestest PROPERTIES AUTOMOC ON)
+target_include_directories(snapedgestest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../tiling)
+target_link_libraries(snapedgestest PRIVATE Qt6::Core Qt6::Test)
+add_test(NAME snapedges COMMAND snapedgestest)
+
 add_executable(numlockmemorytest numlockmemorytest.cpp ../numlock/memory.cpp ../numlock/memory.h)
 set_target_properties(numlockmemorytest PROPERTIES AUTOMOC ON)
 target_include_directories(numlockmemorytest PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../numlock)

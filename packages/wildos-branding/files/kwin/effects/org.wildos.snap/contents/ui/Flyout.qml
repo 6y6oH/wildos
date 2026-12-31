@@ -44,7 +44,8 @@ Window {
 
     visible: false
     color: "transparent"
-    flags: Qt.FramelessWindowHint | Qt.BypassWindowManagerHint | Qt.WindowDoesNotAcceptFocus
+    // A tool tip to KWin, so it fades in where it is, like a menu.
+    flags: Qt.ToolTip | Qt.FramelessWindowHint | Qt.BypassWindowManagerHint | Qt.WindowDoesNotAcceptFocus
     width: panel.width + sideMargin * 2
     height: panel.height + topMargin + bottomMargin
 
