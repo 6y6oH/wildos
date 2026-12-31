@@ -23763,10 +23763,6 @@
             <translation>টাস্কবারের মধ্য দিয়ে ডেস্কটপের কতটা দেখা যায়</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>এটি ব্যবহার করতে সেটিংসে ব্যক্তিগতকরণের স্বচ্ছতার ইফেক্ট চালু করুন।</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>এত ছোট টাস্কবারে শুধু সময় দেখানোর জায়গা থাকে</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>টাস্কবারের ব্যাকগ্রাউন্ড</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>সরাসরি ডেস্কটপের ওপর শুধু আইকন আর ঘড়ি দেখতে এটি বন্ধ করুন</translation>
         </message>
     </context>
     <context>

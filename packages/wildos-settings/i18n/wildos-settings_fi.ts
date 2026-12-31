@@ -23763,10 +23763,6 @@
             <translation>Kuinka paljon työpöydästä näkyy tehtäväpalkin läpi</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Ota käyttöön Läpinäkyvyystehosteet kohdassa Asetukset, Mukauttaminen, jotta voit käyttää tätä.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Näin pieneen tehtäväpalkkiin mahtuu vain kellonaika</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Tehtäväpalkin tausta</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Poista käytöstä, niin näet vain kuvakkeet ja kellon suoraan työpöydällä</translation>
         </message>
     </context>
     <context>

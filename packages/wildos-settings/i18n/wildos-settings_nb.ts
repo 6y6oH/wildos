@@ -23763,10 +23763,6 @@
             <translation>Hvor mye av skrivebordet som vises gjennom oppgavelinjen</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Slå på gjennomsiktighetseffekter i Innstillinger, Tilpasning for å bruke dette.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>På en så liten oppgavelinje er det bare plass til klokkeslettet</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Bakgrunn på oppgavelinjen</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Slå den av for å se bare ikonene og klokken, rett på skrivebordet</translation>
         </message>
     </context>
     <context>

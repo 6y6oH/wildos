@@ -23748,10 +23748,6 @@
             <translation>Seberapa banyak desktop yang terlihat menembus bilah tugas</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Aktifkan Efek transparansi di Pengaturan, Personalisasi untuk menggunakan ini.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Bilah tugas sekecil ini hanya cukup untuk jam</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Latar belakang bilah tugas</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Matikan untuk melihat hanya ikon dan jam, langsung di atas desktop</translation>
         </message>
     </context>
     <context>

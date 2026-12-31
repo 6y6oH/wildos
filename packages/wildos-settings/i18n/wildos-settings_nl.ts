@@ -23763,10 +23763,6 @@
             <translation>Hoeveel van het bureaublad door de taakbalk heen zichtbaar is</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Schakel Transparantie-effecten in via Instellingen, Persoonlijke instellingen om dit te gebruiken.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Op een taakbalk van dit formaat past alleen de tijd</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Achtergrond van de taakbalk</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Zet deze uit om alleen de pictogrammen en de klok te zien, direct op het bureaublad</translation>
         </message>
     </context>
     <context>

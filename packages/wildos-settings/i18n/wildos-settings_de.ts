@@ -23763,10 +23763,6 @@
             <translation>Wie viel vom Desktop durch die Taskleiste hindurchscheint</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Schalten Sie dafür unter Einstellungen, Personalisierung die Transparenzeffekte ein.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>In einer so kleinen Taskleiste ist nur Platz für die Uhrzeit</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Hintergrund der Taskleiste</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Schalten Sie ihn aus, um nur die Symbole und die Uhr direkt auf dem Desktop zu sehen</translation>
         </message>
     </context>
     <context>

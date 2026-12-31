@@ -23748,10 +23748,6 @@
             <translation>มองเห็นเดสก์ท็อปผ่านแถบงานได้มากแค่ไหน</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>เปิดเอฟเฟกต์ความโปร่งใสใน การตั้งค่า การปรับแต่งในแบบของคุณ เพื่อใช้ตัวเลือกนี้</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>แถบงานขนาดเล็กเท่านี้มีที่พอสำหรับเวลาเท่านั้น</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>พื้นหลังของแถบงาน</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>ปิดเพื่อให้เห็นเฉพาะไอคอนและนาฬิกาบนเดสก์ท็อปโดยตรง</translation>
         </message>
     </context>
     <context>

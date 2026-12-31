@@ -23778,10 +23778,6 @@
             <translation>Насколько рабочий стол виден сквозь панель задач</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Чтобы использовать это, включите «Эффекты прозрачности» в разделе «Параметры» &gt; «Персонализация».</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>На такой маленькой панели задач помещается только время</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Фон панели задач</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Выключите, чтобы видеть только значки и часы прямо на рабочем столе</translation>
         </message>
     </context>
     <context>

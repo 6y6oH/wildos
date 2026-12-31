@@ -23778,10 +23778,6 @@
             <translation>Cât din desktop se vede prin bara de activități</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Activați Efectele de transparență în Setări, Personalizare pentru a folosi aceasta.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Pe o bară de activități atât de mică încape doar ora</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Fundalul barei de activități</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Dezactivați-l pentru a vedea doar pictogramele și ceasul, direct pe desktop</translation>
         </message>
     </context>
     <context>

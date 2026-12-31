@@ -23748,10 +23748,6 @@
             <translation>작업 표시줄 뒤로 바탕 화면이 비치는 정도</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>이 기능을 사용하려면 설정, 개인 설정에서 투명 효과를 켜세요.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>작업 표시줄이 이렇게 작으면 시간만 표시할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>작업 표시줄 배경</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>끄면 아이콘과 시계만 바탕 화면 위에 바로 표시됩니다</translation>
         </message>
     </context>
     <context>

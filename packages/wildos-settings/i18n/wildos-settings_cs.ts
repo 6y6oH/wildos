@@ -23778,10 +23778,6 @@
             <translation>Kolik z plochy je přes hlavní panel vidět</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Chcete-li to použít, zapněte efekty průhlednosti v části Nastavení, Přizpůsobení.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Na tak malý hlavní panel se vejde jen čas</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Pozadí hlavního panelu</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Po vypnutí uvidíte jen ikony a hodiny přímo na ploše</translation>
         </message>
     </context>
     <context>

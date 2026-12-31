@@ -23763,10 +23763,6 @@
             <translation>La part du bureau visible à travers la barre des tâches</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Activez Effets de transparence dans Paramètres, Personnalisation pour utiliser cette option.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Une barre des tâches aussi petite n'a de place que pour l'heure</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Arrière-plan de la barre des tâches</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Désactivez-le pour ne voir que les icônes et l'horloge, directement sur le bureau</translation>
         </message>
     </context>
     <context>

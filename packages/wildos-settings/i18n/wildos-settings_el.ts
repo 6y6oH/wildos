@@ -23763,10 +23763,6 @@
             <translation>Πόσο από την επιφάνεια εργασίας φαίνεται μέσα από τη γραμμή εργασιών</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Ενεργοποιήστε τα εφέ διαφάνειας στις Ρυθμίσεις, Εξατομίκευση για να το χρησιμοποιήσετε.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Σε τόσο μικρή γραμμή εργασιών χωράει μόνο η ώρα</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Φόντο γραμμής εργασιών</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Απενεργοποιήστε το για να βλέπετε μόνο τα εικονίδια και το ρολόι, απευθείας στην επιφάνεια εργασίας</translation>
         </message>
     </context>
     <context>

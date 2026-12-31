@@ -23748,10 +23748,6 @@
             <translation>Mức màn hình nền hiện xuyên qua thanh tác vụ</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Hãy bật Hiệu ứng trong suốt trong Cài đặt, Cá nhân hóa để dùng tính năng này.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Thanh tác vụ nhỏ thế này chỉ đủ chỗ cho giờ</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Nền thanh tác vụ</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Tắt để chỉ thấy các biểu tượng và đồng hồ, ngay trên màn hình nền</translation>
         </message>
     </context>
     <context>

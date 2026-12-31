@@ -23748,10 +23748,6 @@
             <translation>任务栏中可以透出多少桌面画面</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>请在“设置 &gt; 个性化”中开启“透明效果”以使用此功能。</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>任务栏这么小时只能显示时间</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>任务栏背景</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>关闭后，只会在桌面上直接显示图标和时钟</translation>
         </message>
     </context>
     <context>

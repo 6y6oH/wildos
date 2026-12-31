@@ -23763,10 +23763,6 @@
             <translation>Kui palju töölauda tegumiribast läbi paistab</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Selle kasutamiseks lülita Sätetes, Isikupärastamine sisse Läbipaistvusefektid.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Nii väiksele tegumiribale mahub ainult kellaaeg</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Tegumiriba taust</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Lülitage see välja, et näha ainult ikoone ja kella otse töölaual</translation>
         </message>
     </context>
     <context>

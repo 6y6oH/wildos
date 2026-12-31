@@ -23778,10 +23778,6 @@
             <translation>Колико се радне површине види кроз траку задатака</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Укључите Ефекте провидности у Подешавања, Персонализација да бисте ово користили.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>На тако малој траци задатака има места само за време</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Позадина траке задатака</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Искључите је да бисте видели само иконе и сат, директно на радној површини</translation>
         </message>
     </context>
     <context>

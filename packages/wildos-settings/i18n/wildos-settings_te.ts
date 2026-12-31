@@ -23763,10 +23763,6 @@
             <translation>టాస్క్‌బార్ గుండా డెస్క్‌టాప్ ఎంత కనిపిస్తుంది</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>దీన్ని ఉపయోగించడానికి సెట్టింగ్‌లు, వ్యక్తిగతీకరణలో పారదర్శకత ప్రభావాలను ఆన్ చేయండి.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>ఇంత చిన్న టాస్క్‌బార్‌లో సమయానికి మాత్రమే చోటు ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>టాస్క్‌బార్ నేపథ్యం</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>డెస్క్‌టాప్‌పై నేరుగా ఐకాన్‌లు, గడియారం మాత్రమే కనిపించాలంటే దీన్ని ఆఫ్ చేయండి</translation>
         </message>
     </context>
     <context>

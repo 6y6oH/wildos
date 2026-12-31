@@ -23778,10 +23778,6 @@
             <translation>Koliko se radne površine vidi kroz programsku traku</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Uključite efekte prozirnosti u Postavke, Personalizacija da biste ovo koristili.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Na tako maloj programskoj traci ima mjesta samo za vrijeme</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Pozadina programske trake</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Isključite je da biste vidjeli samo ikone i sat, izravno na radnoj površini</translation>
         </message>
     </context>
     <context>

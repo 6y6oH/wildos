@@ -1,3 +1,9 @@
+wildos-shell (0.1.159) trixie; urgency=medium
+
+  * The taskbar can go without its background.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 23:30:00 +0000
+
 wildos-shell (0.1.158) trixie; urgency=medium
 
   * Top bars already in use keep the clock for Tokyo the default layout no

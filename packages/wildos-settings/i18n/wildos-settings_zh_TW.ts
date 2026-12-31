@@ -23748,10 +23748,6 @@
             <translation>工作列能透出多少桌面畫面</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>若要使用，請在「設定」的「個人化」中開啟「透明效果」。</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>工作列這麼小時只能顯示時間</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>工作列背景</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>關閉後，只會在桌面上直接顯示圖示和時鐘</translation>
         </message>
     </context>
     <context>

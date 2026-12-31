@@ -23763,10 +23763,6 @@
             <translation>Quanto do ambiente de trabalho se vê através da barra de tarefas</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Ative os Efeitos de transparência em Definições, Personalização para utilizar isto.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Numa barra de tarefas tão pequena só cabe a hora</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Fundo da barra de tarefas</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Desative-o para ver apenas os ícones e o relógio, diretamente no ambiente de trabalho</translation>
         </message>
     </context>
     <context>

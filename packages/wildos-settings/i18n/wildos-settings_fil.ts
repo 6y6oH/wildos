@@ -23763,10 +23763,6 @@
             <translation>Gaano karami ng desktop ang nakikita sa likod ng taskbar</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>I-on ang Mga epekto ng transparency sa Mga Setting, Pag-personalize para magamit ito.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Oras lang ang kasya sa ganito kaliit na taskbar</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Background ng taskbar</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>I-off ito para mga icon at orasan lang ang makita, diretso sa desktop</translation>
         </message>
     </context>
     <context>

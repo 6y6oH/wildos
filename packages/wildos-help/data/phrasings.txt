@@ -1256,6 +1256,8 @@ windows mode status icon
 dock that hides itself
 taskbar won't go away in full screen
 can i make the taskbar see through
+turn off the taskbar background
+separate taskbar transparency
 move the taskbar to my main monitor
 show the taskbar on both screens
 remove the task view button
@@ -6327,6 +6329,28 @@ islands style panel
 make it flush with the screen edge
 can the taskbar icons go on the left
 put the start button in the corner
+
+[using/taskbar#transparency-and-background]
+remove the taskbar background
+invisible taskbar
+taskbar with no background
+hide the bar but keep the icons
+make the taskbar fully transparent
+only show icons on the taskbar
+taskbar see through without transparency effects
+separate taskbar transparency from windows
+clear taskbar
+see my wallpaper behind the taskbar
+get rid of the black bar at the bottom
+taskbar icons floating on the wallpaper
+turn off the taskbar background
+transparent taskbar like translucenttb
+how clear is the taskbar
+taskbar transparency slider
+make the bar at the bottom disappear but not the icons
+taskbar glass strength
+why did my taskbar icons turn black
+taskbar background came back in high contrast
 
 [using/taskbar#hiding-the-taskbar]
 auto hide taskbar

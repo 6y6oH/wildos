@@ -3,6 +3,7 @@
 #include "themes.h"
 #include "updateschedule.h"
 
+#include <KWindowEffects>
 #include <KConfig>
 #include <KConfigGroup>
 #include <KPluginMetaData>
@@ -208,6 +209,7 @@ System::System(QObject *parent)
             if (group.name() == QLatin1String("Taskbar")) {
                 Q_EMIT taskbarSizeChanged();
                 Q_EMIT taskbarTransparencyChanged();
+                Q_EMIT taskbarBackgroundChanged();
                 // The taskbar's own menu moves it too.
                 QString position = group.readEntry("Position", QStringLiteral("bottom"));
                 if (!QStringList{QStringLiteral("top"), QStringLiteral("left"), QStringLiteral("right")}.contains(position)) {
@@ -1637,9 +1639,37 @@ void System::setTaskbarShrinkWhenFull(bool on)
     Q_EMIT taskbarSizeChanged();
 }
 
+bool System::taskbarBackground() const
+{
+    return taskbarGroup().readEntry("Background", true);
+}
+
+void System::setTaskbarBackground(bool on)
+{
+    if (on == taskbarBackground()) {
+        return;
+    }
+    writeTaskbar("Background", on);
+    Q_EMIT taskbarBackgroundChanged();
+}
+
+namespace
+{
+// Whether the taskbar is drawn as blurred glass, asked as the taskbar itself
+// does (wildos-ui's Theme), so the slider moves the value it is showing.
+bool taskbarBlurred()
+{
+    const KConfigGroup plugins = KSharedConfig::openConfig(QStringLiteral("kwinrc"))->group(QStringLiteral("Plugins"));
+    return plugins.hasKey("blurEnabled") ? plugins.readEntry("blurEnabled", true) : KWindowEffects::isEffectAvailable(KWindowEffects::BlurBehind);
+}
+}
+
+// While Transparency effects are off nothing is blurred behind the taskbar,
+// so how clear it is then is chosen apart, and solid until it is.
 int System::taskbarTransparency() const
 {
-    return std::clamp(taskbarGroup().readEntry("Transparency", 25), 0, 100);
+    const int percent = taskbarBlurred() ? taskbarGroup().readEntry("Transparency", 25) : taskbarGroup().readEntry("TransparencyPlain", 0);
+    return std::clamp(percent, 0, 100);
 }
 
 void System::setTaskbarTransparency(int percent)
@@ -1647,7 +1677,7 @@ void System::setTaskbarTransparency(int percent)
     if (percent == taskbarTransparency()) {
         return;
     }
-    writeTaskbar("Transparency", std::clamp(percent, 0, 100));
+    writeTaskbar(taskbarBlurred() ? "Transparency" : "TransparencyPlain", std::clamp(percent, 0, 100));
     Q_EMIT taskbarTransparencyChanged();
 }
 
@@ -2022,6 +2052,7 @@ void System::setTransparency(bool on)
     }
     reconfigureKWin();
     Q_EMIT transparencyChanged();
+    Q_EMIT taskbarTransparencyChanged();
 }
 
 namespace

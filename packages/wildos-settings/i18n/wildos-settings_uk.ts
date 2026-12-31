@@ -23778,10 +23778,6 @@
             <translation>Наскільки робочий стіл видно крізь панель завдань</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Щоб це використовувати, увімкніть «Ефекти прозорості» в розділі «Параметри &gt; Персоналізація».</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>На такій маленькій панелі завдань вміщується лише час</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Тло панелі завдань</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Вимкніть, щоб бачити лише значки й годинник просто на робочому столі</translation>
         </message>
     </context>
     <context>

@@ -23763,10 +23763,6 @@
             <translation>Quanto del desktop si vede attraverso la barra delle applicazioni</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Attiva gli effetti di trasparenza in Impostazioni, Personalizzazione per usarlo.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>In una barra delle applicazioni così piccola c'è spazio solo per l'ora</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Sfondo della barra delle applicazioni</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Disattivalo per vedere solo le icone e l'orologio, direttamente sul desktop</translation>
         </message>
     </context>
     <context>

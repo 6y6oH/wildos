@@ -23778,10 +23778,6 @@
             <translation>Jak bardzo pulpit prześwituje przez pasek zadań</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Włącz Efekty przezroczystości w obszarze Ustawienia, Personalizacja, aby z tego korzystać.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Na tak małym pasku zadań mieści się tylko godzina</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Tło paska zadań</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Wyłącz, aby widzieć tylko ikony i zegar bezpośrednio na pulpicie</translation>
         </message>
     </context>
     <context>

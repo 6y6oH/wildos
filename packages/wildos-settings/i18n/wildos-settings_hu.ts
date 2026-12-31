@@ -23748,10 +23748,6 @@
             <translation>Mennyire látszik át az asztal a tálcán</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>A használatához kapcsolja be az Átlátszósági effektusokat a Beállítások, Testreszabás alatt.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Egy ilyen kicsi tálcán csak az idő fér el</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>A tálca háttere</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Kapcsolja ki, ha csak az ikonokat és az órát szeretné látni, közvetlenül az asztalon</translation>
         </message>
     </context>
     <context>

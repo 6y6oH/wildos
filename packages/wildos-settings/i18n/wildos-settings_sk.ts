@@ -23778,10 +23778,6 @@
             <translation>Koľko z pracovnej plochy presvitá cez panel úloh</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Ak to chcete použiť, zapnite Efekty priehľadnosti v časti Nastavenia, Prispôsobenie.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Na taký malý panel úloh sa zmestí iba čas</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Pozadie panela úloh</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Po vypnutí uvidíte len ikony a hodiny priamo na pracovnej ploche</translation>
         </message>
     </context>
     <context>

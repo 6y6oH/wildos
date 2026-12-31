@@ -23763,10 +23763,6 @@
             <translation>பணிப்பட்டியின் வழியே டெஸ்க்டாப் எவ்வளவு தெரியும்</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>இதைப் பயன்படுத்த அமைப்புகள், தனிப்பயனாக்கத்தில் ஒளிஊடுருவல் விளைவுகளை இயக்கவும்.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>இவ்வளவு சிறிய பணிப்பட்டியில் நேரத்திற்கு மட்டுமே இடம் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>பணிப்பட்டியின் பின்னணி</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>டெஸ்க்டாப்பின் மீது நேரடியாக ஐகான்களையும் கடிகாரத்தையும் மட்டும் பார்க்க இதை அணைக்கவும்</translation>
         </message>
     </context>
     <context>

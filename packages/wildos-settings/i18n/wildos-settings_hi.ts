@@ -23763,10 +23763,6 @@
             <translation>टास्कबार के आर-पार डेस्कटॉप कितना दिखता है</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>इसे उपयोग करने के लिए सेटिंग, वैयक्तिकरण में पारदर्शिता प्रभाव चालू करें।</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>इतने छोटे टास्कबार में सिर्फ़ समय के लिए जगह होती है</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>टास्कबार की पृष्ठभूमि</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>इसे बंद करें ताकि सीधे डेस्कटॉप पर सिर्फ़ आइकन और घड़ी दिखें</translation>
         </message>
     </context>
     <context>

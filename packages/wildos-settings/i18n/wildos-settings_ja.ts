@@ -23748,10 +23748,6 @@
             <translation>タスクバー越しにデスクトップが透けて見える度合い</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>これを使うには、[設定]、[個人用設定] で透明効果をオンにしてください。</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23778,6 +23774,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>この大きさのタスクバーには時刻しか入りません</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>タスクバーの背景</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>オフにすると、アイコンと時計だけがデスクトップに直接表示されます</translation>
         </message>
     </context>
     <context>

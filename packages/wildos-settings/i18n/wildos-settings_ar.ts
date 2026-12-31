@@ -23823,10 +23823,6 @@
             <translation>مقدار ما يظهر من سطح المكتب عبر شريط المهام</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>شغّل «تأثيرات الشفافية» في الإعدادات، التخصيص لاستخدام ذلك.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23853,6 +23849,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>شريط مهام بهذا الصغر لا يتسع إلا للوقت</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>خلفية شريط المهام</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>أوقفها لترى الأيقونات والساعة فقط، مباشرة على سطح المكتب</translation>
         </message>
     </context>
     <context>

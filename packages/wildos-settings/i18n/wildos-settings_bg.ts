@@ -23763,10 +23763,6 @@
             <translation>Колко от работния плот се вижда през лентата на задачите</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Включете „Ефекти на прозрачност“ в Настройки, Персонализиране, за да използвате това.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>В толкова малка лента на задачите има място само за часа</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Фон на лентата на задачите</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Изключете го, за да виждате само иконите и часовника направо върху работния плот</translation>
         </message>
     </context>
     <context>

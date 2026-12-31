@@ -23793,10 +23793,6 @@
             <translation>Koliko namizja se vidi skozi opravilno vrstico</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Za uporabo vklopite učinke prosojnosti v Nastavitve, Prilagajanje.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1 %</translation>
         </message>
@@ -23823,6 +23819,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>V tako majhni opravilni vrstici je prostor samo za uro</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Ozadje opravilne vrstice</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Izklopite ga, da vidite samo ikone in uro neposredno na namizju</translation>
         </message>
     </context>
     <context>

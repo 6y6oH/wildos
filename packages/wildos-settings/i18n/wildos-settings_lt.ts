@@ -23778,10 +23778,6 @@
             <translation>Kiek darbalaukio matosi pro užduočių juostą</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Kad tai naudotumėte, skiltyje Parametrai, Suasmeninimas įjunkite Skaidrumo efektus.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Tokioje mažoje užduočių juostoje telpa tik laikas</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Užduočių juostos fonas</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Išjunkite, kad matytumėte tik piktogramas ir laikrodį tiesiai ant darbalaukio</translation>
         </message>
     </context>
     <context>

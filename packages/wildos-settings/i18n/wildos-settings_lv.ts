@@ -23778,10 +23778,6 @@
             <translation>Cik daudz darbvirsmas redzams caur uzdevumjoslu</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Lai to izmantotu, ieslēdziet Caurspīdīguma efektus sadaļā Iestatījumi, Personalizēšana.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23808,6 +23804,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>Tik mazā uzdevumjoslā pietiek vietas tikai laikam</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Uzdevumjoslas fons</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Izslēdziet to, lai redzētu tikai ikonas un pulksteni tieši uz darbvirsmas</translation>
         </message>
     </context>
     <context>

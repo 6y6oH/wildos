@@ -23763,10 +23763,6 @@
             <translation>Quant de l'escriptori es veu a través de la barra de tasques</translation>
         </message>
         <message>
-            <source>Turn on Transparency effects in Settings, Personalisation to use this.</source>
-            <translation>Activa els efectes de transparència a Configuració, Personalització per utilitzar-ho.</translation>
-        </message>
-        <message>
             <source>%1%</source>
             <translation>%1%</translation>
         </message>
@@ -23793,6 +23789,14 @@
         <message>
             <source>A taskbar this small only has room for the time</source>
             <translation>En una barra de tasques tan petita només hi cap l'hora</translation>
+        </message>
+        <message>
+            <source>Taskbar background</source>
+            <translation>Fons de la barra de tasques</translation>
+        </message>
+        <message>
+            <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
+            <translation>Desactiveu-lo per veure només les icones i el rellotge, directament sobre l'escriptori</translation>
         </message>
     </context>
     <context>
