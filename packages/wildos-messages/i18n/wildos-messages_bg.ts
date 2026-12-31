@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Архивиране</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>Непрочетени: %1</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Чатовете ви са тук. По-старите снимки идват от телефона ви, докато ги разглеждате.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>Страницата на самия WhatsApp, пригодена за Съобщения. Влизате с телефона си само веднъж.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>WhatsApp да продължава да работи</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Новите съобщения се показват и когато Съобщения е затворено, още от включването на компютъра. Използва около половин гигабайт памет.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Това изтрива влизането от този компютър. Премахнете го и на телефона си, от „Свързани устройства“.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Съобщения не е създадено от WhatsApp, а WhatsApp може да ограничава акаунти, които се използват в приложения, които не са негови.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>Свързване</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>В собствен раздел</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Пускане на гласовото съобщение</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>Чатовете от WhatsApp остават в този раздел. Това е страницата на самия WhatsApp и Съобщения не я чете, затова те не могат да се показват във „Всички“ или в търсенето.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Разбрах</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp иска да използва микрофона.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp иска да използва камерата.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Разрешаване</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Без разрешение</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>WhatsApp не можа да се отвори. Проверете интернет връзката си.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Опитайте отново</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Ново съобщение</translation>
         </message>
     </context>
 </TS>

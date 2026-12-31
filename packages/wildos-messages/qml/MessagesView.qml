@@ -20,9 +20,10 @@ Item {
     property string pane: "chat"
     property bool inside: false
     property bool details: false
-    readonly property bool holding: chat.holding
+    readonly property bool holding: chat.holding || web.holding
+    readonly property bool webShown: Phone.filter === "whatsapp" && pane === "chat" && !(inside && !wide)
     readonly property bool menuOpen: Window.window?.contentItem !== undefined && T.Overlay.overlay?.visibleChildren.length > 0
-    readonly property bool readingChat: pane === "chat" && Phone.open.length > 0 && (wide || inside)
+    readonly property bool readingChat: pane === "chat" && Phone.filter !== "whatsapp" && Phone.open.length > 0 && (wide || inside)
     readonly property alias strip: strip
 
     signal closeWanted()
@@ -37,15 +38,39 @@ Item {
         list.clearSearch();
         list.toTop();
         viewer.close();
+        leaveWeb(conversation);
         if (conversation.length > 0) {
             Phone.open = conversation;
             Qt.callLater(chat.focusField);
         } else {
             Phone.open = "";
-            Qt.callLater(list.focusSearch);
+            Qt.callLater(focusList);
+        }
+    }
+    // A conversation is never on the page's tab.
+    function leaveWeb(conversation: string): void {
+        if (conversation.length > 0 && Phone.filter === "whatsapp") {
+            Phone.filter = "all";
+        }
+    }
+    function openWeb(): void {
+        account.end();
+        chat.keepDraft();
+        details = false;
+        pane = "chat";
+        inside = false;
+        Phone.filter = "whatsapp";
+        Qt.callLater(focusList);
+    }
+    function focusList(): void {
+        if (webShown) {
+            web.forceActiveFocus();
+        } else {
+            list.focusSearch();
         }
     }
     function openChat(conversation: string): void {
+        leaveWeb(conversation);
         details = details && wide;
         pane = "chat";
         inside = true;
@@ -63,7 +88,7 @@ Item {
         chat.keepDraft();
         details = false;
         inside = false;
-        list.focusSearch();
+        focusList();
     }
     function openPane(name: string): void {
         account.end();
@@ -76,7 +101,7 @@ Item {
         }
     }
     function fillWide(): void {
-        if (wide && pane === "chat" && Phone.open.length === 0 && Phone.conversations.count > 0) {
+        if (wide && pane === "chat" && Phone.filter !== "whatsapp" && Phone.open.length === 0 && Phone.conversations.count > 0) {
             Phone.open = Phone.conversations.at(0).id;
         }
     }
@@ -190,7 +215,7 @@ Item {
         ConversationList {
             id: list
             x: room.mix(-room.width * 0.25 * slide.value, 0)
-            width: room.mix(room.width, room.listWidth)
+            width: room.mix(room.width, web.visible ? room.width : room.listWidth)
             height: parent.height
             visible: room.p > 0.02 || slide.value < 0.985
             wide: view.wide
@@ -202,6 +227,25 @@ Item {
             }
             onComposeWanted: view.openPane("new")
             onSettingsWanted: view.openPane("settings")
+            web: Phone.filter === "whatsapp"
+            webUnread: web.unread
+            onFilterPicked: {
+                view.pane = "chat";
+                view.focusList();
+            }
+        }
+        WebTab {
+            id: web
+            // Beside the filters, whose settings button it leaves alone.
+            y: 40
+            x: list.x
+            width: parent.width
+            height: parent.height - y
+            z: view.wide ? 1 : 0
+            visible: Phone.filter === "whatsapp" && (view.wide ? view.pane === "chat" : slide.value < 0.985)
+            shown: view.webShown && visible
+            narrow: view.targetWidth < 700
+            corner: view.corner
         }
 
         // Kept inside the window's round corners wherever the chat is.
@@ -276,6 +320,7 @@ Item {
                 anchors.fill: parent
                 visible: view.pane === "service"
                 onBack: view.pane = "settings"
+                onPageWanted: view.openWeb()
             }
             SettingsPane {
                 anchors.fill: parent

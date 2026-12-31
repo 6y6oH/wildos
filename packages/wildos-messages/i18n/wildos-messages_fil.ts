@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>I-archive</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>%1 hindi pa nababasa</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1085,6 +1089,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Narito na ang mga chat mo. Dumarating ang mga mas lumang larawan mula sa telepono mo habang tinitingnan mo ang mga ito.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>Ang sariling page ng WhatsApp, iniakma sa Mga Mensahe. Isang beses ka lang magsa-sign in gamit ang telepono mo.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>Panatilihing tumatakbo ang WhatsApp</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Lumalabas ang mga bagong mensahe kahit nakasara ang Mga Mensahe, mula sa pagbukas ng PC. Gumagamit ng halos kalahating gigabyte ng memory.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Tatanggalin nito ang pag-sign in sa PC na ito. Sa telepono mo, alisin din ito sa Mga Naka-link na Device.</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Hindi gawa ng WhatsApp ang Mga Mensahe. Puwedeng limitahan ng WhatsApp ang mga account na ginagamit sa mga app na hindi nito gawa.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1200,6 +1224,10 @@
             <source>Connect</source>
             <translation>Kumonekta</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>Sa sarili nitong tab</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1310,6 +1338,45 @@
         <message>
             <source>Play voice message</source>
             <translation>I-play ang voice message</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>Nananatili sa tab na ito ang mga chat sa WhatsApp. Sariling page ito ng WhatsApp at hindi ito binabasa ng Mga Mensahe, kaya hindi maipapakita ang mga chat sa Lahat o sa paghahanap.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Nakuha ko</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>Gustong gamitin ng WhatsApp ang mikropono.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>Gustong gamitin ng WhatsApp ang camera.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Payagan</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Huwag payagan</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>Hindi mabuksan ang WhatsApp. Suriin ang koneksyon mo sa internet.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Subukan ulit</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Bagong mensahe</translation>
         </message>
     </context>
 </TS>

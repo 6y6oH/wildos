@@ -476,6 +476,10 @@
             <source>Archive</source>
             <translation>Архівувати</translation>
         </message>
+        <message>
+            <source>%1 unread</source>
+            <translation>Непрочитаних: %1</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
@@ -1089,6 +1093,26 @@
             <source>Your chats are here. Older pictures come from your phone as you look at them.</source>
             <translation>Ваші чати тут. Старіші зображення надходять із телефона, коли ви їх переглядаєте.</translation>
         </message>
+        <message>
+            <source>WhatsApp's own page, fitted to Messages. You sign in with your phone, once.</source>
+            <translation>Власна сторінка WhatsApp, вбудована в «Повідомлення». Ви входите за допомогою телефона, один раз.</translation>
+        </message>
+        <message>
+            <source>Keep WhatsApp running</source>
+            <translation>Не закривати WhatsApp</translation>
+        </message>
+        <message>
+            <source>New messages pop up with Messages closed, from when the PC starts. Uses about half a gigabyte of memory.</source>
+            <translation>Нові повідомлення з'являються, навіть коли програму «Повідомлення» закрито, від моменту запуску ПК. Використовує близько половини гігабайта пам'яті.</translation>
+        </message>
+        <message>
+            <source>This deletes the sign-in from this PC. On your phone, remove it under Linked devices too.</source>
+            <translation>Вхід буде видалено з цього ПК. На телефоні теж видаліть його в розділі «Пов'язані пристрої».</translation>
+        </message>
+        <message>
+            <source>Messages is not made by WhatsApp, which can limit accounts that are used in apps it did not make.</source>
+            <translation>Програму «Повідомлення» створено не WhatsApp, а WhatsApp може обмежувати облікові записи, які використовуються в чужих програмах.</translation>
+        </message>
     </context>
     <context>
         <name>SettingsPane</name>
@@ -1204,6 +1228,10 @@
             <source>Connect</source>
             <translation>Підключити</translation>
         </message>
+        <message>
+            <source>In its own tab</source>
+            <translation>В окремій вкладці</translation>
+        </message>
     </context>
     <context>
         <name>Sponsored</name>
@@ -1314,6 +1342,45 @@
         <message>
             <source>Play voice message</source>
             <translation>Відтворити голосове повідомлення</translation>
+        </message>
+    </context>
+    <context>
+        <name>WebTab</name>
+        <message>
+            <source>WhatsApp chats stay in this tab. This is WhatsApp's own page and Messages does not read it, so they cannot show in All or in search.</source>
+            <translation>Чати WhatsApp залишаються в цій вкладці. Це власна сторінка WhatsApp, і програма «Повідомлення» її не читає, тому їх не можна показати у вкладці «Усі» чи в пошуку.</translation>
+        </message>
+        <message>
+            <source>Got it</source>
+            <translation>Зрозуміло</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the microphone.</source>
+            <translation>WhatsApp хоче використовувати мікрофон.</translation>
+        </message>
+        <message>
+            <source>WhatsApp wants to use the camera.</source>
+            <translation>WhatsApp хоче використовувати камеру.</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Дозволити</translation>
+        </message>
+        <message>
+            <source>Don't allow</source>
+            <translation>Не дозволяти</translation>
+        </message>
+        <message>
+            <source>Could not open WhatsApp. Check your internet connection.</source>
+            <translation>Не вдалося відкрити WhatsApp. Перевірте підключення до інтернету.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Повторити</translation>
+        </message>
+        <message>
+            <source>New message</source>
+            <translation>Нове повідомлення</translation>
         </message>
     </context>
 </TS>
