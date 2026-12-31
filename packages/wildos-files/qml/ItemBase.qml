@@ -82,6 +82,8 @@ Item {
         property bool dragged: false
         // Not with the middle button, which opens a folder in a new tab.
         property bool draggable: false
+        // Pressed on the name of the one item that was already selected.
+        property bool onChosenName: false
         // Ctrl or Shift as the pointer last moved: pointing then leaves a
         // selection being built alone.
         property bool modifiersHeld: false
@@ -99,7 +101,11 @@ Item {
 
         onPressed: m => {
             pointTimer.stop();
+            renameTimer.stop();
             dragged = false;
+            onChosenName = m.button === Qt.LeftButton && m.modifiers === Qt.NoModifier && !Settings.singleClick
+                && entry.selected && entry.view.folder.selectedCount === 1 && !entry.isDrive
+                && entry.view.contentFocused && entry.Window.active && overName(m.x, m.y);
             entry.view.keyboardUsed = false;
             entry.view.focusContent();
             draggable = m.button !== Qt.MiddleButton;
@@ -118,6 +124,15 @@ Item {
                 entry.view.folder.select(entry.index, m.modifiers);
             }
             prepareDrag(false);
+        }
+        function overName(x: real, y: real): bool {
+            const label = entry.nameLabel;
+            if (!label || !label.visible) {
+                return false;
+            }
+            const at = mapToItem(label, x, y);
+            const spare = label.horizontalAlignment === Text.AlignHCenter ? (label.width - label.contentWidth) / 2 : 0;
+            return at.y >= 0 && at.y <= label.height && at.x >= spare && at.x <= spare + label.contentWidth;
         }
         function prepareDrag(rightButton) {
             const mime = {
@@ -144,6 +159,8 @@ Item {
                         && !Clicks.tooSoon(Qt.styleHints.mouseDoubleClickInterval)) {
                     Clicks.opened();
                     entry.view.folder.activate(entry.index);
+                } else if (onChosenName && !dragged) {
+                    renameTimer.start();
                 }
             } else if (m.button === Qt.MiddleButton) {
                 entry.view.newTab(entry.url, false);
@@ -152,6 +169,8 @@ Item {
             }
         }
         onDoubleClicked: m => {
+            renameTimer.stop();
+            onChosenName = false;
             if (!Settings.singleClick && m.button === Qt.LeftButton && !(m.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))) {
                 entry.view.folder.activate(entry.index);
             }
@@ -187,6 +206,19 @@ Item {
             view.pointSelecting = true;
             view.folder.select(entry.index, 0);
             view.pointSelecting = false;
+        }
+    }
+
+    // A click on the name of a file already selected renames it, as in
+    // Windows, once it is sure not to be the first half of a double click.
+    Timer {
+        id: renameTimer
+        interval: Qt.styleHints.mouseDoubleClickInterval + 50
+        onTriggered: {
+            const view = entry.view;
+            if (entry.selected && view.folder.selectedCount === 1 && view.contentFocused && !view.menuOpen && entry.Window.active) {
+                view.rename();
+            }
         }
     }
 
