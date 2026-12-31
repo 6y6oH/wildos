@@ -1175,7 +1175,9 @@ QString FileOps::editableName(const QUrl &, const QString &fileName, bool isDir)
 
 void FileOps::rename(const QUrl &url, const QString &fileName, bool isDir, const QString &typed)
 {
-    const QString visible = Format::visibleName(fileName, isDir, Settings::instance()->showExtensions());
+    // A shortcut that is a link shows its name without the ending.
+    const bool link = url.isLocalFile() && !isDir && fileName.endsWith(QLatin1String(".desktop")) && QFileInfo(url.toLocalFile()).isSymLink();
+    const QString visible = link ? fileName.chopped(QStringLiteral(".desktop").size()) : Format::visibleName(fileName, isDir, Settings::instance()->showExtensions());
     QString name = typed.trimmed();
     if (name.isEmpty() || name == visible) {
         return;
