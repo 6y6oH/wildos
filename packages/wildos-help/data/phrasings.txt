@@ -4488,6 +4488,23 @@ change what files opens on
 start in my own folder when i open files
 file manager opens in the wrong place
 
+[using/files#rename-a-file-or-folder]
+rename a file
+change a file's name
+click the name to rename
+f2 rename
+rename a folder
+clicking twice slowly to rename
+name box opened when i clicked a file
+how do i change what a folder is called
+cancel a rename
+edit a file name
+give a document a new name
+retitle a photo
+i keep renaming files by accident
+rename with the keyboard
+fix a typo in a file name
+
 [using/files#undo-and-tabs]
 ctrl z a file move
 undo a rename
