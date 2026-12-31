@@ -1,3 +1,10 @@
+wildos-branding (0.1.388) trixie; urgency=medium
+
+  * Snap layouts open from the maximise button of every Wild OS app with its
+    own title bar, and of Ganger.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 23:55:00 +0000
+
 wildos-branding (0.1.387) trixie; urgency=medium
 
   * What is on the taskbar takes the wallpaper's light or dark ink when the
