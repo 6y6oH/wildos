@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>파일은 열기 전까지 온라인에 유지됩니다.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google에서 액세스가 차단되었거나 한도에 도달했다고 표시되면 지금 Google이 로그인을 제한하고 있는 것입니다. 계정에는 문제가 없습니다. 나중에 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>이 로그인 페이지는 만료되었습니다. 이 탭을 닫고 파일 앱에서 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>지금 Google이 로그인을 제한하고 있습니다. 계정에는 문제가 없습니다. 나중에 다시 시도하세요.</translation>
         </message>
     </context>
     <context>

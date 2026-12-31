@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>ファイルは開くまでオンラインのままです。</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>アクセスがブロックされた、または上限に達したと Google に表示される場合は、Google が現在サインインを制限しています。お使いのアカウントに問題はありません。後でもう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>このサインインページは有効期限が切れています。このタブを閉じて、ファイルからもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google が現在サインインを制限しています。お使いのアカウントに問題はありません。後でもう一度お試しください。</translation>
         </message>
     </context>
     <context>

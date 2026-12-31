@@ -9,6 +9,8 @@
 #                      connect; kind is onedrive, drive or dropbox. Progress
 #                      as JSON lines on stdout: {"step": "browser", "url": ..}
 #                      then {"step": "done", "remote": .., "folder": ..}.
+#                      An account of theirs already in rclone, signed in with
+#                      their own client ID, is used as it is instead.
 #   connect <remote>   mount it now and at every sign-in
 #   disconnect <remote>  unmount it and leave it off; the account is kept
 #   remove <remote>    disconnect it and forget the account and its copies
@@ -21,15 +23,18 @@
 #
 # Runs as the person, never as root. rclone keeps the account and its
 # tokens in its own config (~/.config/rclone/rclone.conf, mode 0600, which
-# rclone sets); nothing here copies them anywhere else. Files' list of cloud
+# rclone sets). Signing in happens in a config of its own, and the account
+# goes into theirs once there is one. Files' list of cloud
 # drives (folder, name and pins) is ~/.config/wildos-files/cloud-drives.json.
 #
 # Exit codes: 0 done, 2 not a valid request, 3 rclone is missing, 10 signing
 # in failed or was cancelled, 11 the drive could not be connected, 12 files
-# are still uploading, 13 a folder is in the way, 16 anything else.
+# are still uploading, 13 a folder is in the way, 14 the service takes no
+# more sign-ins for now, 16 anything else.
 
 import base64
 import calendar
+import ctypes
 import fcntl
 import html
 import json
@@ -43,7 +48,7 @@ import tempfile
 import threading
 import time
 
-OK, BAD, NO_RCLONE, SIGN_IN, NO_CONNECT, UPLOADING, IN_THE_WAY, OTHER = 0, 2, 3, 10, 11, 12, 13, 16
+OK, BAD, NO_RCLONE, SIGN_IN, NO_CONNECT, UPLOADING, IN_THE_WAY, LIMITED, OTHER = 0, 2, 3, 10, 11, 12, 13, 14, 16
 
 HOME = os.path.realpath(os.path.expanduser("~"))
 CONFIG = os.environ.get("XDG_CONFIG_HOME") or os.path.join(HOME, ".config")
@@ -57,7 +62,10 @@ LOGOS = "/usr/share/wildos-files/logos"
 APP_ICON = "/usr/share/icons/WildOS/scalable/apps/org.wildos.files.svg"
 
 # Remote names are also systemd instance names and cache folder names.
-REMOTE = re.compile(r"[a-z][a-z0-9]{0,30}")
+REMOTE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,62}")
+
+# What rclone says when a service takes no more sign-ins from its shared key.
+LIMIT = re.compile(r"rate.?limit|quota.?exceeded|too many requests|\b429\b", re.IGNORECASE)
 
 KINDS = {
     "onedrive": {"type": "onedrive", "remote": "onedrive", "params": [], "folder": "OneDrive", "logo": "onedrive.png"},
@@ -311,22 +319,44 @@ def drop(path):
             pass
 
 
+def end_with_parent():
+    """Stops this program when the one that started it ends (PR_SET_PDEATHSIG),
+    so a sign-in never waits on after Files."""
+    ctypes.CDLL(None).prctl(1, signal.SIGTERM)
+
+
 class SignIn:
-    def __init__(self):
+    def __init__(self, remote):
         self.proc = None
-        self.remote = None
+        self.remote = remote
         self.page = None
+        # The account goes here until there is one, so a sign-in that ends
+        # any other way leaves nothing in the person's own rclone.conf.
+        self.dir = None
+        for place in filter(None, (os.environ.get("XDG_RUNTIME_DIR"), os.path.dirname(LIST))):
+            try:
+                self.dir = tempfile.mkdtemp(prefix="wildos-cloud-", dir=place)
+                break
+            except OSError:
+                continue
+        if not self.dir:
+            raise Failure(OTHER, "no private folder to sign in from")
+        self.config = os.path.join(self.dir, "rclone.conf")
+
+    def close(self):
+        drop(self.page)
+        shutil.rmtree(self.dir, ignore_errors=True)
 
     def run(self, cmd):
         # rclone closes its server the moment it has the answer. With several
         # threads that is sometimes before the page has gone out, and the
         # browser then shows nothing at all.
-        env = dict(os.environ, GOMAXPROCS="1")
+        env = dict(os.environ, GOMAXPROCS="1", RCLONE_CONFIG=self.config)
         if self.page:
             # rclone ignores this as a "config create" parameter.
             env["RCLONE_CONFIG_%s_CONFIG_TEMPLATE_FILE" % self.remote.upper()] = self.page
         self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
-                                     stderr=subprocess.PIPE, text=True, env=env)
+                                     stderr=subprocess.PIPE, text=True, env=env, preexec_fn=end_with_parent)
         errors = []
 
         def watch():
@@ -354,11 +384,15 @@ class SignIn:
         return answer
 
     def cancel(self, *_):
+        # Killed outright: it has nothing of its own to put away, and must be
+        # gone before its folder is.
         if self.proc:
-            self.proc.terminate()
-        drop(self.page)
-        if self.remote:
-            subprocess.run([rclone(), "config", "delete", self.remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            self.proc.kill()
+            try:
+                os.waitpid(self.proc.pid, 0)
+            except ChildProcessError:
+                pass
+        self.close()
         os._exit(SIGN_IN)
 
 
@@ -377,13 +411,88 @@ def answer_for(option):
     return str(default)
 
 
-def remote_config(remote):
+def accounts(config=None):
+    """Every account rclone has, by name, from the person's config or
+    another one."""
+    env = dict(os.environ, RCLONE_CONFIG=config) if config else None
     done = subprocess.run([rclone(), "config", "dump"], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
-                          stderr=subprocess.DEVNULL, text=True)
+                          stderr=subprocess.DEVNULL, text=True, env=env)
     try:
-        return json.loads(done.stdout).get(remote) or {}
-    except (ValueError, AttributeError):
+        found = json.loads(done.stdout)
+    except ValueError:
         return {}
+    return {k: v for k, v in found.items() if isinstance(v, dict)} if isinstance(found, dict) else {}
+
+
+def store(signin):
+    """Adds the new account to the person's rclone.conf, after what is there."""
+    where = subprocess.run([rclone(), "config", "file"], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                           stderr=subprocess.DEVNULL, text=True).stdout.strip().split("\n")[-1]
+    if not os.path.isabs(where):
+        raise Failure(OTHER, "rclone has no config file")
+    path = os.path.realpath(where)
+    with open(signin.config) as f:
+        section = f.read().strip()
+    mode, old = 0o600, ""
+    try:
+        with open(path) as f:
+            old = f.read()
+        mode = os.stat(path).st_mode & 0o777
+    except FileNotFoundError:
+        os.makedirs(os.path.dirname(path), mode=0o700, exist_ok=True)
+    if "RCLONE_ENCRYPT_V" in old:
+        raise Failure(OTHER, "rclone's config has a password")
+    if old.strip():
+        section = old.rstrip("\n") + "\n\n" + section
+    fd, new = tempfile.mkstemp(prefix=".rclone.conf-", dir=os.path.dirname(path))
+    try:
+        with os.fdopen(fd, "w") as f:
+            f.write(section + "\n")
+            f.flush()
+            os.fsync(f.fileno())
+        os.chmod(new, mode)
+        os.replace(new, path)
+    except OSError:
+        drop(new)
+        raise
+
+
+def mounted_now():
+    """The accounts something has mounted, Files or the person."""
+    found = set()
+    try:
+        with open("/proc/self/mountinfo") as f:
+            for line in f:
+                tail = line.partition(" - ")[2].split(" ")
+                if len(tail) > 1 and tail[0] == "fuse.rclone":
+                    found.add(tail[1].partition(":")[0])
+    except OSError:
+        pass
+    return found
+
+
+def forget_leftovers(kind, listed):
+    """Drops what an unfinished sign-in used to leave: an entry under our own
+    name with nothing in it but what we put there. One with a client ID, a
+    token or anything else is the person's."""
+    spec = KINDS[kind]
+    bare = {"type": spec["type"], **dict(p.split("=", 1) for p in spec["params"])}
+    for name, config in accounts().items():
+        if re.fullmatch(re.escape(spec["remote"]) + r"\d{0,2}", name) and name not in listed and config == bare:
+            subprocess.run([rclone(), "config", "delete", name], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def own_account(kind, listed):
+    """An account the person made in rclone with a client ID of their own,
+    signed in and not in Files yet. Two mounts of one account would share
+    rclone's cache, which it doesn't allow, so one in use is left alone."""
+    busy = mounted_now()
+    for name, config in sorted(accounts().items()):
+        if (config.get("type") == KINDS[kind]["type"] and config.get("client_id") and name not in listed and name not in busy
+                and (config.get("token") or config.get("service_account_file") or config.get("service_account_credentials"))
+                and REMOTE.fullmatch(name)):
+            return name, config
+    return None, None
 
 
 def display_name(kind, config):
@@ -417,36 +526,50 @@ def add(kind):
         raise Failure(BAD, "kind")
     spec = KINDS[kind]
     exe = rclone()
-    listed = subprocess.run([exe, "listremotes"], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
-                            stderr=subprocess.DEVNULL, text=True).stdout.split()
-    taken = {r.rstrip(":") for r in listed} | {d["remote"] for d in read_list()}
-    remote = free_remote_name(spec["remote"], taken)
+    end_with_parent()
+    os.makedirs(os.path.dirname(LIST), mode=0o700, exist_ok=True)
+    listed = {d["remote"] for d in read_list()}
+    forget_leftovers(kind, listed)
+    remote, config = own_account(kind, listed)
+    if remote:
+        settle(kind, remote, config, own=True)
+        return
+    remote = free_remote_name(spec["remote"], set(accounts()) | listed)
 
-    signin = SignIn()
-    signin.remote = remote
+    signin = SignIn(remote)
     signal.signal(signal.SIGTERM, signin.cancel)
     signal.signal(signal.SIGINT, signin.cancel)
-    signin.page = write_page(kind)
-    say(step="signin", remote=remote)
     try:
+        signin.page = write_page(kind)
+        say(step="signin", remote=remote)
         answer = ask(signin, exe, spec)
+        config = accounts(signin.config).get(remote) or {}
+        if answer.get("Error") or answer.get("State") or not config.get("token"):
+            why = str(answer.get("Error") or "not signed in")
+            raise Failure(LIMITED if LIMIT.search(why) else SIGN_IN, why)
+        # From here to the list is one step: nobody can cancel half of it.
+        signal.signal(signal.SIGTERM, signal.SIG_IGN)
+        signal.signal(signal.SIGINT, signal.SIG_IGN)
+        settle(kind, remote, config, signin=signin)
     finally:
-        drop(signin.page)
-    config = remote_config(remote)
-    if answer.get("Error") or answer.get("State") or not config.get("token"):
-        subprocess.run([exe, "config", "delete", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        raise Failure(SIGN_IN, answer.get("Error") or "not signed in")
-    signin.remote = None
-    signal.signal(signal.SIGTERM, signal.SIG_DFL)
-    signal.signal(signal.SIGINT, signal.SIG_DFL)
+        signin.close()
 
+
+def settle(kind, remote, config, signin=None, own=False):
+    """Puts an account that is signed in on the list and connects it."""
     name, folder_name = display_name(kind, config)
     with Locked():
         folder = choose_folder(folder_name)
+        if signin:
+            store(signin)
+            signin.close()
         os.makedirs(folder, mode=0o700, exist_ok=True)
-        drives = read_list()
-        drives.append({"remote": remote, "kind": kind, "name": name, "folder": folder, "connected": True, "pins": []})
-        write_list(drives)
+        drive = {"remote": remote, "kind": kind, "name": name, "folder": folder, "connected": True, "pins": []}
+        if own:
+            drive["own"] = True
+        write_list(read_list() + [drive])
+    signal.signal(signal.SIGTERM, signal.SIG_DFL)
+    signal.signal(signal.SIGINT, signal.SIG_DFL)
     say(step="connecting", remote=remote, folder=folder, name=name)
     connect(remote)
     say(step="done", remote=remote, folder=folder, name=name)
@@ -476,7 +599,9 @@ def remove(remote):
     if dirty_count(remote):
         raise Failure(UPLOADING, "files are still uploading")
     disconnect(remote)
-    subprocess.run([rclone(), "config", "delete", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    # One the person made themselves stays in rclone, as they had it.
+    if not drive.get("own"):
+        subprocess.run([rclone(), "config", "delete", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     for part in ("vfs", "vfsMeta"):
         shutil.rmtree(os.path.join(CACHE, part, remote), ignore_errors=True)
     folder = drive.get("folder", "")

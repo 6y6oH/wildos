@@ -4,7 +4,7 @@ wildos-winmode (0.3.96) trixie; urgency=medium
     with App Installer inside Windows, from a copy on Windows' own disk,
     and the window shows the app's name (#829).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:27:05 -0000
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:27:05 +0000
 
 wildos-winmode (0.3.95) trixie; urgency=medium
 
@@ -13,7 +13,7 @@ wildos-winmode (0.3.95) trixie; urgency=medium
     Windows is asked through its own channel whether the new one is its
     own (#839).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:24:31 -0000
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 09:24:31 +0000
 
 wildos-winmode (0.3.94) trixie; urgency=medium
 

@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Dosyalar siz açana kadar çevrimiçi kalır.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google erişimin engellendiğini veya bir sınıra ulaşıldığını söylüyorsa şu anda oturum açmaları sınırlıyordur. Hesabınızda bir sorun yok. Daha sonra yeniden deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Bu oturum açma sayfasının süresi doldu. Bu sekmeyi kapatın, ardından Dosyalar'dan tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google şu anda oturum açmaları sınırlıyor. Hesabınızda bir sorun yok. Daha sonra yeniden deneyin.</translation>
         </message>
     </context>
     <context>

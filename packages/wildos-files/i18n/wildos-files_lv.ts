@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Faili paliek tiešsaistē, līdz tos atverat.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Ja Google ziņo, ka piekļuve ir bloķēta vai ir sasniegts ierobežojums, tas pašlaik ierobežo pierakstīšanos. Ar jūsu kontu viss ir kārtībā. Vēlāk mēģiniet vēlreiz.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Šīs pierakstīšanās lapas derīgums ir beidzies. Aizveriet šo cilni un mēģiniet vēlreiz no lietotnes Faili.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google pašlaik ierobežo pierakstīšanos. Ar jūsu kontu viss ir kārtībā. Vēlāk mēģiniet vēlreiz.</translation>
         </message>
     </context>
     <context>

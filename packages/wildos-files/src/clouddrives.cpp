@@ -362,7 +362,7 @@ void CloudDrives::add(const QString &kind)
             }
         }
     });
-    connect(p, &QProcess::finished, this, [this, p](int code, QProcess::ExitStatus status) {
+    connect(p, &QProcess::finished, this, [this, p, kind](int code, QProcess::ExitStatus status) {
         p->deleteLater();
         const bool cancelled = m_add != p;
         if (m_add == p) {
@@ -389,6 +389,11 @@ void CloudDrives::add(const QString &kind)
         case 10:
             message = QCoreApplication::translate("CloudDrives", "You weren't signed in. Try again, and finish signing in in your browser.");
             break;
+        case 14:
+            message = kind == QLatin1String("drive")
+                ? QCoreApplication::translate("CloudDrives", "Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.")
+                : QCoreApplication::translate("CloudDrives", "The cloud drive couldn't be added. Try again in a moment.");
+            break;
         case 11:
             message = QCoreApplication::translate("CloudDrives", "You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.");
             break;
@@ -407,7 +412,7 @@ void CloudDrives::cancelAdd()
     if (!m_add) {
         return;
     }
-    // The helper forgets the half-made account when it is stopped.
+    // The helper puts away what it had when it is stopped.
     QProcess *p = m_add;
     m_add = nullptr;
     Q_EMIT addingChanged();

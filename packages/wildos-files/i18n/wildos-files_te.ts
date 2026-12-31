@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>మీరు తెరిచే వరకు ఫైల్‌లు ఆన్‌లైన్‌లోనే ఉంటాయి.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>యాక్సెస్ బ్లాక్ చేయబడిందని లేదా పరిమితి చేరుకుందని Google చెబితే, అది ప్రస్తుతానికి సైన్-ఇన్‌లను పరిమితం చేస్తోంది. మీ ఖాతాలో ఎలాంటి సమస్య లేదు. తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>ఈ సైన్-ఇన్ పేజీ గడువు ముగిసింది. ఈ ట్యాబ్‌ను మూసివేసి, ఫైళ్లు యాప్ నుండి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google ప్రస్తుతానికి సైన్-ఇన్‌లను పరిమితం చేస్తోంది. మీ ఖాతాలో ఎలాంటి సమస్య లేదు. తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>

@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Súbory zostávajú online, kým ich neotvoríte.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Ak Google hlási, že prístup je zablokovaný alebo že sa dosiahol limit, práve obmedzuje prihlasovanie. S vaším kontom je všetko v poriadku. Skúste to znova neskôr.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Platnosť tejto prihlasovacej stránky vypršala. Zatvorte túto kartu a skúste to znova z aplikácie Súbory.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google práve obmedzuje prihlasovanie. S vaším kontom je všetko v poriadku. Skúste to znova neskôr.</translation>
         </message>
     </context>
     <context>

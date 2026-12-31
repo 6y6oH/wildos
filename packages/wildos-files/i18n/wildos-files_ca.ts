@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Els fitxers es queden en línia fins que els obres.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Si Google diu que l’accés està blocat o que s’ha arribat a un límit, és que ara limita els inicis de sessió. El teu compte està bé. Torna-ho a provar més tard.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Aquesta pàgina d'inici de sessió ha caducat. Tanca aquesta pestanya i torna-ho a provar des de Fitxers.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Ara Google limita els inicis de sessió. El teu compte està bé. Torna-ho a provar més tard.</translation>
         </message>
     </context>
     <context>

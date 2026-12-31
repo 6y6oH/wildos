@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Tệp vẫn ở trực tuyến cho đến khi bạn mở chúng.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Nếu Google báo rằng quyền truy cập bị chặn hoặc đã đạt đến giới hạn thì hiện Google đang hạn chế đăng nhập. Tài khoản của bạn không có vấn đề gì. Hãy thử lại sau.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Trang đăng nhập này đã hết hạn. Hãy đóng thẻ này, sau đó thử lại từ ứng dụng Tệp.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Hiện Google đang hạn chế đăng nhập. Tài khoản của bạn không có vấn đề gì. Hãy thử lại sau.</translation>
         </message>
     </context>
     <context>

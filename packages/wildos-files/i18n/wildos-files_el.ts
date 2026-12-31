@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Τα αρχεία παραμένουν online μέχρι να τα ανοίξετε.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Αν η Google αναφέρει ότι η πρόσβαση έχει αποκλειστεί ή ότι συμπληρώθηκε κάποιο όριο, προς το παρόν περιορίζει τις συνδέσεις. Δεν υπάρχει πρόβλημα με τον λογαριασμό σας. Δοκιμάστε ξανά αργότερα.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Αυτή η σελίδα εισόδου έχει λήξει. Κλείστε αυτήν την καρτέλα και δοκιμάστε ξανά από τα Αρχεία.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Η Google προς το παρόν περιορίζει τις συνδέσεις. Δεν υπάρχει πρόβλημα με τον λογαριασμό σας. Δοκιμάστε ξανά αργότερα.</translation>
         </message>
     </context>
     <context>

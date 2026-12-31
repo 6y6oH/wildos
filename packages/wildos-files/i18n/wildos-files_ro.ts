@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Fișierele rămân online până când le deschideți.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Dacă Google spune că accesul este blocat sau că s-a atins o limită, înseamnă că limitează conectările pentru moment. Contul dvs. nu are nicio problemă. Încercați din nou mai târziu.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Această pagină de conectare a expirat. Închideți această filă, apoi încercați din nou din Fișiere.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google limitează conectările pentru moment. Contul dvs. nu are nicio problemă. Încercați din nou mai târziu.</translation>
         </message>
     </context>
     <context>

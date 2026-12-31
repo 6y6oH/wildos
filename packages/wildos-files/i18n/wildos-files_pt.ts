@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Os ficheiros ficam online até os abrir.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Se a Google disser que o acesso está bloqueado ou que foi atingido um limite, está a limitar os inícios de sessão neste momento. Não há nada de errado com a sua conta. Tente novamente mais tarde.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Esta página de início de sessão expirou. Feche este separador e tente novamente a partir de Ficheiros.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>A Google está a limitar os inícios de sessão neste momento. Não há nada de errado com a sua conta. Tente novamente mais tarde.</translation>
         </message>
     </context>
     <context>

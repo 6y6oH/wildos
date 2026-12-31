@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Datoteke ostaju na mreži dok ih ne otvorite.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Ako Google javi da je pristup blokiran ili da je dosegnuto ograničenje, trenutačno ograničava prijave. S vašim je računom sve u redu. Pokušajte ponovno poslije.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Ova stranica za prijavu je istekla. Zatvorite ovu karticu, a zatim pokušajte ponovno iz Datoteka.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google trenutačno ograničava prijave. S vašim je računom sve u redu. Pokušajte ponovno poslije.</translation>
         </message>
     </context>
     <context>

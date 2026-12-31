@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Bestanden blijven online tot je ze opent.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Als Google meldt dat de toegang is geblokkeerd of dat een limiet is bereikt, beperkt Google op dit moment het aantal aanmeldingen. Er is niets mis met je account. Probeer het later opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Deze aanmeldpagina is verlopen. Sluit dit tabblad en probeer het opnieuw vanuit Bestanden.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google beperkt op dit moment het aantal aanmeldingen. Er is niets mis met je account. Probeer het later opnieuw.</translation>
         </message>
     </context>
     <context>

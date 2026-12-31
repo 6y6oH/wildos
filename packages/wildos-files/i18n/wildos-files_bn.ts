@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>আপনি না খোলা পর্যন্ত ফাইলগুলো অনলাইনে থাকে।</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google যদি বলে যে অ্যাক্সেস ব্লক করা হয়েছে বা কোনো সীমা পূর্ণ হয়েছে, তাহলে এটি আপাতত সাইন-ইন সীমিত করছে। আপনার অ্যাকাউন্টে কোনো সমস্যা নেই। পরে আবার চেষ্টা করুন।</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>এই সাইন-ইন পৃষ্ঠার মেয়াদ শেষ হয়েছে। এই ট্যাবটি বন্ধ করুন, তারপর ফাইল অ্যাপ থেকে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google আপাতত সাইন-ইন সীমিত করছে। আপনার অ্যাকাউন্টে কোনো সমস্যা নেই। পরে আবার চেষ্টা করুন।</translation>
         </message>
     </context>
     <context>

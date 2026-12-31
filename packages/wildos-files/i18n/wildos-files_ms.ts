@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Fail kekal dalam talian sehingga anda membukanya.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Jika Google menyatakan akses disekat atau had telah dicapai, Google sedang mengehadkan daftar masuk buat masa ini. Tiada masalah dengan akaun anda. Cuba lagi kemudian.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Halaman daftar masuk ini telah tamat tempoh. Tutup tab ini, kemudian cuba lagi dari Fail.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google sedang mengehadkan daftar masuk buat masa ini. Tiada masalah dengan akaun anda. Cuba lagi kemudian.</translation>
         </message>
     </context>
     <context>

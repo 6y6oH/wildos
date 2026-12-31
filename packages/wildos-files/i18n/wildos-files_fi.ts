@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Tiedostot pysyvät verkossa, kunnes avaat ne.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Jos Google sanoo, että käyttö on estetty tai raja on tullut vastaan, se rajoittaa kirjautumisia juuri nyt. Tilissäsi ei ole mitään vikaa. Yritä myöhemmin uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Tämä kirjautumissivu on vanhentunut. Sulje tämä välilehti ja yritä uudelleen Tiedostot-sovelluksesta.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google rajoittaa kirjautumisia juuri nyt. Tilissäsi ei ole mitään vikaa. Yritä myöhemmin uudelleen.</translation>
         </message>
     </context>
     <context>

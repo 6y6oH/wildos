@@ -232,6 +232,19 @@ UI.Dialog {
         elide: Text.ElideNone
     }
 
+    // Google's own page says this without coming back to Files, so nothing
+    // here can know that it did.
+    UI.Label {
+        Layout.fillWidth: true
+        Layout.leftMargin: -dialog.logoRoom
+        visible: dialog.step === "signin" && dialog.kind === "drive"
+        text: qsTr("If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.")
+        font.pixelSize: UI.Style.px(12)
+        color: UI.Style.inkMuted
+        wrapMode: Text.Wrap
+        elide: Text.ElideNone
+    }
+
     UI.Label {
         Layout.fillWidth: true
         visible: dialog.step === "choose" && (dialog.problem.length > 0 || !CloudDrives.canAdd())

@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>Berkas tetap online sampai Anda membukanya.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Jika Google mengatakan akses diblokir atau batas telah tercapai, Google sedang membatasi proses masuk untuk saat ini. Tidak ada masalah dengan akun Anda. Coba lagi nanti.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Halaman masuk ini sudah kedaluwarsa. Tutup tab ini, lalu coba lagi dari Berkas.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google sedang membatasi proses masuk untuk saat ini. Tidak ada masalah dengan akun Anda. Coba lagi nanti.</translation>
         </message>
     </context>
     <context>

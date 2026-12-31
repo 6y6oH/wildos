@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>A fájlok online maradnak, amíg meg nem nyitja őket.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Ha a Google azt írja, hogy a hozzáférés le van tiltva, vagy elért egy korlátot, akkor most korlátozza a bejelentkezéseket. A fiókjával nincs semmi baj. Próbálja újra később.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>Ez a bejelentkezési oldal lejárt. Zárja be ezt a lapot, majd próbálja újra a Fájlok alkalmazásból.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>A Google most korlátozza a bejelentkezéseket. A fiókjával nincs semmi baj. Próbálja újra később.</translation>
         </message>
     </context>
     <context>

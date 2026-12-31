@@ -121,6 +121,10 @@
             <source>Your files stay online until you open them.</source>
             <translation>நீங்கள் திறக்கும் வரை கோப்புகள் ஆன்லைனிலேயே இருக்கும்.</translation>
         </message>
+        <message>
+            <source>If Google says access is blocked or a limit was reached, it is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>அணுகல் தடுக்கப்பட்டுள்ளது அல்லது வரம்பு எட்டப்பட்டது என்று Google கூறினால், அது தற்போது உள்நுழைவுகளைக் கட்டுப்படுத்துகிறது. உங்கள் கணக்கில் எந்தச் சிக்கலும் இல்லை. பின்னர் மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>CloudDrives</name>
@@ -191,6 +195,10 @@
         <message>
             <source>This sign-in page is out of date. Close this tab, then try again from Files.</source>
             <translation>இந்த உள்நுழைவுப் பக்கம் காலாவதியாகிவிட்டது. இந்தத் தாவலை மூடி, கோப்புகள் பயன்பாட்டிலிருந்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Google is limiting sign-ins for now. Nothing is wrong with your account. Try again later.</source>
+            <translation>Google தற்போது உள்நுழைவுகளைக் கட்டுப்படுத்துகிறது. உங்கள் கணக்கில் எந்தச் சிக்கலும் இல்லை. பின்னர் மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
