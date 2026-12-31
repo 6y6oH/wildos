@@ -243,3 +243,9 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libexiv2-dev kimageformat6-plugins qt6-image-formats-plugins \
     && rm -rf /var/lib/apt/lists/*
+
+# wildos-pdf (Reader) opens Kindle books with libmobi and DjVu files with
+# DjVuLibre. Last, so no layer above is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libmobi-dev libdjvulibre-dev \
+    && rm -rf /var/lib/apt/lists/*

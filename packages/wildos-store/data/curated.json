@@ -7,7 +7,6 @@
         "org.kde.elisa",
         "org.kde.kwrite",
         "org.kde.kcalc",
-        "org.kde.okular",
         "org.kde.ark",
         "org.kde.spectacle"
     ],
@@ -721,8 +720,8 @@
                 "wildos-pdf"
             ],
             "desktop": "org.wildos.pdf",
-            "name": "PDF",
-            "tagline": "Read, fill in and sign.",
+            "name": "Reader",
+            "tagline": "Books, comics and PDFs.",
             "icon": "org.wildos.pdf"
         },
         {

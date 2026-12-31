@@ -24,6 +24,7 @@
 #include <QMutexLocker>
 #include <QPainter>
 #include <QProcess>
+#include <QRegularExpression>
 #include <QPrinter>
 #include <QSaveFile>
 #include <QThreadPool>
@@ -95,6 +96,66 @@ void flatten(const QVector<Poppler::OutlineItem> &items, int level, int pageCoun
     }
 }
 
+// The language a PDF says its text is in, from the /Lang in its catalogue.
+// Poppler does not hand it out, so the file is looked through where the
+// catalogue usually is, its start and end. In compressed object streams it
+// cannot be seen; the text's own words decide then, as they mostly do.
+QString pdfLanguage(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return {};
+    }
+    constexpr qint64 span = 256 * 1024;
+    QByteArray data = file.read(span);
+    if (file.size() > span) {
+        file.seek(std::max(file.size() - span, span));
+        data += file.read(span);
+    }
+    static const QRegularExpression lang(QStringLiteral("/Lang\\s*\\(([A-Za-z]{2,3}(?:[-_][A-Za-z0-9]{1,8})*)\\)"));
+    const QRegularExpressionMatch m = lang.match(QString::fromLatin1(data));
+    return m.captured(1);
+}
+
+QString plainLetters(const QString &text)
+{
+    QString out;
+    const QString parts = text.normalized(QString::NormalizationForm_D);
+    for (const QChar c : parts) {
+        if (!c.isMark()) {
+            out += c;
+        }
+    }
+    return out.toCaseFolded();
+}
+
+// The places some words are on a page known only by its words, one band a
+// match.
+QVariantList matches(const QList<PageWord> &words, const QString &text, int page)
+{
+    QString all;
+    QList<int> starts;
+    for (const PageWord &word : words) {
+        starts << int(all.size());
+        all += plainLetters(word.text) + QLatin1Char(' ');
+    }
+    const QString wanted = plainLetters(text.simplified());
+    QVariantList out;
+    for (qsizetype at = all.indexOf(wanted); at >= 0 && !wanted.isEmpty(); at = all.indexOf(wanted, at + wanted.size())) {
+        QRectF band;
+        for (int w = 0; w < words.size(); ++w) {
+            const qsizetype end = w + 1 < words.size() ? starts.at(w + 1) - 1 : all.size() - 1;
+            if (starts.at(w) < at + wanted.size() && end > at) {
+                band = band.united(words.at(w).box);
+            }
+        }
+        QVariantMap hit = rectMap(band);
+        hit.insert(QStringLiteral("page"), page);
+        out << hit;
+    }
+    return out;
+}
+
 double distanceTo(const QRectF &r, const QPointF &p)
 {
     const double dx = std::max({r.left() - p.x(), 0.0, p.x() - r.right()});
@@ -126,7 +187,12 @@ PdfDocument::~PdfDocument() = default;
 bool PdfDocument::loaded() const
 {
     QMutexLocker locker(&m_lock);
-    return m_doc && !m_doc->isLocked();
+    return readable();
+}
+
+bool PdfDocument::readable() const
+{
+    return m_source || (m_doc && !m_doc->isLocked());
 }
 
 bool PdfDocument::locked() const
@@ -163,19 +229,25 @@ int PdfDocument::generation() const
 bool PdfDocument::canAnnotate() const
 {
     QMutexLocker locker(&m_lock);
-    return m_doc && !m_doc->isLocked() && m_doc->okToAddNotes();
+    return m_doc && !m_made && !m_doc->isLocked() && m_doc->okToAddNotes();
 }
 
 bool PdfDocument::canFill() const
 {
     QMutexLocker locker(&m_lock);
-    return m_doc && !m_doc->isLocked() && m_doc->okToFillForm();
+    return m_doc && !m_made && !m_doc->isLocked() && m_doc->okToFillForm();
 }
 
 bool PdfDocument::canPrint() const
 {
     QMutexLocker locker(&m_lock);
-    return m_doc && !m_doc->isLocked() && m_doc->okToPrint();
+    return m_source || (m_doc && !m_doc->isLocked() && m_doc->okToPrint());
+}
+
+bool PdfDocument::canSave() const
+{
+    QMutexLocker locker(&m_lock);
+    return m_doc && !m_doc->isLocked();
 }
 
 bool PdfDocument::hasForm() const
@@ -231,20 +303,31 @@ QString PdfDocument::open(const QUrl &url)
     return load(file);
 }
 
-QString PdfDocument::load(const QString &file)
+QString PdfDocument::openMade(const QString &pdf, const QString &from)
 {
-    std::unique_ptr<Poppler::Document> doc = Poppler::Document::load(file);
-    if (!doc) {
-        return QFileInfo::exists(file) ? tr("This file isn't a PDF that can be read, or it is damaged.") : tr("The file couldn't be found.");
+    m_password.clear();
+    return load(pdf, from);
+}
+
+QString PdfDocument::load(const QString &file, const QString &shownAs)
+{
+    std::unique_ptr<PageSource> source = PageSource::open(file);
+    std::unique_ptr<Poppler::Document> doc = source ? nullptr : Poppler::Document::load(file);
+    if (!doc && !source) {
+        return !QFileInfo::exists(file) ? tr("The file couldn't be found.")
+            : file.endsWith(QLatin1String(".pdf"), Qt::CaseInsensitive) ? tr("This file isn't a PDF that can be read, or it is damaged.")
+                                                                         : tr("This file is damaged, or isn't a kind Reader knows.");
     }
     {
         QMutexLocker locker(&m_lock);
         m_doc = std::move(doc);
-        m_path = QFileInfo(file).absoluteFilePath();
+        m_source = std::move(source);
+        m_made = !shownAs.isEmpty();
+        m_path = QFileInfo(m_made ? shownAs : file).absoluteFilePath();
         ++m_generation;
         // A protected PDF saved from here is protected the same way; the
         // password it was opened with this time opens what was saved.
-        if (m_doc->isLocked() && !m_password.isEmpty()) {
+        if (m_doc && m_doc->isLocked() && !m_password.isEmpty()) {
             m_doc->unlock(m_password, m_password);
         }
     }
@@ -252,6 +335,24 @@ QString PdfDocument::load(const QString &file)
     History::instance()->opened(m_path);
     afterLoad();
     return locked() ? QStringLiteral("locked") : QString();
+}
+
+void PdfDocument::close()
+{
+    {
+        QMutexLocker locker(&m_lock);
+        if (!m_doc && !m_source) {
+            return;
+        }
+        m_doc.reset();
+        m_source.reset();
+        m_made = false;
+        m_path.clear();
+        m_password.clear();
+        ++m_generation;
+    }
+    findSerial.fetch_add(1);
+    afterLoad();
 }
 
 void PdfDocument::openInNewWindow(const QUrl &url)
@@ -303,7 +404,17 @@ void PdfDocument::afterLoad()
                 m_revisions << 0;
             }
             flatten(m_doc->outline(), 0, m_pageCount, m_outline);
+        } else if (m_source) {
+            m_pageCount = m_source->pageCount();
+            for (int i = 0; i < m_pageCount; ++i) {
+                m_pageSizes << QVariant::fromValue(m_source->pageSize(i));
+                m_revisions << 0;
+            }
+            m_outline = m_source->outline();
         }
+    }
+    if (m_pageCount > 0) {
+        History::instance()->note(m_path, {{QStringLiteral("pages"), m_pageCount}});
     }
     Q_EMIT loadedChanged();
     Q_EMIT modifiedChanged();
@@ -313,14 +424,14 @@ void PdfDocument::afterLoad()
 QImage PdfDocument::render(int generation, int index, int pixelWidth, bool dark)
 {
     QMutexLocker locker(&m_lock);
-    if (!m_doc || m_doc->isLocked() || generation != m_generation || index < 0 || index >= m_pageCount || pixelWidth <= 0) {
+    if (!readable() || generation != m_generation || index < 0 || index >= m_pageCount || pixelWidth <= 0) {
         return {};
     }
-    std::unique_ptr<Poppler::Page> page = m_doc->page(index);
-    if (!page) {
+    std::unique_ptr<Poppler::Page> page = m_doc ? m_doc->page(index) : nullptr;
+    if (!page && !m_source) {
         return {};
     }
-    const QSizeF size = page->pageSizeF();
+    const QSizeF size = page ? page->pageSizeF() : m_pageSizes.at(index).toSizeF();
     if (size.width() <= 0 || size.height() <= 0) {
         return {};
     }
@@ -334,6 +445,14 @@ QImage PdfDocument::render(int generation, int index, int pixelWidth, bool dark)
         const double shrink = std::sqrt(maxPixels / (width * height));
         width *= shrink;
         height *= shrink;
+    }
+    if (m_source) {
+        QImage image = m_source->render(index, QSize(std::max(1, int(std::lround(width))), std::max(1, int(std::lround(height)))));
+        locker.unlock();
+        if (dark && !image.isNull()) {
+            DarkPage::apply(image, {});
+        }
+        return image;
     }
     const double dpi = 72.0 * width / size.width();
     if (!dark) {
@@ -368,26 +487,55 @@ QString PdfDocument::nextName()
     return QStringLiteral("wildos-pdf-%1-%2").arg(QDateTime::currentMSecsSinceEpoch()).arg(++m_names);
 }
 
-QVariantMap PdfDocument::selectText(int index, const QPointF &from, const QPointF &to)
+QList<PageWord> PdfDocument::pageWords(int index) const
 {
-    QMutexLocker locker(&m_lock);
-    QVariantMap out;
-    if (!m_doc || m_doc->isLocked() || index < 0 || index >= m_pageCount) {
+    QList<PageWord> out;
+    if (!readable() || index < 0 || index >= m_pageCount) {
         return out;
     }
-    std::unique_ptr<Poppler::Page> page = m_doc->page(index);
+    if (m_source) {
+        return m_source->words(index);
+    }
+    const std::unique_ptr<Poppler::Page> page = m_doc->page(index);
     if (!page) {
         return out;
     }
     const QSizeF size = page->pageSizeF();
     const std::vector<std::unique_ptr<Poppler::TextBox>> words = page->textList();
-    if (words.empty()) {
+    out.reserve(qsizetype(words.size()));
+    for (const auto &word : words) {
+        out.append({word->text(), normalised(word->boundingBox(), size), word->hasSpaceAfter()});
+    }
+    return out;
+}
+
+int PdfDocument::readingParts() const
+{
+    return m_pageCount;
+}
+
+QString PdfDocument::readingFile() const
+{
+    return m_path;
+}
+
+QString PdfDocument::readingLanguage() const
+{
+    return pdfLanguage(m_path);
+}
+
+QVariantMap PdfDocument::selectText(int index, const QPointF &from, const QPointF &to)
+{
+    QMutexLocker locker(&m_lock);
+    QVariantMap out;
+    const QList<PageWord> words = pageWords(index);
+    if (words.isEmpty()) {
         return out;
     }
     QList<QRectF> boxes;
     boxes.reserve(int(words.size()));
     for (const auto &word : words) {
-        boxes << normalised(word->boundingBox(), size);
+        boxes << word.box;
     }
     auto nearest = [&boxes](const QPointF &p) {
         int best = 0;
@@ -412,7 +560,7 @@ QVariantMap PdfDocument::selectText(int index, const QPointF &from, const QPoint
     QRectF line;
     for (int i = first; i <= last; ++i) {
         const QRectF box = boxes.at(i);
-        text += words.at(i)->text();
+        text += words.at(i).text;
         // The words of one line are joined into one band, so a highlight
         // is one strip per line rather than a strip per word.
         const bool sameLine = !line.isNull() && box.top() < line.bottom() && box.bottom() > line.top() && box.left() >= line.left();
@@ -429,7 +577,7 @@ QVariantMap PdfDocument::selectText(int index, const QPointF &from, const QPoint
             const bool nextOnLine = next.top() < box.bottom() && next.bottom() > box.top() && next.left() >= box.left();
             if (!nextOnLine) {
                 text += QLatin1Char('\n');
-            } else if (words.at(i)->hasSpaceAfter()) {
+            } else if (words.at(i).spaceAfter) {
                 text += QLatin1Char(' ');
             }
         }
@@ -447,19 +595,11 @@ QVariantMap PdfDocument::selectText(int index, const QPointF &from, const QPoint
 int PdfDocument::wordAt(int index, const QPointF &point)
 {
     QMutexLocker locker(&m_lock);
-    if (!m_doc || m_doc->isLocked() || index < 0 || index >= m_pageCount) {
-        return -1;
-    }
-    std::unique_ptr<Poppler::Page> page = m_doc->page(index);
-    if (!page) {
-        return -1;
-    }
-    const QSizeF size = page->pageSizeF();
-    const std::vector<std::unique_ptr<Poppler::TextBox>> words = page->textList();
+    const QList<PageWord> words = pageWords(index);
     int best = -1;
     double bestDistance = 0;
     for (int i = 0; i < int(words.size()); ++i) {
-        const double d = distanceTo(normalised(words.at(i)->boundingBox(), size), point);
+        const double d = distanceTo(words.at(i).box, point);
         if (best < 0 || d < bestDistance) {
             best = i;
             bestDistance = d;
@@ -472,15 +612,7 @@ QVariantList PdfDocument::readingPieces(int index, int first, int last)
 {
     QMutexLocker locker(&m_lock);
     QVariantList out;
-    if (!m_doc || m_doc->isLocked() || index < 0 || index >= m_pageCount) {
-        return out;
-    }
-    std::unique_ptr<Poppler::Page> page = m_doc->page(index);
-    if (!page) {
-        return out;
-    }
-    const QSizeF size = page->pageSizeF();
-    const std::vector<std::unique_ptr<Poppler::TextBox>> words = page->textList();
+    const QList<PageWord> words = pageWords(index);
     const int count = int(words.size());
     if (count == 0) {
         return out;
@@ -491,7 +623,7 @@ QVariantList PdfDocument::readingPieces(int index, int first, int last)
     QList<QRectF> boxes;
     boxes.reserve(count);
     for (const auto &word : words) {
-        boxes << normalised(word->boundingBox(), size);
+        boxes << word.box;
     }
 
     // Lines, by the same test selectText() uses.
@@ -507,16 +639,16 @@ QVariantList PdfDocument::readingPieces(int index, int first, int last)
             const QRectF before = boxes.at(i - 1);
             if (box.top() < before.bottom() && box.bottom() > before.top() && box.left() >= before.left()) {
                 Line &line = lines.last();
-                if (words.at(i - 1)->hasSpaceAfter()) {
+                if (words.at(i - 1).spaceAfter) {
                     line.text += QLatin1Char(' ');
                 }
                 line.box = line.box.united(box);
                 line.words << i;
-                line.text += words.at(i)->text();
+                line.text += words.at(i).text;
                 continue;
             }
         }
-        lines << Line{box, {i}, words.at(i)->text()};
+        lines << Line{box, {i}, words.at(i).text};
     }
 
     // Where a paragraph ends, read from the layout: a gap of more than
@@ -613,8 +745,8 @@ QVariantList PdfDocument::readingPieces(int index, int first, int last)
         for (int i = 0; i < line.words.size(); ++i) {
             const int word = line.words.at(i);
             placed.append({at, word});
-            at += int(words.at(word)->text().size());
-            if (i + 1 < line.words.size() && words.at(word)->hasSpaceAfter()) {
+            at += int(words.at(word).text.size());
+            if (i + 1 < line.words.size() && words.at(word).spaceAfter) {
                 ++at;
             }
         }
@@ -860,8 +992,12 @@ void PdfDocument::find(const QString &text)
         for (int i = 0;; ++i) {
             // A page at a time, so drawing pages can go on in between.
             QMutexLocker locker(&m_lock);
-            if (findSerial.load() != serial || generation != m_generation || !m_doc || i >= m_pageCount) {
+            if (findSerial.load() != serial || generation != m_generation || !readable() || i >= m_pageCount) {
                 break;
+            }
+            if (m_source) {
+                hits << matches(m_source->words(i), text, i);
+                continue;
             }
             std::unique_ptr<Poppler::Page> page = m_doc->page(i);
             if (!page) {
@@ -1072,7 +1208,7 @@ bool PdfDocument::writeTo(const QString &target)
     // leaves the old file whole; Poppler keeps reading the file it opened.
     QSaveFile file(target);
     if (!file.open(QIODevice::WriteOnly)) {
-        setError(tr("PDF can't write to that folder. Try saving it somewhere else, such as Documents."));
+        setError(tr("Reader can't write to that folder. Try saving it somewhere else, such as Documents."));
         return false;
     }
     std::unique_ptr<Poppler::PDFConverter> converter = m_doc->pdfConverter();
@@ -1092,7 +1228,7 @@ bool PdfDocument::writeTo(const QString &target)
 
 bool PdfDocument::save()
 {
-    if (m_path.isEmpty()) {
+    if (m_path.isEmpty() || m_made || m_source) {
         return false;
     }
     return saveAs(QUrl::fromLocalFile(m_path));
@@ -1136,6 +1272,10 @@ QUrl PdfDocument::signedCopyUrl() const
 
 QUrl PdfDocument::fileUrl() const
 {
+    if (m_made) {
+        const QFileInfo info(m_path);
+        return QUrl::fromLocalFile(info.absolutePath() + QLatin1Char('/') + info.completeBaseName() + QStringLiteral(".pdf"));
+    }
     return m_path.isEmpty() ? QUrl() : QUrl::fromLocalFile(m_path);
 }
 

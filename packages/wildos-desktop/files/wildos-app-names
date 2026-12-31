@@ -194,7 +194,7 @@ if [ -d /usr/lib/libreoffice/share/extensions/wildos-office ]; then
 fi
 rename org.kde.kcalc "Calculator" "Calculator"
 rename org.kde.kwrite "Text editor" "Text editor"
-rename org.kde.okular "Documents" "Document viewer"
+replaced org.kde.okular org.wildos.pdf okular || rename org.kde.okular "Documents" "Document viewer"
 # Okular registers one hidden launcher per document type, and "Open with"
 # lists them by their own name, "Okular".
 for f in "$SRC"/okularApplication_*.desktop; do

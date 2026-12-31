@@ -24,7 +24,7 @@ const QList<Part> &all()
          QStringLiteral("wildos-mail"),
          {QStringLiteral("wildos-mail"), QStringLiteral("plasmashell"), QStringLiteral("kwin_wayland")}},
         {QStringLiteral("remote"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Remote")), {QStringLiteral("wildos-remote")}, QStringLiteral("wildos-remote")},
-        {QStringLiteral("pdf"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "PDF")), {QStringLiteral("wildos-pdf")}, QStringLiteral("wildos-pdf")},
+        {QStringLiteral("pdf"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Reader")), {QStringLiteral("wildos-pdf")}, QStringLiteral("wildos-pdf")},
         {QStringLiteral("notes"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Notes")), {QStringLiteral("wildos-notes")}, QStringLiteral("wildos-notes")},
         {QStringLiteral("messages"), QStringLiteral(QT_TRANSLATE_NOOP("Parts", "Messages")), {QStringLiteral("wildos-messages"), QStringLiteral("wildos-link")},
          QStringLiteral("wildos-messages")},

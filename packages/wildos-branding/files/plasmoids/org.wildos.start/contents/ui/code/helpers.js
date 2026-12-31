@@ -19,7 +19,6 @@ const friendlyNames = {
     "libreoffice-writer": "Write",
     "libreoffice-calc": "Tables",
     "libreoffice-impress": "Slides",
-    "org.kde.okular": QT_TR_NOOP("Documents"),
     "org.keepassxc.KeePassXC": QT_TR_NOOP("Password manager"),
 };
 
@@ -39,6 +38,7 @@ const replacesPin = {
 // there, and an account that had unpinned the old one is given no new pin.
 const takesOverPin = {
     "org.wildos.pictures.desktop": "org.kde.gwenview.desktop",
+    "org.wildos.pdf.desktop": "org.kde.okular.desktop",
 };
 
 // Default pins only new accounts get: an account made before one of these

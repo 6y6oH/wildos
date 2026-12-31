@@ -1,11 +1,10 @@
 #include "readaloud.h"
 
+#include "book.h"
 #include "document.h"
 
 #include <QCoreApplication>
-#include <QFile>
 #include <QPointer>
-#include <QRegularExpression>
 #include <QSettings>
 
 #include <algorithm>
@@ -13,7 +12,6 @@
 #include <cstdlib>
 
 #include <pthread.h>
-
 
 void readAloudEvent(size_t message, size_t client, int finished);
 
@@ -26,27 +24,6 @@ QRectF toRect(const QVariant &v)
     const QVariantMap m = v.toMap();
     return QRectF(m.value(QStringLiteral("x")).toDouble(), m.value(QStringLiteral("y")).toDouble(), m.value(QStringLiteral("width")).toDouble(),
                   m.value(QStringLiteral("height")).toDouble());
-}
-
-// The language a PDF says its text is in, from the /Lang in its catalogue.
-// Poppler does not hand it out, so the file is looked through where the
-// catalogue usually is, its start and end. In compressed object streams it
-// cannot be seen; the text's own words decide then, as they mostly do.
-LangDetect::Locale pdfLanguage(const QString &path)
-{
-    QFile file(path);
-    if (!file.open(QIODevice::ReadOnly)) {
-        return {};
-    }
-    constexpr qint64 span = 256 * 1024;
-    QByteArray data = file.read(span);
-    if (file.size() > span) {
-        file.seek(std::max(file.size() - span, span));
-        data += file.read(span);
-    }
-    static const QRegularExpression lang(QStringLiteral("/Lang\\s*\\(([A-Za-z]{2,3}(?:[-_][A-Za-z0-9]{1,8})*)\\)"));
-    const QRegularExpressionMatch m = lang.match(QString::fromLatin1(data));
-    return m.hasMatch() ? LangDetect::parseLocale(m.captured(1)) : LangDetect::Locale{};
 }
 
 // Speech Dispatcher calls back on its own thread; the work is done on the
@@ -80,7 +57,9 @@ ReadAloud::ReadAloud(QObject *parent)
 {
     self = this;
     // Another file opened in this window: what was being read is gone.
+    m_source = PdfDocument::instance();
     QObject::connect(PdfDocument::instance(), &PdfDocument::loadedChanged, this, &ReadAloud::close);
+    QObject::connect(Book::instance(), &Book::loadedChanged, this, &ReadAloud::close);
     m_volume = std::clamp(QSettings().value(QStringLiteral("readAloud/volume"), 100).toInt(), 0, 100);
     // A voice takes its volume when a piece starts, so the piece being read
     // is started again once the slider has stopped moving, rather than at
@@ -179,13 +158,36 @@ void ReadAloud::respeak()
 
 void ReadAloud::readFrom(int page, const QPointF &point)
 {
+    m_source = PdfDocument::instance();
     const int word = PdfDocument::instance()->wordAt(page, point);
     begin({page, std::max(word, 0), -1, false});
 }
 
 void ReadAloud::readWords(int page, int first, int last)
 {
+    m_source = PdfDocument::instance();
     begin({page, first, last, true});
+}
+
+void ReadAloud::readBook(int section, int from, int to)
+{
+    m_source = Book::instance();
+    begin({section, from, to, to >= 0});
+}
+
+int ReadAloud::from() const
+{
+    return piece().value(QStringLiteral("from")).toInt();
+}
+
+int ReadAloud::to() const
+{
+    return piece().value(QStringLiteral("to")).toInt();
+}
+
+QVariantMap ReadAloud::piece() const
+{
+    return m_index >= 0 && m_index < m_pieces.size() ? m_pieces.at(m_index).toMap() : QVariantMap();
 }
 
 void ReadAloud::begin(const Start &start)
@@ -193,15 +195,15 @@ void ReadAloud::begin(const Start &start)
     cancel();
     m_start = start;
     m_previousLanguage.clear();
-    const QString path = PdfDocument::instance()->path();
+    const QString path = m_source->readingFile();
     if (path != m_languageOfPath) {
         m_languageOfPath = path;
-        m_documentLocale = pdfLanguage(path);
+        m_documentLocale = LangDetect::parseLocale(m_source->readingLanguage());
     }
     bool found = false;
     if (start.justThese) {
         m_page = start.page;
-        m_pieces = PdfDocument::instance()->readingPieces(start.page, start.first, start.last);
+        m_pieces = m_source->readingPieces(start.page, start.first, start.last);
         found = !m_pieces.isEmpty();
         if (found) {
             show(0);
@@ -222,8 +224,8 @@ void ReadAloud::begin(const Start &start)
 
 bool ReadAloud::loadFrom(int page, int first)
 {
-    PdfDocument *document = PdfDocument::instance();
-    for (int p = std::max(page, 0); p < document->pageCount(); ++p) {
+    ReadingSource *document = m_source;
+    for (int p = std::max(page, 0); p < document->readingParts(); ++p) {
         const QVariantList pieces = document->readingPieces(p, p == page ? first : 0, -1);
         if (!pieces.isEmpty()) {
             m_page = p;
@@ -323,7 +325,7 @@ void ReadAloud::previousParagraph()
         show(i);
     } else {
         bool moved = false;
-        PdfDocument *document = PdfDocument::instance();
+        ReadingSource *document = m_source;
         for (int p = m_page - 1; p >= 0 && !m_start.justThese; --p) {
             const QVariantList pieces = document->readingPieces(p);
             if (pieces.isEmpty()) {

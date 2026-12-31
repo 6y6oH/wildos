@@ -118,9 +118,11 @@ PlasmoidItem {
                         start.replaceInFolders(before, id);
                         const pins = start.pinIds();
                         const place = Math.max(pins.indexOf(before), pins.indexOf("applications:" + before));
-                        if (place >= 0 && !kickerRoot.favoritesModel.isFavorite(id)) {
+                        if (place >= 0) {
                             kickerRoot.favoritesModel.removeFavorite(pins[place]);
-                            kickerRoot.favoritesModel.addFavorite(id, place);
+                            if (!kickerRoot.favoritesModel.isFavorite(id)) {
+                                kickerRoot.favoritesModel.addFavorite(id, place);
+                            }
                         }
                         continue;
                     }
