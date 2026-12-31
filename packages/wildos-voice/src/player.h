@@ -1,6 +1,8 @@
 #pragma once
 
+#include <QAudioDevice>
 #include <QAudioOutput>
+#include <QMediaDevices>
 #include <QMediaPlayer>
 #include <QObject>
 #include <QQmlEngine>
@@ -46,6 +48,7 @@ Q_SIGNALS:
 
 private:
     QMediaPlayer m_player;
+    QMediaDevices m_mediaDevices;
     QAudioOutput m_output;
     QString m_path;
 };

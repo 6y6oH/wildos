@@ -264,7 +264,11 @@ Item {
                 id: movie
                 source: area.url
                 videoOutput: videoOut
-                audioOutput: AudioOutput {}
+                audioOutput: AudioOutput {
+                    // Follows the default; by itself it stays on the first one.
+                    property MediaDevices devices: MediaDevices {}
+                    device: devices.defaultAudioOutput
+                }
                 Component.onCompleted: if (!area.pane) play()
             }
             VideoOutput {
@@ -311,7 +315,11 @@ Item {
             MediaPlayer {
                 id: song
                 source: area.url
-                audioOutput: AudioOutput {}
+                audioOutput: AudioOutput {
+                    // Follows the default; by itself it stays on the first one.
+                    property MediaDevices devices: MediaDevices {}
+                    device: devices.defaultAudioOutput
+                }
                 Component.onCompleted: if (!area.pane) play()
             }
             ColumnLayout {

@@ -23,6 +23,9 @@ Item {
     Component {
         id: speaker
         AudioOutput {
+            // Follows the default; by itself it stays on the first one.
+            property MediaDevices devices: MediaDevices {}
+            device: devices.defaultAudioOutput
             volume: Look.sound.level
             muted: !clip.loud
         }

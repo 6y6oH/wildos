@@ -15,6 +15,11 @@ Player::Player(QObject *parent)
 {
     s_instance = this;
     m_player.setAudioOutput(&m_output);
+    // Qt stays on the output that was the default when it was made. Sent on
+    // for a change of default too.
+    connect(&m_mediaDevices, &QMediaDevices::audioOutputsChanged, this, [this] {
+        m_output.setDevice(QMediaDevices::defaultAudioOutput());
+    });
     // main() set these for this player only, which has read them by now. An
     // app started from here must still find the graphics card.
     qunsetenv("QT_FFMPEG_DECODING_HW_DEVICE_TYPES");
