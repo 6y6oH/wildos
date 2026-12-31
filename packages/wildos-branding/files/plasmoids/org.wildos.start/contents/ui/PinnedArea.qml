@@ -277,7 +277,14 @@ FocusScope {
     // anything that moves the grid (Start dragged bigger, a row scrolled,
     // the text size) lays it out again.
     onWidthChanged: relayout()
-    onFirstRowChanged: relayout()
+    onFirstRowChanged: {
+        relayout();
+        // The rows move under a pointer that stays where it is, so the
+        // highlight stays too and takes whatever arrives there.
+        if (area.containsMouse && !drag && !folderOpen) {
+            hoverLight.index = indexAt(area.mouseX, area.mouseY);
+        }
+    }
     onColumnsChanged: relayout()
     onMaxRowsChanged: relayout()
     onCellHeightChanged: relayout()
