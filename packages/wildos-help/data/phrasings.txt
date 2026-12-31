@@ -6153,6 +6153,26 @@ look up a folder
 cortana type search
 narrow results to files
 
+[using/start#ask-how-to-do-something]
+ask start a question
+type a question in start
+can i ask how to do something
+get answers from the start menu
+how do i find out how to do something
+search with a whole sentence
+ask in my own words
+start menu that answers questions
+type my problem into search
+does the search understand questions
+i don't know what the setting is called
+look up how to do something without the web
+steps in the start menu
+is there an assistant like copilot
+cortana for questions
+ask wild os something
+search box says ask how to do something
+why does start show steps on the right
+
 [using/start#your-account-and-power]
 how do i shut down
 restart the computer
@@ -8088,6 +8108,106 @@ monitor dead after driver update
 nvidia install error message
 still says open driver after installing
 fix a failed graphics switch
+
+[apps/help]
+where is the help app
+open help
+user manual
+is there a manual for this
+instructions for wild os
+read the guides offline
+help without internet
+what does f1 do
+f1 key
+where are the guides
+documentation
+handbook
+how do i learn to use this
+i'm new where do i start reading
+help centre on my pc
+guide for this app
+i need help
+get help with an app
+
+[apps/help#finding-an-answer]
+search the guides
+how do i search help
+help can't find what i asked
+help gave me the wrong answer
+how should i word my question
+ask help in another language
+does help work in my language
+why is the guide in english
+these might help
+help says it doesn't have an answer
+better answers from help
+ask a question in help
+type my question in help
+where do i ask if help doesn't know
+look something up in the manual
+or did you mean
+help only understands english
+find a guide
+
+[apps/help#show-me]
+what does show me do
+show me button
+ring around a setting
+what is the circle around the button
+point at the setting for me
+show me where to click
+get rid of the ring on the screen
+the screen went dim with a ring
+take me to the setting
+will show me change my settings
+does it click things for me
+no show me button on this answer
+highlight the right button
+guide me through it
+walk me to the option
+close the show me note
+why is part of settings highlighted
+point to where it is
+
+[apps/help#what-isnt-set-up-yet]
+not set up yet
+what should i set up first
+what have i not set up
+things to do on a new pc
+finish setting up my pc
+what's left to set up
+list in help of things to do
+hide the not set up yet list
+why does help say i have no backup set up
+suggested things to set up
+what else can i turn on
+first things to do after installing
+setup checklist
+have i missed anything in setup
+why does it want me to add my email
+get rid of the suggestions in help
+new computer checklist
+what is not finished
+
+[apps/help#what-happens-to-your-questions]
+is my search private
+does help send my questions anywhere
+who can see what i type in search
+does the search use ai in the cloud
+is this chatgpt
+do you keep my questions
+is the search listening to me
+does start search go online
+are my searches saved
+does it use the internet to answer
+is there ai in this
+what model does the search use
+delete my search questions
+does help phone home
+can anyone read my questions
+is it safe to type private things in search
+local ai
+does the search track me
 
 [apps/included-apps]
 what apps come with it

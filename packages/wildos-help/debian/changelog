@@ -1,3 +1,10 @@
+wildos-help (0.1.1) trixie; urgency=medium
+
+  * A guide to Help itself: asking questions, Show me and what it keeps to
+    itself, and the newest guides.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:23:47 +0000
+
 wildos-help (0.1.0) trixie; urgency=medium
 
   * Search that understands everyday questions, on this PC and with no
