@@ -159,7 +159,7 @@ PageScroll {
                 }
                 InfoRow {
                     title: qsTr("Turn to rotate")
-                    description: qsTr("Pages in PDF")
+                    description: qsTr("Pages in Reader")
                     kind: "rotate"
                     status: qsTr("Always on")
                 }

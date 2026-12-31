@@ -38,7 +38,6 @@ UI.AppWindow {
     minimumWidth: 500
     minimumHeight: 440
     title: qsTr("Disks")
-    helpPage: "disks"
 
     function chooseDrive(seq) {
         form = "";

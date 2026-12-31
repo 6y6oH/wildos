@@ -32,7 +32,6 @@ UI.AppWindow {
     minimumWidth: 500
     minimumHeight: 420
     title: page === "library" || page === "import" || viewer.shown.name.length === 0 ? qsTr("Pictures") : qsTr("%1 - Pictures").arg(viewer.shown.name)
-    helpPage: "pictures"
 
     readonly property string heading: kind === "favourites" ? qsTr("Favourites") : kind === "folder" || kind === "files" ? window.folder.split("/").pop() : qsTr("All pictures")
 

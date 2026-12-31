@@ -11,7 +11,7 @@ import WildOS.UI as UI
 // Scan along the toolbar with Rotate, Crop, Mark up and Remove page; the
 // scanner and its settings on the left; the page just scanned in the
 // middle; the pages so far on the right with Add page; Save as pictures,
-// Open in PDF to sign and Save as PDF along the foot.
+// Open in Reader to sign and Save as PDF along the foot.
 UI.AppWindow {
     id: win
 
@@ -905,7 +905,7 @@ UI.AppWindow {
                     Layout.preferredHeight: 32
                     visible: win.scanner.canSign
                     iconName: "pencil"
-                    text: qsTr("Open in PDF to sign")
+                    text: qsTr("Open in Reader to sign")
                     enabled: win.pages.length > 0 && !win.scanner.busy && !win.scanner.scanning
                     onClicked: win.scanner.openToSign()
                 }

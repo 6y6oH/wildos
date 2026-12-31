@@ -69,6 +69,8 @@
         "org.wildos.videos",
         "org.wildos.voice",
         "org.wildos.camera",
+        "org.wildos.pictures",
+        "org.wildos.disks",
         "org.wildos.backup",
         "org.wildos.archive",
         "org.kde.kcalc",
