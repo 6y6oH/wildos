@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Претражите апликације, датотеке и подешавања</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Претражите или питајте како нешто да урадите</translation>
         </message>
     </context>
     <context>
@@ -2915,6 +2915,50 @@
         <message>
             <source>Capture</source>
             <translation>Capture</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Помоћ</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Прикажи ми</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Отвори %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Цео водич у Помоћи</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Или сте мислили на</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Ово би могло да помогне</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Радије прегледај Помоћ</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Сви водичи, по темама.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Отвори Помоћ</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Ништа се не подудара са тим</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Покушајте да то кажете другачије или са мање речи.</translation>
         </message>
     </context>
     <context>

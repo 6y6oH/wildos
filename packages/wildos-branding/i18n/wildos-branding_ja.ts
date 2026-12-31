@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>アプリ、ファイル、設定を検索</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>検索するか、操作方法を質問</translation>
         </message>
     </context>
     <context>
@@ -2911,6 +2911,50 @@
         <message>
             <source>Capture</source>
             <translation>キャプチャ</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>ヘルプ</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>場所を表示</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 を開く</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>ヘルプでガイド全文を見る</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>もしかして</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>お役に立ちそうな項目</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>ヘルプの一覧を見る</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>すべてのガイドを項目別に表示します。</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>ヘルプを開く</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>一致するものがありません</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>別の言い方や、もっと短い言葉でお試しください。</translation>
         </message>
     </context>
     <context>

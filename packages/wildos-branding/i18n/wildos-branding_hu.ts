@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Alkalmazások, fájlok és beállítások keresése</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Keressen, vagy kérdezze meg, hogyan tehet meg valamit</translation>
         </message>
     </context>
     <context>
@@ -2911,6 +2911,50 @@
         <message>
             <source>Capture</source>
             <translation>Rögzítés</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Súgó</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Megmutatom</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 megnyitása</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>A teljes útmutató a Súgóban</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Vagy erre gondolt</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Ezek segíthetnek</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Inkább a Súgó böngészése</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Minden útmutató, témák szerint.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Súgó megnyitása</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Nincs ilyen találat</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Próbálja meg másképp vagy kevesebb szóval.</translation>
         </message>
     </context>
     <context>

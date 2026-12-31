@@ -196,10 +196,6 @@
             <translation>Obter ajuda</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Guias para usar e consertar o Wild OS em help.wildos.io</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>Relatar um problema</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Obrigado. Veja os relatos encerrados no GitHub.</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Guias para usar e consertar o Wild OS</translation>
         </message>
     </context>
     <context>

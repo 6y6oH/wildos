@@ -18,6 +18,10 @@ import QtQuick.Window
 // is remembered. `rememberSize: false` turns it off, for a mode that
 // resizes the window itself; a window with a fixed width or height never
 // remembers.
+//
+// F1 opens Help at the app's own page, or at `helpPage` when a window names
+// one. A window that passes its keys on, such as another PC's screen, sets
+// `helpKey: false`.
 Window {
     id: window
 
@@ -25,6 +29,8 @@ Window {
     property bool transparency: true
     property bool rememberSize: true
     property string stateKey
+    property string helpPage: Help.page
+    property bool helpKey: true
     readonly property bool maximised: visibility === Window.Maximized || visibility === Window.FullScreen
     readonly property bool glass: frame.blurAvailable && transparency
     readonly property alias frame: frame
@@ -36,6 +42,12 @@ Window {
     minimumHeight: 420
 
     onActiveChanged: if (active) frame.recheck()
+
+    Shortcut {
+        sequence: "F1"
+        enabled: window.helpKey
+        onActivated: Help.open(window.helpPage)
+    }
 
     WindowFrame {
         id: frame

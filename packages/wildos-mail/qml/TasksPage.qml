@@ -461,7 +461,7 @@ Item {
                         iconOnly: ribbon.folded
                         text: qsTr("Help with Tasks")
                         iconName: "question"
-                        onClicked: Qt.openUrlExternally("https://help.wildos.io/using/tasks/")
+                        onClicked: UI.Help.open("using/tasks")
                     }
                     CommandButton {
                         iconOnly: ribbon.folded

@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Zoek naar apps, bestanden en instellingen</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Zoek, of vraag hoe je iets doet</translation>
         </message>
     </context>
     <context>
@@ -2913,6 +2913,50 @@
         <message>
             <source>Capture</source>
             <translation>Vastleggen</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Help</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Laat maar zien</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 openen</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Volledige handleiding in Help</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Of bedoelde je</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Dit kan misschien helpen</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Liever door Help bladeren</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Alle handleidingen, op onderwerp.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Help openen</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Er is niets gevonden dat overeenkomt</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Probeer het anders te zeggen, of met minder woorden.</translation>
         </message>
     </context>
     <context>

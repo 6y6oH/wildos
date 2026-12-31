@@ -28,7 +28,7 @@ ColumnLayout {
         UI.LinkButton {
             text: qsTr("Learn more")
             Accessible.name: qsTr("Learn more about Steam and 32-bit apps")
-            onClicked: Qt.openUrlExternally("https://help.wildos.io/apps/steam-and-32-bit-apps/")
+            onClicked: UI.Help.open("apps/steam-and-32-bit-apps")
         }
     }
 

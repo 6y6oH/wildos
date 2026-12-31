@@ -196,10 +196,6 @@
             <translation>Abi</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Juhendid Wild OS-i kasutamiseks ja parandamiseks aadressil help.wildos.io</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>Teata probleemist</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Aitäh. Vaata suletud teateid GitHubis.</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Juhendid Wild OS-i kasutamiseks ja probleemide lahendamiseks</translation>
         </message>
     </context>
     <context>

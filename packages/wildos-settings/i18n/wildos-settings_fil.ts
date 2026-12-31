@@ -196,10 +196,6 @@
             <translation>Humingi ng tulong</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Mga gabay sa paggamit at pag-aayos ng Wild OS sa help.wildos.io</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>Mag-ulat ng problema</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Salamat. Tingnan ang mga saradong ulat sa GitHub.</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Mga gabay sa paggamit at pag-aayos ng Wild OS</translation>
         </message>
     </context>
     <context>

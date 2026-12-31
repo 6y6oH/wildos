@@ -15,8 +15,6 @@ class Privacy : public QObject
 
     Q_PROPERTY(bool updateChecks READ updateChecks NOTIFY changed)
     Q_PROPERTY(bool updateChecksAvailable READ updateChecksAvailable CONSTANT)
-    Q_PROPERTY(bool crashReports READ crashReports NOTIFY changed)
-    Q_PROPERTY(bool crashReportsAvailable READ crashReportsAvailable CONSTANT)
     // Off until turned on, as in Settings > Privacy and security.
     Q_PROPERTY(bool location READ location NOTIFY changed)
     Q_PROPERTY(bool locationAvailable READ locationAvailable CONSTANT)
@@ -29,8 +27,6 @@ public:
 
     bool updateChecks() const { return m_updateChecks; }
     bool updateChecksAvailable() const;
-    bool crashReports() const;
-    bool crashReportsAvailable() const;
     bool location() const;
     bool locationAvailable() const;
     bool webSearch() const { return false; }
@@ -38,7 +34,6 @@ public:
     QString error() const { return m_error; }
 
     Q_INVOKABLE void setUpdateChecks(bool on);
-    Q_INVOKABLE void setCrashReports(bool on);
     Q_INVOKABLE void setLocation(bool on);
 
     // In the setup session (Setup::planning) the system-wide update timers
@@ -55,7 +50,6 @@ private:
     void setNotifierHidden(bool hidden);
 
     bool m_updateChecks = true;
-    bool m_plannedCrashReports = false;
     bool m_plannedLocation = false;
     bool m_busy = false;
     QString m_error;

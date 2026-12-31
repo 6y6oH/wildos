@@ -196,10 +196,6 @@
             <translation>Dapatkan bantuan</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Panduan menggunakan dan memperbaiki Wild OS di help.wildos.io</translation>
-        </message>
-        <message>
             <source>Report a problem</source>
             <translation>Laporkan masalah</translation>
         </message>
@@ -238,6 +234,10 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Terima kasih. Lihat laporan yang sudah ditutup di GitHub.</translation>
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS</source>
+            <translation>Panduan untuk menggunakan dan memperbaiki Wild OS</translation>
         </message>
     </context>
     <context>

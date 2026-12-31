@@ -714,14 +714,6 @@
             <translation>El comprovador d'actualitzacions no està instal·lat en aquest ordinador.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Envia informes d'errors</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>L'informe d'errors no està instal·lat en aquest ordinador.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Ubicació per al temps i els mapes</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>S'està iniciant la sessió.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Només quan una aplicació falla, sense res de personal.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Les aplicacions t'han de demanar permís igualment abans d'utilitzar-la.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>El servei d'ubicació no està instal·lat en aquest ordinador.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Res del que escrius a Inici no surt d'aquest PC.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Tries quines aplicacions la poden utilitzar, a Configuració.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Els informes d'errors no s'envien mai sols</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Si una aplicació es tanca inesperadament, tu decideixes si en vols informar.</translation>
         </message>
     </context>
     <context>

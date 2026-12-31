@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>搜尋應用程式、檔案和設定</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>搜尋，或詢問如何操作</translation>
         </message>
     </context>
     <context>
@@ -2911,6 +2911,50 @@
         <message>
             <source>Capture</source>
             <translation>擷取</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>說明</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>帶我去看</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>開啟 %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>在說明中查看完整指南</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>您是不是要找</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>這些內容可能有幫助</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>改為瀏覽說明</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>所有指南，依主題分類。</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>開啟說明</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>沒有相符的內容</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>請換個說法，或用更少的字詞。</translation>
         </message>
     </context>
     <context>

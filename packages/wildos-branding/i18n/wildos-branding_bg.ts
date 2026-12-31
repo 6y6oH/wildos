@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Търсене на приложения, файлове и настройки</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Търсете или попитайте как да направите нещо</translation>
         </message>
     </context>
     <context>
@@ -2913,6 +2913,50 @@
         <message>
             <source>Capture</source>
             <translation>Заснемане</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Помощ</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Покажи ми</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Отваряне на %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Пълното ръководство в Помощ</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Или имахте предвид</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Това може да помогне</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Разглеждане на Помощ</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Всички ръководства по теми.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Отваряне на Помощ</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Няма съвпадения за това</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Опитайте да го кажете по друг начин или с по-малко думи.</translation>
         </message>
     </context>
     <context>

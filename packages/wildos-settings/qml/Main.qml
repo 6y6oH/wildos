@@ -14,6 +14,8 @@ UI.AppWindow {
     id: window
 
     required property string startPage
+    // From --show: the topic in Help's showme.json to point at.
+    property string startTopic: ""
     property string currentId: ""
     // The steps to this page, ending with it: what the title shows. Usually
     // where the page lives, but a page listed in a second section, such as
@@ -26,15 +28,43 @@ UI.AppWindow {
     property bool pendingBack: false
     property var pendingTrail: null
     readonly property var searchFound: Pages.find(search.text)
+    // Under the pages found by name come the answers to a question in
+    // everyday words, a moment later. They only go first when no page had
+    // every word and what is listed is a guess, and never once a result has
+    // been picked by hand.
+    UI.Answers {
+        id: answers
+        onAnswered: window.answersLead = !window.resultPicked
+    }
+    property bool resultPicked: false
+    property bool answersLead: false
+    readonly property var searchRows: {
+        const own = searchFound.ids.map(id => ({ id: id, answer: null, note: "" }));
+        const paged = answers.results.filter(a => a.page);
+        const extra = (paged.length > 0 ? paged : answers.results)
+            .filter(a => a.kind !== "page" || searchFound.partial || !searchFound.ids.includes(a.page))
+            .map(a => ({ id: "", answer: a, note: "" }));
+        const closest = searchFound.partial
+            ? [{ id: "", answer: null, note: qsTr("Nothing matches every word, so here are the closest") }] : [];
+        if (!searchFound.partial || extra.length === 0 || !answersLead) {
+            return closest.concat(own, extra);
+        }
+        return extra.concat(closest, own.filter(row => !extra.some(e => e.answer.page === row.id)));
+    }
     // What the results list shows: the last results stay while the list
     // fades out, so it does not collapse on its way.
-    property var shownResults: ({ ids: [], partial: false })
-    onSearchFoundChanged: {
+    property var shownRows: []
+    onSearchRowsChanged: {
         if (search.text.trim().length > 0) {
-            shownResults = searchFound;
+            shownRows = searchRows;
+            if (!resultPicked) {
+                resultIndex = Math.max(0, searchRows.findIndex(row => row.note.length === 0));
+            }
         }
     }
     property int resultIndex: 0
+
+    helpPage: currentId === "home" ? "" : "page:" + currentId
     readonly property var current: Pages.page(currentId)
     property string currentKcm: ""
     property string pageError: ""
@@ -63,6 +93,53 @@ UI.AppWindow {
             revealTries = 0;
             revealTimer.restart();
         }
+    }
+
+    // Show me: the page, scrolled to the setting, with a ring round it and a
+    // card that says what to do. A setting that isn't there on this PC leaves
+    // just the page.
+    function showTopic(id, topic) {
+        const entry = UI.Help.entry(topic);
+        openPage(entry.page || id || "home", false);
+        const page = Pages.page(currentId);
+        if (!entry.setting || Pages.resolve(entry.page) !== currentId || !page) {
+            return;
+        }
+        revealQuery = "";
+        // "or" is what the row is called on a laptop, where it is another.
+        const names = [entry.setting, entry.or].filter(name => name).map(name => qsTranslate(entry.from || page.component, name));
+        showMe.seek(() => pageLoader.item ? names.reduce((found, name) => found || findNamed(pageLoader.item, name), null) : null, entry.say || "");
+    }
+
+    // The row or card with this title, or else the button that says it.
+    function findNamed(root, name) {
+        let button = null;
+        const visit = item => {
+            if (!item || !item.visible) {
+                return null;
+            }
+            if (item.height > 0 && item.title === name) {
+                return item;
+            }
+            if (!button && item.height > 0 && item.text === name && item.clicked !== undefined) {
+                button = item;
+            }
+            for (const child of item.children) {
+                const found = visit(child);
+                if (found) {
+                    return found;
+                }
+            }
+            return null;
+        };
+        return visit(root) || button;
+    }
+
+    onCurrentIdChanged: showMe.clear()
+
+    // What is being pointed at, for the test that goes through showme.json.
+    function showing() {
+        return showMe.active ? showMe.title : "";
     }
 
     // The steps to a page opened from a row on the current one. A section
@@ -249,10 +326,12 @@ UI.AppWindow {
     }
 
     function openResult(index) {
-        const ids = searchFound.ids;
-        if (ids.length > 0) {
+        const row = searchRows[Math.max(0, Math.min(index, searchRows.length - 1))];
+        if (row && row.answer) {
+            openAnswer(row.answer);
+        } else if (row && row.id.length > 0) {
             const query = search.text;
-            const id = ids[Math.max(0, Math.min(index, ids.length - 1))];
+            const id = row.id;
             openPage(id);
             // One that is a setting has said which row to show.
             if (!Pages.page(id).choices) {
@@ -264,6 +343,18 @@ UI.AppWindow {
         // Picking the page already showing changes nothing else, and the
         // list would otherwise stay open over it.
         search.text = "";
+    }
+
+    function openAnswer(answer) {
+        if (answer.show && answer.page) {
+            showTopic(answer.page, answer.id);
+        } else if (answer.page) {
+            openPage(answer.page);
+        } else if (answer.show) {
+            UI.Help.showMe(answer.id);
+        } else {
+            UI.Help.open(answer.article + (answer.anchor ? "#" + answer.anchor : ""));
+        }
     }
 
     // After a search result opens, the setting on the page that the search
@@ -318,21 +409,7 @@ UI.AppWindow {
         if (!row || (!found.full && revealTries < 4)) {
             return false;
         }
-        let flick = row.parent;
-        while (flick && (flick.contentY === undefined || flick.contentItem === undefined || flick.flickableDirection === undefined)) {
-            flick = flick.parent;
-        }
-        if (flick) {
-            const top = row.mapToItem(flick.contentItem, 0, 0).y;
-            const last = Math.max(flick.originY, flick.originY + flick.contentHeight - flick.height);
-            const wanted = Math.max(flick.originY, Math.min(last, top - Math.max(24, (flick.height - row.height) / 3)));
-            if (Math.abs(wanted - flick.contentY) > 1) {
-                revealScroll.stop();
-                revealScroll.target = flick;
-                revealScroll.to = wanted;
-                revealScroll.start();
-            }
-        }
+        showMe.bringIntoView(row);
         settingFlash.createObject(row);
         return true;
     }
@@ -349,13 +426,6 @@ UI.AppWindow {
                 restart();
             }
         }
-    }
-
-    NumberAnimation {
-        id: revealScroll
-        property: "contentY"
-        duration: UI.Style.motionSlow
-        easing: UI.Style.easeOut
     }
 
     Component {
@@ -393,16 +463,24 @@ UI.AppWindow {
     }
 
     function moveResult(step) {
-        const count = searchFound.ids.length;
-        if (count > 0) {
-            resultIndex = Math.max(0, Math.min(resultIndex + step, count - 1));
+        let index = resultIndex + step;
+        while (index >= 0 && index < searchRows.length && searchRows[index].note.length > 0) {
+            index += step;
+        }
+        if (index >= 0 && index < searchRows.length) {
+            resultPicked = true;
+            resultIndex = index;
             resultList.positionViewAtIndex(resultIndex, ListView.Contain);
         }
     }
 
     Component.onCompleted: {
         Navigator.window = window;
-        showPage(startPage);
+        if (startTopic.length > 0) {
+            showTopic(startPage, startTopic);
+        } else {
+            showPage(startPage);
+        }
         // Opened straight onto an inner page (from Start, a notification or
         // --page), Back climbs the way the page title reads, one level at a
         // time, and ends on Home.
@@ -575,7 +653,13 @@ UI.AppWindow {
                 Accessible.name: qsTr("Find a setting")
                 // Typing stays in the box while Up and Down pick a result,
                 // as in Windows Settings; Enter opens the one picked.
-                onTextChanged: window.resultIndex = 0
+                onTextChanged: {
+                    window.resultPicked = false;
+                    if (answers.missing.length === 0) {
+                        answers.missing = Pages.missing();
+                    }
+                    answers.question = text;
+                }
                 onAccepted: window.openResult(window.resultIndex)
                 onDownPressed: window.moveResult(1)
                 Keys.onUpPressed: window.moveResult(-1)
@@ -634,52 +718,43 @@ UI.AppWindow {
         contentItem: Column {
             spacing: 2
 
-            UI.Label {
-                id: partialNote
-                visible: window.shownResults.partial
-                width: parent.width
-                topPadding: 4
-                bottomPadding: 4
-                leftPadding: 10
-                rightPadding: 10
-                wrapMode: Text.Wrap
-                text: qsTr("Nothing matches every word, so here are the closest")
-                size: 12
-                color: UI.Style.inkMuted
-            }
-
             ListView {
                 id: resultList
                 width: parent.width
                 // Long lists scroll inside the drop-down rather than run
                 // past the bottom of the window.
                 height: Math.min(contentHeight, Math.max(UI.Style.menuItemHeight * 3,
-                    window.height - results.y - results.topPadding - results.bottomPadding - 24 - (partialNote.visible ? partialNote.height + 2 : 0)))
+                    window.height - results.y - results.topPadding - results.bottomPadding - 24))
                 clip: true
                 interactive: contentHeight > height
                 boundsBehavior: Flickable.StopAtBounds
                 spacing: 2
-                model: window.shownResults.ids
+                model: window.shownRows
                 T.ScrollBar.vertical: UI.ScrollBar {}
 
                 delegate: T.AbstractButton {
                     id: result
-                    required property string modelData
+                    required property var modelData
                     required property int index
-                    readonly property var info: Pages.page(modelData)
-                    readonly property string place: Pages.location(modelData)
-                    readonly property bool lit: index === window.resultIndex
+                    readonly property var answer: modelData.answer
+                    readonly property bool isNote: modelData.note.length > 0
+                    readonly property var info: answer ? { title: answer.title, icon: (Pages.page(answer.page) || {}).icon || "question" }
+                        : isNote ? { title: modelData.note } : Pages.page(modelData.id)
+                    readonly property string place: answer ? answer.where || "" : isNote ? "" : Pages.location(modelData.id)
+                    readonly property bool lit: index === window.resultIndex && !isNote
                     width: ListView.view.width
-                    implicitHeight: Math.max(UI.Style.menuItemHeight, column.implicitHeight + 12)
+                    implicitHeight: isNote ? noteLabel.implicitHeight : Math.max(UI.Style.menuItemHeight, column.implicitHeight + 12)
+                    enabled: !isNote
                     padding: 0
                     hoverEnabled: true
                     focusPolicy: Qt.NoFocus
-                    Accessible.role: Accessible.ListItem
+                    Accessible.role: isNote ? Accessible.StaticText : Accessible.ListItem
                     Accessible.name: place.length > 0 ? qsTr("%1, in %2").arg(info.title).arg(place) : info.title
                     Accessible.description: info.description || ""
                     Accessible.selected: lit
                     onHoveredChanged: {
                         if (hovered) {
+                            window.resultPicked = true;
                             window.resultIndex = index;
                         }
                     }
@@ -691,7 +766,22 @@ UI.AppWindow {
                     }
 
                     contentItem: Item {
+                        UI.Label {
+                            id: noteLabel
+                            visible: result.isNote
+                            width: parent.width
+                            topPadding: 4
+                            bottomPadding: 4
+                            leftPadding: 10
+                            rightPadding: 10
+                            wrapMode: Text.Wrap
+                            text: result.modelData.note
+                            size: 12
+                            color: UI.Style.inkMuted
+                        }
+
                         PathIcon {
+                            visible: !result.isNote
                             x: 10
                             y: column.y + (titleLabel.height - height) / 2
                             name: result.info.icon || "info"
@@ -701,6 +791,7 @@ UI.AppWindow {
 
                         Column {
                             id: column
+                            visible: !result.isNote
                             x: 36
                             width: parent.width - x - 10
                             anchors.verticalCenter: parent.verticalCenter
@@ -732,7 +823,7 @@ UI.AppWindow {
             }
 
             Column {
-                visible: resultList.count === 0
+                visible: resultList.count === 0 && !answers.waiting
                 width: parent.width
                 topPadding: 6
                 bottomPadding: 6
@@ -883,6 +974,11 @@ UI.AppWindow {
                 place: () => Pages.navigation.indexOf(window.trail[0] || "") * 100 + window.trail.length
             }
         }
+    }
+
+    UI.ShowMe {
+        id: showMe
+        anchors.fill: parent
     }
 
     // The back button on a mouse goes back too, wherever the pointer is.

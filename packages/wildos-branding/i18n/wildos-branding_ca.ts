@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Cerca aplicacions, fitxers i configuració</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Cerca o pregunta com fer alguna cosa</translation>
         </message>
     </context>
     <context>
@@ -2913,6 +2913,50 @@
         <message>
             <source>Capture</source>
             <translation>Captura</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Ajuda</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Mostra-m'ho</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>Obre %1</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Guia completa a l'Ajuda</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>O potser volies dir</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Això et pot ajudar</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Explora l'Ajuda</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Totes les guies, per temes.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Obre l'Ajuda</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>No hi ha res que coincideixi</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Prova de dir-ho d'una altra manera o amb menys paraules.</translation>
         </message>
     </context>
     <context>

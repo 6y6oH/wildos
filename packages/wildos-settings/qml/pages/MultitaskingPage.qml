@@ -118,7 +118,7 @@ PageScroll {
 
             UI.LinkButton {
                 text: qsTr("Learn more")
-                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/hot-corners/")
+                onClicked: UI.Help.open("using/hot-corners")
             }
         }
 

@@ -714,14 +714,6 @@
             <translation>Provjera ažuriranja nije instalirana na ovom računalu.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Šalji izvješća o rušenjima</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Izvjestitelj o rušenjima nije instaliran na ovom računalu.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Lokacija za vrijeme i karte</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Prijava u tijeku.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Samo kada se aplikacija sruši, bez ikakvih osobnih podataka.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Aplikacije vas i dalje moraju pitati prije nego što je upotrijebe.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Usluga lokacije nije instalirana na ovom računalu.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Ništa što upišete u Start ne napušta ga.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>U Postavkama birate koje je aplikacije mogu upotrebljavati.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Izvješća o rušenjima nikada se ne šalju sama</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Ako se aplikacija neočekivano zatvori, vi odlučujete hoćete li to prijaviti.</translation>
         </message>
     </context>
     <context>

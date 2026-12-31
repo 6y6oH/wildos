@@ -65,10 +65,10 @@ FocusScope {
         iconSize: 17
         iconInset: 16
         leftPadding: 45
-        placeholderText: qsTr("Search apps, files and settings")
+        placeholderText: qsTr("Search, or ask how to do something")
         color: UI.Style.inkStrong
         font.pixelSize: UI.Style.px(box.active ? 15 : 14)
-        Accessible.name: qsTr("Search apps, files and settings")
+        Accessible.name: placeholderText
 
         background: Rectangle {
             radius: height / 2

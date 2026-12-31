@@ -55,6 +55,8 @@ qt_add_qml_module(wildosui
         src/wiredports.cpp src/wiredports.h
         src/mobilehotspot.cpp src/mobilehotspot.h
         src/restartplan.cpp src/restartplan.h
+        src/help.cpp src/help.h
+        src/answers.cpp src/answers.h
         src/translations.cpp src/translations.h
         src/crashtrace.cpp
         src/smoothwheel.cpp src/itemsunder.h
@@ -102,6 +104,9 @@ install(FILES gallery/Gallery.qml DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-ui
 # What Windows programs' signatures are checked with in App Bridge, Files and
 # wildos-run (tools/update-signing-roots.py).
 install(FILES data/signing-roots.pem data/timestamp-roots.pem DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-ui)
+
+# Opens a page of the guides from a script or a desktop file, and for UI.Help.
+install(PROGRAMS data/open-help DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 
 # The same translations for scripts and services (wildos-text), and for the
 # start-up screen, whose words are pictures (boot-words).
@@ -222,6 +227,13 @@ if(WILDOS_UI_TESTS)
     add_test(NAME spring COMMAND ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/motion/tst_spring.qml)
     set_tests_properties(spring PROPERTIES ENVIRONMENT
         "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;XDG_CONFIG_HOME=${CMAKE_CURRENT_BINARY_DIR}/motion-0.75")
+
+    # Answers from the search service, which a stand-in plays, Show me and the
+    # way into Help. Needs python3-gi.
+    add_test(NAME help COMMAND dbus-run-session -- sh -c "python3 ${CMAKE_CURRENT_SOURCE_DIR}/tests/search_standin.py ${CMAKE_CURRENT_SOURCE_DIR}/tests/help/answers.json & sleep 1; exec ${QMLTESTRUNNER} -input ${CMAKE_CURRENT_SOURCE_DIR}/tests/help/tst_help.qml")
+    set_tests_properties(help PROPERTIES ENVIRONMENT
+        "QT_QPA_PLATFORM=offscreen;QML_IMPORT_PATH=${CMAKE_CURRENT_BINARY_DIR}/qml;WILDOS_SHOWME=${CMAKE_CURRENT_SOURCE_DIR}/tests/help/showme.json")
+    add_test(NAME open-help COMMAND python3 ${CMAKE_CURRENT_SOURCE_DIR}/tests/help/open_help_test.py)
 endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

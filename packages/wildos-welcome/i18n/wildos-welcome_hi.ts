@@ -714,14 +714,6 @@
             <translation>अपडेट चेकर इस कंप्यूटर पर इंस्टॉल नहीं है।</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>क्रैश रिपोर्ट भेजें</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>क्रैश रिपोर्टर इस कंप्यूटर पर इंस्टॉल नहीं है।</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>मौसम और मानचित्र के लिए स्थान</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>आपको साइन इन किया जा रहा है।</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>केवल तब जब कोई ऐप क्रैश हो, और उसमें कुछ भी निजी नहीं होता।</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>ऐप्स को इसका उपयोग करने से पहले फिर भी आपसे पूछना होगा।</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>इस कंप्यूटर पर स्थान सेवा इंस्टॉल नहीं है।</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>प्रारंभ में आपका टाइप किया कुछ भी इससे बाहर नहीं जाता।</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>कौन से ऐप्स इसका उपयोग कर सकते हैं, यह आप सेटिंग में चुनते हैं।</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>क्रैश रिपोर्ट कभी अपने आप नहीं भेजी जातीं</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>अगर कोई ऐप अचानक बंद हो जाए, तो उसकी रिपोर्ट करनी है या नहीं, यह आप तय करते हैं।</translation>
         </message>
     </context>
     <context>

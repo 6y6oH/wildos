@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search apps, files and settings</source>
-            <translation>Uygulamalarda, dosyalarda ve ayarlarda ara</translation>
+            <source>Search, or ask how to do something</source>
+            <translation>Arayın veya bir şeyin nasıl yapılacağını sorun</translation>
         </message>
     </context>
     <context>
@@ -2911,6 +2911,50 @@
         <message>
             <source>Capture</source>
             <translation>Yakala</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>Yardım</translation>
+        </message>
+        <message>
+            <source>Show me</source>
+            <translation>Göster</translation>
+        </message>
+        <message>
+            <source>Open %1</source>
+            <translation>%1 öğesini aç</translation>
+        </message>
+        <message>
+            <source>Full guide in Help</source>
+            <translation>Kılavuzun tamamı Yardım'da</translation>
+        </message>
+        <message>
+            <source>Or did you mean</source>
+            <translation>Bunu mu demek istediniz</translation>
+        </message>
+        <message>
+            <source>These might help</source>
+            <translation>Bunlar yardımcı olabilir</translation>
+        </message>
+        <message>
+            <source>Browse Help instead</source>
+            <translation>Bunun yerine Yardım'a göz atın</translation>
+        </message>
+        <message>
+            <source>Every guide, by subject.</source>
+            <translation>Tüm kılavuzlar, konulara göre.</translation>
+        </message>
+        <message>
+            <source>Open Help</source>
+            <translation>Yardım'ı aç</translation>
+        </message>
+        <message>
+            <source>Nothing matches that</source>
+            <translation>Bununla eşleşen bir şey yok</translation>
+        </message>
+        <message>
+            <source>Try saying it another way, or in fewer words.</source>
+            <translation>Farklı bir şekilde veya daha az sözcükle sormayı deneyin.</translation>
         </message>
     </context>
     <context>

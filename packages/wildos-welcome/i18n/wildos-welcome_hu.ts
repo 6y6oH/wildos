@@ -714,14 +714,6 @@
             <translation>A frissítésellenőrző nincs telepítve ezen a számítógépen.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Összeomlási jelentések küldése</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>A hibajelentő nincs telepítve ezen a számítógépen.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Helyadatok az időjáráshoz és a térképekhez</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Bejelentkezés folyamatban.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Csak ha egy alkalmazás összeomlik, személyes adatok nélkül.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Az alkalmazásoknak a használata előtt továbbra is engedélyt kell kérniük.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>A helyszolgáltatás nincs telepítve ezen a számítógépen.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Amit a Startba beír, az nem hagyja el a számítógépet.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>A Beállításokban Ön választja ki, mely alkalmazások használhatják.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Az összeomlási jelentések soha nem küldődnek el maguktól</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Ha egy alkalmazás váratlanul bezárul, Ön dönti el, hogy jelenti-e.</translation>
         </message>
     </context>
     <context>

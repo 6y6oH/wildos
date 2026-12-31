@@ -1,3 +1,13 @@
+wildos-ui (0.1.134) trixie; urgency=medium
+
+  * UI.Help opens a page of the guides in the Help app, or on help.wildos.io
+    where Help isn't installed. Scripts have /usr/libexec/wildos/open-help.
+  * F1 opens Help at the app's own page.
+  * ShowMe points at one control in a window, and Answers asks the search
+    service a question.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 11:00:00 +0000
+
 wildos-ui (0.1.133) trixie; urgency=medium
 
   * Words in a right-click menu glide with it as it opens instead of

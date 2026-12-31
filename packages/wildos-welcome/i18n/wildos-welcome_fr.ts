@@ -714,14 +714,6 @@
             <translation>Le vérificateur de mises à jour n'est pas installé sur cet ordinateur.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Envoyer les rapports de plantage</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>L'outil de rapport de plantage n'est pas installé sur cet ordinateur.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Localisation pour la météo et les cartes</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Connexion en cours.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Seulement quand une application plante, sans aucune donnée personnelle.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Les applications doivent tout de même vous demander avant de l'utiliser.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Le service de localisation n'est pas installé sur cet ordinateur.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Rien de ce que vous tapez dans Démarrer ne quitte ce PC.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Vous choisissez les applications qui peuvent l'utiliser, dans Paramètres.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Les rapports de plantage ne sont jamais envoyés tout seuls</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Si une application se ferme de façon inattendue, c'est vous qui décidez de le signaler ou non.</translation>
         </message>
     </context>
     <context>

@@ -50,22 +50,8 @@ StepPage {
 
             UI.ListRow {
                 question: true
-                title: qsTr("Send crash reports")
-                description: qsTr("Only when an app crashes, with nothing personal in it.")
-
-                UI.Toggle {
-                    checked: Privacy.crashReports
-                    locked: !Privacy.crashReportsAvailable
-                    lockedReason: qsTr("The crash reporter isn't installed on this computer.")
-                    Accessible.name: qsTr("Send crash reports")
-                    onToggled: Privacy.setCrashReports(checked)
-                }
-            }
-
-            UI.ListRow {
-                question: true
                 title: qsTr("Location for weather and maps")
-                description: qsTr("Apps must still ask you before using it.")
+                description: qsTr("You choose which apps can use it, in Settings.")
 
                 UI.Toggle {
                     checked: Privacy.location
@@ -97,6 +83,14 @@ StepPage {
                 iconColor: UI.Style.success
                 wrapTitle: true
                 title: qsTr("No account, no advertising ID, no tracking")
+            }
+
+            UI.ListRow {
+                iconName: "checkmark"
+                iconColor: UI.Style.success
+                wrapTitle: true
+                title: qsTr("Crash reports are never sent by themselves")
+                description: qsTr("If an app closes unexpectedly, you decide whether to report it.")
             }
         }
     }

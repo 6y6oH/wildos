@@ -1403,7 +1403,7 @@ UI.AppWindow {
                             CommandButton {
                                 text: qsTr("Help with Mail")
                                 iconName: "question"
-                                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/mail/")
+                                onClicked: UI.Help.open("using/mail")
                             }
                             CommandButton {
                                 text: qsTr("Keyboard shortcuts")

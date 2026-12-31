@@ -714,14 +714,6 @@
             <translation>Проверката за актуализации не е инсталирана на този компютър.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Изпращане на отчети за сривове</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Съобщаването за сривове не е инсталирано на този компютър.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Местоположение за времето и картите</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Влизане.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Само когато приложение се срине, без нищо лично в отчета.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Приложенията пак трябва да ви питат, преди да го използват.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Услугата за местоположение не е инсталирана на този компютър.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Нищо, което въведете в „Старт“, не го напуска.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Вие избирате в „Настройки“ кои приложения могат да го използват.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Отчетите за сривове никога не се изпращат сами</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Ако приложение се затвори неочаквано, вие решавате дали да съобщите за това.</translation>
         </message>
     </context>
     <context>

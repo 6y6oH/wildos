@@ -714,14 +714,6 @@
             <translation>Verificatorul de actualizări nu este instalat pe acest computer.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Trimitere rapoarte de blocare</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Raportorul de blocări nu este instalat pe acest computer.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Locație pentru vreme și hărți</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Se realizează conectarea.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Numai când o aplicație se blochează, fără nimic personal.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Aplicațiile trebuie în continuare să vă ceară permisiunea înainte de a o folosi.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Serviciul de localizare nu este instalat pe acest computer.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nimic din ce tastați în Start nu părăsește acest PC.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>Alegeți în Setări ce aplicații o pot folosi.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Rapoartele de blocare nu se trimit niciodată singure</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Dacă o aplicație se închide neașteptat, dumneavoastră decideți dacă raportați acest lucru.</translation>
         </message>
     </context>
     <context>

@@ -714,14 +714,6 @@
             <translation>更新チェッカーがこの PC にインストールされていません。</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>クラッシュ レポートを送信する</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>クラッシュ レポーターがこの PC にインストールされていません。</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>天気と地図のための位置情報</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>サインインしています。</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>アプリがクラッシュしたときだけ送信され、個人的な情報は含まれません。</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>その場合も、アプリは使用前に許可を求める必要があります。</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>このコンピューターには位置情報サービスがインストールされていません。</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>スタートに入力した内容が外に出ることはありません。</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>どのアプリが使用できるかは、設定で選べます。</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>クラッシュ レポートが自動的に送信されることはありません</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>アプリが予期せず終了した場合、報告するかどうかは自分で決められます。</translation>
         </message>
     </context>
     <context>

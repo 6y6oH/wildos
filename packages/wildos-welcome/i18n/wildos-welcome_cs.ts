@@ -714,14 +714,6 @@
             <translation>Kontrola aktualizací není v tomto počítači nainstalovaná.</translation>
         </message>
         <message>
-            <source>Send crash reports</source>
-            <translation>Odesílat zprávy o pádech</translation>
-        </message>
-        <message>
-            <source>The crash reporter isn't installed on this computer.</source>
-            <translation>Hlášení pádů není v tomto počítači nainstalované.</translation>
-        </message>
-        <message>
             <source>Location for weather and maps</source>
             <translation>Poloha pro počasí a mapy</translation>
         </message>
@@ -746,14 +738,6 @@
             <translation>Přihlašování.</translation>
         </message>
         <message>
-            <source>Only when an app crashes, with nothing personal in it.</source>
-            <translation>Jen když aplikace spadne, a bez osobních údajů.</translation>
-        </message>
-        <message>
-            <source>Apps must still ask you before using it.</source>
-            <translation>Aplikace se vás před jejím použitím stále musí zeptat.</translation>
-        </message>
-        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Služba určování polohy není v tomto počítači nainstalovaná.</translation>
         </message>
@@ -764,6 +748,18 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nic, co napíšete do nabídky Start, ho neopustí.</translation>
+        </message>
+        <message>
+            <source>You choose which apps can use it, in Settings.</source>
+            <translation>V Nastavení si vyberete, které aplikace ji mohou používat.</translation>
+        </message>
+        <message>
+            <source>Crash reports are never sent by themselves</source>
+            <translation>Zprávy o pádech se nikdy neodesílají samy</translation>
+        </message>
+        <message>
+            <source>If an app closes unexpectedly, you decide whether to report it.</source>
+            <translation>Když se aplikace nečekaně zavře, sami rozhodnete, jestli to nahlásíte.</translation>
         </message>
     </context>
     <context>
