@@ -4,11 +4,9 @@
 #include "clockformat.h"
 
 #include <QCoreApplication>
-#include <QFileInfo>
 #include <QHash>
 #include <QLocale>
 #include <QMimeDatabase>
-#include <QRegularExpression>
 
 namespace Format
 {
@@ -39,21 +37,6 @@ QString visibleName(const QString &fileName, bool isDir, bool showExtensions)
     // "invoice.pdf.exe" would pass for a PDF as "invoice.pdf", so a name
     // that still ends like a file of some kind is shown whole.
     return db.suffixForFileName(shown).isEmpty() ? shown : fileName;
-}
-
-QString linkName(const QString &path)
-{
-    static const QString suffix = QStringLiteral(".desktop");
-    const QFileInfo link(path);
-    if (!link.isSymLink() || !link.fileName().endsWith(suffix)) {
-        return {};
-    }
-    const QString own = link.fileName().chopped(suffix.size());
-    const QString app = QFileInfo(link.symLinkTarget()).fileName().chopped(suffix.size());
-    // "Add to desktop" numbers a second link to the same app.
-    static const QRegularExpression number(QStringLiteral("^ \\(\\d+\\)$"));
-    const bool given = !own.startsWith(app) || (own != app && !number.match(own.mid(app.size())).hasMatch());
-    return given ? own : QString();
 }
 
 QString typeName(const QMimeType &mime, bool isDir)

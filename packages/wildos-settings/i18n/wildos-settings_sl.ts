@@ -1267,40 +1267,8 @@
             <translation>Ob naslednjem zagonu bo zahtevano geslo diska</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN za zagon</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Ob zagonu tega računalnika vnesite kratko kodo PIN namesto gesla diska. Deluje samo v tem računalniku.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Spremeni PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Nastavi PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Če želite uporabljati kodo PIN, izberite »Nastavi PIN« v razdelku »PIN za zagon«.</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>Od 6 do 20 števk. Dovoljene so tudi črke. Ločena je od kode PIN, s katero se prijavljate.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Disk se ne bo več odpiral brez gesla.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Nov PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Vnesite ga znova</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Če želite namesto tega uporabljati kodo PIN, izberite »Nastavi« na vrhu te strani.</translation>
         </message>
     </context>
     <context>

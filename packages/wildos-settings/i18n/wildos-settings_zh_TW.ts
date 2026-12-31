@@ -1267,40 +1267,8 @@
             <translation>下次開機時會要求輸入磁碟密碼</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>開機 PIN</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>在這部電腦啟動時輸入簡短的 PIN 碼，代替磁碟密碼。它只能在這部電腦上使用。</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>變更 PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>設定 PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>若要改用 PIN 碼，請在「開機 PIN」下選擇「設定 PIN」。</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>6 到 20 位數字，也可以使用字母。它與您登入時使用的 PIN 碼不同。</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>磁碟將不再無需密碼就開啟。</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>新 PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>再輸入一次</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>如果想改用 PIN，請選擇本頁頂端的「設定」。</translation>
         </message>
     </context>
     <context>

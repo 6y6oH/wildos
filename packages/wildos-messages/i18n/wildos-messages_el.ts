@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 μη αναγνωσμένα</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Χωρίς σύνδεση</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

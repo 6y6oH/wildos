@@ -1267,40 +1267,8 @@
             <translation>Seuraava käynnistys kysyy levysi salasanaa</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>Käynnistyksen PIN-koodi</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Kirjoita tämän tietokoneen käynnistyessä lyhyt PIN-koodi levyn salasanan sijaan. Se toimii vain tässä tietokoneessa.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Vaihda PIN-koodi</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Aseta PIN-koodi</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Jos haluat käyttää PIN-koodia, valitse Aseta PIN-koodi kohdassa Käynnistyksen PIN-koodi.</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>6 - 20 numeroa. Myös kirjaimet käyvät. Tämä on eri kuin PIN-koodi, jolla kirjaudut sisään.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Levy ei enää avaudu ilman salasanaa.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Uusi PIN-koodi</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Kirjoita se uudelleen</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Jos haluat käyttää sen sijaan PIN-koodia, valitse ”Määritä” tämän sivun yläosasta.</translation>
         </message>
     </context>
     <context>

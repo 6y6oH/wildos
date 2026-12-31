@@ -278,7 +278,8 @@ QtObject {
     property Binding stays: Binding {
         target: Shell
         property: "stay"
-        value: WhatsApp.keep
+        // It would not hear how an install ended if it left before that.
+        value: WhatsApp.keep || Phone.installing.length > 0
     }
     // The one conversation with something new, if it is only one.
     function onlyUnread(): string {

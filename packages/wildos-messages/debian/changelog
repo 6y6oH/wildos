@@ -1,3 +1,12 @@
+wildos-messages (0.1.11) trixie; urgency=medium
+
+  * Signal, Telegram and WhatsApp always have their tab. One that is not
+    connected sets it up.
+  * The panel stays open while a messenger is being installed. It closed when
+    the password was asked for.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 16:00:00 +0000
+
 wildos-messages (0.1.10) trixie; urgency=medium
 
   * WhatsApp has a tab of its own, showing WhatsApp's own web page.

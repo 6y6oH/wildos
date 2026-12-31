@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>படிக்காதவை: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>இணைக்கப்படவில்லை</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

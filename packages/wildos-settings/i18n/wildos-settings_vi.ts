@@ -1267,40 +1267,8 @@
             <translation>Lần khởi động tới sẽ hỏi mật khẩu ổ đĩa của bạn</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>Mã PIN khởi động</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Nhập một mã PIN ngắn khi PC này khởi động, thay cho mật khẩu ổ đĩa. Mã chỉ dùng được trên PC này.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Đổi mã PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Đặt mã PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Để dùng mã PIN, hãy chọn “Đặt mã PIN” trong “Mã PIN khởi động”.</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>6 đến 20 chữ số. Cũng có thể dùng chữ cái. Mã này tách biệt với mã PIN bạn dùng để đăng nhập.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Ổ đĩa sẽ không còn mở khi không có mật khẩu.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Mã PIN mới</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Nhập lại</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Để dùng mã PIN thay thế, hãy chọn "Thiết lập" ở đầu trang này.</translation>
         </message>
     </context>
     <context>

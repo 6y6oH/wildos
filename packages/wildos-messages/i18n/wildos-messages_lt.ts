@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Neskaitytų: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Neprijungta</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 olästa</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Inte ansluten</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

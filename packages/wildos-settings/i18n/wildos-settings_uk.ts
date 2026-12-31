@@ -1267,40 +1267,8 @@
             <translation>Під час наступного запуску буде запитано пароль диска</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN-код запуску</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Вводьте короткий PIN-код під час запуску цього комп’ютера замість пароля диска. Він працює лише на цьому комп’ютері.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Змінити PIN-код</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Установити PIN-код</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Щоб користуватися PIN-кодом, виберіть «Установити PIN-код» у розділі «PIN-код запуску».</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>Від 6 до 20 цифр. Літери теж дозволені. Він не пов’язаний із PIN-кодом для входу.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Диск більше не відкриватиметься без пароля.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Новий PIN-код</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Введіть його ще раз</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Щоб натомість використовувати PIN-код, виберіть «Налаштувати» угорі цієї сторінки.</translation>
         </message>
     </context>
     <context>

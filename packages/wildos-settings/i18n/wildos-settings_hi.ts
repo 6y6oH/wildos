@@ -1267,40 +1267,8 @@
             <translation>अगले स्टार्टअप पर आपका डिस्क पासवर्ड माँगा जाएगा</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>स्टार्टअप PIN</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>इस पीसी के चालू होने पर डिस्क पासवर्ड की जगह एक छोटा पिन टाइप करें। यह केवल इसी पीसी पर काम करता है।</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>PIN बदलें</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>PIN सेट करें</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>इसके बजाय पिन इस्तेमाल करने के लिए “स्टार्टअप PIN” के नीचे “PIN सेट करें” चुनें।</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>6 से 20 अंक। अक्षर भी चलेंगे। यह उस पिन से अलग है जिससे आप साइन इन करते हैं।</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>डिस्क अब बिना पासवर्ड के नहीं खुलेगी।</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>नया PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>इसे फिर से टाइप करें</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>इसके बजाय PIN इस्तेमाल करने के लिए, इस पेज में सबसे ऊपर “सेट अप करें” चुनें।</translation>
         </message>
     </context>
     <context>

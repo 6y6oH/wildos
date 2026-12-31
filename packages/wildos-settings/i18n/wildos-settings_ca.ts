@@ -1267,40 +1267,8 @@
             <translation>El pròxim inici demanarà la contrasenya del disc</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN d'inici</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Escriviu un PIN curt quan s'engegui aquest PC, en lloc de la contrasenya del disc. Només funciona en aquest PC.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Canvia el PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Defineix el PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Per fer servir un PIN, trieu «Defineix el PIN» a «PIN d'inici».</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>De 6 a 20 xifres. També s’hi admeten lletres. És diferent del PIN amb què inicieu la sessió.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>El disc deixa d'obrir-se sense contrasenya.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>PIN nou</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Torna-la a escriure</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Per fer servir un PIN, trieu «Configura» a la part superior d'aquesta pàgina.</translation>
         </message>
     </context>
     <context>

@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 lugemata</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ühendamata</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

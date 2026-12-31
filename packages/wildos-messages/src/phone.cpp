@@ -240,14 +240,15 @@ void Phone::loadServices()
         const bool web = WhatsApp::instance()->connected();
         m_services.append(QVariantMap{{u"id"_s, WebChats}, {u"title"_s, u"WhatsApp"_s}, {u"installed"_s, WhatsApp::installed()},
                                       {u"connected"_s, web}, {u"state"_s, web ? u"ready"_s : u"begin"_s}, {u"online"_s, true}, {u"web"_s, true}});
-        if (m_filter == WebChats && !web) {
-            setFilter(u"all"_s);
-        }
         if (m_open.contains(u':') && m_conversation.isEmpty()) {
             loadThread();
         }
         Q_EMIT servicesChanged();
-        if (!mixed()) {
+        // The tab of one that is not connected has no chats to show.
+        if (std::any_of(m_services.cbegin(), m_services.cend(), [this](const QVariant &value) {
+                const QVariantMap service = value.toMap();
+                return service.value(u"id"_s) == m_filter && !service.value(u"connected"_s).toBool();
+            })) {
             setFilter(u"all"_s);
         }
     });

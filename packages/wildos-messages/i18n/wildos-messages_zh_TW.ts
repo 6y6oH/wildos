@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 則未讀</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>未連線</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

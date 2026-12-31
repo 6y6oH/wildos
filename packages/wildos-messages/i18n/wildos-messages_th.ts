@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>ยังไม่ได้อ่าน %1 ข้อความ</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>ไม่ได้เชื่อมต่อ</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

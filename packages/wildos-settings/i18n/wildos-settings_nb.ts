@@ -1267,40 +1267,8 @@
             <translation>Neste oppstart ber om diskpassordet ditt</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN-kode for oppstart</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Skriv en kort PIN-kode når denne PC-en starter, i stedet for diskpassordet. Den virker bare på denne PC-en.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Endre PIN-kode</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Angi PIN-kode</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Hvis du heller vil bruke en PIN-kode, velger du Angi PIN-kode under PIN-kode for oppstart.</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>6 til 20 sifre. Bokstaver er også tillatt. Den er adskilt fra PIN-koden du logger på med.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>Disken åpnes ikke lenger uten passord.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Ny PIN-kode</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Skriv det inn på nytt</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Hvis du heller vil bruke en PIN-kode, velger du «Sett opp» øverst på denne siden.</translation>
         </message>
     </context>
     <context>

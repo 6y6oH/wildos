@@ -109,8 +109,7 @@ private:
     Tab *tabAt(int index) const;
     TerminalView *currentView() const;
     TerminalView *createView(const QString &profileId, const QString &directory, const QStringList &command);
-    // Every new tab goes on the right-hand end, whatever opened it.
-    void addTab(Tab *tab);
+    void addTab(Tab *tab, int at);
     void removeTab(Tab *tab);
     void watchView(Tab *tab, TerminalView *view);
     void closeView(Tab *tab, TerminalView *view);

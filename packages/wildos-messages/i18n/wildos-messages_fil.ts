@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 hindi pa nababasa</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Hindi nakakonekta</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

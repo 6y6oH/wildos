@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Neprebrano: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Ni povezave</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

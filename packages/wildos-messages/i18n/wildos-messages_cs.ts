@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>Nepřečtené: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Nepřipojeno</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

@@ -1267,40 +1267,8 @@
             <translation>O próximo arranque vai pedir a palavra-passe do seu disco</translation>
         </message>
         <message>
-            <source>Start-up PIN</source>
-            <translation>PIN de arranque</translation>
-        </message>
-        <message>
-            <source>Type a short PIN when this PC starts, instead of your disk password. It only works on this PC.</source>
-            <translation>Escreva um PIN curto quando este PC arrancar, em vez da palavra-passe do disco. Só funciona neste PC.</translation>
-        </message>
-        <message>
-            <source>Change PIN</source>
-            <translation>Alterar PIN</translation>
-        </message>
-        <message>
-            <source>Set PIN</source>
-            <translation>Definir PIN</translation>
-        </message>
-        <message>
-            <source>To use a PIN instead, choose Set PIN under Start-up PIN.</source>
-            <translation>Para usar um PIN, escolha "Definir PIN" em "PIN de arranque".</translation>
-        </message>
-        <message>
-            <source>6 to 20 digits. Letters are allowed too. This is separate from the PIN you sign in with.</source>
-            <translation>De 6 a 20 algarismos. Também são permitidas letras. É diferente do PIN com que inicia sessão.</translation>
-        </message>
-        <message>
-            <source>The disk stops opening without a password.</source>
-            <translation>O disco deixa de abrir sem palavra-passe.</translation>
-        </message>
-        <message>
-            <source>New PIN</source>
-            <translation>Novo PIN</translation>
-        </message>
-        <message>
-            <source>Type it again</source>
-            <translation>Escreva-a novamente</translation>
+            <source>To use a PIN instead, choose Set up at the top of this page.</source>
+            <translation>Para usar antes um PIN, escolha "Configurar" na parte superior desta página.</translation>
         </message>
     </context>
     <context>

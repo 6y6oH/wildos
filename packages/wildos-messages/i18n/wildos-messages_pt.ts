@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>%1 por ler</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>Sem ligação</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>

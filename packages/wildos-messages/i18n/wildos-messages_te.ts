@@ -480,6 +480,10 @@
             <source>%1 unread</source>
             <translation>చదవనివి: %1</translation>
         </message>
+        <message>
+            <source>Not connected</source>
+            <translation>కనెక్ట్ కాలేదు</translation>
+        </message>
     </context>
     <context>
         <name>ConversationRow</name>
