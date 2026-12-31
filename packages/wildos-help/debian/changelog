@@ -1,3 +1,9 @@
+wildos-help (0.1.17) trixie; urgency=medium
+
+  * The newest guides.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 23:28:11 +0000
+
 wildos-help (0.1.16) trixie; urgency=medium
 
   * Linked devices: using Ganger from another PC or your phone, and
