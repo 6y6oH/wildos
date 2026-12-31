@@ -636,17 +636,6 @@ QString System::taskbarLauncher(const QString &target, bool keep) const
     // applications: ids are resolved through KService by Plasma itself; only
     // files outside the applications folders need to be made independent.
     if (!target.startsWith(QLatin1String("file:")) && !target.startsWith(QLatin1Char('/'))) {
-        // An app one of Wild OS's own has taken over from (wildos-app-names).
-        const QString scheme = QStringLiteral("applications:");
-        if (target.startsWith(scheme)) {
-            const QString file = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, target.mid(scheme.size()));
-            if (!file.isEmpty()) {
-                const QString by = KDesktopFile(file).desktopGroup().readEntry("X-WildOS-ReplacedBy");
-                if (!by.isEmpty()) {
-                    return scheme + by;
-                }
-            }
-        }
         return target;
     }
     const QString path = localPath(target);

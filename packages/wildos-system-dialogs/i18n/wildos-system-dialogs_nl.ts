@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Deze browser downloaden bij de maker en installeren?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Schijven laten lezen wat er op je schijven staat?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>De wijzigingen doorvoeren waarmee je in Schijven akkoord ging?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

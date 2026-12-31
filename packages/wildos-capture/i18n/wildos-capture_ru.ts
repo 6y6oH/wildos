@@ -564,6 +564,10 @@
             <translation>Сохранить как изображения</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Открыть в PDF для подписания</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Сохранение…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Не сохранять</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Открыть в Читалке и подписать</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Не удалось сохранить PDF в «%1»</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Сохранено в «%1» и открыто в PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Сохранено в «%1»</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Не удалось сохранить изображения в «%1»</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Сохранено в %1 и открыто в Читалке</translation>
         </message>
     </context>
     <context>

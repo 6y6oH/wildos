@@ -24140,6 +24140,10 @@
             <translation>Obróć, aby obrócić</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>Strony w pliku PDF</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>Stuknij, aby kliknąć prawym przyciskiem</translation>
         </message>
@@ -24222,10 +24226,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Stuknięcie czterema palcami</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>Strony w Czytniku</translation>
         </message>
     </context>
     <context>

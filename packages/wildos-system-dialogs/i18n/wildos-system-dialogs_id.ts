@@ -1145,14 +1145,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Unduh dan pasang browser ini dari pembuatnya?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Izinkan Disk membaca isi drive Anda?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Lakukan perubahan yang Anda setujui di Disk?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

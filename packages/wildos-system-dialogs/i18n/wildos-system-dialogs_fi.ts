@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Ladataanko tämä selain valmistajalta ja asennetaanko se?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Saako Levyt lukea, mitä asemillasi on?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Tehdäänkö Levyt-sovelluksessa hyväksymäsi muutokset?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

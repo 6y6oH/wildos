@@ -564,6 +564,10 @@
             <translation>Simpan sebagai gambar</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Buka di PDF untuk ditandatangani</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Menyimpan…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Jangan simpan</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Buka di Pembaca untuk menandatangani</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Tidak dapat menyimpan PDF ke %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Disimpan ke %1 dan dibuka di PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Disimpan ke %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Tidak dapat menyimpan gambar ke %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Disimpan ke %1 dan dibuka di Pembaca</translation>
         </message>
     </context>
     <context>

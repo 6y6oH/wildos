@@ -498,6 +498,10 @@
             <translation>Remote access</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Mga tala</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Mga Mensahe</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Reader</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Mga Larawan</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Mga disk</translation>
         </message>
     </context>
     <context>

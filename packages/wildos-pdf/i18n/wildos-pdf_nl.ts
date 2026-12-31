@@ -2,295 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="nl">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Inhoud</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Bladwijzers</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Bladwijzer</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Bladwijzer verwijderen</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Tekstgrootte</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Kleinere tekst</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Grotere tekst</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Lettertype</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Boek</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Strak</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Helder</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Regelafstand</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Krap</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Normaal</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Ruim</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Pagina's</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Eén</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Twee</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Papier</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Wit</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Warm</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Donker</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Grotere tekst</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Kleinere tekst</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Kopiëren</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Vanaf hier is er niets meer om voor te lezen.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Voorlezen kon de spraak op deze pc niet starten.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Terug naar Lezer</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Inhoud verbergen</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Inhoud</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Zoeken</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Stoppen met voorlezen</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Voorlezen</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Tekst en pagina</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Bladwijzer verwijderen</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Bladwijzer op deze pagina</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Meer</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Dit voorlezen</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Vanaf hier voorlezen</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Volgende pagina</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Vorige pagina</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Plaats in het boek</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Einde</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>Nog 1 minuut in dit hoofdstuk</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>Nog %n minuut in dit hoofdstuk</numerusform>
-                <numerusform>Nog %n minuten in dit hoofdstuk</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Terug naar waar je was</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Zoeken in dit boek</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Het bestand is niet gevonden.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Deze strip heeft een wachtwoord. Pak hem eerst uit met Archive.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Deze strip is beschadigd of bevat geen pagina's.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Eén pagina</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Twee pagina's</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Van links naar rechts</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Van rechts naar links</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Alle pagina's</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Volledig scherm verlaten</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Volledig scherm</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Passend op pagina</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Terug naar Lezer</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Meer</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Pagina %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Deze pagina is beschadigd.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Volgende pagina</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Vorige pagina</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Pagina's %1 en %2 van %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Pagina %1 van %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Plaats in de strip</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -322,140 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Je bestanden</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lezer</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Zoeken</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Titel, schrijver of bestandsnaam</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Een bestand openen</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Verder lezen in %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Verder lezen</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Pagina %1 van %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Alles</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Boeken</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Strips</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documenten</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Niets hier komt daarmee overeen.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Nog geen boeken. Open er een, of zet hem in Documenten of Downloads.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Nog geen strips. Open er een, of zet hem in Documenten of Downloads.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Nog geen documenten. Wat je opent, wordt hier bewaard.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Dat bestand kon niet worden geopend</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Open een PDF, boek of strip</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Of sleep er een hierheen.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Boek, uit</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Boek, %1% gelezen</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Boek</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Strip, uit</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Strip, pagina %1 van %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Strip</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Strip, 1 pagina</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Strip, %n pagina</numerusform>
-                <numerusform>Strip, %n pagina's</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 pagina</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n pagina</numerusform>
-                <numerusform>%1, %n pagina's</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Deze pdf heeft geen formulier om in te vullen. Gebruik Tekst om erop te typen.</translation>
@@ -621,12 +203,32 @@
             <translation>Deze pdf heeft een wachtwoord</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>Die pdf kon niet worden geopend</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Open een pdf om te lezen, in te vullen of te ondertekenen</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Typ het om de pagina's te zien.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Of sleep er een naartoe.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Typ het wachtwoord</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Een pdf openen</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recent</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -720,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Voorlezen kon de spraak op deze pc niet starten.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lezer</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Terug naar Lezer</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Openen in een nieuw venster</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Uit de lijst verwijderen</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Openen</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Een bestand openen</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Het bestand is niet gevonden.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>Een DVI-bestand heeft de eigen lettertypen van TeX nodig om te worden getoond. Installeer TeX Live en open het opnieuw.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Dit bestand is beschadigd of van een soort die Lezer niet kent.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -794,6 +357,10 @@
             <translation>Het bestand is niet gevonden.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF kan niet naar die map schrijven. Probeer het ergens anders op te slaan, zoals Documenten.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>De pdf kon niet worden geschreven.</translation>
         </message>
@@ -820,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>De printer kon niet worden bereikt.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Dit bestand is beschadigd of van een soort die Lezer niet kent.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Lezer kan niet naar die map schrijven. Probeer het ergens anders op te slaan, zoals in Documenten.</translation>
         </message>
     </context>
     <context>
@@ -1026,30 +585,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Alles wat Lezer opent</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>PDF-bestanden</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Boeken</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Strips</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Alle bestanden (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Dit bestand is beschadigd of van een soort die Lezer niet kent.</translation>
+            <source>Remove from the list</source>
+            <translation>Uit de lijst verwijderen</translation>
         </message>
     </context>
     <context>

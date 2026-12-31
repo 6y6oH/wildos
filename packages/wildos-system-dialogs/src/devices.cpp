@@ -161,7 +161,7 @@ void openInFiles(const QString &location)
 
 QString importer()
 {
-    return QStandardPaths::findExecutable(QStringLiteral("wildos-pictures"));
+    return QStandardPaths::findExecutable(QStringLiteral("gwenview_importer"));
 }
 
 struct Interface {
@@ -652,7 +652,7 @@ void Devices::act(const Media &media, const QString &choice, bool asked)
         const auto open = [media, choice] {
             const QString photos = importer();
             if (choice == QLatin1String("import") && !photos.isEmpty()) {
-                QProcess::startDetached(photos, {QStringLiteral("--import"), media.url});
+                QProcess::startDetached(photos, {media.url});
             } else {
                 openInFiles(media.url);
             }
@@ -691,7 +691,7 @@ void Devices::act(const Media &media, const QString &choice, bool asked)
         const bool photos = QFileInfo(dcim).isDir();
         const QString photoImporter = importer();
         if (choice == QLatin1String("import") && photos && !photoImporter.isEmpty()) {
-            QProcess::startDetached(photoImporter, {QStringLiteral("--import"), dcim});
+            QProcess::startDetached(photoImporter, {dcim});
         } else {
             openInFiles(choice == QLatin1String("import") && photos ? dcim : path);
         }

@@ -564,6 +564,10 @@
             <translation>Įrašyti kaip paveikslėlius</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Atidaryti PDF pasirašymui</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Įrašoma…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Neįrašyti</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Atidaryti Skaitytuvėje ir pasirašyti</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Nepavyko įrašyti PDF į %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Įrašyta į %1 ir atidaryta programoje PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Įrašyta į %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Nepavyko įrašyti paveikslėlių į %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Įrašyta į %1 ir atidaryta Skaitytuvėje</translation>
         </message>
     </context>
     <context>

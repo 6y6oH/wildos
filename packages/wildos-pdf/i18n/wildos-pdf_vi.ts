@@ -2,294 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="vi">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Mục lục</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Dấu trang</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Đánh dấu trang</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Xóa dấu trang</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Cỡ chữ</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Chữ nhỏ hơn</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Chữ lớn hơn</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Kiểu chữ</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Sách</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Đơn giản</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Rõ nét</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Giãn dòng</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Hẹp</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Thường</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Rộng</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Trang</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Một</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Hai</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Giấy</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Trắng</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Màu ấm</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Tối</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Chữ lớn hơn</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Chữ nhỏ hơn</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Sao chép</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Không còn gì để đọc to từ đây.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Đọc to không thể bắt đầu giọng nói trên PC này.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Quay lại Trình đọc</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Ẩn mục lục</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Mục lục</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Tìm</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Dừng đọc</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Đọc to</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Chữ và trang</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Xóa dấu trang</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Đánh dấu trang này</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Thêm</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Đọc to đoạn này</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Đọc to từ đây</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Trang tiếp theo</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Trang trước</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Vị trí trong sách</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Hết</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>Còn 1 phút trong chương này</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>Còn %n phút trong chương này</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Quay lại chỗ đang xem</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Tìm trong sách này</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Không tìm thấy tệp.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Truyện tranh này có mật khẩu. Hãy giải nén bằng Trình nén tệp trước.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Truyện tranh này bị hỏng hoặc không có trang nào.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Một trang</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Hai trang</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Trái sang phải</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Phải sang trái</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Tất cả các trang</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Thoát toàn màn hình</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Toàn màn hình</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Vừa trang</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Quay lại Trình đọc</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Thêm</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Trang %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Trang này bị hỏng.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Trang tiếp theo</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Trang trước</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Trang %1 và %2 trong %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Trang %1 trong %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Vị trí trong truyện</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -321,138 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Tệp của bạn</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Trình đọc</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Tìm kiếm</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Tên sách, tác giả hoặc tên tệp</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Mở tệp</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Đọc tiếp %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Đọc tiếp</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Trang %1 trong %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Tất cả</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Sách</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Truyện tranh</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Tài liệu</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Không có gì ở đây khớp.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Chưa có sách. Hãy mở một cuốn, hoặc đặt vào Tài liệu hay Tải xuống.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Chưa có truyện tranh. Hãy mở một cuốn, hoặc đặt vào Tài liệu hay Tải xuống.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Chưa có tài liệu. Những tài liệu bạn mở được lưu ở đây.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Không mở được tệp đó</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Mở PDF, sách hoặc truyện tranh</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Hoặc thả tệp vào đây.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Sách, đã đọc xong</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Sách, đã đọc %1%</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Sách</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Truyện tranh, đã đọc xong</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Truyện tranh, trang %1 trong %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Truyện tranh</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Truyện tranh, 1 trang</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Truyện tranh, %n trang</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 trang</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n trang</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>PDF này không có biểu mẫu để điền. Hãy dùng Văn bản để nhập trực tiếp lên PDF.</translation>
@@ -618,12 +203,32 @@
             <translation>PDF này có mật khẩu</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>Không thể mở PDF đó</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Mở PDF để đọc, điền hoặc ký</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Hãy nhập để xem các trang.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Hoặc thả một tệp vào đây.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Nhập mật khẩu</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Mở PDF</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Gần đây</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -717,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Đọc to không thể bắt đầu giọng nói trên PC này.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Trình đọc</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Quay lại Trình đọc</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Mở trong cửa sổ mới</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Xóa khỏi danh sách</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Đang mở</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Mở tệp</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Không tìm thấy tệp.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>Tệp DVI cần phông chữ riêng của TeX để hiển thị. Hãy cài TeX Live rồi mở lại.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tệp này bị hỏng hoặc thuộc loại Trình đọc không nhận ra.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -791,6 +357,10 @@
             <translation>Không tìm thấy tệp.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF không thể ghi vào thư mục đó. Hãy thử lưu ở nơi khác, chẳng hạn Tài liệu.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>Không thể ghi PDF.</translation>
         </message>
@@ -817,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Không thể kết nối với máy in.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tệp này bị hỏng hoặc thuộc loại Trình đọc không nhận ra.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Trình đọc không ghi được vào thư mục đó. Hãy thử lưu vào nơi khác, chẳng hạn Tài liệu.</translation>
         </message>
     </context>
     <context>
@@ -1021,30 +583,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Mọi loại tệp Trình đọc mở được</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>Tệp PDF</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Sách</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Truyện tranh</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Tất cả tệp (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tệp này bị hỏng hoặc thuộc loại Trình đọc không nhận ra.</translation>
+            <source>Remove from the list</source>
+            <translation>Xóa khỏi danh sách</translation>
         </message>
     </context>
     <context>

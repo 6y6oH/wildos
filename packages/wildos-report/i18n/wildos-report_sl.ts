@@ -498,6 +498,10 @@
             <translation>Oddaljeni dostop</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Opombe</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Sporočila</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Bralnik</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Slike</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Diski</translation>
         </message>
     </context>
     <context>

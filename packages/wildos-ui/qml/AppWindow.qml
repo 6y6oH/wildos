@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Templates as T
 import QtQuick.Window
 
 // A Wild OS app window that draws its own title bar: frameless, the glass
@@ -23,10 +22,6 @@ import QtQuick.Window
 // F1 opens Help at the app's own page, or at `helpPage` when a window names
 // one. A window that passes its keys on, such as another PC's screen, sets
 // `helpKey: false`.
-//
-// `rightToLeft` says whether the language on screen reads from the right. An
-// app that turns its content around for it (LayoutMirroring below the title
-// bar) sets `mirrorPopups` too, so its dialogs and menus follow.
 Window {
     id: window
 
@@ -36,8 +31,6 @@ Window {
     property string stateKey
     property string helpPage: Help.page
     property bool helpKey: true
-    property bool mirrorPopups: false
-    readonly property bool rightToLeft: Qt.locale(Qt.locale().uiLanguages[0] ?? "").textDirection === Qt.RightToLeft
     readonly property bool maximised: visibility === Window.Maximized || visibility === Window.FullScreen
     readonly property bool glass: frame.blurAvailable && transparency
     readonly property alias frame: frame
@@ -49,16 +42,6 @@ Window {
     minimumHeight: 420
 
     onActiveChanged: if (active) frame.recheck()
-    onMirrorPopupsChanged: turnPopups()
-    Component.onCompleted: turnPopups()
-
-    function turnPopups() {
-        const over = window.T.Overlay.overlay;
-        if (over) {
-            over.LayoutMirroring.enabled = mirrorPopups;
-            over.LayoutMirroring.childrenInherit = mirrorPopups;
-        }
-    }
 
     Shortcut {
         sequence: "F1"

@@ -2,294 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ms">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Kandungan</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Penanda buku</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Tanda</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Buang penanda buku</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Saiz teks</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Teks lebih kecil</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Teks lebih besar</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Huruf</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Buku</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Biasa</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Jelas</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Jarak baris</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Rapat</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Normal</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Lebar</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Halaman</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Satu</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Dua</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Kertas</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Putih</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Sepia</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Gelap</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Teks lebih besar</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Teks lebih kecil</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Salin</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Tiada apa-apa lagi untuk dibaca dengan kuat dari sini.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Baca dengan kuat tidak dapat memulakan pertuturan pada PC ini.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Kembali ke Pembaca</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Sembunyikan kandungan</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Kandungan</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Cari</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Berhenti membaca</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Baca dengan kuat</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Teks dan halaman</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Buang penanda buku</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Tanda halaman ini</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Lagi</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Baca ini dengan kuat</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Baca dengan kuat dari sini</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Halaman seterusnya</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Halaman sebelumnya</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Kedudukan dalam buku</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Tamat</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>1 minit lagi dalam bab ini</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>%n minit lagi dalam bab ini</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Kembali ke tempat tadi</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Cari dalam buku ini</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Fail tidak ditemui.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Komik ini mempunyai kata laluan. Nyahpek dahulu dengan Arkib.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Komik ini rosak, atau tidak mempunyai halaman.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Satu halaman</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Dua halaman</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Kiri ke kanan</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Kanan ke kiri</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Semua halaman</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Keluar daripada skrin penuh</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Skrin penuh</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Muatkan halaman</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Kembali ke Pembaca</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Lagi</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Halaman %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Halaman ini rosak.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Halaman seterusnya</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Halaman sebelumnya</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Halaman %1 dan %2 daripada %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Halaman %1 daripada %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Kedudukan dalam komik</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -321,138 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Fail anda</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Pembaca</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Cari</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Tajuk, penulis atau nama fail</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Buka fail</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Sambung membaca %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Sambung membaca</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Halaman %1 daripada %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Semua</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Buku</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Komik</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumen</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Tiada yang sepadan di sini.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Belum ada buku. Buka satu, atau letakkannya dalam Dokumen atau Muat Turun.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Belum ada komik. Buka satu, atau letakkannya dalam Dokumen atau Muat Turun.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Belum ada dokumen. Yang anda buka disimpan di sini.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Fail itu tidak dapat dibuka</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Buka PDF, buku atau komik</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Atau lepaskan satu di sini.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Buku, selesai</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Buku, %1% dibaca</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Buku</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Komik, selesai</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Komik, halaman %1 daripada %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Komik</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Komik, 1 halaman</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Komik, %n halaman</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 halaman</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n halaman</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>PDF ini tiada borang untuk diisi. Gunakan Teks untuk menaip padanya.</translation>
@@ -618,12 +203,32 @@
             <translation>PDF ini mempunyai kata laluan</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>PDF itu tidak dapat dibuka</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Buka PDF untuk membaca, mengisi atau menandatanganinya</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Taip untuk melihat halaman.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Atau jatuhkan satu di sini.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Taip kata laluan</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Buka PDF</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Terkini</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -717,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Baca dengan kuat tidak dapat memulakan pertuturan pada PC ini.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Pembaca</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Kembali ke Pembaca</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Buka dalam tetingkap baharu</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Alih keluar daripada senarai</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Sedang membuka</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Buka fail</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Fail tidak ditemui.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>Fail DVI memerlukan huruf TeX sendiri untuk dipaparkan. Pasang TeX Live, kemudian buka semula.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Fail ini rosak, atau bukan jenis yang dikenali Pembaca.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -791,6 +357,10 @@
             <translation>Fail tidak ditemui.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF tidak boleh menulis ke folder itu. Cuba simpan di tempat lain, seperti Dokumen.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF tidak dapat ditulis.</translation>
         </message>
@@ -817,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Pencetak tidak dapat dicapai.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Fail ini rosak, atau bukan jenis yang dikenali Pembaca.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Pembaca tidak boleh menulis ke folder itu. Cuba simpan di tempat lain, seperti Dokumen.</translation>
         </message>
     </context>
     <context>
@@ -1021,30 +583,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Semua yang dibuka oleh Pembaca</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>Fail PDF</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Buku</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Komik</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Semua fail (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Fail ini rosak, atau bukan jenis yang dikenali Pembaca.</translation>
+            <source>Remove from the list</source>
+            <translation>Alih keluar daripada senarai</translation>
         </message>
     </context>
     <context>

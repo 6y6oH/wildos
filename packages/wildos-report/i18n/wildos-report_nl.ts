@@ -498,6 +498,10 @@
             <translation>Externe toegang</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Notities</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Berichten</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lezer</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Afbeeldingen</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Schijven</translation>
         </message>
     </context>
     <context>

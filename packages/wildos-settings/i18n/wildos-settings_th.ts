@@ -24110,6 +24110,10 @@
             <translation>หมุนนิ้วเพื่อหมุน</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>หน้าใน PDF</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>แตะเพื่อคลิกขวา</translation>
         </message>
@@ -24192,10 +24196,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>แตะสี่นิ้ว</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>หน้าในตัวอ่าน</translation>
         </message>
     </context>
     <context>

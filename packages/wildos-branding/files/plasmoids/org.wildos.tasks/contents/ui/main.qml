@@ -1016,9 +1016,6 @@ PlasmoidItem {
                 if (!url) {
                     return;
                 }
-            } else if (url.startsWith("applications:")) {
-                // One of Wild OS's own may have taken over from this app.
-                url = UI.System.taskbarLauncher(url);
             }
             if (!mended.includes(url)) {
                 mended.push(url);

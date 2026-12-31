@@ -24125,6 +24125,10 @@
             <translation>Vrid för att rotera</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>Sidor i PDF</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>Tryck för att högerklicka</translation>
         </message>
@@ -24207,10 +24211,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Tryck med fyra fingrar</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>Sidor i Läsare</translation>
         </message>
     </context>
     <context>

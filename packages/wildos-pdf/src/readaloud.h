@@ -10,7 +10,6 @@
 #include <libspeechd.h>
 
 #include "langdetect.h"
-#include "readingsource.h"
 
 // Read aloud, as in Edge and Word: the PDF's text spoken a piece at a time
 // (PdfDocument::readingPieces) through Speech Dispatcher, so it uses the
@@ -34,9 +33,6 @@ class ReadAloud : public QObject
     Q_PROPERTY(int page READ page NOTIFY pieceChanged)
     Q_PROPERTY(QVariantList rects READ rects NOTIFY pieceChanged)
     Q_PROPERTY(QRectF area READ area NOTIFY pieceChanged)
-    // In a book, page is the section and these are its characters.
-    Q_PROPERTY(int from READ from NOTIFY pieceChanged)
-    Q_PROPERTY(int to READ to NOTIFY pieceChanged)
     // How loud the reading is, 0 to 100, for this app's speech alone, as
     // Edge's Read aloud has its own. Kept for next time.
     Q_PROPERTY(int volume READ volume WRITE setVolume NOTIFY volumeChanged)
@@ -50,8 +46,6 @@ public:
     int page() const;
     QVariantList rects() const;
     QRectF area() const;
-    int from() const;
-    int to() const;
     int volume() const;
     void setVolume(int volume);
 
@@ -59,8 +53,6 @@ public:
     Q_INVOKABLE void readFrom(int page, const QPointF &point);
     // Just these words of a page (a selection), then stops.
     Q_INVOKABLE void readWords(int page, int first, int last);
-    // The open book from a place on, or just up to `to`.
-    Q_INVOKABLE void readBook(int section, int from, int to = -1);
     // Play goes on from the piece shown; with none (after Stop) it starts
     // again where the last reading started.
     Q_INVOKABLE void play();
@@ -114,10 +106,6 @@ private:
     void closeSpeech();
     void clear();
 
-    QVariantMap piece() const;
-
-    // What is being read, the PDF or the book.
-    ReadingSource *m_source = nullptr;
     SPDConnection *m_speech = nullptr;
     // The message being spoken; 0 when none is ours.
     size_t m_message = 0;

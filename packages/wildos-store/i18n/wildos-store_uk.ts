@@ -1156,6 +1156,14 @@
             <translation>Пошта, календар і люди.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Читайте, заповнюйте та підписуйте.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Захоплення</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>SMS із вашого телефона на цьому ПК.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Читалка</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Книжки, комікси та PDF.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Зображення</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Ваші фото, з редагуванням та імпортом.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Диски</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Що на ваших дисках і місце, щоб це змінити.</translation>
         </message>
     </context>
     <context>

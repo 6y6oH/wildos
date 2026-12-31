@@ -564,6 +564,10 @@
             <translation>사진으로 저장</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>PDF에서 열어 서명</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>저장 중...</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>저장 안 함</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>리더에서 열어 서명</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF를 %1에 저장할 수 없었습니다</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>%1에 저장하고 PDF에서 열었습니다</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>%1에 저장되었습니다</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>사진을 %1에 저장할 수 없었습니다</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>%1에 저장하고 리더에서 열었습니다</translation>
         </message>
     </context>
     <context>

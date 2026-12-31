@@ -1147,14 +1147,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Stiahnuť tento prehliadač od jeho výrobcu a nainštalovať ho?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Povoliť aplikácii Disky prečítať, čo je na vašich jednotkách?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Vykonať zmeny, s ktorými ste súhlasili v aplikácii Disky?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -564,6 +564,10 @@
             <translation>Saglabāt kā attēlus</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Atvērt programmā PDF, lai parakstītu</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Notiek saglabāšana…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Nesaglabāt</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Atvērt Lasītājā, lai parakstītu</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Neizdevās saglabāt PDF mapē %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Saglabāts mapē %1 un atvērts programmā PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Saglabāts mapē %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Neizdevās saglabāt attēlus mapē %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Saglabāts mapē %1 un atvērts Lasītājā</translation>
         </message>
     </context>
     <context>

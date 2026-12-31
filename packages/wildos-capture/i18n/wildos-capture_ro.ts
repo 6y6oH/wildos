@@ -564,6 +564,10 @@
             <translation>Salvare ca imagini</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Deschidere în PDF pentru semnare</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Se salvează…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Nu salva</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Deschidere în Cititor pentru semnare</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Nu s-a putut salva PDF-ul în %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Salvat în %1 și deschis în PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Salvat în %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Nu s-au putut salva imaginile în %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Salvat în %1 și deschis în Cititor</translation>
         </message>
     </context>
     <context>

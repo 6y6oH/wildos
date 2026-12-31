@@ -564,6 +564,10 @@
             <translation>చిత్రాలుగా సేవ్ చేయి</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>సంతకం చేయడానికి PDFలో తెరువు</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>సేవ్ అవుతోంది…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>సేవ్ చేయవద్దు</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>సంతకానికి రీడర్‌లో తెరువు</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDFను %1కి సేవ్ చేయడం సాధ్యం కాలేదు</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>%1కి సేవ్ చేయబడి PDFలో తెరవబడింది</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>%1కి సేవ్ చేయబడింది</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>చిత్రాలను %1కి సేవ్ చేయడం సాధ్యం కాలేదు</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>%1లో సేవ్ చేసి రీడర్‌లో తెరిచాం</translation>
         </message>
     </context>
     <context>

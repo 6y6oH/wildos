@@ -498,6 +498,10 @@
             <translation>Dostęp zdalny</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Notatki</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Wiadomości</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Czytnik</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Obrazy</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Dyski</translation>
         </message>
     </context>
     <context>

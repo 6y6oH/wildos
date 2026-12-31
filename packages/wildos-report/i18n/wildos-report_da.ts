@@ -498,6 +498,10 @@
             <translation>Fjernadgang</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Noter</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Beskeder</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Læser</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Billeder</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Diske</translation>
         </message>
     </context>
     <context>

@@ -564,6 +564,10 @@
             <translation>Сачувај као слике</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Отвори у PDF-у за потписивање</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Чување…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Не чувај</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Отвори у Читачу за потпис</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF није могао да се сачува у %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Сачувано у %1 и отворено у PDF-у</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Сачувано у %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Слике нису могле да се сачувају у %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Сачувано у %1 и отворено у Читачу</translation>
         </message>
     </context>
     <context>

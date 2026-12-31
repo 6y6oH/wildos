@@ -1156,6 +1156,14 @@
             <translation>Pasts, kalendārs un personas.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Lasiet, aizpildiet un parakstiet.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Tveršana</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Jūsu tālruņa īsziņas šajā datorā.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lasītājs</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Grāmatas, komiksi un PDF.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Attēli</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Jūsu fotoattēli ar rediģēšanu un importēšanu.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Diski</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Kas ir jūsu diskos un kā tajos atbrīvot un pārkārtot vietu.</translation>
         </message>
     </context>
     <context>

@@ -564,6 +564,10 @@
             <translation>حفظ كصور</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>فتح في PDF للتوقيع</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>جارٍ الحفظ…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>عدم الحفظ</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>فتح في القارئ للتوقيع</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>تعذر حفظ ملف PDF في %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>تم الحفظ في %1 وفُتح في PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>تم الحفظ في %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>تعذر حفظ الصور في %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>حُفظ في %1 وفُتح في القارئ</translation>
         </message>
     </context>
     <context>

@@ -1,9 +1,3 @@
-wildos-winmode (0.3.97) trixie; urgency=medium
-
-  * The answer for Acrobat and Foxit names Reader, not Okular.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
-
 wildos-winmode (0.3.96) trixie; urgency=medium
 
   * App packages and bundles (.msix, .appx, .msixbundle, .appxbundle) open

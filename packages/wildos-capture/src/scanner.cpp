@@ -885,7 +885,7 @@ void Scanner::writePdf(bool sign)
             if (sign) {
                 const QString pdf = QStandardPaths::findExecutable(QStringLiteral("wildos-pdf"));
                 QProcess::startDetached(pdf, {QStringLiteral("--sign"), path});
-                Q_EMIT self->said(tr("Saved to %1 and opened in Reader").arg(placeName(QFileInfo(path).absolutePath())), path);
+                Q_EMIT self->said(tr("Saved to %1 and opened in PDF").arg(placeName(QFileInfo(path).absolutePath())), path);
                 return;
             }
             Q_EMIT self->said(tr("Saved to %1").arg(placeName(QFileInfo(path).absolutePath())), path);

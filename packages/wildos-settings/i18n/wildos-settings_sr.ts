@@ -24140,6 +24140,10 @@
             <translation>Окрените да бисте ротирали</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>Странице у PDF-у</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>Додир за десни клик</translation>
         </message>
@@ -24222,10 +24226,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Додир са четири прста</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>Странице у Читачу</translation>
         </message>
     </context>
     <context>

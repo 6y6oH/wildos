@@ -1156,6 +1156,14 @@
             <translation>Pošta, koledar in osebe.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Berite, izpolnjujte in podpisujte.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Capture</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Sporočila SMS iz telefona v tem računalniku.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Bralnik</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Knjige, stripi in PDF.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Slike</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Vaše fotografije, z urejanjem in uvozom.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Diski</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Kaj je na vaših pogonih in prostor, da to spremenite.</translation>
         </message>
     </context>
     <context>

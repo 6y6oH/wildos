@@ -105,8 +105,6 @@ T.AbstractButton {
                 Layout.fillWidth: true
                 Layout.minimumWidth: Math.min(implicitWidth, 120)
                 text: control.title
-                // In a mirrored card a title in Latin letters starts at the right too.
-                horizontalAlignment: control.LayoutMirroring.enabled ? Text.AlignLeft : undefined
                 size: 14
                 font.weight: Style.weightSemiBold
             }
@@ -122,7 +120,6 @@ T.AbstractButton {
             Layout.fillWidth: true
             visible: control.description.length > 0
             text: control.description
-            horizontalAlignment: control.LayoutMirroring.enabled ? Text.AlignLeft : undefined
             size: 12
             color: Style.inkMuted
             wrapMode: Text.Wrap

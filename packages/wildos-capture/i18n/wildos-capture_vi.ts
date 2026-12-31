@@ -564,6 +564,10 @@
             <translation>Lưu dưới dạng ảnh</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Mở trong PDF để ký</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Đang lưu…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Không lưu</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Mở trong Trình đọc để ký</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Không thể lưu PDF vào %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Đã lưu vào %1 và mở trong PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Đã lưu vào %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Không thể lưu ảnh vào %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Đã lưu vào %1 và mở trong Trình đọc</translation>
         </message>
     </context>
     <context>

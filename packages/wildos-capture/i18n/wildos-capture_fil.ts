@@ -564,6 +564,10 @@
             <translation>I-save bilang mga larawan</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Buksan sa PDF para lagdaan</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Sine-save…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Huwag i-save</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Buksan sa Reader para pumirma</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Hindi ma-save ang PDF sa %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Na-save sa %1 at binuksan sa PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Na-save sa %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Hindi ma-save ang mga larawan sa %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Na-save sa %1 at binuksan sa Reader</translation>
         </message>
     </context>
     <context>

@@ -12,8 +12,6 @@ Rectangle {
 
     // The widest the bar can be; the page number gives way first.
     property real maximumWidth: 10000
-    // A book has no page numbers to show.
-    property bool showPage: true
     // The volume to go back to when the speaker is clicked again.
     property int unmutedVolume: ReadAloud.volume > 0 ? ReadAloud.volume : 100
 
@@ -88,7 +86,7 @@ Rectangle {
             rightPadding: 6
             size: 12
             color: UI.Style.inkMuted
-            text: ReadAloud.page >= 0 && bar.showPage ? qsTr("Page %1").arg(ReadAloud.page + 1) : qsTr("Read aloud")
+            text: ReadAloud.page >= 0 ? qsTr("Page %1").arg(ReadAloud.page + 1) : qsTr("Read aloud")
         }
 
         ToolButton {

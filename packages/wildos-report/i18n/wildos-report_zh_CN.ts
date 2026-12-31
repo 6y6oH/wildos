@@ -498,6 +498,10 @@
             <translation>远程访问</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>备注</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>信息</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>阅读器</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>图片</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>磁盘</translation>
         </message>
     </context>
     <context>

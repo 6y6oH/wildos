@@ -564,6 +564,10 @@
             <translation>Mentés képként</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Megnyitás a PDF-ben aláíráshoz</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Mentés…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Ne mentse</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Megnyitás az Olvasóban aláíráshoz</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>A PDF nem menthető ide: %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Mentve ide: %1, és megnyitva a PDF-ben</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Mentve ide: %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>A képek nem menthetők ide: %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Mentve ide: %1, és megnyitva az Olvasóban</translation>
         </message>
     </context>
     <context>

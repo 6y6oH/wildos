@@ -1,9 +1,3 @@
-wildos-appbridge (0.1.19) trixie; urgency=medium
-
-  * The answer for Acrobat and Foxit names Reader.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 20:00:00 +0000
-
 wildos-appbridge (0.1.18) trixie; urgency=medium
 
   * The malware warning says Recycle Bin, as the rest of Wild OS does.

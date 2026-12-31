@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>I-download at i-install ang browser na ito mula sa gumawa nito?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Payagan ang Mga disk na basahin ang nasa mga drive mo?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Gawin ang mga pagbabagong sinang-ayunan mo sa Mga disk?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

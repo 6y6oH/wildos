@@ -2,295 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fi">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Sisällys</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Kirjanmerkit</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Kirjanmerkki</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Poista kirjanmerkki</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Tekstin koko</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Pienempi teksti</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Suurempi teksti</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Kirjasin</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Kirja</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Pelkistetty</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Selkeä</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Riviväli</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Tiivis</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Normaali</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Leveä</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Sivut</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Yksi</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Kaksi</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Paperi</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Valkoinen</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Lämmin</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Tumma</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Suurempi teksti</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Pienempi teksti</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Kopioi</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Tästä eteenpäin ei ole enää luettavaa.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Ääneen lukeminen ei voinut käynnistää puhetta tässä tietokoneessa.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Takaisin Lukijaan</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Piilota sisällys</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Sisällys</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Etsi</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Lopeta lukeminen</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Lue ääneen</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Teksti ja sivu</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Poista kirjanmerkki</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Lisää kirjanmerkki</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Lisää</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Lue tämä ääneen</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Lue ääneen tästä alkaen</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Seuraava sivu</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Edellinen sivu</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Kohta kirjassa</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Loppu</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>1 minuutti luvun loppuun</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>%n minuutti luvun loppuun</numerusform>
-                <numerusform>%n minuuttia luvun loppuun</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Takaisin edelliseen kohtaan</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Etsi tästä kirjasta</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Tiedostoa ei löytynyt.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Tässä sarjakuvassa on salasana. Pura se ensin Arkisto-sovelluksella.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Tämä sarjakuva on vioittunut tai siinä ei ole sivuja.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Yksi sivu</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Kaksi sivua</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Vasemmalta oikealle</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Oikealta vasemmalle</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Kaikki sivut</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Poistu koko näytön tilasta</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Koko näyttö</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Sovita sivu</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Takaisin Lukijaan</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Lisää</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Sivu %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Tämä sivu on vioittunut.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Seuraava sivu</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Edellinen sivu</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Sivut %1 ja %2 / %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Sivu %1 / %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Kohta sarjakuvassa</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -322,140 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Tiedostosi</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lukija</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Haku</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Nimi, tekijä tai tiedostonimi</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Avaa tiedosto</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Jatka lukemista: %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Jatka lukemista</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Sivu %1 / %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Kaikki</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Kirjat</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Sarjakuvat</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Asiakirjat</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Mikään täällä ei vastaa hakua.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Ei vielä kirjoja. Avaa kirja tai laita se Asiakirjat- tai Lataukset-kansioon.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Ei vielä sarjakuvia. Avaa sarjakuva tai laita se Asiakirjat- tai Lataukset-kansioon.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Ei vielä asiakirjoja. Avaamasi asiakirjat säilyvät täällä.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Tiedostoa ei voitu avata</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Avaa PDF, kirja tai sarjakuva</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Tai pudota sellainen tähän.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Kirja, luettu</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Kirja, %1 % luettu</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Kirja</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Sarjakuva, luettu</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Sarjakuva, sivu %1 / %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Sarjakuva</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Sarjakuva, 1 sivu</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Sarjakuva, %n sivu</numerusform>
-                <numerusform>Sarjakuva, %n sivua</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 sivu</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n sivu</numerusform>
-                <numerusform>%1, %n sivua</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Tässä PDF-tiedostossa ei ole täytettävää lomaketta. Kirjoita sen päälle Teksti-työkalulla.</translation>
@@ -621,12 +203,32 @@
             <translation>Tämä PDF on suojattu salasanalla</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>PDF-tiedostoa ei voitu avata</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Avaa PDF lukeaksesi, täyttääksesi tai allekirjoittaaksesi sen</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Kirjoita se nähdäksesi sivut.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Tai pudota tiedosto tähän.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Kirjoita salasana</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Avaa PDF</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Viimeaikaiset</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -720,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Ääneen lukeminen ei voinut käynnistää puhetta tässä tietokoneessa.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lukija</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Takaisin Lukijaan</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Avaa uudessa ikkunassa</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Poista luettelosta</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Avataan</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Avaa tiedosto</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Tiedostoa ei löytynyt.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>DVI-tiedoston näyttämiseen tarvitaan TeXin omat kirjasimet. Asenna TeX Live ja avaa tiedosto uudelleen.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tämä tiedosto on vioittunut tai sellaista tyyppiä, jota Lukija ei tunne.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -794,6 +357,10 @@
             <translation>Tiedostoa ei löytynyt.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF ei voi kirjoittaa tähän kansioon. Yritä tallentaa muualle, esimerkiksi Asiakirjat-kansioon.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF-tiedostoa ei voitu kirjoittaa.</translation>
         </message>
@@ -820,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Tulostimeen ei saatu yhteyttä.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tämä tiedosto on vioittunut tai sellaista tyyppiä, jota Lukija ei tunne.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Lukija ei voi kirjoittaa tuohon kansioon. Kokeile tallentaa muualle, esimerkiksi Asiakirjat-kansioon.</translation>
         </message>
     </context>
     <context>
@@ -1026,30 +585,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Kaikki, mitä Lukija avaa</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>PDF-tiedostot</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Kirjat</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Sarjakuvat</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Kaikki tiedostot (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tämä tiedosto on vioittunut tai sellaista tyyppiä, jota Lukija ei tunne.</translation>
+            <source>Remove from the list</source>
+            <translation>Poista luettelosta</translation>
         </message>
     </context>
     <context>

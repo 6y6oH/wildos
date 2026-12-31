@@ -36,10 +36,8 @@ T.TextField {
 
     implicitWidth: 240
     implicitHeight: Math.max(large ? Style.fieldHeightLarge : Style.controlHeight, contentHeight + 16)
-    // The buttons sit at the end of the line, the left one in a mirrored field.
-    readonly property real endPadding: (large ? 14 : 12) + (trailingRow.width > 0 ? trailingRow.width + 6 : 0)
-    leftPadding: LayoutMirroring.enabled ? endPadding : large ? 14 : 12
-    rightPadding: LayoutMirroring.enabled ? (large ? 14 : 12) : endPadding
+    leftPadding: large ? 14 : 12
+    rightPadding: (large ? 14 : 12) + (trailingRow.width > 0 ? trailingRow.width + 6 : 0)
     verticalAlignment: TextInput.AlignVCenter
     color: Style.inkField
     selectionColor: Style.textSelection

@@ -1156,6 +1156,14 @@
             <translation>Thư, lịch và mọi người.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Đọc, điền và ký.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Chụp</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Tin nhắn SMS của điện thoại ngay trên PC này.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Trình đọc</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Sách, truyện tranh và PDF.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Ảnh</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Ảnh của bạn, kèm chỉnh sửa và nhập ảnh.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Đĩa</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Có gì trên ổ đĩa của bạn, và chỗ để thay đổi.</translation>
         </message>
     </context>
     <context>

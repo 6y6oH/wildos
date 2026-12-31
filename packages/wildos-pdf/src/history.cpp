@@ -8,11 +8,10 @@
 
 namespace
 {
-constexpr int keptFiles = 200;
+constexpr int keptFiles = 30;
 constexpr int shownFiles = 5;
 
 const QString filesKey = QStringLiteral("Recent/files");
-const QString hiddenKey = QStringLiteral("Recent/hidden");
 
 // A path has slashes, which settings read as groups, so a file's place is
 // kept under a digest of its path.
@@ -79,9 +78,6 @@ void History::opened(const QString &path)
     }
     QSettings settings;
     QStringList paths = settings.value(filesKey).toStringList();
-    if (paths.value(0) == path) {
-        return;
-    }
     paths.removeAll(path);
     paths.prepend(path);
     while (paths.size() > keptFiles) {
@@ -101,50 +97,6 @@ void History::removeRecent(const QString &path)
     settings.setValue(filesKey, paths);
     settings.remove(placeKey(path));
     Q_EMIT recentChanged();
-}
-
-QStringList History::files() const
-{
-    return QSettings().value(filesKey).toStringList();
-}
-
-QVariantMap History::about(const QString &path) const
-{
-    QSettings settings;
-    settings.beginGroup(placeKey(path));
-    QVariantMap out;
-    const QStringList keys = settings.childKeys();
-    for (const QString &key : keys) {
-        out.insert(key, settings.value(key));
-    }
-    return out;
-}
-
-void History::note(const QString &path, const QVariantMap &what)
-{
-    QSettings settings;
-    if (!settings.value(filesKey).toStringList().contains(path)) {
-        return;
-    }
-    settings.beginGroup(placeKey(path));
-    for (auto it = what.constBegin(); it != what.constEnd(); ++it) {
-        settings.setValue(it.key(), it.value());
-    }
-}
-
-QStringList History::hidden() const
-{
-    return QSettings().value(hiddenKey).toStringList();
-}
-
-void History::hide(const QString &path)
-{
-    QSettings settings;
-    QStringList paths = settings.value(hiddenKey).toStringList();
-    if (!paths.contains(path)) {
-        paths << path;
-        settings.setValue(hiddenKey, paths);
-    }
 }
 
 QVariantMap History::place(const QString &path) const

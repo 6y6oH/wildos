@@ -564,6 +564,10 @@
             <translation>Shrani kot slike</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Odpri v PDF za podpis</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Shranjevanje …</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Ne shrani</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Odpri v Bralniku za podpis</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF-ja ni bilo mogoče shraniti v %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Shranjeno v %1 in odprto v PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Shranjeno v %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Slik ni bilo mogoče shraniti v %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Shranjeno v %1 in odprto v Bralniku</translation>
         </message>
     </context>
     <context>

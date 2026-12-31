@@ -2,295 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="te">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>విషయసూచిక</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>బుక్‌మార్క్‌లు</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>బుక్‌మార్క్</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>బుక్‌మార్క్ తీసివేయి</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>వచన పరిమాణం</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>చిన్న అక్షరాలు</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>పెద్ద అక్షరాలు</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>ఫాంట్</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>పుస్తకం</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>సాదా</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>స్పష్టం</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>పంక్తుల మధ్య దూరం</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>తక్కువ</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>సాధారణం</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>వెడల్పు</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>పేజీలు</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>ఒకటి</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>రెండు</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>కాగితం</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>తెలుపు</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>వెచ్చని</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>డార్క్</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>పెద్ద అక్షరాలు</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>చిన్న అక్షరాలు</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>కాపీ చేయి</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>ఇక్కడి నుండి బిగ్గరగా చదవడానికి ఇంకేమీ లేదు.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>బిగ్గరగా చదవడానికి ఈ PCలో ప్రసంగాన్ని ప్రారంభించలేకపోయింది.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>రీడర్‌కు తిరిగి</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>విషయసూచిక దాచు</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>విషయసూచిక</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>కనుగొను</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>చదవడం ఆపండి</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>బిగ్గరగా చదవండి</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>వచనం, పేజీ</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>బుక్‌మార్క్ తీసివేయి</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>ఈ పేజీని బుక్‌మార్క్ చేయి</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>మరిన్ని</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>దీన్ని బిగ్గరగా చదువు</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>ఇక్కడి నుండి బిగ్గరగా చదవండి</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>తదుపరి పేజీ</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>మునుపటి పేజీ</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>పుస్తకంలో స్థానం</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>సమాప్తం</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>ఈ అధ్యాయంలో 1 నిమిషం మిగిలింది</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>ఈ అధ్యాయంలో %n నిమిషం మిగిలింది</numerusform>
-                <numerusform>ఈ అధ్యాయంలో %n నిమిషాలు మిగిలాయి</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>మీరున్న చోటుకు తిరిగి</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>ఈ పుస్తకంలో వెతుకు</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>ఫైల్ కనుగొనబడలేదు.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>ఈ కామిక్‌కు పాస్‌వర్డ్ ఉంది. ముందుగా ఆర్కైవ్‌తో దాన్ని విప్పండి.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>ఈ కామిక్ దెబ్బతింది, లేదా దానిలో పేజీలు లేవు.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>ఒక పేజీ</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>రెండు పేజీలు</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>ఎడమ నుండి కుడికి</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>కుడి నుండి ఎడమకు</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>అన్ని పేజీలు</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>పూర్తి స్క్రీన్ నుండి నిష్క్రమించు</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>పూర్తి స్క్రీన్</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>పూర్తి పేజీ</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>రీడర్‌కు తిరిగి</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>మరిన్ని</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>పేజీ %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>ఈ పేజీ దెబ్బతింది.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>తదుపరి పేజీ</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>మునుపటి పేజీ</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>%3లో పేజీలు %1, %2</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>%2లో %1వ పేజీ</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>కామిక్‌లో స్థానం</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -322,140 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>మీ ఫైల్‌లు</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>రీడర్</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>శోధన</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>శీర్షిక, రచయిత లేదా ఫైల్ పేరు</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>ఫైల్‌ను తెరువు</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>%1 చదవడం కొనసాగించు</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>చదవడం కొనసాగించు</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>%2లో %1వ పేజీ</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>అన్నీ</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>పుస్తకాలు</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>కామిక్‌లు</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>పత్రాలు</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>దానికి సరిపోయేది ఇక్కడ ఏదీ లేదు.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>ఇంకా పుస్తకాలు లేవు. ఒకటి తెరవండి, లేదా పత్రాలు లేదా డౌన్‌లోడ్‌లలో ఉంచండి.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>ఇంకా కామిక్‌లు లేవు. ఒకటి తెరవండి, లేదా పత్రాలు లేదా డౌన్‌లోడ్‌లలో ఉంచండి.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>ఇంకా పత్రాలు లేవు. మీరు తెరిచినవి ఇక్కడ ఉంటాయి.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>ఆ ఫైల్‌ను తెరవలేకపోయాం</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>PDF, పుస్తకం లేదా కామిక్ తెరవండి</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>లేదా ఇక్కడ వదలండి.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>పుస్తకం, చదవడం పూర్తయింది</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>పుస్తకం, %1% చదివారు</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>పుస్తకం</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>కామిక్, చదవడం పూర్తయింది</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>కామిక్, %2లో %1వ పేజీ</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>కామిక్</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>కామిక్, 1 పేజీ</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>కామిక్, %n పేజీ</numerusform>
-                <numerusform>కామిక్, %n పేజీలు</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 పేజీ</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n పేజీ</numerusform>
-                <numerusform>%1, %n పేజీలు</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>ఈ PDFలో నింపడానికి ఫారం లేదు. దానిపై టైప్ చేయడానికి బదులుగా వచనం ఉపయోగించండి.</translation>
@@ -621,12 +203,32 @@
             <translation>ఈ PDFకి పాస్‌వర్డ్ ఉంది</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>ఆ PDFని తెరవడం సాధ్యం కాలేదు</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>చదవడానికి, నింపడానికి లేదా సంతకం చేయడానికి PDFని తెరవండి</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>పేజీలను చూడటానికి దాన్ని టైప్ చేయండి.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>లేదా ఒకదాన్ని ఇక్కడ వదలండి.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>పాస్‌వర్డ్ టైప్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>PDFని తెరువు</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>ఇటీవలివి</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -720,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>బిగ్గరగా చదవడానికి ఈ PCలో ప్రసంగాన్ని ప్రారంభించలేకపోయింది.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>రీడర్</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>రీడర్‌కు తిరిగి</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>కొత్త విండోలో తెరువు</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>జాబితా నుండి తీసివేయి</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>తెరుస్తోంది</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>ఫైల్‌ను తెరువు</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>ఫైల్ కనుగొనబడలేదు.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>DVI ఫైల్ చూపడానికి TeX సొంత ఫాంట్‌లు కావాలి. TeX Live ఇన్‌స్టాల్ చేసి, మళ్లీ తెరవండి.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>ఈ ఫైల్ దెబ్బతింది, లేదా రీడర్‌కు తెలియని రకం.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -794,6 +357,10 @@
             <translation>ఫైల్ కనుగొనబడలేదు.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF ఆ ఫోల్డర్‌లో రాయలేదు. పత్రాలు వంటి వేరే చోట సేవ్ చేయడానికి ప్రయత్నించండి.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDFని రాయడం సాధ్యం కాలేదు.</translation>
         </message>
@@ -820,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>ప్రింటర్‌ను చేరుకోవడం సాధ్యం కాలేదు.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>ఈ ఫైల్ దెబ్బతింది, లేదా రీడర్‌కు తెలియని రకం.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>రీడర్ ఆ ఫోల్డర్‌లో రాయలేదు. పత్రాలు వంటి మరో చోట సేవ్ చేసి చూడండి.</translation>
         </message>
     </context>
     <context>
@@ -1026,30 +585,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>రీడర్ తెరిచేవన్నీ</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>PDF ఫైళ్లు</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>పుస్తకాలు</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>కామిక్‌లు</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>అన్ని ఫైళ్లు (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>ఈ ఫైల్ దెబ్బతింది, లేదా రీడర్‌కు తెలియని రకం.</translation>
+            <source>Remove from the list</source>
+            <translation>జాబితా నుండి తీసివేయి</translation>
         </message>
     </context>
     <context>

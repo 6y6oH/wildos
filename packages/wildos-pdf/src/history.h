@@ -25,15 +25,6 @@ public:
 
     void opened(const QString &path);
     Q_INVOKABLE void removeRecent(const QString &path);
-    // Every file on the list, the newest first, there or not.
-    QStringList files() const;
-    // What is kept about a file on the list besides a PDF's place: how far
-    // through it is, its bookmarks and so on. note() adds to it.
-    QVariantMap about(const QString &path) const;
-    void note(const QString &path, const QVariantMap &what);
-    // Books and comics Reader found by itself and was told to leave out.
-    QStringList hidden() const;
-    void hide(const QString &path);
 
     // { page, offset, zoom, turns }, or nothing for a file not seen before.
     // The offset is how far down the page the top of the view was, as a

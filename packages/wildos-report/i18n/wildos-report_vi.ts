@@ -498,6 +498,10 @@
             <translation>Truy cập từ xa</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Ghi chú</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Tin nhắn</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Trình đọc</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Ảnh</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Đĩa</translation>
         </message>
     </context>
     <context>

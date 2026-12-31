@@ -1147,14 +1147,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Завантажити та встановити цей браузер від його розробника?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Дозволити програмі Диски прочитати, що на ваших дисках?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Внести зміни, які ви схвалили в програмі Диски?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -17,8 +17,6 @@ T.Control {
     property var model: []
     property var current
     property string accessibleName
-    // The choices share the whole width, where their words leave room to.
-    property bool even: false
     signal picked(var value)
 
     readonly property int chosen: {
@@ -81,16 +79,6 @@ T.Control {
             total += item ? item.implicitWidth : 0;
         }
         return Math.ceil(total);
-    }
-
-    readonly property real share: {
-        let widest = 0;
-        for (let i = 0; made >= 0 && i < repeater.count; ++i) {
-            const item = repeater.itemAt(i);
-            widest = Math.max(widest, item ? item.implicitWidth : 0);
-        }
-        const each = Math.floor(availableWidth / Math.max(1, model.length));
-        return even && each >= widest ? each : 0;
     }
 
     padding: 3
@@ -183,7 +171,7 @@ T.Control {
                 opacity: enabled ? 1 : 0.38
                 implicitWidth: Math.ceil(label.implicitWidth) + 26
                 implicitHeight: Math.max(30, Math.ceil(label.implicitHeight) + 12)
-                width: control.share > 0 ? control.share : Math.min(implicitWidth, control.availableWidth)
+                width: Math.min(implicitWidth, control.availableWidth)
                 padding: 0
                 hoverEnabled: true
                 focusPolicy: selected || control.chosen < 0 ? Qt.StrongFocus : Qt.ClickFocus

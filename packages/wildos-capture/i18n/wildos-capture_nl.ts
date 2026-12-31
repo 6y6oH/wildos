@@ -564,6 +564,10 @@
             <translation>Opslaan als afbeeldingen</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Openen in PDF om te ondertekenen</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Opslaan…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Niet opslaan</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Openen in Lezer om te ondertekenen</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Kan de PDF niet opslaan in %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Opgeslagen in %1 en geopend in PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Opgeslagen in %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Kan de afbeeldingen niet opslaan in %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Opgeslagen in %1 en geopend in Lezer</translation>
         </message>
     </context>
     <context>

@@ -1156,6 +1156,14 @@
             <translation>Correio, calendário e pessoas.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Ler, preencher e assinar.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Captura</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>As SMS do seu telemóvel neste PC.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Leitor</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Livros, banda desenhada e PDF.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Imagens</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>As suas fotografias, com edição e importação.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Discos</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>O que está nas suas unidades e espaço para o mudar.</translation>
         </message>
     </context>
     <context>

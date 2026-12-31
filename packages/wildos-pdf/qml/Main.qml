@@ -2,22 +2,18 @@ import QtCore
 import QtQuick
 import QtQuick.Dialogs
 import QtQuick.Layouts
-import QtQuick.Window
 import WildOS.PDF
 import WildOS.UI as UI
 
-// Reader's window. With nothing open it is the home page; a book and a comic
-// have views of their own. A PDF, or anything else with fixed pages, is shown
-// as it was when this was the PDF app (AppPdf.dc): the title bar with the file's name, the toolbar
+// Wild OS PDF (AppPdf.dc): the title bar with the file's name, the toolbar
 // (pages, zoom, page number; Select, Highlight, Draw, Text, Sign and Fill
 // in; find, print, share and more), the page thumbnails, the pages, and the
 // Sign pane while signing.
 UI.AppWindow {
     id: window
-    mirrorPopups: rightToLeft && kind !== "pages"
 
-    // What is open: "" for the home page, "pages", "book" or "comic".
-    readonly property string kind: Reader.kind
+    // From main.cpp: why the file it was started with didn't open.
+    property string openError
     // From main.cpp: the tool to start with, "sign" for --sign.
     property string startTool
     property string tool: "select"
@@ -70,7 +66,7 @@ UI.AppWindow {
     minimumWidth: 500
     minimumHeight: 600
     visible: true
-    title: Reader.fileName.length > 0 ? Reader.fileName : qsTr("Reader")
+    title: PdfDocument.fileName.length > 0 ? PdfDocument.fileName : qsTr("PDF")
 
     function keepZoom(zoom) {
         settings.zoom = zoom;
@@ -83,20 +79,6 @@ UI.AppWindow {
             focusPages();
         } else if (link.url) {
             Qt.openUrlExternally(link.url);
-        }
-    }
-    // A file can be open before there is a window to show it in, so this is
-    // run then too.
-    onKindChanged: Qt.callLater(focusView)
-    function focusView() {
-        if (kind === "book") {
-            book.focusPages();
-        } else if (kind === "comic") {
-            comic.focusPages();
-        } else if (kind === "pages") {
-            focusPages();
-        } else {
-            home.forceActiveFocus();
         }
     }
     function focusPages() {
@@ -347,55 +329,18 @@ UI.AppWindow {
         signedDialog.open();
     }
     function openFile() {
-        openDialog.currentFolder = kind === "pages" ? PdfDocument.folderUrl() : StandardPaths.writableLocation(StandardPaths.DocumentsLocation);
+        openDialog.currentFolder = ready ? PdfDocument.folderUrl() : StandardPaths.writableLocation(StandardPaths.DocumentsLocation);
         openDialog.open();
     }
     // One PDF to a window: another file opens in a window of its own.
     function openUrl(url) {
-        if (kind.length > 0) {
-            Reader.openInNewWindow(url);
+        if (ready || PdfDocument.locked) {
+            PdfDocument.openInNewWindow(url);
             return;
         }
-        Reader.open(url);
-    }
-    // Back to the home page, asking first if there is something to save.
-    property bool goingHome: false
-    function goHome() {
-        leaveFullScreen();
-        goingHome = true;
-        window.close();
-    }
-    function showMore(button, entries) {
-        const at = button.mapToItem(window.contentItem, 0, button.height + 4);
-        viewMenu.entries = entries.concat([
-            { separator: true },
-            { text: qsTr("Open"), shortcut: "Ctrl+O", run: () => window.openFile() },
-            { text: qsTr("Show in Files"), icon: "folder", run: () => Reader.showInFolder(Reader.path) },
-            { text: qsTr("Copy the file"), run: () => {
-                Reader.copyFile();
-                window.say(qsTr("Copied. Paste it into a folder to make a copy there."));
-            } },
-            { separator: true },
-            { text: qsTr("Close"), shortcut: "Ctrl+W", run: () => window.close() },
-            { separator: true },
-            { text: qsTr("Report a problem"), run: () => Qt.openUrlExternally("wildos-report:pdf") }
-        ]);
-        viewMenu.popup(window.contentItem, home.LayoutMirroring.enabled ? at.x : at.x + button.width - viewMenu.width, at.y);
-    }
-
-    readonly property bool fullScreen: visibility === Window.FullScreen
-    property bool wasMaximised: false
-    function toggleFullScreen() {
-        if (fullScreen) {
-            leaveFullScreen();
-        } else if (kind === "comic") {
-            wasMaximised = visibility === Window.Maximized;
-            showFullScreen();
-        }
-    }
-    function leaveFullScreen() {
-        if (fullScreen) {
-            wasMaximised ? showMaximized() : showNormal();
+        openError = PdfDocument.open(url);
+        if (openError === "locked") {
+            openError = "";
         }
     }
     function print() {
@@ -413,8 +358,6 @@ UI.AppWindow {
     property bool closingNow: false
     onClosing: close => {
         pages.rememberPlace();
-        Book.remember();
-        Comic.remember();
         if (closingNow) {
             return;
         }
@@ -425,20 +368,9 @@ UI.AppWindow {
         } else if (hasSignaturePlaced) {
             close.accepted = false;
             unsignedDialog.open();
-        } else if (goingHome) {
-            close.accepted = false;
-            closeNow();
         }
     }
     function closeNow() {
-        if (goingHome) {
-            goingHome = false;
-            setTool("select");
-            findBar.stop();
-            ReadAloud.close();
-            Reader.close();
-            return;
-        }
         closingNow = true;
         window.close();
     }
@@ -460,31 +392,29 @@ UI.AppWindow {
     }
 
     Shortcut { sequence: StandardKey.Open; onActivated: window.openFile() }
-    Shortcut { sequences: [StandardKey.Save]; enabled: window.ready && PdfDocument.modified; onActivated: window.save() }
-    Shortcut { sequence: "Ctrl+Shift+S"; enabled: PdfDocument.canSave; onActivated: window.saveAs() }
-    Shortcut { sequences: [StandardKey.Print]; enabled: window.ready; onActivated: window.print() }
-    Shortcut { sequences: [StandardKey.Find]; enabled: window.ready || window.kind === ""; onActivated: window.ready ? findBar.start() : home.openSearch() }
+    Shortcut { sequence: StandardKey.Save; enabled: window.ready; onActivated: window.save() }
+    Shortcut { sequence: "Ctrl+Shift+S"; enabled: window.ready; onActivated: window.saveAs() }
+    Shortcut { sequence: StandardKey.Print; enabled: window.ready; onActivated: window.print() }
+    Shortcut { sequence: StandardKey.Find; enabled: window.ready; onActivated: findBar.start() }
     Shortcut { sequences: [StandardKey.Undo]; enabled: PdfDocument.canUndo; onActivated: PdfDocument.undo() }
     Shortcut { sequences: [StandardKey.Redo, "Ctrl+Y"]; enabled: PdfDocument.canRedo; onActivated: PdfDocument.redo() }
-    Shortcut { sequences: [StandardKey.Copy]; enabled: window.selectionText.length > 0; onActivated: window.copySelection() }
+    Shortcut { sequence: StandardKey.Copy; enabled: window.selectionText.length > 0; onActivated: window.copySelection() }
     // Edge's key for Read aloud.
     Shortcut { sequence: "Ctrl+Shift+U"; enabled: window.ready; onActivated: window.toggleReadAloud() }
-    Shortcut { sequence: "F11"; enabled: window.kind === "comic"; onActivated: window.toggleFullScreen() }
     Shortcut { sequences: [StandardKey.ZoomIn, "Ctrl+="]; enabled: window.ready; onActivated: pages.setZoom(pages.zoom * 1.25) }
     Shortcut { sequences: [StandardKey.ZoomOut]; enabled: window.ready; onActivated: pages.setZoom(pages.zoom / 1.25) }
     Shortcut { sequence: "Ctrl+0"; enabled: window.ready; onActivated: pages.setZoom(1) }
-    Shortcut { sequence: "Ctrl+Shift+D"; enabled: window.kind === "pages"; onActivated: settings.darkPages = !settings.darkPages }
+    Shortcut { sequence: "Ctrl+Shift+D"; onActivated: settings.darkPages = !settings.darkPages }
     Shortcut { sequence: "Ctrl+]"; enabled: window.ready; onActivated: pages.turn(1) }
     Shortcut { sequence: "Ctrl+["; enabled: window.ready; onActivated: pages.turn(-1) }
-    Shortcut { sequences: [StandardKey.Close]; onActivated: window.close() }
+    Shortcut { sequence: StandardKey.Close; onActivated: window.close() }
     Shortcut {
-        sequences: [StandardKey.Delete]
+        sequence: StandardKey.Delete
         enabled: window.selectedPlacement.length > 0
         onActivated: window.removePlacement(window.selectedPlacement)
     }
     Shortcut {
         sequence: "Escape"
-        enabled: window.kind === "pages"
         onActivated: {
             if (window.selectedPlacement.length > 0) {
                 window.selectedPlacement = "";
@@ -505,7 +435,6 @@ UI.AppWindow {
 
         UI.TitleBar {
             Layout.fillWidth: true
-            visible: !window.fullScreen
             frame: window.frame
             showTitle: false
 
@@ -529,22 +458,21 @@ UI.AppWindow {
                     anchors.verticalCenter: parent.verticalCenter
                     // Room kept for the icon and the word after the name.
                     width: Math.min(implicitWidth, parent.width - 150)
-                    visible: Reader.fileName.length > 0
-                    text: Reader.fileName
+                    visible: PdfDocument.fileName.length > 0
+                    text: PdfDocument.fileName
                     font.weight: UI.Style.weightMedium
                     color: window.active ? UI.Style.ink : UI.Style.inkMuted
                 }
                 UI.Label {
                     anchors.verticalCenter: parent.verticalCenter
-                    text: PdfDocument.modified ? qsTr("Not saved") : qsTr("Reader")
-                    color: window.kind.length > 0 ? UI.Style.inkSubtle : window.active ? UI.Style.ink : UI.Style.inkMuted
+                    text: PdfDocument.modified ? qsTr("Not saved") : qsTr("PDF")
+                    color: UI.Style.inkSubtle
                 }
             }
         }
 
         // The toolbar: 46px on a slightly deeper band, a hairline under it.
         Rectangle {
-            visible: window.kind === "pages"
             Layout.fillWidth: true
             Layout.preferredHeight: 46
             color: UI.Style.shade(0.2, 0.02)
@@ -707,17 +635,8 @@ UI.AppWindow {
 
             // The tools sit in the middle of the bar, moved aside only if
             // the window is too narrow to leave them there.
-            FontMetrics {
-                id: toolLetters
-                font.family: UI.Style.fontFamily
-                font.pixelSize: UI.Style.px(13)
-            }
             Row {
                 id: toolRow
-                readonly property var names: [qsTr("Select"), qsTr("Highlight"), qsTr("Draw"), qsTr("Text"), qsTr("Sign"), qsTr("Fill in")]
-                // Their names, while all six fit between the other buttons.
-                readonly property bool named: !window.narrow
-                    && names.reduce((sum, name) => sum + toolLetters.advanceWidth(name) + 50, 0) < rightTools.x - leftTools.x - leftTools.width - 24
                 x: Math.max(leftTools.x + leftTools.width + 12, Math.min((parent.width - width) / 2, rightTools.x - 12 - width))
                 anchors.verticalCenter: parent.verticalCenter
                 spacing: 4
@@ -734,7 +653,7 @@ UI.AppWindow {
                     delegate: ToolButton {
                         required property var modelData
                         iconName: modelData.icon
-                        text: toolRow.named ? modelData.name : ""
+                        text: window.narrow ? "" : modelData.name
                         tip: modelData.name
                         active: window.tool === modelData.id
                         enabled: window.ready && (modelData.id === "select" || (modelData.id === "fill" ? PdfDocument.canFill : PdfDocument.canAnnotate))
@@ -802,11 +721,9 @@ UI.AppWindow {
             UI.Menu {
                 id: moreMenu
                 entries: [
-                    { text: qsTr("Back to Reader"), icon: "back", run: () => window.goHome() },
-                    { separator: true },
                     { text: qsTr("Open"), shortcut: "Ctrl+O", run: () => window.openFile() },
                     { text: qsTr("Save"), shortcut: "Ctrl+S", enabled: window.ready && PdfDocument.modified, run: () => window.save() },
-                    { text: qsTr("Save as"), shortcut: "Ctrl+Shift+S", enabled: PdfDocument.canSave, run: () => window.saveAs() },
+                    { text: qsTr("Save as"), shortcut: "Ctrl+Shift+S", enabled: window.ready, run: () => window.saveAs() },
                     { text: qsTr("Save a signed copy"), enabled: window.hasSignaturePlaced, run: () => window.saveSigned() },
                     { separator: true },
                     { text: qsTr("Undo"), icon: "undo", shortcut: "Ctrl+Z", enabled: PdfDocument.canUndo, run: () => PdfDocument.undo() },
@@ -829,55 +746,7 @@ UI.AppWindow {
             }
         }
 
-        HomePage {
-            id: home
-            LayoutMirroring.enabled: window.rightToLeft
-            LayoutMirroring.childrenInherit: true
-            visible: window.kind === ""
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            narrow: window.width < 900
-            onOpenRequested: window.openFile()
-            onChosen: file => window.openUrl(file)
-            onMenuRequested: (entry, item, x, y) => {
-                viewMenu.entries = [
-                    { text: qsTr("Open"), run: () => window.openUrl(entry.url) },
-                    { text: qsTr("Open in a new window"), icon: "new-window", run: () => Reader.openInNewWindow(entry.url) },
-                    { separator: true },
-                    { text: qsTr("Show in Files"), icon: "folder", run: () => Reader.showInFolder(entry.path) },
-                    { text: qsTr("Remove from the list"), run: () => Library.remove(entry.path) }
-                ];
-                viewMenu.popup(item, x, y);
-            }
-        }
-        BookView {
-            id: book
-            LayoutMirroring.enabled: window.rightToLeft
-            LayoutMirroring.childrenInherit: true
-            visible: window.kind === "book"
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            maximised: window.maximised
-            onCloseRequested: window.goHome()
-            onMoreRequested: (button, entries) => window.showMore(button, entries)
-            onSaid: message => window.say(message)
-        }
-        ComicView {
-            id: comic
-            LayoutMirroring.enabled: window.rightToLeft
-            LayoutMirroring.childrenInherit: true
-            visible: window.kind === "comic"
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            maximised: window.maximised
-            fullScreen: window.fullScreen
-            onCloseRequested: window.goHome()
-            onFullScreenRequested: window.toggleFullScreen()
-            onMoreRequested: (button, entries) => window.showMore(button, entries)
-        }
-
         RowLayout {
-            visible: window.kind === "pages"
             Layout.fillWidth: true
             Layout.fillHeight: true
             spacing: 0
@@ -998,11 +867,12 @@ UI.AppWindow {
                     }
                 }
 
+                // Nothing open yet, or the file could not be read.
                 Column {
                     anchors.centerIn: parent
                     width: Math.min(420, parent.width - 48)
                     spacing: 12
-                    visible: PdfDocument.locked
+                    visible: !window.ready
 
                     Image {
                         anchors.horizontalCenter: parent.horizontalCenter
@@ -1015,8 +885,8 @@ UI.AppWindow {
                     UI.Label {
                         width: parent.width
                         horizontalAlignment: Text.AlignHCenter
-                        wrapMode: Text.Wrap
-                        text: qsTr("This PDF has a password")
+                        text: PdfDocument.locked ? qsTr("This PDF has a password") : window.openError.length > 0 ? qsTr("That PDF couldn't be opened")
+                            : qsTr("Open a PDF to read, fill in or sign it")
                         size: 18
                         font.weight: UI.Style.weightSemiBold
                     }
@@ -1024,17 +894,70 @@ UI.AppWindow {
                         width: parent.width
                         horizontalAlignment: Text.AlignHCenter
                         wrapMode: Text.WordWrap
-                        text: qsTr("Type it to see the pages.")
+                        text: PdfDocument.locked ? qsTr("Type it to see the pages.") : window.openError.length > 0 ? window.openError : qsTr("Or drop one here.")
                         color: UI.Style.inkMuted
                     }
                     UI.Button {
                         anchors.horizontalCenter: parent.horizontalCenter
                         kind: "primary"
-                        text: qsTr("Type the password")
-                        onClicked: passwordDialog.ask()
+                        text: PdfDocument.locked ? qsTr("Type the password") : qsTr("Open a PDF")
+                        onClicked: PdfDocument.locked ? passwordDialog.ask() : window.openFile()
+                    }
+
+                    UI.Label {
+                        topPadding: 12
+                        visible: recentFiles.count > 0
+                        text: qsTr("Recent")
+                        size: 13
+                        font.weight: UI.Style.weightSemiBold
+                        color: UI.Style.inkMuted
+                    }
+                    Column {
+                        width: parent.width
+                        visible: recentFiles.count > 0
+
+                        Repeater {
+                            id: recentFiles
+                            model: window.ready || PdfDocument.locked ? [] : History.recent
+
+                            delegate: RecentRow {
+                                required property var modelData
+                                width: parent.width
+                                name: modelData.name
+                                folder: modelData.folder
+                                onClicked: window.openUrl(modelData.url)
+                                onRemoveRequested: History.removeRecent(modelData.path)
+                            }
+                        }
                     }
                 }
 
+                DropArea {
+                    anchors.fill: parent
+                    keys: ["text/uri-list"]
+                    onDropped: drop => {
+                        const pdf = drop.urls.find(u => u.toString().toLowerCase().endsWith(".pdf"));
+                        if (pdf) {
+                            window.openUrl(pdf);
+                            drop.accept();
+                        }
+                    }
+                }
+
+                UI.Toast {
+                    id: toast
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    anchors.bottom: parent.bottom
+                    anchors.bottomMargin: 24
+                    z: 10
+                    onActionClicked: {
+                        if (actionText === qsTr("Show in Files")) {
+                            PdfDocument.showInFolder();
+                        } else if (actionText === qsTr("Save as")) {
+                            window.saveAs();
+                        }
+                    }
+                }
             }
 
             // Over the right of the page in a narrow window, so the page
@@ -1068,75 +991,6 @@ UI.AppWindow {
         }
     }
 
-    DropArea {
-        anchors.fill: parent
-        keys: ["text/uri-list"]
-        onDropped: drop => {
-            const file = drop.urls.find(u => Reader.opens(u));
-            if (file) {
-                window.openUrl(file);
-                drop.accept();
-            }
-        }
-    }
-
-    // Books, comics and files made into pages take a moment; anything quick
-    // is there before this would show.
-    Rectangle {
-        anchors.centerIn: parent
-        width: 88
-        height: 88
-        radius: UI.Style.radiusLg
-        color: UI.Style.windowOpaque
-        border.width: 1
-        border.color: UI.Style.borderMenu
-        visible: slow.shown
-        Accessible.role: Accessible.Indicator
-        Accessible.name: qsTr("Opening")
-        UI.Spinner {
-            anchors.centerIn: parent
-            large: true
-        }
-        Timer {
-            id: slow
-            property bool shown: false
-            interval: 300
-            running: Reader.busy
-            onRunningChanged: {
-                if (!running && !Reader.busy) {
-                    shown = false;
-                }
-            }
-            onTriggered: shown = Reader.busy
-        }
-        Connections {
-            target: Reader
-            function onBusyChanged() {
-                if (!Reader.busy) {
-                    slow.shown = false;
-                }
-            }
-        }
-    }
-
-    UI.Menu {
-        id: viewMenu
-    }
-    UI.Toast {
-        id: toast
-        anchors.horizontalCenter: parent.horizontalCenter
-        anchors.bottom: parent.bottom
-        anchors.bottomMargin: 24
-        z: 10
-        onActionClicked: {
-            if (actionText === qsTr("Show in Files")) {
-                PdfDocument.showInFolder();
-            } else if (actionText === qsTr("Save as")) {
-                window.saveAs();
-            }
-        }
-    }
-
     SignatureDialog {
         id: signatureDialog
         onAdded: id => window.signatureId = id
@@ -1161,9 +1015,9 @@ UI.AppWindow {
 
     FileDialog {
         id: openDialog
-        title: qsTr("Open a file")
+        title: qsTr("Open a PDF")
         fileMode: FileDialog.OpenFile
-        nameFilters: Reader.filters
+        nameFilters: [qsTr("PDF files (*.pdf)")]
         onAccepted: window.openUrl(selectedFile)
     }
 
@@ -1282,10 +1136,7 @@ UI.AppWindow {
             },
             UI.Button {
                 text: qsTr("Cancel")
-                onClicked: {
-                    window.goingHome = false;
-                    unsavedDialog.close();
-                }
+                onClicked: unsavedDialog.close()
             },
             UI.Button {
                 kind: "primary"
@@ -1321,10 +1172,7 @@ UI.AppWindow {
             UI.Button {
                 kind: "primary"
                 text: qsTr("Keep working")
-                onClicked: {
-                    window.goingHome = false;
-                    unsignedDialog.close();
-                }
+                onClicked: unsignedDialog.close()
             }
         ]
     }
@@ -1335,7 +1183,7 @@ UI.AppWindow {
         } else if (startTool.length > 0) {
             setTool(startTool);
         } else {
-            focusView();
+            focusPages();
         }
     }
 }

@@ -498,6 +498,10 @@
             <translation>Etäyhteys</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Muistiinpanot</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Viestit</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lukija</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Kuvat</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Levyt</translation>
         </message>
     </context>
     <context>

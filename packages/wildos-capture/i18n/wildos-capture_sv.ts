@@ -564,6 +564,10 @@
             <translation>Spara som bilder</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>Öppna i PDF för att signera</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Sparar…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Spara inte</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>Öppna i Läsare för att signera</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>Det gick inte att spara PDF-filen i %1</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>Sparad i %1 och öppnad i PDF</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>Sparad i %1</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Det gick inte att spara bilderna i %1</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>Sparad i %1 och öppnad i Läsare</translation>
         </message>
     </context>
     <context>

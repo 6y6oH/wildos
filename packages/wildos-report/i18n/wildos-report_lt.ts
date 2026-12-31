@@ -498,6 +498,10 @@
             <translation>Nuotolinė prieiga</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Pastabos</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Žinutės</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Skaitytuvė</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Paveikslėliai</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Diskai</translation>
         </message>
     </context>
     <context>

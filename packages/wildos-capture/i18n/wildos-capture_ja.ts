@@ -564,6 +564,10 @@
             <translation>画像として保存</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>PDF で開いて署名</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>保存しています…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>保存しない</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>リーダーで開いて署名</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF を %1 に保存できませんでした</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>%1 に保存し、PDF で開きました</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>%1 に保存しました</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>画像を %1 に保存できませんでした</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>%1 に保存してリーダーで開きました</translation>
         </message>
     </context>
     <context>

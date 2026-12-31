@@ -1156,6 +1156,14 @@
             <translation>Meil, kalender ja kontaktid.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Loe, täida ja allkirjasta.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Hõive</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Sinu telefoni SMS-id selles arvutis.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lugeja</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Raamatud, koomiksid ja PDF-id.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Pildid</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Sinu fotod koos muutmise ja importimisega.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Kettad</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Mis on sinu draividel ja võimalused seal ruumi muuta.</translation>
         </message>
     </context>
     <context>

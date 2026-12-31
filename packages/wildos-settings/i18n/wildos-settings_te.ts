@@ -24125,6 +24125,10 @@
             <translation>తిప్పడానికి తిప్పండి</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>PDFలో పేజీలు</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>రైట్-క్లిక్ కోసం ట్యాప్ చేయండి</translation>
         </message>
@@ -24207,10 +24211,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>నాలుగు వేళ్ల ట్యాప్</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>రీడర్‌లో పేజీలు</translation>
         </message>
     </context>
     <context>

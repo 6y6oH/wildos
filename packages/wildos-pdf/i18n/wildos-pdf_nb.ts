@@ -2,295 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="nb">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Innhold</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Bokmerker</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Bokmerke</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Fjern bokmerket</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Tekststørrelse</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Mindre tekst</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Større tekst</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Skrifttype</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Bok</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Enkel</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Tydelig</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Linjeavstand</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Tett</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Normal</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Bred</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Sider</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Én</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>To</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Papir</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Hvit</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Varm</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Mørk</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Større tekst</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Mindre tekst</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Kopier</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Det er ikke mer å lese høyt herfra.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Les høyt kunne ikke starte tale på denne PC-en.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Tilbake til Leser</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Skjul innholdet</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Innhold</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Finn</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Stopp opplesingen</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Les høyt</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Tekst og side</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Fjern bokmerket</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Bokmerk denne siden</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Mer</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Les dette høyt</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Les høyt herfra</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Neste side</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Forrige side</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Sted i boken</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Slutt</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>1 minutt igjen av kapittelet</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>%n minutt igjen av kapittelet</numerusform>
-                <numerusform>%n minutter igjen av kapittelet</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Tilbake til der du var</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Finn i boken</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Fant ikke filen.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Tegneserien har passord. Pakk den ut med Archive først.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Tegneserien er skadet eller har ingen sider.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Én side</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>To sider</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Venstre til høyre</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Høyre til venstre</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Alle sider</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Gå ut av fullskjerm</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Hele skjermen</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Tilpass til siden</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Tilbake til Leser</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Mer</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Side %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Siden er skadet.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Neste side</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Forrige side</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Side %1 og %2 av %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Side %1 av %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Sted i tegneserien</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -322,140 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Filene dine</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Leser</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Søk</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Tittel, forfatter eller filnavn</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Åpne en fil</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Les videre i %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Les videre</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Side %1 av %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Alle</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Bøker</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Tegneserier</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumenter</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Ingenting her passer med det.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Ingen bøker ennå. Åpne en, eller legg den i Dokumenter eller Nedlastinger.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Ingen tegneserier ennå. Åpne en, eller legg den i Dokumenter eller Nedlastinger.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Ingen dokumenter ennå. De du åpner, blir liggende her.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Filen kunne ikke åpnes</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Åpne en PDF, bok eller tegneserie</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Eller slipp en her.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Bok, ferdig lest</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Bok, %1% lest</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Bok</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Tegneserie, ferdig lest</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Tegneserie, side %1 av %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Tegneserie</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Tegneserie, 1 side</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Tegneserie, %n side</numerusform>
-                <numerusform>Tegneserie, %n sider</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 side</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n side</numerusform>
-                <numerusform>%1, %n sider</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Denne PDF-filen har ikke noe skjema som kan fylles ut. Bruk Tekst for å skrive på den i stedet.</translation>
@@ -621,12 +203,32 @@
             <translation>Denne PDF-filen har et passord</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>Kunne ikke åpne PDF-filen</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Åpne en PDF-fil for å lese, fylle ut eller signere den</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Skriv det for å se sidene.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Eller slipp en her.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Skriv passordet</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Åpne en PDF-fil</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nylige</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -720,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Les høyt kunne ikke starte tale på denne PC-en.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Leser</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Tilbake til Leser</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Åpne i et nytt vindu</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Fjern fra listen</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Åpner</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Åpne en fil</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Fant ikke filen.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>En DVI-fil trenger TeX sine egne skrifter for å vises. Installer TeX Live og åpne den igjen.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Filen er skadet eller av en type Leser ikke kjenner.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -794,6 +357,10 @@
             <translation>Fant ikke filen.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF kan ikke skrive til den mappen. Prøv å lagre et annet sted, for eksempel i Dokumenter.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>Kunne ikke skrive PDF-filen.</translation>
         </message>
@@ -820,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Fikk ikke kontakt med skriveren.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Filen er skadet eller av en type Leser ikke kjenner.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Leser kan ikke skrive til den mappen. Prøv å lagre et annet sted, for eksempel i Dokumenter.</translation>
         </message>
     </context>
     <context>
@@ -1026,30 +585,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Alt Leser kan åpne</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>PDF-filer</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Bøker</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Tegneserier</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Alle filer (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Filen er skadet eller av en type Leser ikke kjenner.</translation>
+            <source>Remove from the list</source>
+            <translation>Fjern fra listen</translation>
         </message>
     </context>
     <context>

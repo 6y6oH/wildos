@@ -564,6 +564,10 @@
             <translation>चित्रे म्हणून जतन करा</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>सही करण्यासाठी PDF मध्ये उघडा</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>जतन होत आहे…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>जतन करू नका</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>सही करण्यासाठी वाचकमध्ये उघडा</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF %1 मध्ये जतन करता आली नाही</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>%1 मध्ये जतन केले आणि PDF मध्ये उघडले</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>%1 मध्ये जतन केले</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>चित्रे %1 मध्ये जतन करता आली नाहीत</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>%1 मध्ये जतन करून वाचकमध्ये उघडले</translation>
         </message>
     </context>
     <context>

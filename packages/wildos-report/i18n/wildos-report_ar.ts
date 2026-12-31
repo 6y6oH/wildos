@@ -498,6 +498,10 @@
             <translation>الوصول عن بُعد</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>ملاحظات</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>الرسائل</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>القارئ</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>الصور</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>الأقراص</translation>
         </message>
     </context>
     <context>

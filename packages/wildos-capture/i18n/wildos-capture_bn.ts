@@ -564,6 +564,10 @@
             <translation>ছবি হিসেবে সংরক্ষণ করুন</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>সই করতে PDF-এ খুলুন</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>সংরক্ষণ হচ্ছে…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>সংরক্ষণ করবেন না</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>সই করতে রিডারে খুলুন</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF %1-এ সংরক্ষণ করা যায়নি</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>%1-এ সংরক্ষিত এবং PDF-এ খোলা হয়েছে</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>%1-এ সংরক্ষিত হয়েছে</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>ছবি %1-এ সংরক্ষণ করা যায়নি</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>%1-এ সংরক্ষিত ও রিডারে খোলা হয়েছে</translation>
         </message>
     </context>
     <context>

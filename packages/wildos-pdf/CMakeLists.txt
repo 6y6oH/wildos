@@ -5,22 +5,17 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(GNUInstallDirs)
 
-find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus PrintSupport Qml Quick QuickControls2 Svg)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus PrintSupport Qml Quick QuickControls2)
 find_package(Qt6Keychain REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(POPPLER REQUIRED IMPORTED_TARGET poppler-qt6)
-pkg_check_modules(ARCHIVE REQUIRED IMPORTED_TARGET libarchive)
-pkg_check_modules(DJVU REQUIRED IMPORTED_TARGET ddjvuapi)
-pkg_check_modules(TIFF REQUIRED IMPORTED_TARGET libtiff-4)
-pkg_check_modules(MOBI REQUIRED IMPORTED_TARGET libmobi)
 # Read aloud speaks through Speech Dispatcher.
 pkg_check_modules(SPEECHD REQUIRED IMPORTED_TARGET speech-dispatcher)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
 qt_add_executable(wildos-pdf src/main.cpp)
-target_compile_definitions(wildos-pdf PRIVATE WILDOS_PDF_VERSION="${PROJECT_VERSION}" QT_NO_KEYWORDS
-    WILDOS_PDF_FONTS="${CMAKE_INSTALL_FULL_DATADIR}/wildos-pdf/fonts")
+target_compile_definitions(wildos-pdf PRIVATE WILDOS_PDF_VERSION="${PROJECT_VERSION}" QT_NO_KEYWORDS)
 
 file(GLOB QML_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} qml/*.qml)
 set_source_files_properties(qml/PdfIcons.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
@@ -34,17 +29,6 @@ qt_add_qml_module(wildos-pdf
     QML_FILES ${QML_SOURCES}
     RESOURCES data/wildos-pdf.svg
     SOURCES
-        src/reader.cpp src/reader.h
-        src/library.cpp src/library.h
-        src/book.cpp src/book.h
-        src/booklayout.cpp src/booklayout.h
-        src/bookfile.cpp src/bookfile.h
-        src/bookhtml.cpp src/bookhtml.h
-        src/bookmodel.h src/readingsource.h
-        src/comic.cpp src/comic.h
-        src/packed.cpp src/packed.h
-        src/makepdf.cpp src/makepdf.h
-        src/pagesource.cpp src/pagesource.h
         src/document.cpp src/document.h
         src/darkpage.cpp src/darkpage.h
         src/printdialog.cpp src/printdialog.h
@@ -58,15 +42,10 @@ qt_add_qml_module(wildos-pdf
 target_include_directories(wildos-pdf PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 target_link_libraries(wildos-pdf PRIVATE
-    Qt6::Widgets Qt6::Gui Qt6::DBus Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg
+    Qt6::Widgets Qt6::Gui Qt6::DBus Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2
     qt6keychain
     PkgConfig::POPPLER
     PkgConfig::SPEECHD
-    PkgConfig::ARCHIVE
-    PkgConfig::DJVU
-    PkgConfig::TIFF
-    PkgConfig::MOBI
-    hyphen
 )
 
 if(WILDOS_PDF_TESTS)
@@ -79,18 +58,13 @@ if(WILDOS_PDF_TESTS)
     target_include_directories(darkpage-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(darkpage-test PRIVATE Qt6::Gui PkgConfig::POPPLER)
     add_test(NAME darkpage COMMAND darkpage-test)
-    qt_add_executable(book-test tests/book_test.cpp src/bookfile.cpp src/bookhtml.cpp src/booklayout.cpp src/packed.cpp)
-    target_include_directories(book-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
-    target_link_libraries(book-test PRIVATE Qt6::Gui Qt6::Svg PkgConfig::ARCHIVE PkgConfig::MOBI hyphen)
-    add_test(NAME book COMMAND book-test)
 endif()
 
 install(TARGETS wildos-pdf RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.pdf.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
-install(DIRECTORY data/fonts/ DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-pdf/fonts)
 install(PROGRAMS data/pdf-print-preview DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos)
 install(FILES data/org.wildos.pdf.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
-# Also in the WildOS icon theme (wildos-branding); here too so Reader has its
+# Also in the WildOS icon theme (wildos-branding); here too so PDF has its
 # icon under any theme.
 install(FILES data/wildos-pdf.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 

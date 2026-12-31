@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>এই ব্রাউজারটি এর নির্মাতার কাছ থেকে ডাউনলোড করে ইনস্টল করবেন?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>আপনার ড্রাইভে কী আছে ডিস্ককে তা পড়তে দেবেন?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>ডিস্কে আপনি যে পরিবর্তনে রাজি হয়েছেন তা করবেন?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

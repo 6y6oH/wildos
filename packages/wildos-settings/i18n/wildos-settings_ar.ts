@@ -24185,6 +24185,10 @@
             <translation>أدِر للتدوير</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>الصفحات في PDF</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>النقر الخفيف للنقر بزر الماوس الأيمن</translation>
         </message>
@@ -24267,10 +24271,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>النقر الخفيف بأربعة أصابع</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>الصفحات في القارئ</translation>
         </message>
     </context>
     <context>

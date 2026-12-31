@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Télécharger ce navigateur auprès de son éditeur et l'installer ?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Autoriser Disques à lire le contenu de vos lecteurs ?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Appliquer les changements que vous avez acceptés dans Disques ?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -498,6 +498,10 @@
             <translation>Kaugjuurdepääs</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Märkmed</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Sõnumid</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lugeja</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Pildid</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Kettad</translation>
         </message>
     </context>
     <context>

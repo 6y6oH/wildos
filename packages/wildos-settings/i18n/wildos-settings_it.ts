@@ -24125,6 +24125,10 @@
             <translation>Ruota con due dita</translation>
         </message>
         <message>
+            <source>Pages in PDF</source>
+            <translation>Pagine nei PDF</translation>
+        </message>
+        <message>
             <source>Tap to right-click</source>
             <translation>Tocca per fare clic con il pulsante destro</translation>
         </message>
@@ -24207,10 +24211,6 @@
         <message>
             <source>Four-finger tap</source>
             <translation>Tocco con quattro dita</translation>
-        </message>
-        <message>
-            <source>Pages in Reader</source>
-            <translation>Pagine in Lettore</translation>
         </message>
     </context>
     <context>

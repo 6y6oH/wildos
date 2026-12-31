@@ -17,20 +17,16 @@ cat > "$tmp/apt-get" <<EOF
 #!/bin/sh
 for last; do :; done
 [ -e "$tmp/offline" ] && exit 100
-case " \$* " in
-    *" -s "*) echo "Remv \$last [1]"; [ ! -e "$tmp/needed" ] || echo "Remv other [1]"; exit ;;
-    *" remove "*) echo "-\$last" >> "$tmp/asked"; sed -i "/^\$last\$/d" "$tmp/installed"; exit ;;
-esac
 echo "\$last" >> "$tmp/asked"
 echo "\$last" >> "$tmp/installed"
 EOF
 chmod +x "$tmp/dpkg-query" "$tmp/apt-get"
-export PATH="$tmp:$PATH" WILDOS_REPLACED_APPS="$tmp/state/replaced" WILDOS_NEW_APPS_LIST="$tmp/list" WILDOS_NEW_APPS_GIVEN="$tmp/state/given" WILDOS_DPKG_LOGS="$tmp/dpkg.log $tmp/none"
+export PATH="$tmp:$PATH" WILDOS_NEW_APPS_LIST="$tmp/list" WILDOS_NEW_APPS_GIVEN="$tmp/state/given" WILDOS_DPKG_LOGS="$tmp/dpkg.log $tmp/none"
 printf '# a comment\none\ntwo\n' > "$tmp/list"
 
 fresh() {
     : > "$tmp/installed"; : > "$tmp/asked"; : > "$tmp/dpkg.log"
-    rm -rf "$tmp/state" "$tmp/offline" "$tmp/needed"
+    rm -rf "$tmp/state" "$tmp/offline"
 }
 expect() {
     got=$(paste -sd' ' "$tmp/asked")
@@ -51,13 +47,4 @@ sh "$here/../files/new-apps"; expect "removed before" "one"
 fresh; touch "$tmp/offline"
 if sh "$here/../files/new-apps"; then echo "new-apps: offline counted as done" >&2; exit 1; fi
 mv "$tmp/offline" "$tmp/online"; sh "$here/../files/new-apps"; expect "back online" "one two"
-printf 'one\ntwo old\n' > "$tmp/list"
-fresh; echo old > "$tmp/installed"; sh "$here/../files/new-apps"; expect "one that takes over" "one two -old"
-echo old >> "$tmp/installed"; sh "$here/../files/new-apps"; expect "the old one put back" "one two -old"
-fresh; printf 'old\ntwo\n' > "$tmp/installed"; sh "$here/../files/new-apps"; expect "the new one already here" "one -old"
-fresh; echo old > "$tmp/installed"; touch "$tmp/needed"; sh "$here/../files/new-apps"; expect "something else needs the old one" "one two"
-fresh; echo old > "$tmp/installed"; echo '2026-12-28 10:00:00 remove two:amd64 0.1.1 <none>' > "$tmp/dpkg.log"
-sh "$here/../files/new-apps"; expect "the new one not wanted" "one"
-fresh; printf 'one\ntwo\n' > "$tmp/installed"; sh "$here/../files/new-apps" --mark; echo old >> "$tmp/installed"
-sh "$here/../files/new-apps"; expect "the old one added to a new installation" ""
 echo "new-apps: ok"

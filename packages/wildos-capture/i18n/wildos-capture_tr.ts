@@ -564,6 +564,10 @@
             <translation>Resim olarak kaydet</translation>
         </message>
         <message>
+            <source>Open in PDF to sign</source>
+            <translation>İmzalamak için PDF'de aç</translation>
+        </message>
+        <message>
             <source>Saving…</source>
             <translation>Kaydediliyor…</translation>
         </message>
@@ -582,10 +586,6 @@
         <message>
             <source>Don't save</source>
             <translation>Kaydetme</translation>
-        </message>
-        <message>
-            <source>Open in Reader to sign</source>
-            <translation>İmzalamak için Okuyucu'da aç</translation>
         </message>
     </context>
     <context>
@@ -727,6 +727,10 @@
             <translation>PDF %1 konumuna kaydedilemedi</translation>
         </message>
         <message>
+            <source>Saved to %1 and opened in PDF</source>
+            <translation>%1 konumuna kaydedildi ve PDF'de açıldı</translation>
+        </message>
+        <message>
             <source>Saved to %1</source>
             <translation>%1 konumuna kaydedildi</translation>
         </message>
@@ -741,10 +745,6 @@
         <message>
             <source>Couldn't save the pictures to %1</source>
             <translation>Resimler %1 konumuna kaydedilemedi</translation>
-        </message>
-        <message>
-            <source>Saved to %1 and opened in Reader</source>
-            <translation>%1 konumuna kaydedildi ve Okuyucu'da açıldı</translation>
         </message>
     </context>
     <context>

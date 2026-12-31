@@ -2,295 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fil">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Mga nilalaman</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Mga bookmark</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>I-bookmark</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Alisin ang bookmark</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Laki ng text</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Paliitin ang text</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Palakihin ang text</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Uri ng titik</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Aklat</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Simple</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Malinaw</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Agwat ng linya</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Masikip</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Normal</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Maluwang</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Mga Pahina</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Isa</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Dalawa</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Papel</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Puti</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Sepia</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Madilim</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Palakihin ang text</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Paliitin ang text</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Kopyahin</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Wala nang mababasa nang malakas mula rito.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Hindi masimulan ang pagsasalita sa PC na ito para basahin nang malakas.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Balik sa Reader</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Itago ang nilalaman</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Mga nilalaman</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Hanapin</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Itigil ang pagbasa</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Basahin nang malakas</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Text at pahina</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Alisin ang bookmark</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>I-bookmark ang pahinang ito</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Higit pa</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Basahin ito nang malakas</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Basahin nang malakas mula rito</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Susunod na pahina</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Nakaraang pahina</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Puwesto sa aklat</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Wakas</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>1 minuto na lang sa kabanatang ito</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>%n minuto na lang sa kabanatang ito</numerusform>
-                <numerusform>%n na minuto na lang sa kabanatang ito</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Balik sa dating puwesto</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Maghanap sa aklat na ito</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Hindi nahanap ang file.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>May password ang komiks na ito. I-unpack muna ito gamit ang Archive.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Sira ang komiks na ito, o wala itong mga pahina.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Isang pahina</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Dalawang pahina</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Kaliwa pakanan</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Kanan pakaliwa</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Lahat ng pahina</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Umalis sa full screen</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Buong screen</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Ipagkasya ang pahina</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Balik sa Reader</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Higit pa</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Page %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Sira ang pahinang ito.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Susunod na pahina</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Nakaraang pahina</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Pahina %1 at %2 sa %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Page %1 sa %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Puwesto sa komiks</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -322,140 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Mga file mo</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Reader</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Maghanap</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Pamagat, manunulat o pangalan ng file</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Magbukas ng file</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Ituloy ang pagbasa ng %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Ituloy ang pagbasa</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Page %1 sa %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Lahat</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Mga aklat</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Komiks</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Mga Dokumento</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Walang tumutugma riyan dito.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Wala pang aklat. Magbukas ng isa, o ilagay ito sa Mga Dokumento o Mga Download.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Wala pang komiks. Magbukas ng isa, o ilagay ito sa Mga Dokumento o Mga Download.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Wala pang dokumento. Dito itinatago ang mga binubuksan mo.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Hindi mabuksan ang file na iyan</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Magbukas ng PDF, aklat o komiks</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>O mag-drop ng isa rito.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Aklat, tapos na</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Aklat, %1% ang nabasa</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Aklat</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Komiks, tapos na</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Komiks, pahina %1 sa %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Komiks</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Komiks, 1 pahina</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Komiks, %n pahina</numerusform>
-                <numerusform>Komiks, %n na pahina</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 pahina</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n pahina</numerusform>
-                <numerusform>%1, %n na pahina</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Walang form na pupunan sa PDF na ito. Gamitin na lang ang Text para mag-type dito.</translation>
@@ -621,12 +203,32 @@
             <translation>May password ang PDF na ito</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>Hindi mabuksan ang PDF na iyon</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Magbukas ng PDF para basahin, punan o lagdaan ito</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>I-type ito para makita ang mga pahina.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>O i-drop ang isa rito.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>I-type ang password</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Magbukas ng PDF</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Kamakailan</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -720,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Hindi masimulan ang pagsasalita sa PC na ito para basahin nang malakas.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Reader</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Balik sa Reader</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Buksan sa bagong window</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Alisin sa listahan</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Binubuksan</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Magbukas ng file</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Hindi nahanap ang file.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>Kailangan ng DVI file ang sariling mga titik ng TeX para maipakita. I-install ang TeX Live, saka ito buksan ulit.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Sira ang file na ito, o hindi ito uri na kilala ng Reader.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -794,6 +357,10 @@
             <translation>Hindi nahanap ang file.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>Hindi makapagsulat ang PDF sa folder na iyon. Subukang i-save ito sa ibang lugar, gaya ng Mga Dokumento.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>Hindi maisulat ang PDF.</translation>
         </message>
@@ -820,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Hindi maabot ang printer.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Sira ang file na ito, o hindi ito uri na kilala ng Reader.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Hindi makakasulat ang Reader sa folder na iyan. Subukang i-save sa ibang lugar, gaya ng Mga Dokumento.</translation>
         </message>
     </context>
     <context>
@@ -1026,30 +585,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Lahat ng binubuksan ng Reader</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>Mga PDF file</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Mga aklat</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Komiks</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Lahat ng file (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Sira ang file na ito, o hindi ito uri na kilala ng Reader.</translation>
+            <source>Remove from the list</source>
+            <translation>Alisin sa listahan</translation>
         </message>
     </context>
     <context>

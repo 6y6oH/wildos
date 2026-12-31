@@ -498,6 +498,10 @@
             <translation>Vzdialený prístup</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>Poznámky</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>Správy</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Čítačka</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Obrázky</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Disky</translation>
         </message>
     </context>
     <context>

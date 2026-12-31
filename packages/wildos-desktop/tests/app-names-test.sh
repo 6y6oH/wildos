@@ -51,14 +51,6 @@ Exec=/usr/bin/wildos-screenshot
 Keywords=screenshot;snip;snipping tool;
 DESKTOP
 
-cat > "$tmp/src/org.kde.gwenview.desktop" <<'DESKTOP'
-[Desktop Entry]
-Type=Application
-Name=Gwenview
-Exec=gwenview %U
-MimeType=image/png;
-DESKTOP
-
 cat > "$tmp/src/org.kde.kate.desktop" <<'DESKTOP'
 [Desktop Entry]
 Type=Application
@@ -122,36 +114,6 @@ if [ "$(sed -n '/^\[Desktop Entry\]$/,/^\[Desktop Action/p' "$tmp/dst/org.kde.kc
     echo "FAIL: KCalc should have gained exactly one Keywords line"
     failed=1
 fi
-
-# Gwenview is the picture app until Pictures is there. Then its launcher
-# opens Pictures out of menus, also once Gwenview is gone, until someone puts
-# Gwenview back.
-names() {
-    WILDOS_APPS_SRC="$tmp/src" WILDOS_APPS_DST="$tmp/dst" WILDOS_APP_KEYWORDS="$here/../files/app-keywords" \
-        WILDOS_REPLACED_APPS="$tmp/replaced" sh "$here/../files/wildos-app-names"
-}
-old="$tmp/dst/org.kde.gwenview.desktop"
-has() {
-    grep -qx "$1" "$old" 2>/dev/null || { echo "FAIL: $2"; failed=1; }
-}
-names; has 'Name=Pictures' "Gwenview lost its Start name"
-printf '[Desktop Entry]\nType=Application\nName=Pictures\nExec=wildos-pictures %%U\nMimeType=image/png;\n' > "$tmp/src/org.wildos.pictures.desktop"
-names; has 'Exec=wildos-pictures %U' "Gwenview's pin doesn't open Pictures"
-has 'NoDisplay=true' "Gwenview still shows beside Pictures"
-has 'X-WildOS-ReplacedBy=org.wildos.pictures.desktop' "nothing says Pictures took over"
-grep -q '^MimeType=' "$old" && { echo "FAIL: Gwenview still claims pictures"; failed=1; }
-mv "$tmp/src/org.kde.gwenview.desktop" "$tmp/kept"
-names; has 'Exec=wildos-pictures %U' "Gwenview's pin is lost once it is removed"
-mv "$tmp/kept" "$tmp/src/org.kde.gwenview.desktop"; echo gwenview > "$tmp/replaced"
-names; [ ! -e "$old" ] || { echo "FAIL: Gwenview put back from the Store is changed"; failed=1; }
-
-# KDE Partition Manager's pin opens Disks the same way.
-old="$tmp/dst/org.kde.partitionmanager.desktop"
-printf '[Desktop Entry]\nType=Application\nName=KDE Partition Manager\nExec=partitionmanager\n' > "$tmp/src/org.kde.partitionmanager.desktop"
-names; has 'Name=Disks' "the partition manager lost its Start name"
-printf '[Desktop Entry]\nType=Application\nName=Disks\nExec=wildos-disks\n' > "$tmp/src/org.wildos.disks.desktop"
-names; has 'Exec=wildos-disks' "the partition manager's pin doesn't open Disks"
-has 'NoDisplay=true' "the partition manager still shows beside Disks"
 
 [ "$failed" = 0 ] && echo "app-names: all checks passed"
 exit "$failed"

@@ -2,295 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="bg">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Съдържание</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Отметки</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Отметка</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Премахни отметката</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Размер на текста</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>По-малък текст</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>По-голям текст</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Шрифт</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Книжен</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Обикновен</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Ясен</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Разредка</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Сбито</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Нормална</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Широка</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Страници</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Една</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Две</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Хартия</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Бяло</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Сепия</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Тъмна</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>По-голям текст</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>По-малък текст</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Копиране</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Няма какво повече да се чете на глас оттук.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Четенето на глас не можа да пусне говора на този компютър.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Назад към Четец</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Скрий съдържанието</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Съдържание</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Търсене</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Спри четенето</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Прочитай на глас</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Текст и страница</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Премахни отметката</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Отметка на страницата</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Още</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Прочети това на глас</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Прочитай на глас оттук</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Следваща страница</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Предишна страница</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Място в книгата</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Край</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>Остава 1 минута до края на главата</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>Остава %n минута до края на главата</numerusform>
-                <numerusform>Остават %n минути до края на главата</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Обратно където бяхте</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Търсене в книгата</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Файлът не можа да бъде намерен.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Този комикс е с парола. Първо го разархивирайте с Архиви.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Този комикс е повреден или в него няма страници.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Една страница</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Две страници</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Отляво надясно</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Отдясно наляво</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Всички страници</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Изход от цял екран</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Цял екран</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Побери страницата</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Назад към Четец</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Още</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Страница %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Тази страница е повредена.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Следваща страница</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Предишна страница</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Страници %1 и %2 от %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Страница %1 от %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Място в комикса</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -322,140 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Вашите файлове</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Четец</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Търсене</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Заглавие, автор или име на файл</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Отваряне на файл</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Продължи четенето на %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Продължи четенето</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Страница %1 от %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Всички</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Книги</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Комикси</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Документи</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Тук няма нищо такова.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Още няма книги. Отворете някоя или я сложете в „Документи“ или „Изтегляния“.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Още няма комикси. Отворете някой или го сложете в „Документи“ или „Изтегляния“.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Още няма документи. Тези, които отваряте, се пазят тук.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Този файл не можа да се отвори</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Отворете PDF, книга или комикс</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Или пуснете файл тук.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Книга, прочетена</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Книга, прочетени %1%</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Книжен</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Комикс, прочетен</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Комикс, страница %1 от %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Комикс</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Комикс, 1 страница</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Комикс, %n страница</numerusform>
-                <numerusform>Комикс, %n страници</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 страница</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n страница</numerusform>
-                <numerusform>%1, %n страници</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Този PDF няма формуляр за попълване. Използвайте Текст, за да пишете върху него.</translation>
@@ -621,12 +203,32 @@
             <translation>Този PDF има парола</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>Този PDF не можа да бъде отворен</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Отворете PDF, за да го прочетете, попълните или подпишете</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Въведете, за да видите страниците.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Или пуснете такъв тук.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Въведете паролата</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Отваряне на PDF</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Скорошни</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -720,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Четенето на глас не можа да пусне говора на този компютър.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Четец</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Назад към Четец</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Отваряне в нов прозорец</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Премахване от списъка</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Отваряне</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Отваряне на файл</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Файлът не можа да бъде намерен.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>За показване на DVI файл са нужни шрифтовете на TeX. Инсталирайте TeX Live и го отворете пак.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Файлът е повреден или е от вид, който Четец не познава.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -794,6 +357,10 @@
             <translation>Файлът не можа да бъде намерен.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF не може да записва в тази папка. Опитайте да го запазите другаде, например в Документи.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF файлът не можа да бъде записан.</translation>
         </message>
@@ -820,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>Принтерът не можа да се достигне.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Файлът е повреден или е от вид, който Четец не познава.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Четец не може да записва в тази папка. Запазете го другаде, например в „Документи“.</translation>
         </message>
     </context>
     <context>
@@ -1026,30 +585,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Всичко, което Четец отваря</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>PDF файлове</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Книги</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Комикси</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Всички файлове (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Файлът е повреден или е от вид, който Четец не познава.</translation>
+            <source>Remove from the list</source>
+            <translation>Премахване от списъка</translation>
         </message>
     </context>
     <context>

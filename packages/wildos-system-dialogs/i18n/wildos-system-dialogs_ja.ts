@@ -1145,14 +1145,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>このブラウザーを開発元からダウンロードしてインストールしますか？</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>ディスクにドライブの中身の読み取りを許可しますか?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>ディスクで同意した変更を実行しますか?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

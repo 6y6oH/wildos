@@ -127,7 +127,7 @@ PageFlick {
 
         Repeater {
             model: page.known(["org.wildos.mail", "org.wildos.pdf", "org.wildos.screenshot", "org.wildos.notes",
-                               "org.wildos.backup", "org.wildos.archive", "org.wildos.voice", "org.wildos.camera", "org.wildos.pictures", "org.wildos.disks"])
+                               "org.wildos.backup", "org.wildos.archive", "org.wildos.voice", "org.wildos.camera"])
 
             OwnAppCard {
                 required property string modelData

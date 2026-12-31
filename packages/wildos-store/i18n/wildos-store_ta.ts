@@ -1156,6 +1156,14 @@
             <translation>அஞ்சல், காலெண்டர் மற்றும் நபர்கள்.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>படிக்கலாம், நிரப்பலாம், கையொப்பமிடலாம்.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>பிடிப்பு</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>உங்கள் ஃபோனின் SMS செய்திகள் இந்தக் கணினியில்.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>வாசிப்பான்</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>புத்தகங்கள், காமிக்ஸ், PDF கள்.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>படங்கள்</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>உங்கள் ஒளிப்படங்கள், திருத்தம், இறக்குமதியுடன்.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>வட்டுகள்</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>உங்கள் டிரைவ்களில் உள்ளவையும், அவற்றை மாற்றும் வசதியும்.</translation>
         </message>
     </context>
     <context>

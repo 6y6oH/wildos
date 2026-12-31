@@ -7,6 +7,8 @@
         "org.kde.elisa",
         "org.kde.kwrite",
         "org.kde.kcalc",
+        "org.kde.okular",
+        "org.kde.gwenview",
         "org.kde.ark",
         "org.kde.spectacle"
     ],
@@ -69,8 +71,6 @@
         "org.wildos.videos",
         "org.wildos.voice",
         "org.wildos.camera",
-        "org.wildos.pictures",
-        "org.wildos.disks",
         "org.wildos.backup",
         "org.wildos.archive",
         "org.kde.kcalc",
@@ -722,8 +722,8 @@
                 "wildos-pdf"
             ],
             "desktop": "org.wildos.pdf",
-            "name": "Reader",
-            "tagline": "Books, comics and PDFs.",
+            "name": "PDF",
+            "tagline": "Read, fill in and sign.",
             "icon": "org.wildos.pdf"
         },
         {
@@ -829,32 +829,6 @@
             "name": "Camera",
             "tagline": "Photos and videos.",
             "icon": "org.wildos.camera"
-        },
-        {
-            "key": "org.wildos.pictures",
-            "ids": [
-                "org.wildos.pictures"
-            ],
-            "packages": [
-                "wildos-pictures"
-            ],
-            "desktop": "org.wildos.pictures",
-            "name": "Pictures",
-            "tagline": "Your photos, with editing and import.",
-            "icon": "org.wildos.pictures"
-        },
-        {
-            "key": "org.wildos.disks",
-            "ids": [
-                "org.wildos.disks"
-            ],
-            "packages": [
-                "wildos-disks"
-            ],
-            "desktop": "org.wildos.disks",
-            "name": "Disks",
-            "tagline": "What is on your drives, and room to change it.",
-            "icon": "org.wildos.disks"
         },
         {
             "key": "org.wildos.backup",

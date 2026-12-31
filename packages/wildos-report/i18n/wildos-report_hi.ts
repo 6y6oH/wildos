@@ -498,6 +498,10 @@
             <translation>रिमोट एक्सेस</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>नोट्स</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>संदेश</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>रीडर</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>चित्र</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>डिस्क</translation>
         </message>
     </context>
     <context>

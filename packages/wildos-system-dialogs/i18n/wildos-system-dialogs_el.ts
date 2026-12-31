@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Να γίνει λήψη αυτού του προγράμματος περιήγησης από τον κατασκευαστή του και εγκατάσταση;</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Να επιτραπεί στην εφαρμογή Δίσκοι να διαβάσει τι υπάρχει στις μονάδες σας;</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Να γίνουν οι αλλαγές που εγκρίνατε στην εφαρμογή Δίσκοι;</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

@@ -1156,6 +1156,14 @@
             <translation>메일, 일정 및 연락처.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>읽기, 작성 및 서명.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>캡처</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>휴대폰의 문자를 이 PC에서 확인하세요.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>리더</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>책, 만화, PDF.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>사진</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>사진 보기, 편집, 가져오기.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>디스크</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>드라이브의 내용 확인과 공간 변경.</translation>
         </message>
     </context>
     <context>

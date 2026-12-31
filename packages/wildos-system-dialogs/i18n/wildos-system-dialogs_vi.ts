@@ -1145,14 +1145,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Tải xuống và cài đặt trình duyệt này từ nhà sản xuất?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Cho phép Đĩa đọc dữ liệu trên các ổ đĩa của bạn?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Thực hiện các thay đổi bạn đã đồng ý trong Đĩa?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

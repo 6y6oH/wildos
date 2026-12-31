@@ -1156,6 +1156,14 @@
             <translation>E-post, kalender og personer.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Les, fyll ut og signer.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Opptak</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Tekstmeldingene fra telefonen på denne PC-en.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Leser</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Bøker, tegneserier og PDF-er.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Bilder</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Bildene dine, med redigering og import.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Disker</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Det som ligger på stasjonene dine, og plass til å endre det.</translation>
         </message>
     </context>
     <context>

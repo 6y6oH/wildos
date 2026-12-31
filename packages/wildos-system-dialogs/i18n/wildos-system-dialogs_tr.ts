@@ -1145,14 +1145,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Bu tarayıcı, üreticisinden indirilip yüklensin mi?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Diskler sürücülerinizde neler olduğunu okusun mu?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Diskler'de onayladığınız değişiklikler yapılsın mı?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

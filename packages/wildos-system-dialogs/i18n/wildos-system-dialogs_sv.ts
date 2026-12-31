@@ -1146,14 +1146,6 @@
             <source>Download and install this browser from its maker?</source>
             <translation>Ladda ned och installera den här webbläsaren från dess tillverkare?</translation>
         </message>
-        <message>
-            <source>Let Disks read what is on your drives?</source>
-            <translation>Låta Diskar läsa vad som finns på dina enheter?</translation>
-        </message>
-        <message>
-            <source>Make the changes you agreed to in Disks?</source>
-            <translation>Göra ändringarna som du godkände i Diskar?</translation>
-        </message>
     </context>
     <context>
         <name>Prompts</name>

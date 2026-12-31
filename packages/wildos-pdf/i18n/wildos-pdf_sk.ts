@@ -2,296 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sk">
     <context>
-        <name>BookContents</name>
-        <message>
-            <source>Contents</source>
-            <translation>Obsah</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Záložky</translation>
-        </message>
-        <message>
-            <source>Bookmark</source>
-            <translation>Záložka</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Odstrániť záložku</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookLook</name>
-        <message>
-            <source>Text size</source>
-            <translation>Veľkosť textu</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Menší text</translation>
-        </message>
-        <message>
-            <source>Bigger text</source>
-            <translation>Väčší text</translation>
-        </message>
-        <message>
-            <source>Lettering</source>
-            <translation>Písmo</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <comment>Lettering as in a printed book</comment>
-            <translation>Knižné</translation>
-        </message>
-        <message>
-            <source>Plain</source>
-            <translation>Jednoduché</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <comment>Lettering that is easier to make out</comment>
-            <translation>Zreteľné</translation>
-        </message>
-        <message>
-            <source>Line spacing</source>
-            <translation>Riadkovanie</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <comment>Lines close together</comment>
-            <translation>Tesné</translation>
-        </message>
-        <message>
-            <source>Normal</source>
-            <translation>Normálne</translation>
-        </message>
-        <message>
-            <source>Wide</source>
-            <translation>Široké</translation>
-        </message>
-        <message>
-            <source>Pages</source>
-            <translation>Strany</translation>
-        </message>
-        <message>
-            <source>One</source>
-            <translation>Jedna</translation>
-        </message>
-        <message>
-            <source>Two</source>
-            <translation>Dve</translation>
-        </message>
-        <message>
-            <source>Paper</source>
-            <translation>Papier</translation>
-        </message>
-        <message>
-            <source>White</source>
-            <translation>Biela</translation>
-        </message>
-        <message>
-            <source>Warm</source>
-            <translation>Teplý</translation>
-        </message>
-        <message>
-            <source>Dark</source>
-            <translation>Tmavý</translation>
-        </message>
-    </context>
-    <context>
-        <name>BookView</name>
-        <message>
-            <source>Bigger text</source>
-            <translation>Väčší text</translation>
-        </message>
-        <message>
-            <source>Smaller text</source>
-            <translation>Menší text</translation>
-        </message>
-        <message>
-            <source>Copy</source>
-            <translation>Kopírovať</translation>
-        </message>
-        <message>
-            <source>There's nothing left to read aloud from here.</source>
-            <translation>Odtiaľto už nie je čo čítať nahlas.</translation>
-        </message>
-        <message>
-            <source>Read aloud couldn't start speech on this PC.</source>
-            <translation>Čítanie nahlas nemohlo na tomto počítači spustiť reč.</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Späť do Čítačky</translation>
-        </message>
-        <message>
-            <source>Hide the contents</source>
-            <translation>Skryť obsah</translation>
-        </message>
-        <message>
-            <source>Contents</source>
-            <translation>Obsah</translation>
-        </message>
-        <message>
-            <source>Find</source>
-            <translation>Nájsť</translation>
-        </message>
-        <message>
-            <source>Stop reading</source>
-            <translation>Zastaviť čítanie</translation>
-        </message>
-        <message>
-            <source>Read aloud</source>
-            <translation>Čítať nahlas</translation>
-        </message>
-        <message>
-            <source>Text and page</source>
-            <translation>Text a strana</translation>
-        </message>
-        <message>
-            <source>Remove the bookmark</source>
-            <translation>Odstrániť záložku</translation>
-        </message>
-        <message>
-            <source>Bookmark this page</source>
-            <translation>Pridať sem záložku</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Viac</translation>
-        </message>
-        <message>
-            <source>Read this aloud</source>
-            <translation>Prečítať nahlas</translation>
-        </message>
-        <message>
-            <source>Read aloud from here</source>
-            <translation>Čítať nahlas odtiaľto</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Nasledujúca strana</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Predchádzajúca strana</translation>
-        </message>
-        <message>
-            <source>Place in the book</source>
-            <translation>Miesto v knihe</translation>
-        </message>
-        <message>
-            <source>The end</source>
-            <translation>Koniec</translation>
-        </message>
-        <message>
-            <source>1 minute left in this chapter</source>
-            <translation>Do konca kapitoly zostáva 1 minúta</translation>
-        </message>
-        <message numerus="yes">
-            <source>%n minutes left in this chapter</source>
-            <translation>
-                <numerusform>Do konca kapitoly zostáva %n minúta</numerusform>
-                <numerusform>Do konca kapitoly zostávajú %n minúty</numerusform>
-                <numerusform>Do konca kapitoly zostáva %n minút</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>Back to where you were</source>
-            <translation>Späť, kde ste boli</translation>
-        </message>
-        <message>
-            <source>Find in this book</source>
-            <translation>Nájsť v tejto knihe</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicFile</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Súbor sa nenašiel.</translation>
-        </message>
-        <message>
-            <source>This comic has a password. Unpack it with Archive first.</source>
-            <translation>Tento komiks má heslo. Najprv ho rozbaľte programom na archívy.</translation>
-        </message>
-        <message>
-            <source>This comic is damaged, or has no pages in it.</source>
-            <translation>Tento komiks je poškodený alebo v ňom nie sú žiadne strany.</translation>
-        </message>
-    </context>
-    <context>
-        <name>ComicView</name>
-        <message>
-            <source>One page</source>
-            <translation>Jedna strana</translation>
-        </message>
-        <message>
-            <source>Two pages</source>
-            <translation>Dve strany</translation>
-        </message>
-        <message>
-            <source>Left to right</source>
-            <translation>Zľava doprava</translation>
-        </message>
-        <message>
-            <source>Right to left</source>
-            <translation>Sprava doľava</translation>
-        </message>
-        <message>
-            <source>All pages</source>
-            <translation>Všetky strany</translation>
-        </message>
-        <message>
-            <source>Leave full screen</source>
-            <translation>Ukončiť celú obrazovku</translation>
-        </message>
-        <message>
-            <source>Full screen</source>
-            <translation>Celá obrazovka</translation>
-        </message>
-        <message>
-            <source>Fit the page</source>
-            <translation>Prispôsobiť stranu</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Späť do Čítačky</translation>
-        </message>
-        <message>
-            <source>More</source>
-            <translation>Viac</translation>
-        </message>
-        <message>
-            <source>Page %1</source>
-            <translation>Strana %1</translation>
-        </message>
-        <message>
-            <source>This page is damaged.</source>
-            <translation>Táto strana je poškodená.</translation>
-        </message>
-        <message>
-            <source>Next page</source>
-            <translation>Nasledujúca strana</translation>
-        </message>
-        <message>
-            <source>Previous page</source>
-            <translation>Predchádzajúca strana</translation>
-        </message>
-        <message>
-            <source>Pages %1 and %2 of %3</source>
-            <translation>Strany %1 a %2 z %3</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Strana %1 z %2</translation>
-        </message>
-        <message>
-            <source>Place in the comic</source>
-            <translation>Miesto v komikse</translation>
-        </message>
-    </context>
-    <context>
         <name>FindBar</name>
         <message>
             <source>Find in this PDF</source>
@@ -323,142 +33,11 @@
         </message>
     </context>
     <context>
-        <name>HomePage</name>
-        <message>
-            <source>Your files</source>
-            <translation>Vaše súbory</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Čítačka</translation>
-        </message>
-        <message>
-            <source>Search</source>
-            <translation>Hľadať</translation>
-        </message>
-        <message>
-            <source>Title, writer or file name</source>
-            <translation>Názov, autor alebo meno súboru</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Otvoriť súbor</translation>
-        </message>
-        <message>
-            <source>Carry on reading %1</source>
-            <translation>Čítať ďalej: %1</translation>
-        </message>
-        <message>
-            <source>Carry on reading</source>
-            <translation>Čítať ďalej</translation>
-        </message>
-        <message>
-            <source>Page %1 of %2</source>
-            <translation>Strana %1 z %2</translation>
-        </message>
-        <message>
-            <source>%1. %2</source>
-            <comment>A book's writer, then its chapter</comment>
-            <translation>%1. %2</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Všetko</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Knihy</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Komiksy</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumenty</translation>
-        </message>
-        <message>
-            <source>Nothing here matches that.</source>
-            <translation>Nič tu tomu nezodpovedá.</translation>
-        </message>
-        <message>
-            <source>No books yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Zatiaľ žiadne knihy. Otvorte nejakú, alebo ju dajte do priečinka Dokumenty či Stiahnuté.</translation>
-        </message>
-        <message>
-            <source>No comics yet. Open one, or put it in Documents or Downloads.</source>
-            <translation>Zatiaľ žiadne komiksy. Otvorte nejaký, alebo ho dajte do priečinka Dokumenty či Stiahnuté.</translation>
-        </message>
-        <message>
-            <source>No documents yet. The ones you open are kept here.</source>
-            <translation>Zatiaľ žiadne dokumenty. Tie, ktoré otvoríte, zostanú tu.</translation>
-        </message>
-        <message>
-            <source>That file couldn't be opened</source>
-            <translation>Tento súbor sa nepodarilo otvoriť</translation>
-        </message>
-        <message>
-            <source>Open a PDF, a book or a comic</source>
-            <translation>Otvorte PDF, knihu alebo komiks</translation>
-        </message>
-        <message>
-            <source>Or drop one here.</source>
-            <translation>Alebo sem nejaký presuňte.</translation>
-        </message>
-    </context>
-    <context>
-        <name>Library</name>
-        <message>
-            <source>Book, finished</source>
-            <translation>Kniha, dočítaná</translation>
-        </message>
-        <message>
-            <source>Book, %1% read</source>
-            <translation>Kniha, prečítané %1%</translation>
-        </message>
-        <message>
-            <source>Book</source>
-            <translation>Knižné</translation>
-        </message>
-        <message>
-            <source>Comic, finished</source>
-            <translation>Komiks, dočítaný</translation>
-        </message>
-        <message>
-            <source>Comic, page %1 of %2</source>
-            <translation>Komiks, strana %1 z %2</translation>
-        </message>
-        <message>
-            <source>Comic</source>
-            <translation>Komiks</translation>
-        </message>
-        <message>
-            <source>Comic, 1 page</source>
-            <translation>Komiks, 1 strana</translation>
-        </message>
-        <message numerus="yes">
-            <source>Comic, %n pages</source>
-            <translation>
-                <numerusform>Komiks, %n strana</numerusform>
-                <numerusform>Komiks, %n strany</numerusform>
-                <numerusform>Komiks, %n strán</numerusform>
-            </translation>
-        </message>
-        <message>
-            <source>%1, 1 page</source>
-            <translation>%1, 1 strana</translation>
-        </message>
-        <message numerus="yes">
-            <source>%1, %n pages</source>
-            <translation>
-                <numerusform>%1, %n strana</numerusform>
-                <numerusform>%1, %n strany</numerusform>
-                <numerusform>%1, %n strán</numerusform>
-            </translation>
-        </message>
-    </context>
-    <context>
         <name>Main</name>
+        <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
         <message>
             <source>This PDF has no form to fill in. Use Text to type on it instead.</source>
             <translation>Toto PDF nemá formulár na vyplnenie. Použite namiesto toho Text a píšte priamo naň.</translation>
@@ -624,12 +203,32 @@
             <translation>Toto PDF je chránené heslom</translation>
         </message>
         <message>
+            <source>That PDF couldn't be opened</source>
+            <translation>Toto PDF sa nepodarilo otvoriť</translation>
+        </message>
+        <message>
+            <source>Open a PDF to read, fill in or sign it</source>
+            <translation>Otvorte PDF, aby ste ho mohli čítať, vyplniť alebo podpísať</translation>
+        </message>
+        <message>
             <source>Type it to see the pages.</source>
             <translation>Zadajte ho, aby sa zobrazili strany.</translation>
         </message>
         <message>
+            <source>Or drop one here.</source>
+            <translation>Alebo ho sem presuňte.</translation>
+        </message>
+        <message>
             <source>Type the password</source>
             <translation>Zadajte heslo</translation>
+        </message>
+        <message>
+            <source>Open a PDF</source>
+            <translation>Otvoriť PDF</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nedávne</translation>
         </message>
         <message>
             <source>Choose a picture of your signature</source>
@@ -723,45 +322,6 @@
             <source>Read aloud couldn't start speech on this PC.</source>
             <translation>Čítanie nahlas nemohlo na tomto počítači spustiť reč.</translation>
         </message>
-        <message>
-            <source>Reader</source>
-            <translation>Čítačka</translation>
-        </message>
-        <message>
-            <source>Back to Reader</source>
-            <translation>Späť do Čítačky</translation>
-        </message>
-        <message>
-            <source>Open in a new window</source>
-            <translation>Otvoriť v novom okne</translation>
-        </message>
-        <message>
-            <source>Remove from the list</source>
-            <translation>Odstrániť zo zoznamu</translation>
-        </message>
-        <message>
-            <source>Opening</source>
-            <translation>Otvára sa</translation>
-        </message>
-        <message>
-            <source>Open a file</source>
-            <translation>Otvoriť súbor</translation>
-        </message>
-    </context>
-    <context>
-        <name>MakePdf</name>
-        <message>
-            <source>The file couldn't be found.</source>
-            <translation>Súbor sa nenašiel.</translation>
-        </message>
-        <message>
-            <source>A DVI file needs TeX's own lettering to be shown. Install TeX Live, then open it again.</source>
-            <translation>Na zobrazenie súboru DVI je potrebné vlastné písmo TeXu. Nainštalujte TeX Live a otvorte ho znova.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tento súbor je poškodený, alebo ho Čítačka nepozná.</translation>
-        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -797,6 +357,10 @@
             <translation>Súbor sa nenašiel.</translation>
         </message>
         <message>
+            <source>PDF can't write to that folder. Try saving it somewhere else, such as Documents.</source>
+            <translation>PDF nemôže zapisovať do tohto priečinka. Skúste ho uložiť inam, napríklad do priečinka Dokumenty.</translation>
+        </message>
+        <message>
             <source>The PDF couldn't be written.</source>
             <translation>PDF sa nepodarilo zapísať.</translation>
         </message>
@@ -823,14 +387,6 @@
         <message>
             <source>The printer couldn't be reached.</source>
             <translation>K tlačiarni sa nepodarilo pripojiť.</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tento súbor je poškodený, alebo ho Čítačka nepozná.</translation>
-        </message>
-        <message>
-            <source>Reader can't write to that folder. Try saving it somewhere else, such as Documents.</source>
-            <translation>Čítačka do tohto priečinka nedokáže zapisovať. Skúste ho uložiť inam, napríklad do Dokumentov.</translation>
         </message>
     </context>
     <context>
@@ -1031,30 +587,10 @@
         </message>
     </context>
     <context>
-        <name>Reader</name>
+        <name>RecentRow</name>
         <message>
-            <source>Everything Reader opens</source>
-            <translation>Všetko, čo Čítačka otvára</translation>
-        </message>
-        <message>
-            <source>PDF files</source>
-            <translation>Súbory PDF</translation>
-        </message>
-        <message>
-            <source>Books</source>
-            <translation>Knihy</translation>
-        </message>
-        <message>
-            <source>Comics</source>
-            <translation>Komiksy</translation>
-        </message>
-        <message>
-            <source>All files (*)</source>
-            <translation>Všetky súbory (*)</translation>
-        </message>
-        <message>
-            <source>This file is damaged, or isn't a kind Reader knows.</source>
-            <translation>Tento súbor je poškodený, alebo ho Čítačka nepozná.</translation>
+            <source>Remove from the list</source>
+            <translation>Odstrániť zo zoznamu</translation>
         </message>
     </context>
     <context>

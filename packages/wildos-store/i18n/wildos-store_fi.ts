@@ -1156,6 +1156,14 @@
             <translation>Sähköposti, kalenteri ja yhteystiedot.</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
+            <source>Read, fill in and sign.</source>
+            <translation>Lue, täytä ja allekirjoita.</translation>
+        </message>
+        <message>
             <source>Capture</source>
             <translation>Kaappaus</translation>
         </message>
@@ -1338,30 +1346,6 @@
         <message>
             <source>Your phone's texts on this PC.</source>
             <translation>Puhelimesi tekstiviestit tällä tietokoneella.</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>Lukija</translation>
-        </message>
-        <message>
-            <source>Books, comics and PDFs.</source>
-            <translation>Kirjat, sarjakuvat ja PDF:t.</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Kuvat</translation>
-        </message>
-        <message>
-            <source>Your photos, with editing and import.</source>
-            <translation>Valokuvasi, muokkaus ja tuonti mukana.</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>Levyt</translation>
-        </message>
-        <message>
-            <source>What is on your drives, and room to change it.</source>
-            <translation>Mitä asemillasi on, ja keinot järjestää tilaa.</translation>
         </message>
     </context>
     <context>

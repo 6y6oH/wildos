@@ -498,6 +498,10 @@
             <translation>రిమోట్</translation>
         </message>
         <message>
+            <source>PDF</source>
+            <translation>PDF</translation>
+        </message>
+        <message>
             <source>Notes</source>
             <translation>గమనికలు</translation>
         </message>
@@ -568,18 +572,6 @@
         <message>
             <source>Messages</source>
             <translation>సందేశాలు</translation>
-        </message>
-        <message>
-            <source>Reader</source>
-            <translation>రీడర్</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>చిత్రాలు</translation>
-        </message>
-        <message>
-            <source>Disks</source>
-            <translation>డిస్క్‌లు</translation>
         </message>
     </context>
     <context>
