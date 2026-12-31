@@ -714,6 +714,14 @@
             <translation>Naujinimų tikrinimo priemonė šiame kompiuteryje neįdiegta.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Siųsti strigčių ataskaitas</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Strigčių pranešimo priemonė šiame kompiuteryje neįdiegta.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Vietovė orams ir žemėlapiams</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Jūs prijungiami.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Tik programai užstrigus, be jokių asmeninių duomenų.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Programos vis tiek turi jūsų paklausti prieš ją naudodamos.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Vietos nustatymo tarnyba šiame kompiuteryje neįdiegta.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Niekas, ką įvedate Pradžioje, jo nepalieka.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Nustatymuose pasirenkate, kurios programos gali ją naudoti.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Strigčių ataskaitos niekada nesiunčiamos savaime</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Jei programa netikėtai užsidaro, jūs nusprendžiate, ar apie tai pranešti.</translation>
         </message>
     </context>
     <context>

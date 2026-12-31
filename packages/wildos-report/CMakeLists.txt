@@ -95,6 +95,7 @@ install(FILES data/wildos-report.notifyrc DESTINATION ${CMAKE_INSTALL_DATADIR}/k
 install(FILES data/wildos-report.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 install(PROGRAMS data/report-logs data/report-crash-note data/guide-on-desktop DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(PROGRAMS data/wildos-help DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/wildos-guide-on-desktop.desktop DESTINATION ${CMAKE_INSTALL_FULL_SYSCONFDIR}/xdg/autostart)
 install(FILES data/org.wildos.report.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 install(FILES data/50-wildos-report.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)

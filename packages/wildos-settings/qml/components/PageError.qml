@@ -22,7 +22,7 @@ PageScroll {
 
         UI.Button {
             text: qsTr("Report the problem")
-            onClicked: UI.Help.open("troubleshooting/report-a-problem")
+            onClicked: Qt.openUrlExternally("https://help.wildos.io/troubleshooting/report-a-problem/")
         }
 
         UI.Button {

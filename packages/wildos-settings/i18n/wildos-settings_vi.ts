@@ -196,6 +196,10 @@
             <translation>Nhận trợ giúp</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>Hướng dẫn dùng và sửa lỗi Wild OS tại help.wildos.io</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>Báo cáo sự cố</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Cảm ơn bạn. Xem các báo cáo đã đóng trên GitHub.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Hướng dẫn sử dụng và khắc phục sự cố Wild OS</translation>
         </message>
     </context>
     <context>

@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>వెతకండి, లేదా ఏదైనా ఎలా చేయాలో అడగండి</translation>
+            <source>Search apps, files and settings</source>
+            <translation>యాప్‌లు, ఫైళ్లు మరియు సెట్టింగ్‌లను శోధించండి</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>క్యాప్చర్</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>సహాయం</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>నాకు చూపించు</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>%1 తెరువు</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>పూర్తి గైడ్ సహాయంలో ఉంది</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>లేదా మీ ఉద్దేశం ఇదా</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>ఇవి సహాయపడవచ్చు</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>బదులుగా సహాయాన్ని బ్రౌజ్ చేయండి</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>అన్ని గైడ్‌లు, అంశాల వారీగా.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>సహాయం తెరువు</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>దానికి ఏదీ సరిపోలలేదు</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>మరోలా లేదా తక్కువ పదాల్లో అడిగి చూడండి.</translation>
         </message>
     </context>
     <context>

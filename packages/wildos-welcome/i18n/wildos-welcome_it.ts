@@ -714,6 +714,14 @@
             <translation>Il controllo degli aggiornamenti non è installato su questo computer.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Invia segnalazioni di arresto anomalo</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Il sistema di segnalazione degli arresti anomali non è installato su questo computer.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Posizione per meteo e mappe</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Accesso in corso.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Solo quando un'app si arresta in modo anomalo, senza nulla di personale.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Le app devono comunque chiederti il permesso prima di usarla.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Il servizio di posizione non è installato su questo computer.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Niente di ciò che digiti in Start lascia questo PC.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Scegli tu quali app possono usarla, in Impostazioni.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Le segnalazioni di arresto anomalo non vengono mai inviate da sole</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Se un'app si chiude inaspettatamente, decidi tu se segnalarlo.</translation>
         </message>
     </context>
     <context>

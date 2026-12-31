@@ -196,6 +196,10 @@
             <translation>Βοήθεια</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>Οδηγοί για τη χρήση και την επιδιόρθωση του Wild OS στο help.wildos.io</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>Αναφορά προβλήματος</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Ευχαριστούμε. Δείτε τις κλειστές αναφορές στο GitHub.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Οδηγοί για τη χρήση και την επιδιόρθωση του Wild OS</translation>
         </message>
     </context>
     <context>

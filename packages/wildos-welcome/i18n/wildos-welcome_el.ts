@@ -714,6 +714,14 @@
             <translation>Ο έλεγχος ενημερώσεων δεν είναι εγκατεστημένος σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Αποστολή αναφορών σφαλμάτων</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Η αναφορά σφαλμάτων δεν είναι εγκατεστημένη σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Τοποθεσία για τον καιρό και τους χάρτες</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Γίνεται είσοδος.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Μόνο όταν καταρρέει μια εφαρμογή, χωρίς τίποτα προσωπικό.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Οι εφαρμογές πρέπει και πάλι να σας ρωτούν πριν τη χρησιμοποιήσουν.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Η υπηρεσία τοποθεσίας δεν είναι εγκατεστημένη σε αυτόν τον υπολογιστή.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Τίποτα από όσα πληκτρολογείτε στην Έναρξη δεν φεύγει από αυτόν.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Εσείς επιλέγετε ποιες εφαρμογές μπορούν να τη χρησιμοποιούν, στις Ρυθμίσεις.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Οι αναφορές σφαλμάτων δεν στέλνονται ποτέ από μόνες τους</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Αν μια εφαρμογή κλείσει απροσδόκητα, εσείς αποφασίζετε αν θα το αναφέρετε.</translation>
         </message>
     </context>
     <context>

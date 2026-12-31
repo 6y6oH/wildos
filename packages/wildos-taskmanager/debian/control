@@ -22,7 +22,7 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-ui (>= 0.1.134),
+ wildos-ui (>= 0.1.112),
  ksystemstats,
  libksysguard-bin,
  qml6-module-qtquick,

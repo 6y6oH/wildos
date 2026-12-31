@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Meklējiet vai jautājiet, kā kaut ko izdarīt</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Meklēt lietotnes, failus un iestatījumus</translation>
         </message>
     </context>
     <context>
@@ -2915,50 +2915,6 @@
         <message>
             <source>Capture</source>
             <translation>Tveršana</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Palīdzība</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Parādīt</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Atvērt %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Pilnā rokasgrāmata Palīdzībā</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Vai arī jūs domājāt</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Tas varētu palīdzēt</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Tā vietā pārlūkot Palīdzību</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Visas rokasgrāmatas pēc tēmas.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Atvērt Palīdzību</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Nekas tam neatbilst</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Mēģiniet pateikt to citādi vai īsāk.</translation>
         </message>
     </context>
     <context>

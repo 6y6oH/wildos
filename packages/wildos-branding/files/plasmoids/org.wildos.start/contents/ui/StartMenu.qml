@@ -284,11 +284,11 @@ FocusScope {
         if (searching) {
             const stops = [searchBox, searchView.chips];
             if (searchView.rows.length > 0) {
-                stops.push(searchView.resultList);
-            }
-            for (const item of searchView.detailStops) {
-                if (item) {
-                    stops.push(item);
+                stops.push(searchView.resultList, searchView.openButton);
+                for (const button of searchView.actionButtons) {
+                    if (button) {
+                        stops.push(button);
+                    }
                 }
             }
             return stops;

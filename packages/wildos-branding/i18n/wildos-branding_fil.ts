@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Maghanap, o itanong kung paano gawin ang isang bagay</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Maghanap ng mga app, file at setting</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Tulong</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Ipakita</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Buksan ang %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Buong gabay sa Tulong</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>O ito ba ang ibig mong sabihin</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Maaaring makatulong ang mga ito</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Mag-browse na lang sa Tulong</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Bawat gabay, ayon sa paksa.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Buksan ang Tulong</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Walang tumutugma riyan</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Subukang sabihin sa ibang paraan, o gumamit ng mas kaunting salita.</translation>
         </message>
     </context>
     <context>

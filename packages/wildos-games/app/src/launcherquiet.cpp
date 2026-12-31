@@ -71,6 +71,25 @@ function look(w) {
     }
     seen.push(w);
     w.minimized = true;
+    // Steam brings its windows back itself right after they open. Later than that it is
+    // somebody opening the window, and then it stays.
+    let since = Date.now();
+    let left = 10;
+    w.minimizedChanged.connect(() => {
+        if (w.minimized || left === 0 || Date.now() - since > 2000) {
+            left = w.minimized ? left : 0;
+            return;
+        }
+        left--;
+        // KWin is still activating the window at this point.
+        const again = new QTimer();
+        again.singleShot = true;
+        again.timeout.connect(() => {
+            since = Date.now();
+            w.minimized = true;
+        });
+        again.start(0);
+    });
     // Games can have been killed, and then nobody else would bring this window back.
     let heard = false;
     say("putDown", String(w.internalId), () => { heard = true; });
@@ -78,6 +97,7 @@ function look(w) {
     wait.singleShot = true;
     wait.timeout.connect(() => {
         if (!heard) {
+            left = 0;
             w.minimized = false;
         }
     });
@@ -104,10 +124,11 @@ for (const w of workspace.windowList()) {
 )");
 
 // Closing Steam's window sends it back to the tray, where a silent start leaves it.
+// %2 says whether a window we showed goes too.
 const QString kSendAway = QStringLiteral(R"(
 const ids = %1;
 for (const w of workspace.windowList()) {
-    if (ids.includes(String(w.internalId)) && w.minimized) {
+    if (ids.includes(String(w.internalId)) && (w.minimized || %2)) {
         w.closeWindow();
     }
 }
@@ -176,6 +197,8 @@ void LauncherQuiet::begin(const QString& source, const QString& id) {
   m_rest.clear();
   m_windows.clear();
   m_heard = false;
+  m_preparing = false;
+  m_shown = false;
   m_passing.invalidate();
   m_down.invalidate();
   m_since.start();
@@ -196,8 +219,8 @@ LauncherQuiet::Step LauncherQuiet::stepOf(const QString& line, const QString& ap
   if (at < 0) return Step::Working;
   const QString task = line.mid(at + waiting.size()).section(QLatin1Char(' '), 0, 0);
   if (task == QLatin1String("ShowInterstitials")) return Step::Passing;
-  if (task == QLatin1String("ProcessingShaderCache") || task == QLatin1String("CreatingProcess"))
-    return Step::Working;
+  if (task == QLatin1String("ProcessingShaderCache")) return Step::Preparing;
+  if (task == QLatin1String("CreatingProcess")) return Step::Working;
   return Step::NeedsAnswer;
 }
 
@@ -243,7 +266,8 @@ void LauncherQuiet::lookAtSteam() {
     if (step == Step::Unknown) continue;
     m_heard = true;
     m_passing.invalidate();
-    if (step == Step::Passing) m_passing.start();
+    m_preparing = step == Step::Preparing;
+    if (step == Step::Passing || m_preparing) m_passing.start();
     if (step == Step::NeedsAnswer || step == Step::Failed) {
       bringBack();
       return;
@@ -254,9 +278,21 @@ void LauncherQuiet::lookAtSteam() {
       return;
     }
   }
+  if (m_preparing && m_passing.isValid() && m_passing.hasExpired(kPassingMs)) {
+    m_passing.invalidate();
+    showProgress();
+  }
   if ((!m_heard && m_since.hasExpired(kHeardWithinMs)) || m_since.hasExpired(kLongestMs) ||
       (m_passing.isValid() && m_passing.hasExpired(kPassingMs)))
     bringBack();
+}
+
+// Preparing shaders can take minutes, and Steam's window has the progress and the Skip button.
+void LauncherQuiet::showProgress() {
+  if (m_shown) return;
+  m_shown = true;
+  unload(QStringLiteral("quiet"));
+  if (!m_windows.isEmpty()) load(QStringLiteral("back"), kBringBack.arg(idList(m_windows)));
 }
 
 void LauncherQuiet::bringBack() {
@@ -266,7 +302,7 @@ void LauncherQuiet::bringBack() {
 
 void LauncherQuiet::finish() {
   end();
-  if (!m_windows.isEmpty()) load(QStringLiteral("away"), kSendAway.arg(idList(m_windows)));
+  if (!m_windows.isEmpty()) load(QStringLiteral("away"), kSendAway.arg(idList(m_windows), m_shown ? QStringLiteral("true") : QStringLiteral("false")));
 }
 
 void LauncherQuiet::end() {

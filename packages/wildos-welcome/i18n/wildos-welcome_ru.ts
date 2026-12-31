@@ -714,6 +714,14 @@
             <translation>Средство проверки обновлений не установлено на этом компьютере.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Отправлять отчёты о сбоях</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Средство отчётов о сбоях не установлено на этом компьютере.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Расположение для погоды и карт</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Выполняется вход.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Только при сбое приложения и без личных данных.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Приложения всё равно должны спрашивать у вас разрешение на его использование.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Служба определения местоположения не установлена на этом компьютере.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>То, что вы вводите в «Пуске», не покидает компьютер.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Вы сами выбираете в Параметрах, какие приложения могут его использовать.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Отчёты о сбоях никогда не отправляются сами</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Если приложение неожиданно закроется, вы сами решите, сообщать ли об этом.</translation>
         </message>
     </context>
     <context>

@@ -50,12 +50,6 @@ QtObject {
         return last.pages;
     }
 
-    // A page's name in the display language, for "Open Night light".
-    function title(id: string): string {
-        const page = PageList.shown()[id];
-        return page ? page.title : "";
-    }
-
     function look(text: string): var {
         const found = PageList.match(text, id => !missing.includes(id));
         return found.partial ? [] : found.pages.map(p => ({

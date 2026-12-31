@@ -49,11 +49,6 @@ QtObject {
         return true;
     }
 
-    // Pages this computer has no use for, for the search service.
-    function missing() {
-        return Object.keys(all).filter(id => !exists(id));
-    }
-
     function children(id) {
         const p = all[id];
         return p && p.children ? p.children.filter(exists) : [];

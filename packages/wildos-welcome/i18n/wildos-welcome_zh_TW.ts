@@ -714,6 +714,14 @@
             <translation>這部電腦未安裝更新檢查程式。</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>傳送當機報告</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>這部電腦未安裝當機回報程式。</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>用於天氣和地圖的位置</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>正在為您登入。</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>只在應用程式當機時傳送，不含任何個人資訊。</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>應用程式在使用前仍必須徵求您的同意。</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>這部電腦上未安裝定位服務。</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>您在「開始」中輸入的任何內容都不會離開這部電腦。</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>您可以在「設定」中選擇哪些應用程式能使用它。</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>當機報告絕不會自行傳送</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>如果應用程式意外關閉，由您決定是否回報。</translation>
         </message>
     </context>
     <context>

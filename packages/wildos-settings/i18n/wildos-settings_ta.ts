@@ -196,6 +196,10 @@
             <translation>உதவி பெறு</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>help.wildos.io இல் Wild OS ஐப் பயன்படுத்தவும் சரிசெய்யவும் வழிகாட்டிகள்</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>சிக்கலைப் புகாரளி</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>நன்றி. மூடப்பட்ட புகார்களை GitHub இல் பாருங்கள்.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Wild OS ஐப் பயன்படுத்தவும் சரிசெய்யவும் வழிகாட்டிகள்</translation>
         </message>
     </context>
     <context>

@@ -2813,8 +2813,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>ابحث أو اسأل عن كيفية القيام بشيء ما</translation>
+            <source>Search apps, files and settings</source>
+            <translation>ابحث في التطبيقات والملفات والإعدادات</translation>
         </message>
     </context>
     <context>
@@ -2921,50 +2921,6 @@
         <message>
             <source>Capture</source>
             <translation>التقاط</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>تعليمات</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>أرني</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>فتح %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>الدليل الكامل في التعليمات</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>أو هل تقصد</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>قد يساعدك هذا</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>تصفّح التعليمات بدلاً من ذلك</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>جميع الأدلة، حسب الموضوع.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>فتح التعليمات</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>لا توجد نتائج مطابقة لذلك</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>جرّب صياغة أخرى أو كلمات أقل.</translation>
         </message>
     </context>
     <context>

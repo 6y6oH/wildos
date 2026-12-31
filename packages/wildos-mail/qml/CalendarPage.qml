@@ -561,12 +561,12 @@ Item {
                             CommandButton {
                                 text: qsTr("Using Calendar")
                                 iconName: "external"
-                                onClicked: UI.Help.open("using/calendar")
+                                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/calendar/")
                             }
                             CommandButton {
                                 text: qsTr("Keyboard shortcuts")
                                 iconName: "external"
-                                onClicked: UI.Help.open("using/calendar#keyboard-shortcuts")
+                                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/calendar/#keyboard-shortcuts")
                             }
                             CommandButton {
                                 text: qsTr("Report a problem")

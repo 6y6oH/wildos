@@ -12,6 +12,7 @@ UI.AppWindow {
 
     property int step: 0
     property int reached: 0
+    readonly property string helpUrl: "https://help.wildos.io/troubleshooting/report-a-problem/"
 
     width: 1204
     height: 760
@@ -139,7 +140,7 @@ UI.AppWindow {
                         id: what
                     }
                     PageIncluded {
-                        onLearnMore: UI.Help.open("troubleshooting/report-a-problem")
+                        onLearnMore: Qt.openUrlExternally(window.helpUrl)
                     }
                     PageSend {
                         id: send

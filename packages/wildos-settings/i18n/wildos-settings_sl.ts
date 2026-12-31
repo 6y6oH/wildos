@@ -196,6 +196,10 @@
             <translation>Poišči pomoč</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>Vodniki za uporabo in odpravljanje težav sistema Wild OS na help.wildos.io</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>Prijavi težavo</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Hvala. Oglejte si zaprte prijave na GitHubu.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Vodniki za uporabo sistema Wild OS in odpravljanje težav</translation>
         </message>
     </context>
     <context>

@@ -1,9 +1,3 @@
-wildos-taskmanager (0.1.26) trixie; urgency=medium
-
-  * Show me, in Start's search and Help, points at End task.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 10:00:00 +0000
-
 wildos-taskmanager (0.1.25) trixie; urgency=medium
 
   * Takes the keyboard when it opens from the power screen, so Alt+F4 closes

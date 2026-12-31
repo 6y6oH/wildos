@@ -39,10 +39,9 @@ git rev-parse --git-dir >/dev/null 2>&1 || { echo "git cannot read this checkout
 
 if [ "${1:-}" = --packages ] && [ -z "${WILDOS_ONLY+set}" ] && [ "${WILDOS_ALL:-}" != 1 ]; then
     base=$(git merge-base HEAD origin/main 2>/dev/null || git merge-base HEAD main)
-    # branding/ is copied into wildos-branding when it builds, and Settings'
-    # list of pages into wildos-help.
+    # branding/ is copied into wildos-branding when it builds.
     WILDOS_ONLY=$({ git diff --name-only "$base" -- packages branding; git ls-files --others --exclude-standard -- packages branding; } |
-        awk -F/ '$NF == "Pages.js" { print "wildos-help" } $1 == "branding" { print "wildos-branding"; next } NF > 2 { print $2 }' | sort -u | tr '\n' ' ')
+        awk -F/ '$1 == "branding" { print "wildos-branding"; next } NF > 2 { print $2 }' | sort -u | tr '\n' ' ')
     WILDOS_ONLY=${WILDOS_ONLY% }
     export WILDOS_ONLY
     if [ -z "$WILDOS_ONLY" ]; then

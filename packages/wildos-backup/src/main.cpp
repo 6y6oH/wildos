@@ -125,13 +125,6 @@ void activate(QQuickWindow *window)
     KWindowSystem::activateWindow(window);
     window->requestActivate();
 }
-
-void showTopic(QQuickWindow *window, const QString &topic)
-{
-    if (!topic.isEmpty()) {
-        QMetaObject::invokeMethod(window, "showTopic", Q_ARG(QVariant, topic));
-    }
-}
 }
 
 int main(int argc, char *argv[])
@@ -160,9 +153,7 @@ int main(int argc, char *argv[])
     parser.addVersionOption();
     parser.addOption({QStringLiteral("run"), QStringLiteral("Back up now, with no window.")});
     parser.addOption({QStringLiteral("watch"), QStringLiteral("Catch up when a backup drive is plugged in.")});
-    parser.addOption({QStringLiteral("show"), QStringLiteral("Point at what this topic in Help is about."), QStringLiteral("topic")});
     parser.process(app);
-    const QString topic = parser.value(QStringLiteral("show"));
 
     KDBusService service(KDBusService::Unique);
 
@@ -189,11 +180,9 @@ int main(int argc, char *argv[])
     engine.setIncubationController(&incubation);
 
     QPointer<QQuickWindow> mainWindow;
-    QObject::connect(&service, &KDBusService::activateRequested, &app, [&mainWindow](const QStringList &arguments, const QString &) {
+    QObject::connect(&service, &KDBusService::activateRequested, &app, [&mainWindow](const QStringList &, const QString &) {
         if (mainWindow) {
             activate(mainWindow);
-            const qsizetype at = arguments.indexOf(QStringLiteral("--show"));
-            showTopic(mainWindow, at > 0 ? arguments.value(at + 1) : QString());
         }
     });
 
@@ -214,7 +203,6 @@ int main(int argc, char *argv[])
         mainWindow = qobject_cast<QQuickWindow *>(object);
         if (mainWindow) {
             mainWindow->show();
-            showTopic(mainWindow, topic);
         }
     }, Qt::QueuedConnection);
     const int code = app.exec();

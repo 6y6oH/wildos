@@ -12,8 +12,6 @@ UI.AppWindow {
     id: window
 
     required property string requestedPage
-    // From --show: a topic in Help's showme.json to point at.
-    property string requestedTopic: ""
     property string currentPage: ""
     readonly property var pages: [
         { id: "processes", title: qsTr("Processes"), icon: "processes" },
@@ -65,10 +63,6 @@ UI.AppWindow {
         searchField.text = "";
     }
 
-    function showTopic(topic) {
-        showMe.start(topic);
-    }
-
     function toast(message) {
         if (message && message.length > 0) {
             toastItem.show(message);
@@ -85,7 +79,6 @@ UI.AppWindow {
             Processes.sortDescending = descending;
         }
         showPage(requestedPage.length > 0 ? requestedPage : Prefs.startPage);
-        showTopic(requestedTopic);
     }
 
     Connections {
@@ -300,7 +293,6 @@ UI.AppWindow {
             }
 
             Loader {
-                id: processesLoader
                 anchors.fill: parent
                 active: window.currentPage === "processes"
                 visible: active
@@ -368,18 +360,5 @@ UI.AppWindow {
 
     RunDialog {
         id: runDialog
-    }
-
-    UI.ShowMe {
-        id: showMe
-        anchors.fill: parent
-        targets: ({
-            "end-task": () => {
-                if (window.currentPage !== "processes") {
-                    window.showPage("processes");
-                }
-                return processesLoader.item ? processesLoader.item.endButton : null;
-            }
-        })
     }
 }

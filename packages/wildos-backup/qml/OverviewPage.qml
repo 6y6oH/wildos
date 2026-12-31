@@ -11,7 +11,6 @@ Item {
     id: page
 
     property var app
-    readonly property alias setupCard: setupCard
 
     readonly property var drive: Drives.mine[Settings.defaultDrive] || ({ connected: false })
     // In a narrow window the cards stack and the recent runs column steps
@@ -49,7 +48,6 @@ Item {
                 }
 
                 SetupCard {
-                    id: setupCard
                     Layout.fillWidth: true
                     visible: !Settings.configured
                 }

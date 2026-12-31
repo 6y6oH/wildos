@@ -714,6 +714,14 @@
             <translation>Päivitysten tarkistusta ei ole asennettu tähän tietokoneeseen.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Lähetä kaatumisraportit</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Kaatumisraportointia ei ole asennettu tähän tietokoneeseen.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Sijainti säätä ja karttoja varten</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Kirjataan sinua sisään.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Vain kun sovellus kaatuu, eikä raportissa ole henkilökohtaisia tietoja.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Sovellusten on silti kysyttävä lupa ennen sen käyttämistä.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Sijaintipalvelua ei ole asennettu tähän tietokoneeseen.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Mikään Käynnistä-valikkoon kirjoittamasi ei poistu siltä.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Valitset asetuksissa, mitkä sovellukset voivat käyttää sitä.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Kaatumisraportteja ei koskaan lähetetä itsestään</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Jos sovellus sulkeutuu odottamatta, sinä päätät, ilmoitatko siitä.</translation>
         </message>
     </context>
     <context>

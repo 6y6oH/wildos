@@ -1,11 +1,3 @@
-wildos-settings (0.1.390) trixie; urgency=medium
-
-  * Search answers questions in everyday words.
-  * --show points at one setting, for Show me in Start's search and Help.
-  * Links to the guides open in Help.
-
- -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 12:30:00 +0000
-
 wildos-settings (0.1.389) trixie; urgency=medium
 
   * Settings no longer crashes as it closes after a page of KDE's was open

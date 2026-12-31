@@ -230,9 +230,3 @@ RUN apt-get update \
     && mkdir /tmp/rust && tar -xJf /tmp/rust.tar.xz -C /tmp/rust --strip-components=1 \
     && /tmp/rust/install.sh --prefix=/opt/rust-1.100 --components=rustc,cargo,rust-std-x86_64-unknown-linux-gnu --disable-ldconfig >/dev/null \
     && rm -r /tmp/rust /tmp/rust.tar.xz
-
-# Search (wildos-help) runs its model on ONNX Runtime and locks itself down
-# with libseccomp. Last, so no layer above is built again.
-RUN apt-get update \
-    && apt-get install -y --no-install-recommends libonnxruntime-dev libseccomp-dev \
-    && rm -rf /var/lib/apt/lists/*

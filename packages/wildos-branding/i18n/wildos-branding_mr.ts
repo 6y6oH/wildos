@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>शोधा, किंवा एखादी गोष्ट कशी करायची ते विचारा</translation>
+            <source>Search apps, files and settings</source>
+            <translation>ॲप्स, फाइल्स आणि सेटिंग्ज शोधा</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>कॅप्चर</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>मदत</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>मला दाखवा</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>%1 उघडा</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>संपूर्ण मार्गदर्शक मदत मध्ये</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>किंवा तुम्हाला हे म्हणायचे होते का</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>यांची मदत होऊ शकते</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>त्याऐवजी मदत ब्राउझ करा</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>सर्व मार्गदर्शक, विषयानुसार.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>मदत उघडा</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>याच्याशी काहीही जुळत नाही</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>वेगळ्या प्रकारे किंवा कमी शब्दांत विचारून पहा.</translation>
         </message>
     </context>
     <context>

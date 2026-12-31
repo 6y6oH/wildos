@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Søk, eller spør hvordan du gjør noe</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Søk etter apper, filer og innstillinger</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>Opptak</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Hjelp</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Vis meg</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Åpne %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Hele veiledningen i Hjelp</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Eller mente du</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Dette kan være til hjelp</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Bla i Hjelp i stedet</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Alle veiledninger, etter emne.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Åpne Hjelp</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Ingenting samsvarer med det</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Prøv å si det på en annen måte eller med færre ord.</translation>
         </message>
     </context>
     <context>

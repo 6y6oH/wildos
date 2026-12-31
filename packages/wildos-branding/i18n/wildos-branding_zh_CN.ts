@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>搜索，或询问如何操作</translation>
+            <source>Search apps, files and settings</source>
+            <translation>搜索应用、文件和设置</translation>
         </message>
     </context>
     <context>
@@ -2911,50 +2911,6 @@
         <message>
             <source>Capture</source>
             <translation>截图</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>帮助</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>带我去看</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>打开 %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>在帮助中查看完整指南</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>你是不是想找</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>这些内容可能有帮助</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>改为浏览帮助</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>所有指南，按主题分类。</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>打开帮助</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>没有匹配的内容</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>请换一种说法，或少用几个词。</translation>
         </message>
     </context>
     <context>

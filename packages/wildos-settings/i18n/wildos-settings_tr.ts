@@ -196,6 +196,10 @@
             <translation>Yardım alın</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>help.wildos.io adresinde Wild OS'u kullanma ve sorunlarını giderme kılavuzları</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>Sorun bildir</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Teşekkürler. Kapatılan bildirimleri GitHub'da görün.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Wild OS'u kullanma ve sorunlarını giderme kılavuzları</translation>
         </message>
     </context>
     <context>

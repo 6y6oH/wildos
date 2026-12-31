@@ -14,12 +14,11 @@ PlasmoidItem {
     id: security
 
     readonly property string libexec: "/usr/libexec/wildos/"
-    // Articles in Help.
+    // Articles on Wild OS's help site, help.wildos.io. A topic without an
+    // article of its own opens the site's front page until it has one.
+    readonly property string helpBase: "https://help.wildos.io/"
     readonly property var helpArticles: ({
-        "encryption": "install/encryption-and-recovery-key",
-        "app-protection": "security/app-permissions",
-        "usb-protection": "security/usb-devices",
-        "secure-boot": "security/protect-this-pc#secure-boot",
+        "encryption": "install/encryption-and-recovery-key/",
     })
 
     // key -> value, as printed by security-status.
@@ -489,7 +488,7 @@ PlasmoidItem {
                 ignoreRefresh.restart();
             }
         } else if (what.indexOf("help:") === 0) {
-            UI.Help.open(helpArticles[what.slice(5)] || "");
+            Qt.openUrlExternally(helpBase + (helpArticles[what.slice(5)] || ""));
             expanded = false;
         }
     }

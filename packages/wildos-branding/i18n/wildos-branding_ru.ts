@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Найдите или спросите, как что-то сделать</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Поиск приложений, файлов и параметров</translation>
         </message>
     </context>
     <context>
@@ -2915,50 +2915,6 @@
         <message>
             <source>Capture</source>
             <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Справка</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Показать</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Открыть %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Полное руководство в Справке</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Возможно, вы имели в виду</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Это может помочь</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Просмотреть Справку</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Все руководства по темам.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Открыть Справку</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Ничего не найдено</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Попробуйте сказать иначе или короче.</translation>
         </message>
     </context>
     <context>

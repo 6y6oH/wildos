@@ -714,6 +714,14 @@
             <translation>Oppdateringskontrollen er ikke installert på denne datamaskinen.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Send krasjrapporter</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Krasjrapportereren er ikke installert på denne datamaskinen.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Posisjon for vær og kart</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Logger deg på.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Bare når en app krasjer, og uten personlige opplysninger.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Apper må fortsatt spørre deg før de bruker den.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Posisjonstjenesten er ikke installert på denne datamaskinen.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Ingenting du skriver i Start, forlater den.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Du velger i Innstillinger hvilke apper som kan bruke den.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Krasjrapporter sendes aldri av seg selv</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Hvis en app lukkes uventet, bestemmer du om det skal rapporteres.</translation>
         </message>
     </context>
     <context>

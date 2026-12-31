@@ -23,7 +23,7 @@ FocusScope {
 
     // Nothing to show yet and the search still running. Most searches answer
     // at once, so the "Searching" line waits a moment before it appears.
-    readonly property bool pending: rows.length === 0 && (!finished || answers.waiting) && launcher.query.length > 0
+    readonly property bool pending: rows.length === 0 && !finished && launcher.query.length > 0
     property bool pendingShown: false
     onPendingChanged: {
         if (pending) {
@@ -39,39 +39,13 @@ FocusScope {
 
     property alias chips: chips
     property alias resultList: list
-    // What Tab stops at beside the list, in order.
-    readonly property var detailStops: {
-        if (answered || nothing) {
-            return answerPane.stops;
-        }
-        if (!current) {
-            return [];
-        }
-        const buttons = [openButton];
+    property alias openButton: openButton
+    readonly property var actionButtons: {
+        const buttons = [];
         for (let i = 0; i < actionRepeater.count; i++) {
             buttons.push(actionRepeater.itemAt(i));
         }
         return buttons;
-    }
-
-    // Answers from Help to a question in everyday words. What was typed stays
-    // what it was: an app, a file or a setting of that name comes first, and
-    // the answers after it. They arrive a moment later, so where they go is
-    // settled then, and stays while a result has been picked by hand: "below"
-    // the results, "last" for ones that came after the picking, or "lead".
-    property string answersPlace: ""
-    readonly property bool answered: current !== null && current.kind === "answer"
-    // Neither the search nor Help has anything, and Help is here to be
-    // looked through instead.
-    readonly property bool nothing: rows.length === 0 && finished && !answers.waiting && answers.level === "none"
-        && filter === "all" && launcher.hasHelp && launcher.query.length > 0
-
-    UI.Answers {
-        id: answers
-        question: Helpers.calculate(search.launcher.query) ? "" : search.launcher.query
-        missing: search.launcher.missingPages
-        limit: 5
-        onAnswered: search.rebuild()
     }
 
     signal leaveUp()
@@ -101,7 +75,6 @@ FocusScope {
         filter = "all";
         selected = -1;
         chosen = false;
-        answersPlace = "";
         rows = [];
     }
 
@@ -216,62 +189,6 @@ FocusScope {
             });
     }
 
-    function answerRows(): var {
-        if (filter !== "all" && filter !== "settings") {
-            return [];
-        }
-        return answers.results.filter(a => a.page ? launcher.hasWildSettings : filter === "all").map(a => ({
-            header: false, kind: "answer", src: -1, title: a.title, subtitle: a.where && a.where !== a.title ? a.where : qsTr("Help"), detail: a.where !== a.title ? a.where || "" : "",
-            icon: a.kind === "page" ? "preferences-system" : "org.wildos.help", plain: "", answer: a
-        }));
-    }
-
-    // Whether today's first result is what was typed. A long question can
-    // also turn up a file with all its words somewhere inside, which a sure
-    // answer comes before.
-    function wins(entry: var): bool {
-        if (entry.kind === "calc") {
-            return true;
-        }
-        if (entry.kind === "settings") {
-            return entry.titled;
-        }
-        if (Helpers.queryWords(launcher.query).length < 3 || Helpers.namedBy(launcher.query, entry.title)) {
-            return true;
-        }
-        // An app can turn up for a word in its description, which says less
-        // than an answer that might help. A file with all the words doesn't.
-        return answers.level !== "sure" && entry.kind !== "apps";
-    }
-
-    // What an answer can do, the main thing first.
-    function answerActions(entry: var): var {
-        const a = entry.answer;
-        const list = [];
-        const add = (text, icon, run) => list.push({ text: text, icon: icon, run: () => {
-            run();
-            search.launcher.close();
-        } });
-        if (a.show) {
-            add(qsTr("Show me"), "eye", () => UI.Help.showMe(a.id));
-        }
-        const app = a.page ? "" : UI.Help.appName(a.app ?? "");
-        if (a.page) {
-            add(qsTr("Open %1").arg(launcher.pageTitle(a.page) || a.title), "external", () => launcher.openSettingsPage(a.page));
-        } else if (app.length > 0) {
-            add(qsTr("Open %1").arg(app), "external", () => UI.Help.openApp(a.app));
-        }
-        return list;
-    }
-
-    function guideOf(entry: var): var {
-        const a = entry.answer;
-        return a.article ? { text: qsTr("Full guide in Help"), icon: "help", run: () => {
-            UI.Help.open(a.article + (a.anchor ? "#" + a.anchor : ""));
-            search.launcher.close();
-        } } : null;
-    }
-
     function rebuild(): void {
         const items = [];
         const calc = filter === "all" ? Helpers.calculate(launcher.query) : null;
@@ -325,43 +242,13 @@ FocusScope {
         }
         items.push(...pages.filter(p => !p.titled && !p.leads));
 
-        let helped = answerRows();
-        if (!chosen) {
-            answersPlace = helped.length === 0 ? "" : items.length > 0 && wins(items[0]) ? "below" : "lead";
-        } else if (answersPlace === "" && helped.length > 0) {
-            answersPlace = "last";
-        }
-        const lead = answersPlace === "lead";
-        if (lead) {
-            // A page of Settings that is among the answers is not listed twice.
-            helped = answers.level === "sure" ? helped : helped.slice(0, 3);
-            for (let i = items.length - 1; i >= 0; i--) {
-                if (items[i].kind === "settings" && helped.some(h => h.answer.kind === "page" && h.answer.page === items[i].page)) {
-                    items.splice(i, 1);
-                }
-            }
-        } else {
-            helped = helped.filter(h => h.answer.kind !== "page" || !items.some(i => i.kind === "settings" && i.page === h.answer.page)).slice(0, 4);
-        }
-
         const out = [];
-        if (lead && answers.level === "sure") {
+        if (items.length > 0) {
             out.push({ header: true, title: qsTr("Best match"), first: true });
-            out.push(Object.assign({ best: true }, helped[0]));
-            if (helped.length > 1) {
-                out.push({ header: true, title: qsTr("Or did you mean"), first: false }, ...helped.slice(1));
-            }
-        } else if (lead) {
-            out.push({ header: true, title: qsTr("These might help"), first: true }, ...helped);
-        }
-        if (items.length > 0 || (helped.length > 0 && !lead)) {
-            if (!lead && items.length > 0) {
-                out.push({ header: true, title: qsTr("Best match"), first: true });
-                out.push(Object.assign({ best: true }, items[0]));
-            }
+            out.push(Object.assign({ best: true }, items[0]));
             const order = [];
             const groups = {};
-            for (let i = lead ? 0 : 1; i < items.length; i++) {
+            for (let i = 1; i < items.length; i++) {
                 const key = sectionTitles[items[i].kind];
                 if (!groups[key]) {
                     groups[key] = [];
@@ -375,15 +262,8 @@ FocusScope {
             if (filesAt >= 0 && settingsAt > filesAt) {
                 order.splice(filesAt, 0, order.splice(settingsAt, 1)[0]);
             }
-            // Help comes before files for the same reason, unless a result
-            // was picked before it came, which must not move.
-            if (!lead && helped.length > 0) {
-                const files = order.indexOf(sectionTitles.files);
-                order.splice(answersPlace === "last" || files < 0 ? order.length : files, 0, qsTr("Help"));
-                groups[qsTr("Help")] = helped;
-            }
             for (const key of order) {
-                out.push({ header: true, title: key, first: out.length === 0 });
+                out.push({ header: true, title: key, first: false });
                 for (const item of groups[key]) {
                     out.push(item);
                 }
@@ -391,7 +271,6 @@ FocusScope {
         }
 
         const previous = current;
-        const scrolled = list.contentY;
         rows = out;
         let keep = -1;
         if (previous && chosen) {
@@ -399,11 +278,6 @@ FocusScope {
         }
         chosen = keep >= 0;
         selected = keep >= 0 ? keep : (out.length > 1 ? 1 : -1);
-        // New rows put the list back at its top.
-        if (chosen) {
-            list.contentY = Math.min(scrolled, Math.max(0, list.contentHeight - list.height));
-            list.positionViewAtIndex(selected, ListView.Contain);
-        }
     }
 
     function moveSelection(step: int): void {
@@ -427,9 +301,6 @@ FocusScope {
 
     function open(entry: var): void {
         if (!entry) {
-            if (nothing) {
-                answerPane.actions[0].run();
-            }
             return;
         }
         if (entry.kind === "calc") {
@@ -437,13 +308,6 @@ FocusScope {
             clipboard.selectAll();
             clipboard.copy();
             launcher.close();
-            return;
-        }
-        if (entry.kind === "answer") {
-            const main = answerActions(entry)[0] ?? guideOf(entry);
-            if (main) {
-                main.run();
-            }
             return;
         }
         if (entry.tool) {
@@ -507,10 +371,6 @@ FocusScope {
     }
 
     function showMenuFor(entry: var, item: Item, x: real, y: real): void {
-        if (entry.kind === "answer") {
-            search.menuRequested(answerActions(entry).concat(guideOf(entry) ?? []), item, x, y);
-            return;
-        }
         const open = { text: entry.kind === "calc" ? qsTr("Copy result") : qsTr("Open"), icon: "external", run: () => search.open(entry) };
         search.menuRequested([open].concat(actionsFor(entry, favouritesRevision, 6)), item, x, y);
     }
@@ -720,11 +580,7 @@ FocusScope {
                     search.moveSelection(1);
                     break;
                 case Qt.Key_Right:
-                    if (search.answered) {
-                        answerPane.enter();
-                    } else {
-                        openButton.forceActiveFocus(Qt.TabFocusReason);
-                    }
+                    openButton.forceActiveFocus(Qt.TabFocusReason);
                     break;
                 case Qt.Key_Return:
                 case Qt.Key_Enter:
@@ -751,8 +607,7 @@ FocusScope {
                 height: isHeader ? (modelData.first ? 18 : 28) : (isBest ? 64 : 50)
 
                 Accessible.role: isHeader ? Accessible.Heading : Accessible.ListItem
-                Accessible.name: rowTag.visible ? modelData.title + ", " + rowTag.text
-                    : modelData.kind === "answer" ? modelData.title + ", " + modelData.subtitle : modelData.title
+                Accessible.name: rowTag.visible ? modelData.title + ", " + rowTag.text : modelData.title
 
                 UI.Label {
                     visible: entry.isHeader
@@ -857,14 +712,8 @@ FocusScope {
                         if (dragged) {
                             return;
                         }
-                        // An answer is there to be read: a click shows it in
-                        // the pane, and only one already shown opens.
-                        const read = entry.modelData.kind === "answer" && !entry.isSelected;
                         search.selected = entry.index;
                         search.chosen = true;
-                        if (event.button === Qt.LeftButton && read) {
-                            return;
-                        }
                         if (event.button === Qt.LeftButton) {
                             search.open(entry.modelData);
                         } else {
@@ -883,7 +732,7 @@ FocusScope {
 
         Rectangle {
             id: details
-            visible: search.current !== null || search.nothing
+            visible: search.current !== null
             anchors.left: list.right
             anchors.leftMargin: 14
             anchors.right: parent.right
@@ -894,26 +743,8 @@ FocusScope {
             border.color: UI.Style.borderSubtle
             clip: true
 
-            AnswerPane {
-                id: answerPane
-                anchors.fill: parent
-                visible: search.answered || search.nothing
-                heading: search.answered ? search.current.title : qsTr("Browse Help instead")
-                place: search.answered ? search.current.detail : qsTr("Every guide, by subject.")
-                steps: search.answered ? search.current.answer.steps ?? "" : ""
-                readonly property var doing: search.answered ? search.answerActions(search.current) : []
-                readonly property var guide: search.answered ? search.guideOf(search.current) : null
-                actions: search.answered ? (doing.length > 0 ? doing : guide ? [guide] : []) : search.nothing ? [{ text: qsTr("Open Help"), run: () => {
-                    UI.Help.open();
-                    search.launcher.close();
-                } }] : []
-                link: doing.length > 0 ? guide : null
-                onLeaveLeft: list.forceActiveFocus(Qt.BacktabFocusReason)
-            }
-
             Column {
                 id: detailsColumn
-                visible: search.current !== null && !search.answered
                 x: 22
                 y: 26
                 width: parent.width - 44
@@ -1025,31 +856,6 @@ FocusScope {
             }
         }
 
-        Column {
-            x: 8
-            width: list.width - 16
-            spacing: 4
-            visible: search.nothing
-
-            UI.Label {
-                width: parent.width
-                size: 12
-                font.weight: UI.Style.weightSemiBold
-                color: UI.Style.inkMuted
-                text: qsTr("Nothing matches that")
-                Accessible.role: Accessible.Heading
-                Accessible.name: text
-            }
-
-            UI.Label {
-                width: parent.width
-                size: 12
-                color: UI.Style.inkMuted
-                wrapMode: Text.Wrap
-                text: qsTr("Try saying it another way, or in fewer words.")
-            }
-        }
-
         Row {
             anchors.centerIn: parent
             anchors.verticalCenterOffset: -30
@@ -1073,7 +879,7 @@ FocusScope {
             anchors.centerIn: parent
             anchors.verticalCenterOffset: -30
             spacing: 6
-            visible: search.rows.length === 0 && search.finished && !answers.waiting && !search.nothing && search.launcher.query.length > 0
+            visible: search.rows.length === 0 && search.finished && search.launcher.query.length > 0
 
             UI.Label {
                 anchors.horizontalCenter: parent.horizontalCenter

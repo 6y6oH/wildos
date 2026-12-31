@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Hľadajte alebo sa opýtajte, ako niečo urobiť</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Hľadať aplikácie, súbory a nastavenia</translation>
         </message>
     </context>
     <context>
@@ -2915,50 +2915,6 @@
         <message>
             <source>Capture</source>
             <translation>Capture</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Pomoc</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Ukázať</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Otvoriť %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Celý návod v Pomoci</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Alebo ste mali na mysli</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Toto by mohlo pomôcť</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Radšej prehľadávať Pomoc</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Všetky návody podľa tém.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Otvoriť Pomoc</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Tomu nič nezodpovedá</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Skúste to povedať inak alebo použiť menej slov.</translation>
         </message>
     </context>
     <context>

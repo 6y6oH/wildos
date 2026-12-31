@@ -196,6 +196,10 @@
             <translation>Saņemt palīdzību</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>Wild OS lietošanas un labošanas ceļveži vietnē help.wildos.io</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>Ziņot par problēmu</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>Paldies. Skatiet slēgtos ziņojumus vietnē GitHub.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Rokasgrāmatas Wild OS lietošanai un problēmu novēršanai</translation>
         </message>
     </context>
     <context>

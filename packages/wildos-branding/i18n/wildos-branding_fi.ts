@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Hae tai kysy, miten jokin tehdään</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Hae sovelluksia, tiedostoja ja asetuksia</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>Kaappaus</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Ohje</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Näytä</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Avaa %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Koko opas Ohjeessa</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Vai tarkoititko</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Näistä voi olla apua</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Selaa sen sijaan Ohjetta</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Kaikki oppaat aiheittain.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Avaa Ohje</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Mikään ei vastaa hakua</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Kokeile sanoa se toisin tai lyhyemmin.</translation>
         </message>
     </context>
     <context>

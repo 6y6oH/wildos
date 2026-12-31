@@ -714,6 +714,14 @@
             <translation>अपडेट तपासणी या संगणकावर इंस्टॉल केलेली नाही.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>क्रॅश अहवाल पाठवा</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>क्रॅश रिपोर्टर या संगणकावर इंस्टॉल केलेला नाही.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>हवामान आणि नकाशांसाठी स्थान</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>तुम्हाला साइन इन करत आहे.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>फक्त एखादे ॲप क्रॅश झाल्यावर, त्यात वैयक्तिक काहीही नसते.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>ते वापरण्यापूर्वी ॲप्सनी तरीही तुम्हाला विचारले पाहिजे.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>या संगणकावर स्थान सेवा इंस्टॉल केलेली नाही.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>“प्रारंभ” मध्ये तुम्ही टाइप केलेले काहीही त्याच्या बाहेर जात नाही.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>कोणती ॲप्स ते वापरू शकतात हे तुम्ही सेटिंग्जमध्ये निवडता.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>क्रॅश अहवाल कधीही आपोआप पाठवले जात नाहीत</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>एखादे ॲप अनपेक्षितपणे बंद झाले, तर ते कळवायचे की नाही हे तुम्ही ठरवता.</translation>
         </message>
     </context>
     <context>

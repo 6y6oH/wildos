@@ -346,9 +346,9 @@ PageScroll {
                     size: 20
                 }
                 title: qsTr("Get help")
-                description: qsTr("Guides for using and fixing Wild OS")
+                description: qsTr("Guides for using and fixing Wild OS at help.wildos.io")
                 external: true
-                onClicked: UI.Help.open()
+                onClicked: Qt.openUrlExternally("https://help.wildos.io/")
             }
 
             UI.SettingRow {

@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Pesquise ou pergunte como fazer algo</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Pesquisar aplicações, ficheiros e definições</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>Captura</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Ajuda</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Mostrar</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Abrir %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Guia completo na Ajuda</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Ou queria dizer</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Isto pode ajudar</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Explorar antes a Ajuda</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Todos os guias, por assunto.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Abrir a Ajuda</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Não há nada que corresponda</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Experimente dizê-lo de outra forma ou com menos palavras.</translation>
         </message>
     </context>
     <context>

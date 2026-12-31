@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>ค้นหา หรือถามวิธีทำสิ่งต่างๆ</translation>
+            <source>Search apps, files and settings</source>
+            <translation>ค้นหาแอป ไฟล์ และการตั้งค่า</translation>
         </message>
     </context>
     <context>
@@ -2911,50 +2911,6 @@
         <message>
             <source>Capture</source>
             <translation>จับภาพ</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>วิธีใช้</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>แสดงให้ดู</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>เปิด %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>ดูคู่มือฉบับเต็มในวิธีใช้</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>หรือคุณหมายถึง</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>สิ่งเหล่านี้อาจช่วยได้</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>เรียกดูวิธีใช้แทน</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>คู่มือทั้งหมด แยกตามหัวข้อ</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>เปิดวิธีใช้</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>ไม่มีสิ่งใดตรงกับคำนั้น</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>ลองใช้คำอื่น หรือใช้คำให้น้อยลง</translation>
         </message>
     </context>
     <context>

@@ -196,6 +196,10 @@
             <translation>సహాయం పొందండి</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>help.wildos.ioలో Wild OSను ఉపయోగించడానికి మరియు సరిచేయడానికి గైడ్‌లు</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>సమస్యను నివేదించండి</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>ధన్యవాదాలు. మూసివేసిన నివేదికలను GitHubలో చూడండి.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Wild OS ఉపయోగించడానికి, సమస్యలను పరిష్కరించడానికి గైడ్‌లు</translation>
         </message>
     </context>
     <context>

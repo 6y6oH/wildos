@@ -2803,8 +2803,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Cari, atau tanya cara melakukan sesuatu</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Cari apl, fail dan tetapan</translation>
         </message>
     </context>
     <context>
@@ -2911,50 +2911,6 @@
         <message>
             <source>Capture</source>
             <translation>Tangkapan</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Bantuan</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Tunjukkan</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Buka %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Panduan penuh dalam Bantuan</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Atau adakah anda maksudkan</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Ini mungkin membantu</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Semak imbas Bantuan sahaja</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Setiap panduan, mengikut topik.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Buka Bantuan</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Tiada apa-apa yang sepadan</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Cuba nyatakan dengan cara lain, atau gunakan lebih sedikit perkataan.</translation>
         </message>
     </context>
     <context>

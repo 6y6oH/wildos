@@ -2807,8 +2807,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Ieškokite arba klauskite, kaip ką nors padaryti</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Ieškoti programų, failų ir nustatymų</translation>
         </message>
     </context>
     <context>
@@ -2915,50 +2915,6 @@
         <message>
             <source>Capture</source>
             <translation>Užfiksuoti</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Žinynas</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Parodyti</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Atidaryti %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Visas vadovas Žinyne</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>O gal turėjote omenyje</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Tai gali padėti</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Verčiau naršyti Žinyną</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Visi vadovai pagal temą.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Atidaryti Žinyną</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Niekas to neatitinka</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Pabandykite pasakyti kitaip arba trumpiau.</translation>
         </message>
     </context>
     <context>

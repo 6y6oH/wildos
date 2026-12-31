@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>தேடவும் அல்லது ஒன்றை எப்படிச் செய்வது என்று கேட்கவும்</translation>
+            <source>Search apps, files and settings</source>
+            <translation>பயன்பாடுகள், கோப்புகள் மற்றும் அமைப்புகளைத் தேடு</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>பிடிப்பு</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>உதவி</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>காட்டு</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>%1 ஐத் திற</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>முழு வழிகாட்டி உதவியில் உள்ளது</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>அல்லது இதைக் குறிப்பிட்டீர்களா</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>இவை உதவக்கூடும்</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>அதற்குப் பதிலாக உதவியை உலாவவும்</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>அனைத்து வழிகாட்டிகளும், தலைப்பு வாரியாக.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>உதவியைத் திற</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>அதனுடன் எதுவும் பொருந்தவில்லை</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>வேறு விதமாக அல்லது குறைந்த சொற்களில் கேட்டுப் பாருங்கள்.</translation>
         </message>
     </context>
     <context>

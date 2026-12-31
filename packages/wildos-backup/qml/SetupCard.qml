@@ -8,7 +8,6 @@ import WildOS.UI as UI
 Panel {
     id: card
 
-    readonly property string title: qsTr("Set up backup")
     property string choosing
 
     // Usable ones first; the rest greyed with their reason.
@@ -88,7 +87,7 @@ Panel {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    text: card.title
+                    text: qsTr("Set up backup")
                     size: 20
                     font.weight: UI.Style.weightBold
                     Accessible.role: Accessible.Heading

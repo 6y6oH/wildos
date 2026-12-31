@@ -714,6 +714,14 @@
             <translation>이 컴퓨터에 업데이트 검사기가 설치되어 있지 않습니다.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>충돌 보고서 보내기</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>이 컴퓨터에 충돌 보고기가 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>날씨와 지도를 위한 위치</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>로그인하는 중입니다.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>앱이 충돌할 때만 보내며 개인 정보는 포함되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>앱은 여전히 사용하기 전에 허락을 받아야 합니다.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>이 컴퓨터에 위치 서비스가 설치되어 있지 않습니다.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>시작에 입력한 내용은 PC 밖으로 나가지 않습니다.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>어떤 앱이 사용할 수 있는지는 설정에서 선택합니다.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>충돌 보고서는 절대 저절로 전송되지 않습니다</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>앱이 예기치 않게 종료되면 보고할지 여부를 직접 결정합니다.</translation>
         </message>
     </context>
     <context>

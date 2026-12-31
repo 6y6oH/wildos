@@ -139,6 +139,41 @@ void Privacy::setUpdateChecks(bool on)
     process->start(QStringLiteral("pkexec"), {QStringLiteral("/usr/libexec/wildos/update-checks"), on ? QStringLiteral("on") : QStringLiteral("off")});
 }
 
+bool Privacy::crashReportsAvailable() const
+{
+    const QStringList candidates = {QStringLiteral("/usr/lib/x86_64-linux-gnu/libexec/drkonqi"), QStringLiteral("/usr/lib/aarch64-linux-gnu/libexec/drkonqi"),
+                                    QStringLiteral("/usr/libexec/drkonqi")};
+    for (const QString &path : candidates) {
+        if (QFileInfo(path).isExecutable()) {
+            return true;
+        }
+    }
+    return false;
+}
+
+bool Privacy::crashReports() const
+{
+    if (Setup::planning()) {
+        return m_plannedCrashReports;
+    }
+    // The crash handler's own "send automatically" choice. With it on, a
+    // crash report goes off without the crash dialog asking first.
+    return KSharedConfig::openConfig(QStringLiteral("drkonqirc"))->group(QStringLiteral("General")).readEntry("Sentry", false);
+}
+
+void Privacy::setCrashReports(bool on)
+{
+    if (Setup::planning()) {
+        m_plannedCrashReports = on;
+        Q_EMIT changed();
+        return;
+    }
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("drkonqirc"));
+    config->group(QStringLiteral("General")).writeEntry("Sentry", on);
+    config->sync();
+    Q_EMIT changed();
+}
+
 bool Privacy::locationAvailable() const
 {
     return QFileInfo::exists(QStringLiteral("/usr/libexec/geoclue"));
@@ -173,6 +208,7 @@ QVariantMap Privacy::plan() const
 {
     return {
         {QStringLiteral("updateChecks"), m_updateChecks},
+        {QStringLiteral("crashReports"), crashReports()},
         {QStringLiteral("location"), location()},
     };
 }
@@ -180,5 +216,6 @@ QVariantMap Privacy::plan() const
 void Privacy::apply(const QVariantMap &plan)
 {
     setNotifierHidden(!plan.value(QStringLiteral("updateChecks"), true).toBool());
+    setCrashReports(plan.value(QStringLiteral("crashReports")).toBool());
     setLocation(plan.value(QStringLiteral("location")).toBool());
 }

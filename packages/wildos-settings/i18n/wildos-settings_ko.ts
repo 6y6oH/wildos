@@ -196,6 +196,10 @@
             <translation>도움말 보기</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>help.wildos.io의 Wild OS 사용 및 문제 해결 가이드</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>문제 신고</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>감사합니다. GitHub에서 종료된 신고를 확인하세요.</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Wild OS 사용 및 문제 해결 가이드</translation>
         </message>
     </context>
     <context>

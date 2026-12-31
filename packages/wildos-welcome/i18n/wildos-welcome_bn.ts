@@ -714,6 +714,14 @@
             <translation>এই কম্পিউটারে আপডেট চেকার ইনস্টল করা নেই।</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>ক্র্যাশ রিপোর্ট পাঠান</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>এই কম্পিউটারে ক্র্যাশ রিপোর্টার ইনস্টল করা নেই।</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>আবহাওয়া ও মানচিত্রের জন্য অবস্থান</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>আপনাকে সাইন ইন করানো হচ্ছে।</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>শুধু কোনো অ্যাপ ক্র্যাশ করলে, ব্যক্তিগত কিছু ছাড়াই।</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>এটি ব্যবহারের আগে অ্যাপগুলোকে তবুও আপনার অনুমতি চাইতে হবে।</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>এই কম্পিউটারে অবস্থান পরিষেবা ইনস্টল করা নেই।</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>“শুরু”-তে আপনি যা টাইপ করেন তার কিছুই এর বাইরে যায় না।</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>কোন অ্যাপগুলো এটি ব্যবহার করতে পারবে, তা আপনি সেটিংসে বেছে নেন।</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>ক্র্যাশ রিপোর্ট কখনোই নিজে থেকে পাঠানো হয় না</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>কোনো অ্যাপ অপ্রত্যাশিতভাবে বন্ধ হয়ে গেলে, তা জানাবেন কি না আপনিই ঠিক করেন।</translation>
         </message>
     </context>
     <context>

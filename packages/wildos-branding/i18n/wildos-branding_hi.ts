@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>खोजें, या पूछें कि कुछ कैसे करना है</translation>
+            <source>Search apps, files and settings</source>
+            <translation>ऐप्स, फ़ाइलें और सेटिंग खोजें</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>कैप्चर</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>सहायता</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>मुझे दिखाएँ</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>%1 खोलें</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>पूरी गाइड सहायता में</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>या क्या आपका मतलब यह था</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>इनसे मदद मिल सकती है</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>इसके बजाय सहायता ब्राउज़ करें</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>सभी गाइड, विषय के अनुसार।</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>सहायता खोलें</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>इससे कुछ मेल नहीं खाता</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>इसे किसी और तरह से या कम शब्दों में पूछकर देखें।</translation>
         </message>
     </context>
     <context>

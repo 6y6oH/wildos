@@ -714,6 +714,14 @@
             <translation>De updatecontrole is niet geïnstalleerd op deze computer.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Crashrapporten verzenden</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>De crashrapportage is niet geïnstalleerd op deze computer.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Locatie voor weer en kaarten</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Je wordt aangemeld.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Alleen als een app vastloopt, zonder persoonlijke gegevens erin.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Apps moeten het je nog steeds vragen voordat ze deze gebruiken.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>De locatieservice is niet geïnstalleerd op deze computer.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Niets wat je in Start typt, verlaat de pc.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Je kiest in Instellingen welke apps deze mogen gebruiken.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Crashrapporten worden nooit vanzelf verzonden</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Als een app onverwacht sluit, bepaal jij of je dat meldt.</translation>
         </message>
     </context>
     <context>

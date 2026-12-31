@@ -90,12 +90,6 @@ public Q_SLOTS:
     // marking its taskbar button.
     Q_SCRIPTABLE void show(const QString &page, const QString &token)
     {
-        show(page, QString(), token);
-    }
-
-    // topic: what Show me should point at, from Help's showme.json.
-    Q_SCRIPTABLE void show(const QString &page, const QString &topic, const QString &token)
-    {
         const auto roots = m_engine->rootObjects();
         if (roots.isEmpty()) {
             return;
@@ -103,9 +97,6 @@ public Q_SLOTS:
         QObject *root = roots.constFirst();
         if (!page.isEmpty()) {
             QMetaObject::invokeMethod(root, "showPage", Q_ARG(QVariant, page));
-        }
-        if (!topic.isEmpty()) {
-            QMetaObject::invokeMethod(root, "showTopic", Q_ARG(QVariant, topic));
         }
         if (auto window = qobject_cast<QQuickWindow *>(root)) {
             if (window->visibility() == QWindow::Minimized) {
@@ -147,26 +138,14 @@ int main(int argc, char *argv[])
                                   QStringLiteral("Open on this page: processes, performance, startup, windowsapps, services or settings. performance/<resource> (cpu, memory, gpu, network, disk-system) picks the resource."),
                                   QStringLiteral("page"));
     parser.addOption(pageOption);
-    QCommandLineOption showOption(QStringLiteral("show"), QStringLiteral("Point at what this topic in Help is about."), QStringLiteral("topic"));
-    parser.addOption(showOption);
     parser.process(app);
     const QString page = parser.value(pageOption);
-    const QString topic = parser.value(showOption);
 
     QDBusConnection bus = QDBusConnection::sessionBus();
     if (bus.isConnected() && bus.interface()->isServiceRegistered(serviceName)) {
         auto message = QDBusMessage::createMethodCall(serviceName, objectPath, serviceName, QStringLiteral("show"));
-        message << page;
-        if (!topic.isEmpty()) {
-            message << topic;
-        }
-        message << QString::fromUtf8(qgetenv("XDG_ACTIVATION_TOKEN"));
-        // One left open from before an update can't point at anything, but
-        // still comes forward.
-        if (bus.call(message, QDBus::Block, 5000).type() == QDBusMessage::ErrorMessage && !topic.isEmpty()) {
-            message.setArguments({page, message.arguments().constLast()});
-            bus.call(message, QDBus::Block, 5000);
-        }
+        message << page << QString::fromUtf8(qgetenv("XDG_ACTIVATION_TOKEN"));
+        bus.call(message, QDBus::Block, 5000);
         return 0;
     }
 
@@ -175,7 +154,7 @@ int main(int argc, char *argv[])
     QQuickWindow::setDefaultAlphaBuffer(true);
 
     QQmlApplicationEngine engine;
-    engine.setInitialProperties({{QStringLiteral("requestedPage"), page}, {QStringLiteral("requestedTopic"), topic}});
+    engine.setInitialProperties({{QStringLiteral("requestedPage"), page}});
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, [] {
         QCoreApplication::exit(1);
     }, Qt::QueuedConnection);

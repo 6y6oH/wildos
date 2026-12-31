@@ -714,6 +714,14 @@
             <translation>O verificador de atualizações não está instalado neste computador.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Enviar relatórios de falhas</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>O relatório de falhas não está instalado neste computador.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Localização para meteorologia e mapas</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>A iniciar a sua sessão.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Só quando uma aplicação falha, sem nada de pessoal.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>As aplicações têm sempre de pedir autorização antes de a utilizar.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>O serviço de localização não está instalado neste computador.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nada do que escreve no Iniciar sai deste PC.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>Escolhe que aplicações a podem utilizar, nas Definições.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Os relatórios de falhas nunca são enviados sozinhos</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Se uma aplicação fechar inesperadamente, é o utilizador que decide se quer comunicá-lo.</translation>
         </message>
     </context>
     <context>

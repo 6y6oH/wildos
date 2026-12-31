@@ -714,6 +714,14 @@
             <translation>Провера ажурирања није инсталирана на овом рачунару.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Шаљи извештаје о падовима</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Извештавање о падовима није инсталирано на овом рачунару.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Локација за време и мапе</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Пријављивање.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Само када се апликација сруши, без ичега личног.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Апликације и даље морају да вас питају пре него што је користе.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Услуга локације није инсталирана на овом рачунару.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Ништа што унесете у Старт га не напушта.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>У Подешавањима бирате које апликације могу да је користе.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Извештаји о падовима се никада не шаљу сами</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Ако се апликација неочекивано затвори, ви одлучујете да ли ћете то пријавити.</translation>
         </message>
     </context>
     <context>

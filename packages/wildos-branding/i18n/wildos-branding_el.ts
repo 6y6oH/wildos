@@ -2805,8 +2805,8 @@
     <context>
         <name>SearchBox</name>
         <message>
-            <source>Search, or ask how to do something</source>
-            <translation>Αναζητήστε ή ρωτήστε πώς γίνεται κάτι</translation>
+            <source>Search apps, files and settings</source>
+            <translation>Αναζήτηση εφαρμογών, αρχείων και ρυθμίσεων</translation>
         </message>
     </context>
     <context>
@@ -2913,50 +2913,6 @@
         <message>
             <source>Capture</source>
             <translation>Καταγραφή</translation>
-        </message>
-        <message>
-            <source>Help</source>
-            <translation>Βοήθεια</translation>
-        </message>
-        <message>
-            <source>Show me</source>
-            <translation>Εμφάνιση</translation>
-        </message>
-        <message>
-            <source>Open %1</source>
-            <translation>Άνοιγμα: %1</translation>
-        </message>
-        <message>
-            <source>Full guide in Help</source>
-            <translation>Πλήρης οδηγός στη Βοήθεια</translation>
-        </message>
-        <message>
-            <source>Or did you mean</source>
-            <translation>Ή μήπως εννοούσατε</translation>
-        </message>
-        <message>
-            <source>These might help</source>
-            <translation>Αυτά ίσως βοηθήσουν</translation>
-        </message>
-        <message>
-            <source>Browse Help instead</source>
-            <translation>Περιήγηση στη Βοήθεια</translation>
-        </message>
-        <message>
-            <source>Every guide, by subject.</source>
-            <translation>Όλοι οι οδηγοί, ανά θέμα.</translation>
-        </message>
-        <message>
-            <source>Open Help</source>
-            <translation>Άνοιγμα της Βοήθειας</translation>
-        </message>
-        <message>
-            <source>Nothing matches that</source>
-            <translation>Δεν βρέθηκε κάτι που να ταιριάζει</translation>
-        </message>
-        <message>
-            <source>Try saying it another way, or in fewer words.</source>
-            <translation>Δοκιμάστε να το πείτε αλλιώς ή με λιγότερες λέξεις.</translation>
         </message>
     </context>
     <context>

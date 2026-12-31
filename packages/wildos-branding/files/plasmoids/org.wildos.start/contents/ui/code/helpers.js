@@ -37,12 +37,12 @@ const replacesPin = {
 
 // Default pins only new accounts get: an account made before one of these
 // was added keeps its pins as they are, and the pin is counted as offered.
-const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop", "org.kde.kpat.desktop", "org.wildos.guide.desktop", "org.wildos.help.desktop"];
+const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop", "org.kde.kpat.desktop", "org.wildos.guide.desktop"];
 
 // Apps that make up the system itself. Windows does not offer to uninstall
 // these from Start either.
 const coreApps = ["org.wildos.files", "org.wildos.store", "org.kde.dolphin", "org.kde.discover", "systemsettings", "org.wildos.settings", "org.kde.konsole",
-    "org.wildos.report", "org.wildos.guide", "org.wildos.help", "org.wildos.taskmanager", "org.wildos.welcome", "org.wildos.winmode", "org.wildos.run", "org.wildos.security", "org.wildos.access"];
+    "org.wildos.report", "org.wildos.guide", "org.wildos.taskmanager", "org.wildos.welcome", "org.wildos.winmode", "org.wildos.run", "org.wildos.security", "org.wildos.access"];
 
 // Wild OS's own apps, which the Store does not list: Settings removes them.
 function isOwnApp(favoriteId) {
@@ -146,44 +146,6 @@ function captureLeads(query) {
     const words = queryWords(query).join(" ");
     // "print" alone is about printers.
     return words.length >= 4 && words !== "print" && captureNames.some(n => n.startsWith(words) || qsTr(n).toLowerCase().startsWith(words));
-}
-
-// The steps of an answer from Help as lines: "mark" is a number or a bullet,
-// or empty for a paragraph; "text" is for a label and "plain" for a screen
-// reader. The search service sends a paragraph and a short list in markdown.
-function answerSteps(markdown) {
-    const lines = [];
-    let open = false;
-    for (const raw of String(markdown ?? "").split("\n")) {
-        const item = raw.match(/^\s*(?:(\d+)[.)]|[-*])\s+(.*)/);
-        if (item) {
-            lines.push({ mark: item[1] ? item[1] + "." : "\u2022", source: item[2] });
-            open = true;
-        } else if (raw.trim().length === 0) {
-            open = false;
-        } else if (open) {
-            lines[lines.length - 1].source += " " + raw.trim();
-        } else {
-            lines.push({ mark: "", source: raw.trim() });
-            open = true;
-        }
-    }
-    return lines.map(line => {
-        const plain = line.source.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1");
-        const safe = plain.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-        return {
-            mark: line.mark,
-            text: safe.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, "$1"),
-            plain: plain.replace(/\*\*?|`/g, ""),
-        };
-    });
-}
-
-// Whether every word typed starts a word of the name.
-function namedBy(query, title) {
-    const name = " " + String(title ?? "").toLowerCase().replace(/[-_.()]+/g, " ");
-    const words = queryWords(query);
-    return words.length > 0 && words.every(w => name.includes(" " + w));
 }
 
 function queryWords(query) {

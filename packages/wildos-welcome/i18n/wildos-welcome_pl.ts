@@ -714,6 +714,14 @@
             <translation>Moduł sprawdzania aktualizacji nie jest zainstalowany na tym komputerze.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>Wysyłaj raporty o awariach</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>Moduł raportowania awarii nie jest zainstalowany na tym komputerze.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>Lokalizacja dla pogody i map</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>Logowanie.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>Tylko gdy aplikacja ulegnie awarii, bez żadnych danych osobistych.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>Aplikacje nadal muszą zapytać Cię o zgodę przed jej użyciem.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>Usługa lokalizacji nie jest zainstalowana na tym komputerze.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>Nic, co wpiszesz w menu Start, go nie opuszcza.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>W Ustawieniach wybierasz, które aplikacje mogą jej używać.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>Raporty o awariach nigdy nie są wysyłane same</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>Jeśli aplikacja nieoczekiwanie się zamknie, to Ty decydujesz, czy to zgłosić.</translation>
         </message>
     </context>
     <context>

@@ -24,7 +24,6 @@ Item {
     // Network, before the names get too short to read.
     readonly property int statusWidth: width - 120 - 4 * 92 >= 200 ? 120 : 0
     readonly property int numberColumns: width - statusWidth - 4 * 92 >= 180 ? 4 : 2
-    readonly property alias endButton: endButton
 
     signal message(string text)
     signal runTask()
@@ -107,7 +106,6 @@ Item {
         }
 
         HeaderButton {
-            id: endButton
             iconOnly: header.compact
             kind: "primary"
             text: qsTr(page.selected.endLabel || QT_TR_NOOP("End task"))

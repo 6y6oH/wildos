@@ -245,11 +245,6 @@ PlasmoidItem {
         }
         return pageSearch ? pageSearch.find(text) : [];
     }
-    readonly property var missingPages: pageSearch ? pageSearch.missing : ["windowsapp"]
-    // Settings from before answers has no titles to give.
-    function pageTitle(page: string): string {
-        return pageSearch && pageSearch.title ? pageSearch.title(page) : "";
-    }
 
     readonly property Kicker.RecentUsageModel recentModel: Kicker.RecentUsageModel {
         shownItems: Kicker.RecentUsageModel.OnlyDocs
@@ -310,7 +305,6 @@ PlasmoidItem {
         }
     }
     readonly property bool hasWildSettings: appsRevision >= 0 && appRow("org.wildos.settings.desktop") >= 0
-    readonly property bool hasHelp: appsRevision >= 0 && appRow("org.wildos.help.desktop") >= 0
     readonly property bool hasStore: appsRevision >= 0 && (appRow("org.wildos.store.desktop") >= 0 || appRow("org.kde.discover.desktop") >= 0)
 
     readonly property WildOS.CommandSource executable: WildOS.CommandSource {

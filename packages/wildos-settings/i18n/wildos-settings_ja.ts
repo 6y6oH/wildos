@@ -196,6 +196,10 @@
             <translation>ヘルプを表示</translation>
         </message>
         <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation>help.wildos.io にある Wild OS の使い方と修復のガイド</translation>
+        </message>
+        <message>
             <source>Report a problem</source>
             <translation>問題の報告</translation>
         </message>
@@ -234,10 +238,6 @@
         <message>
             <source>Thank you. See the closed reports on GitHub.</source>
             <translation>ありがとうございます。クローズ済みの報告は GitHub で確認できます。</translation>
-        </message>
-        <message>
-            <source>Guides for using and fixing Wild OS</source>
-            <translation>Wild OS の使い方と問題解決のガイド</translation>
         </message>
     </context>
     <context>

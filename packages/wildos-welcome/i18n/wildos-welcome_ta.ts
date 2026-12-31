@@ -714,6 +714,14 @@
             <translation>புதுப்பிப்புச் சரிபார்ப்பி இந்தக் கணினியில் நிறுவப்படவில்லை.</translation>
         </message>
         <message>
+            <source>Send crash reports</source>
+            <translation>செயலிழப்பு அறிக்கைகளை அனுப்பு</translation>
+        </message>
+        <message>
+            <source>The crash reporter isn't installed on this computer.</source>
+            <translation>செயலிழப்பு அறிக்கையாளர் இந்தக் கணினியில் நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
             <source>Location for weather and maps</source>
             <translation>வானிலை மற்றும் வரைபடங்களுக்கான இருப்பிடம்</translation>
         </message>
@@ -738,6 +746,14 @@
             <translation>உங்களை உள்நுழைக்கிறது.</translation>
         </message>
         <message>
+            <source>Only when an app crashes, with nothing personal in it.</source>
+            <translation>ஒரு பயன்பாடு செயலிழக்கும்போது மட்டும், தனிப்பட்ட எதுவும் இல்லாமல்.</translation>
+        </message>
+        <message>
+            <source>Apps must still ask you before using it.</source>
+            <translation>அதைப் பயன்படுத்தும் முன் பயன்பாடுகள் உங்களிடம் கேட்டே ஆக வேண்டும்.</translation>
+        </message>
+        <message>
             <source>The location service isn't installed on this computer.</source>
             <translation>இந்தக் கணினியில் இருப்பிடச் சேவை நிறுவப்படவில்லை.</translation>
         </message>
@@ -748,18 +764,6 @@
         <message>
             <source>Nothing you type in Start leaves it.</source>
             <translation>“தொடங்கு” இல் நீங்கள் தட்டச்சு செய்யும் எதுவும் இதைவிட்டு வெளியேறாது.</translation>
-        </message>
-        <message>
-            <source>You choose which apps can use it, in Settings.</source>
-            <translation>எந்தப் பயன்பாடுகள் இதைப் பயன்படுத்தலாம் என்பதை அமைப்புகளில் நீங்கள் தேர்வுசெய்கிறீர்கள்.</translation>
-        </message>
-        <message>
-            <source>Crash reports are never sent by themselves</source>
-            <translation>செயலிழப்பு அறிக்கைகள் ஒருபோதும் தானாக அனுப்பப்படாது</translation>
-        </message>
-        <message>
-            <source>If an app closes unexpectedly, you decide whether to report it.</source>
-            <translation>ஒரு பயன்பாடு எதிர்பாராமல் மூடப்பட்டால், அதைப் புகாரளிப்பதா என்பதை நீங்களே முடிவுசெய்கிறீர்கள்.</translation>
         </message>
     </context>
     <context>
