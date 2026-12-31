@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Zamknij</translation>
+            <translation>Ciasno</translation>
         </message>
         <message>
             <source>Normal</source>

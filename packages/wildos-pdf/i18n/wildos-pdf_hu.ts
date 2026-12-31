@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Bezárás</translation>
+            <translation>Szoros</translation>
         </message>
         <message>
             <source>Normal</source>

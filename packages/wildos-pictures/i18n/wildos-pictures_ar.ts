@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>ملوّن</translation>
+            <translation>اللون</translation>
         </message>
         <message>
             <source>Warmth</source>

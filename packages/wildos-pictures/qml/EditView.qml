@@ -129,7 +129,7 @@ FocusScope {
             spacing: 4
 
             OverButton {
-                iconName: "back"
+                iconName: view.LayoutMirroring.enabled ? "forward" : "back"
                 tip: qsTr("Back")
                 onClicked: view.leave()
             }
@@ -336,7 +336,8 @@ FocusScope {
         anchors.right: parent.right
         anchors.top: parent.top
         anchors.bottom: parent.bottom
-        width: view.narrow ? 256 : 304
+        // Wider where the three words need it to stay on one line.
+        width: Math.max(view.narrow ? 256 : 304, Math.min(modes.implicitWidth + 36, view.width / 2))
         color: Look.panel
 
         Rectangle {
@@ -365,6 +366,7 @@ FocusScope {
                 spacing: 0
 
                 UI.Segments {
+                    id: modes
                     even: true
                     Layout.fillWidth: true
                     accessibleName: qsTr("What to change")
@@ -508,9 +510,18 @@ FocusScope {
                     Layout.topMargin: 14
                     spacing: 0
 
+                    FontMetrics {
+                        id: letters
+                        font.family: UI.Style.fontFamily
+                        font.pixelSize: UI.Style.px(13)
+                    }
                     GridLayout {
+                        id: toolGrid
+                        // One under the other where a name would have to
+                        // shrink too far to fit half the width.
+                        readonly property real widest: view.tools.reduce((most, tool) => Math.max(most, letters.advanceWidth(tool.text)), 0)
                         Layout.fillWidth: true
-                        columns: 2
+                        columns: widest * 0.85 > (flick.width - 36 - columnSpacing) / 2 - 46 ? 1 : 2
                         columnSpacing: 7
                         rowSpacing: 7
                         uniformCellWidths: true

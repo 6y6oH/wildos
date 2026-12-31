@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>மூடு</translation>
+            <translation>நெருக்கம்</translation>
         </message>
         <message>
             <source>Normal</source>

@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Barvno</translation>
+            <translation>Barva</translation>
         </message>
         <message>
             <source>Warmth</source>

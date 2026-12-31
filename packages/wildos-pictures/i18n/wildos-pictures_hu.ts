@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Színes</translation>
+            <translation>Szín</translation>
         </message>
         <message>
             <source>Warmth</source>

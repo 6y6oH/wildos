@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Zapri</translation>
+            <translation>Ozko</translation>
         </message>
         <message>
             <source>Normal</source>

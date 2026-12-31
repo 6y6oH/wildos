@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>रंगीत</translation>
+            <translation>रंग</translation>
         </message>
         <message>
             <source>Warmth</source>

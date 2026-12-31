@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>ปิด</translation>
+            <translation>ชิด</translation>
         </message>
         <message>
             <source>Normal</source>

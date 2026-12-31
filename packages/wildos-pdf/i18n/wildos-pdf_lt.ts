@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Uždaryti</translation>
+            <translation>Glaudus</translation>
         </message>
         <message>
             <source>Normal</source>

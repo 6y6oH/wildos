@@ -535,7 +535,7 @@
         </message>
         <message>
             <source>Format</source>
-            <translation>Formatteren</translation>
+            <translation>Indeling</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>

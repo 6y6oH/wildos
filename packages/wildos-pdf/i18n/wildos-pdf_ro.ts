@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Închidere</translation>
+            <translation>Strânsă</translation>
         </message>
         <message>
             <source>Normal</source>

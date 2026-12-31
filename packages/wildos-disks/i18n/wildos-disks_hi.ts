@@ -535,7 +535,7 @@
         </message>
         <message>
             <source>Format</source>
-            <translation>फ़ॉर्मैट करें</translation>
+            <translation>फ़ॉर्मैट</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>

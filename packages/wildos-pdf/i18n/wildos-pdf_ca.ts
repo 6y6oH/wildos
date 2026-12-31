@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Tanca</translation>
+            <translation>Estret</translation>
         </message>
         <message>
             <source>Normal</source>

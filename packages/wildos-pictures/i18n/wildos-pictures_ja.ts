@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>カラー</translation>
+            <translation>色</translation>
         </message>
         <message>
             <source>Warmth</source>

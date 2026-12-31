@@ -531,7 +531,7 @@
         </message>
         <message>
             <source>Format</source>
-            <translation>格式化</translation>
+            <translation>格式</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>

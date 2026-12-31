@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Luk</translation>
+            <translation>Tæt</translation>
         </message>
         <message>
             <source>Normal</source>

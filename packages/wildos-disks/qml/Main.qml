@@ -8,6 +8,7 @@ import WildOS.UI as UI
 // under it the chosen volume with what can be done to it.
 UI.AppWindow {
     id: window
+    mirrorPopups: rightToLeft
 
     readonly property bool narrow: width < Look.narrow
     readonly property var drives: Disks.drives
@@ -187,6 +188,8 @@ UI.AppWindow {
         RowLayout {
             Layout.fillWidth: true
             Layout.fillHeight: true
+            LayoutMirroring.enabled: window.rightToLeft
+            LayoutMirroring.childrenInherit: true
             spacing: 0
 
             Sidebar {

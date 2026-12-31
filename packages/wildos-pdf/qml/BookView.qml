@@ -115,8 +115,7 @@ FocusScope {
         title: Book.title
         leading: [
             ToolButton {
-                iconName: "back"
-                rotation: view.LayoutMirroring.enabled ? 180 : 0
+                iconName: view.LayoutMirroring.enabled ? "forward" : "back"
                 iconSize: 17
                 tip: qsTr("Back to Reader")
                 onClicked: view.closeRequested()
@@ -460,7 +459,7 @@ FocusScope {
                     anchors.horizontalCenter: parent.horizontalCenter
                     anchors.bottom: parent.bottom
                     anchors.bottomMargin: 50
-                    iconName: "back"
+                    iconName: view.LayoutMirroring.enabled ? "forward" : "back"
                     text: qsTr("Back to where you were")
                     onClicked: Book.goBack()
                     background: Rectangle {

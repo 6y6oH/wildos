@@ -14,6 +14,7 @@ import WildOS.UI as UI
 // Sign pane while signing.
 UI.AppWindow {
     id: window
+    mirrorPopups: rightToLeft && kind !== "pages"
 
     // What is open: "" for the home page, "pages", "book" or "comic".
     readonly property string kind: Reader.kind
@@ -830,6 +831,8 @@ UI.AppWindow {
 
         HomePage {
             id: home
+            LayoutMirroring.enabled: window.rightToLeft
+            LayoutMirroring.childrenInherit: true
             visible: window.kind === ""
             Layout.fillWidth: true
             Layout.fillHeight: true
@@ -849,6 +852,8 @@ UI.AppWindow {
         }
         BookView {
             id: book
+            LayoutMirroring.enabled: window.rightToLeft
+            LayoutMirroring.childrenInherit: true
             visible: window.kind === "book"
             Layout.fillWidth: true
             Layout.fillHeight: true
@@ -859,6 +864,8 @@ UI.AppWindow {
         }
         ComicView {
             id: comic
+            LayoutMirroring.enabled: window.rightToLeft
+            LayoutMirroring.childrenInherit: true
             visible: window.kind === "comic"
             Layout.fillWidth: true
             Layout.fillHeight: true

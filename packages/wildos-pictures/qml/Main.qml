@@ -8,6 +8,7 @@ import WildOS.UI as UI
 // its editor, and what is on a plugged in device.
 UI.AppWindow {
     id: window
+    mirrorPopups: rightToLeft
 
     // Set when the window is made: a list to show, a folder, a picture in
     // it, or a device to import from.
@@ -307,6 +308,8 @@ UI.AppWindow {
         Item {
             Layout.fillWidth: true
             Layout.fillHeight: true
+            LayoutMirroring.enabled: window.rightToLeft
+            LayoutMirroring.childrenInherit: true
 
             RowLayout {
                 anchors.fill: parent
@@ -424,6 +427,8 @@ UI.AppWindow {
 
     Slideshow {
         id: slideshow
+        LayoutMirroring.enabled: window.rightToLeft
+        LayoutMirroring.childrenInherit: true
         anchors.fill: parent
         visible: false
         z: 5

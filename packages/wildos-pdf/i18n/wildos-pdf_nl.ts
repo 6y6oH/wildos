@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Sluiten</translation>
+            <translation>Krap</translation>
         </message>
         <message>
             <source>Normal</source>

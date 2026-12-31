@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Κλείσιμο</translation>
+            <translation>Πυκνό</translation>
         </message>
         <message>
             <source>Normal</source>

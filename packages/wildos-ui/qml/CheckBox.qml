@@ -76,6 +76,7 @@ T.CheckBox {
     }
 
     indicator: Rectangle {
+        x: control.LayoutMirroring.enabled ? control.width - width : 0
         anchors.verticalCenter: parent.verticalCenter
         width: 20
         height: 20
@@ -130,7 +131,9 @@ T.CheckBox {
     contentItem: AccessLabel {
         id: label
         visible: control.text.length > 0
-        leftPadding: control.indicator.width + control.spacing
+        leftPadding: control.LayoutMirroring.enabled ? 0 : control.indicator.width + control.spacing
+        rightPadding: control.LayoutMirroring.enabled ? control.indicator.width + control.spacing : 0
+        horizontalAlignment: control.LayoutMirroring.enabled ? Text.AlignLeft : undefined
         source: control.text
         keys: control.accessKeys
         size: control.size

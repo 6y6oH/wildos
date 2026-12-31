@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Đóng</translation>
+            <translation>Hẹp</translation>
         </message>
         <message>
             <source>Normal</source>

@@ -13,7 +13,10 @@ Item {
     signal picked(int index)
 
     readonly property real gap: 4
-    readonly property real least: 86
+    // Wide enough for the longest word in a name of ours, in any language.
+    readonly property real least: volumes.filter(v => v.free || v.type.length > 0 || v.why === "startup")
+        .map(v => Words.volumeName(v)).join(" ").split(/[\s-]+/)
+        .reduce((wide, word) => Math.max(wide, Math.min(170, Math.ceil(letters.advanceWidth(word)) + 25)), 86)
     readonly property var places: {
         const list = volumes, out = [];
         if (list.length === 0 || width <= 0) {
@@ -52,6 +55,16 @@ Item {
 
     implicitHeight: places.length > 0 ? places[places.length - 1].y + tall : tall
     Accessible.role: Accessible.List
+    FontMetrics {
+        id: letters
+        font: sample.font
+    }
+    UI.Label {
+        id: sample
+        visible: false
+        size: 13.5
+        font.weight: UI.Style.weightMedium
+    }
     Accessible.name: qsTr("What is on this drive")
 
     Repeater {

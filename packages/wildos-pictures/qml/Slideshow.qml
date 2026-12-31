@@ -140,7 +140,7 @@ FocusScope {
             anchors.centerIn: parent
             spacing: 4
             OverButton {
-                iconName: "chevron-left"
+                iconName: show.LayoutMirroring.enabled ? "chevron-right" : "chevron-left"
                 tip: qsTr("Previous")
                 focusPolicy: Qt.NoFocus
                 onClicked: show.go(-1)
@@ -152,7 +152,7 @@ FocusScope {
                 onClicked: show.playing = !show.playing
             }
             OverButton {
-                iconName: "chevron-right"
+                iconName: show.LayoutMirroring.enabled ? "chevron-left" : "chevron-right"
                 tip: qsTr("Next")
                 focusPolicy: Qt.NoFocus
                 onClicked: show.go(1)

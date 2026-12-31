@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Spalvotas</translation>
+            <translation>Spalva</translation>
         </message>
         <message>
             <source>Warmth</source>

@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Chiudi</translation>
+            <translation>Stretta</translation>
         </message>
         <message>
             <source>Normal</source>

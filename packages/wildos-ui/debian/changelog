@@ -1,6 +1,8 @@
 wildos-ui (0.1.137) trixie; urgency=medium
 
   * Side by side choices can share the whole width of a panel.
+  * Tick boxes, cards, rows and password fields turn round properly in a
+    window that reads from right to left.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 31 Dec 2026 18:00:00 +0000
 

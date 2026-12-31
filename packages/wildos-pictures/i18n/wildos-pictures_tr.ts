@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Renkli</translation>
+            <translation>Renk</translation>
         </message>
         <message>
             <source>Warmth</source>

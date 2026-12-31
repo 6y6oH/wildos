@@ -531,7 +531,7 @@
         </message>
         <message>
             <source>Format</source>
-            <translation>Biçimlendir</translation>
+            <translation>Biçim</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>

@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Zavřít</translation>
+            <translation>Těsné</translation>
         </message>
         <message>
             <source>Normal</source>

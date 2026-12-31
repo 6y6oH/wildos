@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Затвори</translation>
+            <translation>Збијено</translation>
         </message>
         <message>
             <source>Normal</source>

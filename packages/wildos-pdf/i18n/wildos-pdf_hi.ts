@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>बंद करें</translation>
+            <translation>कम</translation>
         </message>
         <message>
             <source>Normal</source>

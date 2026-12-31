@@ -86,13 +86,13 @@ FocusScope {
         Rectangle {
             anchors.fill: parent
             z: -1
-            visible: view.fullScreen
+            // Over the black, the light scheme's buttons can't be read.
+            visible: view.fullScreen || !UI.Style.dark
             color: UI.Style.windowOpaque
         }
         leading: [
             ToolButton {
-                iconName: "back"
-                rotation: view.LayoutMirroring.enabled ? 180 : 0
+                iconName: view.LayoutMirroring.enabled ? "forward" : "back"
                 iconSize: 17
                 tip: qsTr("Back to Reader")
                 onClicked: view.closeRequested()

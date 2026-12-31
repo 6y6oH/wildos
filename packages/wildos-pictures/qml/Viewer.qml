@@ -125,7 +125,7 @@ FocusScope {
             spacing: 4
 
             OverButton {
-                iconName: "back"
+                iconName: viewer.LayoutMirroring.enabled ? "forward" : "back"
                 visible: viewer.canGoBack
                 tip: qsTr("Back to pictures")
                 onClicked: viewer.back()
@@ -147,6 +147,8 @@ FocusScope {
                 }
                 UI.Label {
                     Layout.fillWidth: true
+                    // The details beside a narrow picture say it in full.
+                    visible: !(viewer.narrow && viewer.detailsOpen)
                     text: viewer.details ? viewer.details.when : " "
                     size: 12
                     elide: Text.ElideRight

@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Farebne</translation>
+            <translation>Farba</translation>
         </message>
         <message>
             <source>Warmth</source>

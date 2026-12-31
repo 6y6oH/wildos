@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Έγχρωμο</translation>
+            <translation>Χρώμα</translation>
         </message>
         <message>
             <source>Warmth</source>

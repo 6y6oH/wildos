@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>বন্ধ করুন</translation>
+            <translation>কম</translation>
         </message>
         <message>
             <source>Normal</source>

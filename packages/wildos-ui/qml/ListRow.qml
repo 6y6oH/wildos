@@ -73,7 +73,8 @@ T.AbstractButton {
     // at their natural size. Both come from implicit widths and the text's
     // place, none of which moves when the row wraps or a control is
     // narrowed below, so the choice cannot feed back into itself.
-    readonly property real wrapRoom: width - textColumn.x - 18
+    readonly property real wrapRoom: width - 18
+        - (LayoutMirroring.enabled ? width - textColumn.x - textColumn.width : textColumn.x)
         - (endIcon.visible ? endIcon.implicitWidth + layout.columnSpacing : 0)
     readonly property real endWidth: {
         let total = statusLabel.visible ? statusLabel.implicitWidth : 0;
@@ -326,6 +327,8 @@ T.AbstractButton {
                 id: titleLabel
                 Layout.fillWidth: true
                 text: row.title
+                // In a mirrored row a title in Latin letters starts at the right too.
+                horizontalAlignment: row.LayoutMirroring.enabled ? Text.AlignLeft : undefined
                 size: row.question ? 15 : 14
                 font.weight: row.question ? Style.weightMedium : Style.weightRegular
                 wrapMode: row.wrapTitle ? Text.Wrap : Text.NoWrap
@@ -338,6 +341,7 @@ T.AbstractButton {
                 Layout.fillWidth: true
                 visible: row.description.length > 0
                 text: row.description
+                horizontalAlignment: row.LayoutMirroring.enabled ? Text.AlignLeft : undefined
                 size: 12
                 color: row.descriptionColor
                 wrapMode: Text.Wrap

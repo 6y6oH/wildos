@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Sulje</translation>
+            <translation>Tiivis</translation>
         </message>
         <message>
             <source>Normal</source>

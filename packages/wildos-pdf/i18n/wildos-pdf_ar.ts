@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>إغلاق</translation>
+            <translation>ضيّق</translation>
         </message>
         <message>
             <source>Normal</source>

@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>閉じる</translation>
+            <translation>狭い</translation>
         </message>
         <message>
             <source>Normal</source>

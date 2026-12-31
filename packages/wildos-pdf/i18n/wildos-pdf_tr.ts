@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Kapat</translation>
+            <translation>Sıkı</translation>
         </message>
         <message>
             <source>Normal</source>

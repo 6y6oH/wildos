@@ -535,7 +535,7 @@
         </message>
         <message>
             <source>Format</source>
-            <translation>Διαμόρφωση</translation>
+            <translation>Μορφή</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>

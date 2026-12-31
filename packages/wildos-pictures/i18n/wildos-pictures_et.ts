@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Värviline</translation>
+            <translation>Värv</translation>
         </message>
         <message>
             <source>Warmth</source>

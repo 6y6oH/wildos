@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>Fechar</translation>
+            <translation>Apertado</translation>
         </message>
         <message>
             <source>Normal</source>

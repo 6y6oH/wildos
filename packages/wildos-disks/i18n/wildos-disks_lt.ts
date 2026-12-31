@@ -539,7 +539,7 @@
         </message>
         <message>
             <source>Format</source>
-            <translation>Formatuoti</translation>
+            <translation>Formatas</translation>
         </message>
         <message>
             <source>%1, locked with a password</source>

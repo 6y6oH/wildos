@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>Colour</source>
-            <translation>Цветно</translation>
+            <translation>Цвят</translation>
         </message>
         <message>
             <source>Warmth</source>

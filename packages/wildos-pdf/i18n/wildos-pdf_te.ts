@@ -59,7 +59,7 @@
         <message>
             <source>Close</source>
             <comment>Lines close together</comment>
-            <translation>మూసివేయి</translation>
+            <translation>తక్కువ</translation>
         </message>
         <message>
             <source>Normal</source>
