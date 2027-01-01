@@ -1,3 +1,9 @@
+wildos-shell (0.1.160) trixie; urgency=medium
+
+  * No thin gap under the title bar of a maximised window at 125% (#905)
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 14:53:47 +0000
+
 wildos-shell (0.1.159) trixie; urgency=medium
 
   * The taskbar can go without its background.
