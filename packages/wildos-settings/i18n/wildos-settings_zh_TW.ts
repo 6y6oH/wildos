@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>關閉後，只會在桌面上直接顯示圖示和時鐘</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>分別顯示每個視窗</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>每個開啟的視窗都有自己的按鈕。關閉後，同一應用程式的視窗共用一個按鈕</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>顯示視窗名稱</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>位於左側或右側的工作列只放得下圖示</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>需要先分別顯示每個視窗</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>顯示在每個視窗的圖示旁邊。工作列變滿時會縮短</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

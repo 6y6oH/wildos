@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Lülitage see välja, et näha ainult ikoone ja kella otse töölaual</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Kuva iga aken eraldi</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Iga avatud aken saab oma nupu. Kui see on väljas, jagavad rakenduse aknad ühte</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Kuva akende nimed</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Vasakul või paremal asuval tegumiribal on ruumi ainult ikoonidele</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Vajab, et iga aken kuvataks eraldi</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Iga akna ikooni kõrval. Need lühenevad, kui tegumiriba täitub</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

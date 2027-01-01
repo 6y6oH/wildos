@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Matikannya untuk melihat ikon dan jam sahaja, terus di atas desktop</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Tunjukkan setiap tetingkap secara berasingan</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Setiap tetingkap yang terbuka ada butang sendiri. Apabila dimatikan, tetingkap satu aplikasi berkongsi satu butang</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Tunjukkan nama tetingkap</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Bar tugas di kiri atau kanan hanya muat untuk ikon</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Perlu setiap tetingkap ditunjukkan secara berasingan</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Di sebelah ikon setiap tetingkap. Nama dipendekkan apabila bar tugas penuh</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

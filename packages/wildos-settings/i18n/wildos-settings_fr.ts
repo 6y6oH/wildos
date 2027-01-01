@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Désactivez-le pour ne voir que les icônes et l'horloge, directement sur le bureau</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Afficher chaque fenêtre séparément</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Chaque fenêtre ouverte a son propre bouton. Si cette option est désactivée, les fenêtres d'une application en partagent un</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Afficher le nom des fenêtres</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Une barre des tâches à gauche ou à droite n'a de place que pour les icônes</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Nécessite l'affichage séparé de chaque fenêtre</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>À côté de l'icône de chaque fenêtre. Ils raccourcissent quand la barre des tâches se remplit</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

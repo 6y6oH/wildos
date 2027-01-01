@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Tắt để chỉ thấy các biểu tượng và đồng hồ, ngay trên màn hình nền</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Hiện từng cửa sổ riêng</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Mỗi cửa sổ đang mở có nút riêng. Khi tắt, các cửa sổ của một ứng dụng dùng chung một nút</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Hiện tên cửa sổ</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Thanh tác vụ ở bên trái hoặc bên phải chỉ đủ chỗ cho biểu tượng</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Cần hiện từng cửa sổ riêng</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Bên cạnh biểu tượng của mỗi cửa sổ. Tên ngắn lại khi thanh tác vụ đầy</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

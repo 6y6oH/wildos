@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>সরাসরি ডেস্কটপের ওপর শুধু আইকন আর ঘড়ি দেখতে এটি বন্ধ করুন</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>প্রতিটি উইন্ডো আলাদা দেখান</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>প্রতিটি খোলা উইন্ডোর নিজস্ব বোতাম থাকে। বন্ধ থাকলে একটি অ্যাপের সব উইন্ডো একটি বোতামে থাকে</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>উইন্ডোর নাম দেখান</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>বাঁয়ে বা ডানে থাকা টাস্কবারে শুধু আইকনের জায়গা থাকে</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>প্রতিটি উইন্ডো আলাদা দেখানো চালু থাকতে হবে</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>প্রতিটি উইন্ডোর আইকনের পাশে। টাস্কবার ভরে গেলে নাম ছোট হয়</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

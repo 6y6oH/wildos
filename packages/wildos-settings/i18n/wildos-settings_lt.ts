@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Išjunkite, kad matytumėte tik piktogramas ir laikrodį tiesiai ant darbalaukio</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Rodyti kiekvieną langą atskirai</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Kiekvienas atidarytas langas turi savo mygtuką. Išjungus vienos programos langai dalijasi vienu</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Rodyti langų pavadinimus</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Kairėje ar dešinėje esančioje užduočių juostoje telpa tik piktogramos</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Reikia, kad kiekvienas langas būtų rodomas atskirai</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Šalia kiekvieno lango piktogramos. Jie trumpėja, kai užduočių juosta prisipildo</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

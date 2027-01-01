@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Slå den av for å se bare ikonene og klokken, rett på skrivebordet</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Vis hvert vindu for seg</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Hvert åpne vindu får sin egen knapp. Når dette er av, deler vinduene til en app én</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Vis vindusnavn</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>En oppgavelinje til venstre eller høyre har bare plass til ikoner</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Krever at hvert vindu vises for seg</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Ved siden av ikonet til hvert vindu. De forkortes når oppgavelinjen fylles opp</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

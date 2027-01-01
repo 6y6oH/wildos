@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Выключите, чтобы видеть только значки и часы прямо на рабочем столе</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Показывать каждое окно отдельно</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>У каждого открытого окна своя кнопка. Если выключено, у окон одного приложения она общая</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Показывать названия окон</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>На панели задач слева или справа хватает места только для значков</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Нужно, чтобы каждое окно показывалось отдельно</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Рядом со значком каждого окна. Сокращаются, когда панель задач заполняется</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

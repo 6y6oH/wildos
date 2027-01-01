@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Zet deze uit om alleen de pictogrammen en de klok te zien, direct op het bureaublad</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Elk venster apart tonen</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Elk open venster krijgt een eigen knop. Als dit uit staat, delen de vensters van een app er een</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Vensternamen tonen</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Een taakbalk links of rechts heeft alleen ruimte voor pictogrammen</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Hiervoor moet elk venster apart worden getoond</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Naast het pictogram van elk venster. Ze worden korter als de taakbalk vol raakt</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>డెస్క్‌టాప్‌పై నేరుగా ఐకాన్‌లు, గడియారం మాత్రమే కనిపించాలంటే దీన్ని ఆఫ్ చేయండి</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>ప్రతి విండోను విడిగా చూపించు</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>తెరిచిన ప్రతి విండోకు సొంత బటన్ ఉంటుంది. ఆఫ్‌లో ఉంటే ఒక యాప్ విండోలు ఒకే బటన్‌ను పంచుకుంటాయి</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>విండో పేర్లను చూపించు</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>ఎడమ లేదా కుడి టాస్క్‌బార్‌లో చిహ్నాలకే చోటు ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>ప్రతి విండోను విడిగా చూపించాలి</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>ప్రతి విండో చిహ్నం పక్కన. టాస్క్‌బార్ నిండినప్పుడు పేర్లు చిన్నవవుతాయి</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Izslēdziet to, lai redzētu tikai ikonas un pulksteni tieši uz darbvirsmas</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Rādīt katru logu atsevišķi</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Katram atvērtajam logam ir sava poga. Ja izslēgts, vienas lietotnes logiem ir kopīga poga</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Rādīt logu nosaukumus</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Uzdevumjoslā pa kreisi vai pa labi ir vieta tikai ikonām</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Nepieciešams, lai katrs logs tiktu rādīts atsevišķi</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Blakus katra loga ikonai. Tie saīsinās, kad uzdevumjosla piepildās</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Вимкніть, щоб бачити лише значки й годинник просто на робочому столі</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Показувати кожне вікно окремо</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Кожне відкрите вікно має власну кнопку. Якщо вимкнено, вікна однієї програми мають спільну</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Показувати назви вікон</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>На панелі завдань ліворуч або праворуч є місце лише для значків</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Потрібно, щоб кожне вікно показувалося окремо</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Поруч зі значком кожного вікна. Скорочуються, коли панель завдань заповнюється</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

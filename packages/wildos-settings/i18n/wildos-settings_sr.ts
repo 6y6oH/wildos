@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Искључите је да бисте видели само иконе и сат, директно на радној површини</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Прикажи сваки прозор посебно</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Сваки отворени прозор добија своје дугме. Кад је искључено, прозори једне апликације деле једно</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Прикажи називе прозора</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Трака задатака лево или десно има места само за иконе</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Потребно је да се сваки прозор приказује посебно</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Поред иконе сваког прозора. Скраћују се кад се трака попуни</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

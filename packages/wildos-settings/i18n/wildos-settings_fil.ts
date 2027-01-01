@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>I-off ito para mga icon at orasan lang ang makita, diretso sa desktop</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Ipakita nang hiwalay ang bawat window</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>May sariling button ang bawat bukas na window. Kapag naka-off, iisa ang button ng mga window ng isang app</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Ipakita ang mga pangalan ng window</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Mga icon lang ang kasya sa taskbar na nasa kaliwa o kanan</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Kailangang hiwalay na ipinapakita ang bawat window</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Sa tabi ng icon ng bawat window. Umiikli ang mga ito kapag napuno ang taskbar</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

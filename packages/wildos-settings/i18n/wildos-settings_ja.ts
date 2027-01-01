@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>オフにすると、アイコンと時計だけがデスクトップに直接表示されます</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>ウィンドウを個別に表示</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>開いているウィンドウごとにボタンが付きます。オフの場合、同じアプリのウィンドウは 1 つのボタンにまとまります</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>ウィンドウの名前を表示</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>左または右のタスクバーにはアイコンしか入りません</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>ウィンドウの個別表示が必要です</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>各ウィンドウのアイコンの横に表示します。タスクバーがいっぱいになると短くなります</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

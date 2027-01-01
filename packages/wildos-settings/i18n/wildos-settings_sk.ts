@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Po vypnutí uvidíte len ikony a hodiny priamo na pracovnej ploche</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Zobraziť každé okno samostatne</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Každé otvorené okno má vlastné tlačidlo. Keď je voľba vypnutá, okná jednej aplikácie zdieľajú jedno</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Zobraziť názvy okien</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Na panel úloh vľavo alebo vpravo sa zmestia len ikony</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Vyžaduje zobrazenie každého okna samostatne</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Vedľa ikony každého okna. Keď sa panel zaplní, skrátia sa</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>ปิดเพื่อให้เห็นเฉพาะไอคอนและนาฬิกาบนเดสก์ท็อปโดยตรง</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>แสดงแต่ละหน้าต่างแยกกัน</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>ทุกหน้าต่างที่เปิดอยู่จะมีปุ่มของตัวเอง เมื่อปิด หน้าต่างของแอปเดียวกันจะใช้ปุ่มร่วมกัน</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>แสดงชื่อหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>แถบงานทางซ้ายหรือขวามีที่พอสำหรับไอคอนเท่านั้น</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>ต้องแสดงแต่ละหน้าต่างแยกกันก่อน</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>ข้างไอคอนของแต่ละหน้าต่าง ชื่อจะสั้นลงเมื่อแถบงานเต็ม</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

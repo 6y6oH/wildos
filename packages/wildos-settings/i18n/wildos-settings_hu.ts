@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Kapcsolja ki, ha csak az ikonokat és az órát szeretné látni, közvetlenül az asztalon</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Minden ablak külön megjelenítése</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Minden nyitott ablak saját gombot kap. Kikapcsolva egy alkalmazás ablakai egy gombon osztoznak</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Ablaknevek megjelenítése</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>A bal vagy jobb oldali tálcán csak ikonoknak van hely</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Ehhez minden ablaknak külön kell megjelennie</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Az ablakok ikonja mellett. Rövidülnek, ha a tálca megtelik</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

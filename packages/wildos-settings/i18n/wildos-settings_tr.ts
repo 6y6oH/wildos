@@ -23835,6 +23835,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Yalnızca simgeleri ve saati doğrudan masaüstünün üzerinde görmek için kapatın</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Her pencereyi ayrı göster</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Açık her pencerenin kendi düğmesi olur. Kapalıyken bir uygulamanın pencereleri tek düğmeyi paylaşır</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Pencere adlarını göster</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Soldaki veya sağdaki görev çubuğunda yalnızca simgelere yer vardır</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Her pencerenin ayrı gösterilmesi gerekir</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Her pencerenin simgesinin yanında. Görev çubuğu dolunca kısalırlar</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

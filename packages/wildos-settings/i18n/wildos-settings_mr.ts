@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>थेट डेस्कटॉपवर फक्त आयकॉन आणि घड्याळ दिसण्यासाठी हे बंद करा</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>प्रत्येक विंडो वेगळी दाखवा</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>प्रत्येक उघड्या विंडोला स्वतःचे बटण मिळते. बंद असताना एका अ‍ॅपच्या विंडो एकच बटण वापरतात</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>विंडोची नावे दाखवा</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>डावीकडील किंवा उजवीकडील टास्कबारवर फक्त चिन्हांसाठी जागा असते</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>प्रत्येक विंडो वेगळी दाखवणे आवश्यक आहे</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>प्रत्येक विंडोच्या चिन्हाशेजारी. टास्कबार भरल्यावर नावे लहान होतात</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

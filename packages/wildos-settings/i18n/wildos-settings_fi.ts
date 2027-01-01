@@ -23850,6 +23850,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Poista käytöstä, niin näet vain kuvakkeet ja kellon suoraan työpöydällä</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Näytä jokainen ikkuna erikseen</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Jokainen avoin ikkuna saa oman painikkeen. Kun tämä on pois, sovelluksen ikkunat jakavat yhden</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Näytä ikkunoiden nimet</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>Vasemmalla tai oikealla olevaan tehtäväpalkkiin mahtuvat vain kuvakkeet</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Vaatii, että jokainen ikkuna näytetään erikseen</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Jokaisen ikkunan kuvakkeen vieressä. Ne lyhenevät, kun tehtäväpalkki täyttyy</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

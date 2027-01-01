@@ -23910,6 +23910,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>أوقفها لترى الأيقونات والساعة فقط، مباشرة على سطح المكتب</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>إظهار كل نافذة على حدة</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>تحصل كل نافذة مفتوحة على زر خاص بها. عند الإيقاف تتشارك نوافذ التطبيق زرًا واحدًا</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>إظهار أسماء النوافذ</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>شريط المهام على اليسار أو اليمين لا يتسع إلا للأيقونات</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>يتطلب إظهار كل نافذة على حدة</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>بجانب أيقونة كل نافذة. تُختصر عندما يمتلئ شريط المهام</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

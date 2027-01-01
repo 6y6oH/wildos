@@ -23865,6 +23865,30 @@
             <source>Turn it off to see only the icons and the clock, straight on the desktop</source>
             <translation>Dezactivați-l pentru a vedea doar pictogramele și ceasul, direct pe desktop</translation>
         </message>
+        <message>
+            <source>Show each window separately</source>
+            <translation>Afișează fiecare fereastră separat</translation>
+        </message>
+        <message>
+            <source>Every open window gets its own button. When off, an app's windows share one</source>
+            <translation>Fiecare fereastră deschisă are propriul buton. Când este oprit, ferestrele unei aplicații împart unul</translation>
+        </message>
+        <message>
+            <source>Show window names</source>
+            <translation>Afișează numele ferestrelor</translation>
+        </message>
+        <message>
+            <source>A taskbar on the left or right only has room for icons</source>
+            <translation>O bară de activități la stânga sau la dreapta are loc doar pentru pictograme</translation>
+        </message>
+        <message>
+            <source>Needs each window shown separately</source>
+            <translation>Necesită afișarea separată a fiecărei ferestre</translation>
+        </message>
+        <message>
+            <source>Beside each window's icon. They shorten when the taskbar fills up</source>
+            <translation>Lângă pictograma fiecărei ferestre. Se scurtează când bara se umple</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
