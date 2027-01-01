@@ -1,3 +1,11 @@
+wildos-notes (0.1.28) trixie; urgency=medium
+
+  * Drag a picture's corner to resize it. The width is kept with the picture
+    in the note and on paper, and a double-click gives it back its own size
+    (#945).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 17:08:21 +0000
+
 wildos-notes (0.1.27) trixie; urgency=medium
 
   * A picture taken out of a note goes to the bin once you leave the note,
