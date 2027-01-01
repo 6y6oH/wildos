@@ -1,7 +1,6 @@
 import QtQuick
 import QtTest
 import WildOS.Mail
-import WildOS.UI as UI
 
 // Copy code, in a new message's notification (desktop.py presses it) and
 // above the message itself.
@@ -15,7 +14,7 @@ TestCase {
 
     Rectangle {
         anchors.fill: parent
-        color: UI.Style.card
+        color: "#202124"
     }
     ReadingPane {
         id: reading
