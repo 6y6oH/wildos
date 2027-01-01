@@ -1,3 +1,9 @@
+wildos-desktop (0.1.99) trixie; urgency=medium
+
+  * Brave tells the desktop which box you are in when codes are filled in.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 20:01:41 +0000
+
 wildos-desktop (0.1.98) trixie; urgency=medium
 
   * Bluetooth stays on after a restart if it was on before. Thanks to 6y6oH.
