@@ -20178,7 +20178,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>下一首</translation>
+            <translation>下一步</translation>
         </message>
         <message>
             <source>Reset</source>

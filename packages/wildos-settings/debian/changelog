@@ -1,3 +1,11 @@
+wildos-settings (0.1.403) trixie; urgency=medium
+
+  * The firewall lets Waydroid, containers and virtual machines get an
+    address and look up names from this PC (#918).
+  * Next in Chinese is the next step, not the next song (#916).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 10:22:39 +0000
+
 wildos-settings (0.1.402) trixie; urgency=medium
 
   * System, Display: with more than one display, choose whether the pointer is
