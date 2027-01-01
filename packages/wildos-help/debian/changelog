@@ -1,3 +1,9 @@
+wildos-help (0.1.25) trixie; urgency=medium
+
+  * The newest guides.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 15:20:03 +0000
+
 wildos-help (0.1.24) trixie; urgency=medium
 
   * The newest guides.
