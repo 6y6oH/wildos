@@ -1,3 +1,9 @@
+wildos-help (0.1.31) trixie; urgency=medium
+
+  * The newest guides.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 16:10:14 +0000
+
 wildos-help (0.1.30) trixie; urgency=medium
 
   * The guide to showing each window separately on the taskbar.
