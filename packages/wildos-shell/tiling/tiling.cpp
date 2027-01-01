@@ -10,6 +10,7 @@
 
 #include <core/output.h>
 #include <effect/effecthandler.h>
+#include <effect/effectwindow.h>
 #include <input.h>
 #include <input_event.h>
 #include <main.h>
@@ -54,6 +55,9 @@ const char *stripsProperty = "wildosStrips";
 // down go along instead.
 const char *verticalStripsProperty = "wildosVerticalStrips";
 const char *tilingProperty = "wildosTiling";
+// Effect data role (above the 0..999 KWin reserves) shared with
+// org.wildos.snapglide for a strip swap that also slides the view.
+constexpr int stripGlideRole = 1001;
 
 constexpr double gapOn = 8;
 constexpr double gapOff = 2;
@@ -1253,6 +1257,19 @@ void Tiling::swapWith(KWin::Window *window, int direction)
         if (c < 0 || target < 0 || target >= a.strip.widths.size()) {
             return;
         }
+        // A swap that also slides the view is animated in two layers by
+        // org.wildos.snapglide: the columns change places on the strip while
+        // the camera catches up, so the strip reads as scrolling instead of
+        // one window replacing another. The effect has no signal for a swap
+        // whose active window keeps its screen place, so it is told here.
+        const double oldOffset = a.strip.offset;
+        const QRectF room = roomOf(key);
+        QList<KWin::Window *> animated;
+        shownStrip(a, &animated);
+        QHash<KWin::Window *, QRectF> before;
+        for (KWin::Window *w : std::as_const(animated)) {
+            before.insert(w, w->frameGeometry());
+        }
         a.strip = Arrange::stripSwapColumns(a.strip, c, target);
         for (const auto &w : std::as_const(a.order)) {
             if (w) {
@@ -1260,7 +1277,48 @@ void Tiling::swapWith(KWin::Window *window, int direction)
             }
         }
         showInStrip(a, window);
+        const double newOffset = a.strip.offset;
+        if (qFuzzyCompare(1 + oldOffset, 1 + newOffset) || room.isEmpty()) {
+            relayout(key);
+            return;
+        }
+        // While relayout moves the windows, keep snapglide from starting its
+        // ordinary glide: the two-layer one starts once all places are known.
+        QVariantMap pending;
+        pending.insert(QStringLiteral("pending"), true);
+        for (KWin::Window *w : std::as_const(animated)) {
+            if (w && w->effectWindow()) {
+                w->effectWindow()->setData(stripGlideRole, pending);
+            }
+        }
         relayout(key);
+        // The camera part of the movement, in screen pixels along the strip.
+        // arrangeStrip uses the same reduced room for the offset.
+        const double side = std::max(0.0, a.params.outerGap - a.params.innerGap / 2.0);
+        const double extent = a.strip.vertical ? std::max(0.0, room.height() - 2 * side)
+                                               : std::max(0.0, room.width() - 2 * side);
+        const double delta = (newOffset - oldOffset) * extent;
+        const QPointF camera = a.strip.vertical ? QPointF(0, delta) : QPointF(delta, 0);
+        for (KWin::Window *w : std::as_const(animated)) {
+            if (!w || !w->effectWindow()) {
+                continue;
+            }
+            const auto it = before.constFind(w);
+            const QRectF oldRect = it != before.constEnd() ? *it : w->frameGeometry();
+            const QRectF newRect = m_tracked[w].slot.isValid() ? m_tracked[w].slot : w->frameGeometry();
+            QVariantMap data;
+            data.insert(QStringLiteral("oldX"), oldRect.x());
+            data.insert(QStringLiteral("oldY"), oldRect.y());
+            data.insert(QStringLiteral("oldW"), oldRect.width());
+            data.insert(QStringLiteral("oldH"), oldRect.height());
+            data.insert(QStringLiteral("newX"), newRect.x());
+            data.insert(QStringLiteral("newY"), newRect.y());
+            data.insert(QStringLiteral("newW"), newRect.width());
+            data.insert(QStringLiteral("newH"), newRect.height());
+            data.insert(QStringLiteral("camX"), camera.x());
+            data.insert(QStringLiteral("camY"), camera.y());
+            w->effectWindow()->setData(stripGlideRole, data);
+        }
         return;
     }
     const QPointF here = slotOf(window).isValid() ? slotOf(window).center() : window->frameGeometry().center();
