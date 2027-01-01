@@ -1,3 +1,9 @@
+wildos-help (0.1.32) trixie; urgency=medium
+
+  * Phrasings for repeat and shuffle.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 16:42:56 +0000
+
 wildos-help (0.1.31) trixie; urgency=medium
 
   * The newest guides.
