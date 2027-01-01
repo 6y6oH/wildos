@@ -1,3 +1,10 @@
+wildos-shell (0.1.168) trixie; urgency=medium
+
+  * Arranged X11 windows, such as Spotify, no longer flash to KWin's snap
+    place when moved with the Windows key with Left or Right.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 22:40:00 +0000
+
 wildos-shell (0.1.166) trixie; urgency=medium
 
   * Sign-in codes from Messages can be typed into the box waiting for one.
