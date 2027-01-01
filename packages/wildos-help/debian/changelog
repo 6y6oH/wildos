@@ -1,3 +1,10 @@
+wildos-help (0.1.21) trixie; urgency=medium
+
+  * Finds the guides for asking before deleting, an app's icon while it
+    opens and the settings of one game.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 12:17:20 +0000
+
 wildos-help (0.1.20) trixie; urgency=medium
 
   * The newest guides.
