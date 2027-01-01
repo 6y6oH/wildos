@@ -1,3 +1,10 @@
+wildos-help (0.1.18) trixie; urgency=medium
+
+  * The search box keeps the space before the next word while answers come
+    in (#919).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 10:22:38 +0000
+
 wildos-help (0.1.17) trixie; urgency=medium
 
   * The newest guides.
