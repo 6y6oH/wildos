@@ -292,13 +292,13 @@
         }
         CSS.highlights.set("wildos-found", new Highlight(...found));
         CSS.highlights.delete("wildos-here");
-        return places();
+        places();
     }
     function places() {
-        return found.map(range => {
+        say("found", found.map(range => {
             const r = range.getBoundingClientRect();
             return [r.left + scrollX, r.top + scrollY, r.width, r.height];
-        });
+        }));
     }
     function here(index) {
         if (found[index]) {
@@ -311,9 +311,9 @@
     }
 
     const colours = document.createElement("style");
-    const held = CSS.supports("selector(::highlight(a))");
+    const highlights = CSS.supports("selector(::highlight(a))");
     function paint(c) {
-        colours.textContent = `::selection{background:${c.selection}}` + (held
+        colours.textContent = `::selection{background:${c.selection}}` + (highlights
             ? `::highlight(wildos-found){background-color:${c.found}}::highlight(wildos-here){background-color:${c.here};color:${c.hereInk}}` : "");
         if (!colours.parentNode) {
             (document.head || root).append(colours);
@@ -372,35 +372,36 @@
             say("chosen", now ? getSelection().toString() : "");
         }
     });
-    let held1 = null;
+    let held = null;
     addEventListener("mousedown", e => {
         if (e.button === 0) {
-            held1 = { x: e.clientX, y: e.clientY };
+            held = { x: e.clientX, y: e.clientY };
         }
     }, true);
     addEventListener("mousemove", e => {
-        if (held1 && e.buttons & 1) {
-            held1 = { x: e.clientX, y: e.clientY };
+        if (held && e.buttons & 1) {
+            held = { x: e.clientX, y: e.clientY };
             say("drag", e.clientY);
         }
     }, true);
     addEventListener("mouseup", () => {
-        if (held1) {
-            held1 = null;
+        if (held) {
+            held = null;
             say("drop");
         }
     }, true);
     // The pane scrolled under a still mouse: the selection follows it.
     function extend(by) {
-        if (!held1) {
+        if (!held) {
             return;
         }
-        held1.y += by;
-        const at = document.caretRangeFromPoint(clamp(held1.x, 0, innerWidth - 1), clamp(held1.y, 0, innerHeight - 1));
+        held.y += by;
+        const at = caretAt(held.x, held.y);
         if (at && getSelection().anchorNode) {
             getSelection().extend(at.startContainer, at.startOffset);
         }
     }
+    const caretAt = (x, y) => document.caretRangeFromPoint(clamp(x, 0, innerWidth - 1), clamp(y, 0, innerHeight - 1));
 
     // Only Mail moves the page, which the pane scrolls as part of itself.
     let top = 0;
@@ -454,6 +455,25 @@
         places,
         here,
         extend,
+        // Choosing that starts in the margin beside the message.
+        from(x, y) {
+            held = { x, y };
+            const at = caretAt(x, y);
+            if (at) {
+                getSelection().collapse(at.startContainer, at.startOffset);
+            }
+        },
+        to(x, y) {
+            if (held) {
+                held = { x, y };
+                extend(0);
+                say("drag", y);
+            }
+        },
+        drop() {
+            held = null;
+            say("drop");
+        },
         moveTo(y) {
             moveTo(y).then(() => say("moved", y));
         },
@@ -467,7 +487,7 @@
         },
         // For the tests: the words at a place in what is drawn.
         at(x, y) {
-            return document.elementFromPoint(x, y)?.textContent.trim().slice(0, 40) ?? "";
+            say("at", document.elementFromPoint(x, y)?.textContent.trim().slice(0, 40) ?? "");
         },
         selectAll() {
             getSelection().selectAllChildren(body || root);

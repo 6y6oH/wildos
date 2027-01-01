@@ -5,6 +5,9 @@
 #include <QKeyEvent>
 #include <QMouseEvent>
 #include <QPageLayout>
+#include <QQmlComponent>
+#include <QQmlContext>
+#include <QTimer>
 #include <QWebEnginePage>
 #include <QWebEngineProfile>
 #include <QWebEngineScript>
@@ -124,6 +127,34 @@ MailWeb::MailWeb(QObject *parent)
     connect(m_profile, &QQuickWebEngineProfile::downloadRequested, this, [](QQuickWebEngineDownloadRequest *) {
         // Left unanswered, a download is refused.
     });
+}
+
+QQuickItem *MailWeb::makeView(QQuickItem *parent)
+{
+    QQmlEngine *engine = qmlEngine(this);
+    if (!m_view) {
+        m_view = new QQmlComponent(engine, u"WildOS.MailWeb"_s, u"PageView"_s, this);
+    }
+    auto *view = qobject_cast<QQuickItem *>(m_view->create(engine->rootContext()));
+    if (!view) {
+        qWarning().noquote() << m_view->errorString();
+        return nullptr;
+    }
+    QQmlEngine::setObjectOwnership(view, QQmlEngine::CppOwnership);
+    view->setParent(this);
+    view->setParentItem(parent);
+    return view;
+}
+
+void MailWeb::leave(QQuickItem *view)
+{
+    if (!view) {
+        return;
+    }
+    view->setProperty("owner", QVariant::fromValue<QQuickItem *>(nullptr));
+    view->setVisible(false);
+    view->setParentItem(nullptr);
+    QTimer::singleShot(3000, view, &QObject::deleteLater);
 }
 
 void MailWeb::paper(const QUrl &address, int pageSize, bool landscape, const QJSValue &done)

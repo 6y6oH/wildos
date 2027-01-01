@@ -127,11 +127,12 @@ FocusScope {
         onLoaded: {
             item.backgroundColor = Qt.binding(() => body.paper ? "#ffffff" : "transparent");
             item.darkSurface = Qt.binding(() => body.darken ? body.surfaceColor : "transparent");
-            for (const name of ["selectionColor", "findColor", "findCurrentColor", "findCurrentInk", "findText", "findCurrent", "contentY", "width"]) {
+            for (const name of ["selectionColor", "findColor", "findCurrentColor", "findCurrentInk", "findText", "findCurrent", "contentY", "width", "height"]) {
                 item[name] = Qt.binding(() => body[name]);
             }
             item.textScale = Qt.binding(() => body.fontSize / 14.5);
-            item.visibleHeight = Qt.binding(() => body.height);
+            item.leftMargin = Qt.binding(() => Math.max(0, body.x));
+            item.rightMargin = Qt.binding(() => Math.max(0, (body.parent?.width ?? 0) - body.x - body.width));
             item.page = source;
         }
     }

@@ -21,6 +21,9 @@ Item {
     property real contentY: 0
     property real visibleHeight: height
 
+    // How far either side of it is empty and its own.
+    property real leftMargin: 0
+    property real rightMargin: 0
     property real contentHeight: 0
     property bool ready: false
     property string hoveredLink
@@ -38,10 +41,9 @@ Item {
     signal contextRequested(string link, string text, real x, real y)
     signal jumpRequested(real y)
     signal changed()
+    // Everything the page says, as it says it.
+    signal said(string kind, var values)
 
-    // A name for what the page script says, which nothing in the message
-    // could know.
-    readonly property string word: "wildos" + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2) + ":"
     // Mail wider than the pane is shown smaller instead of cut off.
     property real fit: 1
     readonly property real zoom: textScale * fit
@@ -56,8 +58,8 @@ Item {
     function css(c) {
         return `rgba(${Math.round(c.r * 255)}, ${Math.round(c.g * 255)}, ${Math.round(c.b * 255)}, ${c.a})`;
     }
-    function run(code, answer) {
-        web.runJavaScript("globalThis.wildos?." + code, WebEngineScript.ApplicationWorld, answer ?? (() => {}));
+    function run(code) {
+        web?.runJavaScript("globalThis.wildos?." + code, WebEngineScript.ApplicationWorld);
     }
     function copy() {
         if (selectedText.length > 0) {
@@ -74,10 +76,8 @@ Item {
         if (!ready) {
             return;
         }
-        run(`find(${JSON.stringify(findText)})`, rects => {
-            view.findRects = rects ?? [];
-            view.showFound();
-        });
+        run(`find(${JSON.stringify(findText)})`);
+        showFound();
     }
     function showFound() {
         run(`here(${findCurrent})`);
@@ -86,6 +86,9 @@ Item {
     onFindCurrentChanged: showFound()
 
     function open() {
+        if (!web) {
+            return;
+        }
         ready = false;
         opening = true;
         moving = false;
@@ -152,11 +155,14 @@ Item {
                 }
             }
             if (ready && findText.length > 0) {
-                run("places()", rects => view.findRects = rects ?? []);
+                run("places()");
             }
             look();
             break;
         }
+        case "found":
+            findRects = values[0];
+            break;
         case "moved":
             arrived.restart();
             break;
@@ -190,6 +196,7 @@ Item {
             dragScroll = 0;
             break;
         }
+        said(kind, values);
     }
     property real lastY: 0
     onContentYChanged: {
@@ -241,57 +248,43 @@ Item {
         }
     }
 
-    WebEngineView {
-        id: web
-        y: view.drawnTop - view.contentY
-        width: view.width
-        height: Math.max(1, view.drawnHeight)
-        opacity: view.moving && view.drawnTop === view.nextTop ? 0 : 1
-        profile: MailWeb.profile
-        backgroundColor: view.backgroundColor
-        zoomFactor: Math.max(0.25, Math.min(5, view.zoom))
-        settings.javascriptEnabled: false
-        settings.localStorageEnabled: false
-        settings.localContentCanAccessRemoteUrls: false
-        settings.localContentCanAccessFileUrls: false
-        settings.pluginsEnabled: false
-        settings.errorPageEnabled: false
-        settings.webGLEnabled: false
-        settings.showScrollBars: false
-        settings.dnsPrefetchEnabled: false
-        settings.hyperlinkAuditingEnabled: false
-        settings.focusOnNavigationEnabled: false
-        settings.linksIncludedInFocusChain: false
-        settings.touchIconsEnabled: false
-        settings.fullScreenSupportEnabled: false
-
-        Component.onCompleted: userScripts.collection = [{
-            name: "wildos",
-            sourceCode: MailWeb.script(view.word),
-            injectionPoint: WebEngineScript.DocumentReady,
-            worldId: WebEngineScript.ApplicationWorld
-        }]
-
-        onJavaScriptConsoleMessage: (level, message, line, source) => {
-            if (message.startsWith(view.word)) {
-                const [kind, ...values] = JSON.parse(message.slice(view.word.length));
-                view.heard(kind, values);
-            }
-        }
-        // It only ever goes where Mail sends it.
-        onNavigationRequested: request => {
-            if (request.url.toString() !== view.page.address.toString()) {
-                request.reject();
-            }
-        }
-        onNewWindowRequested: () => {}
-        onContextMenuRequested: request => request.accepted = true
-        onPermissionRequested: permission => permission.deny()
-        onRenderProcessTerminated: (status) => {
-            if (status !== WebEngineView.NormalTerminationStatus) {
-                view.broken = true;
-            }
-        }
+    // Not one of this item's own objects, see PageView.
+    property Item web: null
+    Component.onCompleted: {
+        web = MailWeb.makeView(view);
+        web.owner = view;
+        open();
+    }
+    Component.onDestruction: MailWeb.leave(web)
+    Binding {
+        target: view.web
+        property: "y"
+        value: view.drawnTop - view.contentY
+    }
+    Binding {
+        target: view.web
+        property: "width"
+        value: view.width
+    }
+    Binding {
+        target: view.web
+        property: "height"
+        value: Math.max(1, view.drawnHeight)
+    }
+    Binding {
+        target: view.web
+        property: "opacity"
+        value: view.moving && view.drawnTop === view.nextTop ? 0 : 1
+    }
+    Binding {
+        target: view.web
+        property: "backgroundColor"
+        value: view.backgroundColor
+    }
+    Binding {
+        target: view.web
+        property: "zoomFactor"
+        value: Math.max(0.25, Math.min(5, view.zoom))
     }
 
     ShaderEffectSource {
@@ -300,7 +293,7 @@ Item {
         width: view.width
         visible: false
         live: false
-        sourceItem: web
+        sourceItem: view.web
         onScheduledUpdateCompleted: {
             if (view.moving && view.drawnTop !== view.nextTop) {
                 view.drawnTop = view.nextTop;
@@ -310,8 +303,36 @@ Item {
     }
 
     PageInput {
-        page: web
+        page: view.web
         onCopyPressed: view.copy()
         onSelectAllPressed: view.selectAll()
+    }
+
+    // The margins beside the message are its own too, so choosing text can
+    // start there, as it does in Outlook.
+    component Side: MouseArea {
+        y: 0
+        height: view.height
+        acceptedButtons: Qt.LeftButton
+        preventStealing: true
+        cursorShape: Qt.IBeamCursor
+        function tell(what, mouse) {
+            view.run(`${what}(${(mouse.x + x) / view.zoom}, ${(mouse.y + view.contentY - view.drawnTop) / view.zoom})`);
+        }
+        onPressed: mouse => {
+            view.forceActiveFocus();
+            tell("from", mouse);
+        }
+        onPositionChanged: mouse => tell("to", mouse)
+        onReleased: view.run("drop()")
+        onCanceled: view.run("drop()")
+    }
+    Side {
+        x: -width
+        width: view.leftMargin
+    }
+    Side {
+        x: view.width
+        width: view.rightMargin
     }
 }

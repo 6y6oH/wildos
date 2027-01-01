@@ -140,8 +140,9 @@ target_link_libraries(wildos-mail PRIVATE Qt6::Widgets
     PkgConfig::GPGME
 )
 
-set(WEB_QML web/WebBody.qml)
+set(WEB_QML web/PageView.qml web/WebBody.qml)
 set_source_files_properties(web/WebBody.qml PROPERTIES QT_RESOURCE_ALIAS WebBody.qml)
+set_source_files_properties(web/PageView.qml PROPERTIES QT_RESOURCE_ALIAS PageView.qml)
 set_source_files_properties(web/page.js PROPERTIES QT_RESOURCE_ALIAS page.js)
 # Formatted mail is drawn by the browser engine, which is large: it is in a
 # plug-in of its own, so it is only loaded for the first such message.

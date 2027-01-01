@@ -10,6 +10,7 @@
 #include <QWebEngineUrlSchemeHandler>
 
 class PageSource;
+class QQmlComponent;
 class QWebEngineProfile;
 
 // The browser engine as Mail uses it: no scripts from the message, no
@@ -36,6 +37,9 @@ public:
     // the word, so nothing else on the console is taken for it.
     Q_INVOKABLE QString script(const QString &word) const;
 
+    // A view of the engine's in an item, and the end of it.
+    Q_INVOKABLE QQuickItem *makeView(QQuickItem *parent);
+    Q_INVOKABLE void leave(QQuickItem *view);
     // Lays a message out for paper and hands over the PDF, or nothing.
     Q_INVOKABLE void paper(const QUrl &address, int pageSize, bool landscape, const QJSValue &done);
 
@@ -44,6 +48,7 @@ public:
 private:
     QQuickWebEngineProfile *m_profile;
     QWebEngineProfile *m_paperProfile = nullptr;
+    QQmlComponent *m_view = nullptr;
     QHash<QString, QPointer<QObject>> m_pages;
 };
 

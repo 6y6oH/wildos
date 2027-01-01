@@ -81,10 +81,17 @@ TestCase {
         return shot.pixel(x, y);
     }
     // The page's own view of itself.
-    function ask(code) {
+    function ask(code, kind) {
         let answer;
-        view.page.run(code, r => answer = r ?? null);
+        const hear = (said, values) => {
+            if (said === kind) {
+                answer = values[0];
+            }
+        };
+        view.page.said.connect(hear);
+        view.page.run(code);
         tryVerify(() => answer !== undefined);
+        view.page.said.disconnect(hear);
         return answer;
     }
 
@@ -104,8 +111,8 @@ TestCase {
         compare(pixel(120, 300).toString(), "#ffffff");
         compare(pixel(20, 300).toString(), "#eeeeee");
         // Nothing of the message's own ran.
-        compare(ask("find('whole story')").length, 1);
-        compare(ask("find('ran')").length, 0);
+        compare(ask("find('whole story')", "found").length, 1);
+        compare(ask("find('ran')", "found").length, 0);
     }
     function test_2wide() {
         show("<html><body><table width=\"1500\"><tr><td bgcolor=\"#00ff00\" width=\"750\">Left</td><td bgcolor=\"#ff0000\">Right</td></tr></table></body></html>");
@@ -150,10 +157,10 @@ TestCase {
             verify(view.page.drawnTop <= view.contentY + 1, `${y}: ${view.page.drawnTop} ${view.contentY}`);
             verify(view.page.drawnTop + view.page.drawnHeight >= view.contentY + view.height - 1);
             // What is drawn is the part of the message that belongs there.
-            let row = ask(`at(300, ${view.contentY + 300 - view.page.drawnTop})`);
+            let row = ask(`at(300, ${view.contentY + 300 - view.page.drawnTop})`, "at");
             if (row.length > 20) {
                 // Between two rows.
-                row = ask(`at(300, ${view.contentY + 306 - view.page.drawnTop})`);
+                row = ask(`at(300, ${view.contentY + 306 - view.page.drawnTop})`, "at");
             }
             view.findText = row;
             tryVerify(() => view.findCount > 0, 2000, row);
@@ -223,6 +230,28 @@ TestCase {
         mouseRelease(page, 130, 598);
         tryCompare(view, "dragScroll", 0);
         verify(view.selectedText().split("Row number").length > 12, view.selectedText().length);
+    }
+    // Gone while the page still has things to say.
+    Component {
+        id: brief
+        MessageBody {
+            width: 400
+            height: 300
+            html: test.letter
+            findText: "row"
+        }
+    }
+    function test_9gone() {
+        for (const after of [0, 20, 60, 100, 140, 200, 300]) {
+            const one = brief.createObject(page);
+            wait(after);
+            one.findText = "number";
+            one.findCurrent = 2;
+            one.selectAll();
+            one.destroy();
+            wait(30);
+        }
+        wait(300);
     }
     function test_9plain() {
         view.html = "<div class=\"plain\">Only words<br></div>";
