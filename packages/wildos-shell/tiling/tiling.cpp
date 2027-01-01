@@ -1250,11 +1250,30 @@ void Tiling::swapWith(KWin::Window *window, int direction)
     // stacked in it, as in niri.
     if (a.kind == Kind::Emerge) {
         const int c = a.strip.columns.value(a.order.indexOf(window), -1);
-        const int target = c + direction;
+        if (c < 0) {
+            return;
+        }
+        // Only columns with windows in the layout are shown: a column whose
+        // windows are all minimised (or otherwise out) collapses out of the
+        // visible strip. Step past such columns to the next column that is
+        // shown, otherwise the window only swaps with a hidden column and
+        // seemingly does not move at all.
+        int target = c + direction;
+        while (target >= 0 && target < a.strip.widths.size()) {
+            bool shown = false;
+            for (int i = 0; i < a.order.size() && !shown; ++i) {
+                KWin::Window *w = a.order[i];
+                shown = w && takesPart(w) && a.strip.columns.value(i, -1) == target;
+            }
+            if (shown) {
+                break;
+            }
+            target += direction;
+        }
         // At the end of the strip there is nowhere to move: requestTile(nullptr)
         // in quickTiled() already put the window back in its own slot, so
         // leave it there without relaying out (no jump at the edge).
-        if (c < 0 || target < 0 || target >= a.strip.widths.size()) {
+        if (target < 0 || target >= a.strip.widths.size()) {
             return;
         }
         // A swap that also slides the view is animated in two layers by
