@@ -1,3 +1,10 @@
+wildos-notes (0.1.27) trixie; urgency=medium
+
+  * A picture taken out of a note goes to the bin once you leave the note,
+    unless another note still shows it (#945).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 15:51:10 +0000
+
 wildos-notes (0.1.26) trixie; urgency=medium
 
   * The app has a new icon, one solid object that reads clearly on the
