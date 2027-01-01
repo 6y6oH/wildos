@@ -4,6 +4,12 @@
 #include <QFile>
 #include <QKeyEvent>
 #include <QMouseEvent>
+#include <QPageLayout>
+#include <QWebEnginePage>
+#include <QWebEngineProfile>
+#include <QWebEngineScript>
+#include <QWebEngineScriptCollection>
+#include <QWebEngineSettings>
 #include <QWebEngineUrlRequestInfo>
 #include <QWebEngineUrlRequestJob>
 #include <QWebEngineUrlScheme>
@@ -86,6 +92,23 @@ public:
 private:
     MailWeb *m_web;
 };
+
+// Never seen: only for its PDF, which a page in the window can't be given
+// margins for.
+class Sheet : public QWebEnginePage
+{
+public:
+    using QWebEnginePage::QWebEnginePage;
+
+protected:
+    bool acceptNavigationRequest(const QUrl &url, NavigationType, bool) override
+    {
+        return url.scheme() == QLatin1String(WILDOS_MAIL_SCHEME);
+    }
+    void javaScriptConsoleMessage(JavaScriptConsoleMessageLevel, const QString &, int, const QString &) override
+    {
+    }
+};
 }
 
 MailWeb::MailWeb(QObject *parent)
@@ -101,6 +124,43 @@ MailWeb::MailWeb(QObject *parent)
     connect(m_profile, &QQuickWebEngineProfile::downloadRequested, this, [](QQuickWebEngineDownloadRequest *) {
         // Left unanswered, a download is refused.
     });
+}
+
+void MailWeb::paper(const QUrl &address, int pageSize, bool landscape, const QJSValue &done)
+{
+    if (!m_paperProfile) {
+        m_paperProfile = new QWebEngineProfile(this);
+        m_paperProfile->setUrlRequestInterceptor(new Gate(this));
+        m_paperProfile->installUrlSchemeHandler(WILDOS_MAIL_SCHEME, new Answers(this));
+    }
+    auto *sheet = new Sheet(m_paperProfile, this);
+    QWebEngineSettings *settings = sheet->settings();
+    settings->setAttribute(QWebEngineSettings::JavascriptEnabled, false);
+    settings->setAttribute(QWebEngineSettings::LocalStorageEnabled, false);
+    settings->setAttribute(QWebEngineSettings::PluginsEnabled, false);
+    settings->setAttribute(QWebEngineSettings::ErrorPageEnabled, false);
+    settings->setAttribute(QWebEngineSettings::PrintElementBackgrounds, true);
+    QWebEngineScript tidy;
+    tidy.setSourceCode(script(QString()));
+    tidy.setInjectionPoint(QWebEngineScript::DocumentReady);
+    tidy.setWorldId(QWebEngineScript::ApplicationWorld);
+    sheet->scripts().insert(tidy);
+
+    const auto finish = [this, sheet, done](const QByteArray &pdf) {
+        sheet->deleteLater();
+        if (QJSEngine *engine = qjsEngine(this)) {
+            done.call({engine->toScriptValue(pdf)});
+        }
+    };
+    connect(sheet, &QWebEnginePage::loadFinished, this, [sheet, finish, pageSize, landscape](bool ok) {
+        if (!ok) {
+            finish({});
+            return;
+        }
+        const QPageLayout layout(QPageSize(QPageSize::PageSizeId(pageSize)), landscape ? QPageLayout::Landscape : QPageLayout::Portrait, QMarginsF(12, 12, 12, 12), QPageLayout::Millimeter);
+        sheet->printToPdf(finish, layout);
+    });
+    sheet->load(address);
 }
 
 void MailWeb::attach(QObject *page, const QString &host)

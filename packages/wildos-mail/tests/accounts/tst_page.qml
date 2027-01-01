@@ -1,6 +1,7 @@
 import QtQuick
 import QtTest
 import WildOS.Mail
+import WildOS.MailWeb
 
 // Formatted mail, which the browser engine draws: laid out as its sender
 // made it, with nothing of the message's own running and nothing fetched,
@@ -228,5 +229,69 @@ TestCase {
         compare(view.page, null);
         tryVerify(() => view.contentHeight > 10 && view.contentHeight < 60);
         compare(view.formatted, false);
+    }
+
+    // Pictures of the web come through Mail, and only when asked for.
+    readonly property string web: "http://127.0.0.1:8791"
+    readonly property string pictures: `<html><head><link rel="stylesheet" href="${web}/style.css"><style>@import "${web}/import.css";@font-face{font-family:x;src:url(${web}/font.woff)}p{font-family:x}</style></head>
+        <body style="margin:0;background:url(${web}/back.png)"><img src="${web}/red.png" width="200" height="100"><br>
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M/wHwAEBgIApD5fRAAAAABJRU5ErkJggg==" width="200" height="100">
+        <p>Words</p><iframe src="${web}/frame.html"></iframe><object data="${web}/object.html"></object>
+        <video src="${web}/video.mp4" autoplay></video><form action="${web}/form"><button>Go</button></form></body></html>`
+    property int seen: 0
+    function asked() {
+        const x = new XMLHttpRequest();
+        x.open("GET", "file:///tmp/asked", false);
+        x.send();
+        const all = x.responseText.split("\n").filter(l => l.length > 0);
+        const since = all.slice(seen);
+        seen = all.length;
+        return since.sort();
+    }
+    function test_apictures() {
+        asked();
+        view.allowRemote = false;
+        show(pictures);
+        wait(500);
+        picture("nopictures");
+        compare(asked().join(), "");
+        view.allowRemote = true;
+        wait(50);
+        tryVerify(() => view.page.ready);
+        wait(700);
+        picture("pictures");
+        verify(pixel(100, 110).r > 0.9 && pixel(100, 110).g < 0.1);
+        compare(asked().join(), "/back.png,/red.png");
+        view.allowRemote = false;
+    }
+    // For paper the message is laid out afresh, on white and with no end of
+    // the window in it.
+    property var pdf: null
+    MailPage {
+        id: paper
+        html: test.letter
+    }
+    QtObject {
+        id: printer
+        readonly property url address: paper.address
+        readonly property url paperAddress: paper.paperAddress
+        signal plateWanted(string address)
+        signal pdfWanted(int size, bool landscape)
+        function takePdf(made) {
+            test.pdf = made;
+        }
+    }
+    function test_bprint() {
+        const sheet = view.engine.createObject(page, { page: printer, width: 400, visible: false });
+        MailWeb.attach(paper, paper.address.toString().split("/")[2]);
+        printer.pdfWanted(0, false);
+        tryVerify(() => test.pdf !== null, 15000);
+        verify(test.pdf.byteLength > 5000);
+        verify(FileTest.keep("/out/page.pdf", test.pdf));
+        test.pdf = null;
+        printer.pdfWanted(8, true);
+        tryVerify(() => test.pdf !== null, 15000);
+        verify(FileTest.keep("/out/page-a5.pdf", test.pdf));
+        sheet.destroy();
     }
 }

@@ -117,8 +117,8 @@ Item {
             }
         }
         function onPdfWanted(size, landscape) {
-            paper.active = true;
-            paper.item.make(size, landscape);
+            const asking = view.page;
+            MailWeb.paper(asking.paperAddress, size, landscape, pdf => asking.takePdf(pdf));
         }
     }
     property var plates: []
@@ -264,7 +264,6 @@ Item {
         settings.linksIncludedInFocusChain: false
         settings.touchIconsEnabled: false
         settings.fullScreenSupportEnabled: false
-        settings.printElementBackgrounds: true
 
         Component.onCompleted: userScripts.collection = [{
             name: "wildos",
@@ -314,47 +313,5 @@ Item {
         page: web
         onCopyPressed: view.copy()
         onSelectAllPressed: view.selectAll()
-    }
-
-    // The message laid out for paper, made only while printing.
-    Loader {
-        id: paper
-        active: false
-        sourceComponent: WebEngineView {
-            id: sheet
-            property int size: 0
-            property bool landscape: false
-            visible: false
-            width: 794
-            height: 1123
-            profile: MailWeb.profile
-            settings.javascriptEnabled: false
-            settings.errorPageEnabled: false
-            settings.printElementBackgrounds: true
-            function make(paperSize, sideways) {
-                size = paperSize;
-                landscape = sideways;
-                if (url.toString() === view.page.paperAddress.toString() && !loading) {
-                    send();
-                } else {
-                    url = view.page.paperAddress;
-                }
-            }
-            function send() {
-                printToPdf(pdf => view.page.takePdf(pdf), size, landscape ? WebEngineView.Landscape : WebEngineView.Portrait);
-            }
-            onNavigationRequested: request => {
-                if (request.url.toString() !== view.page.paperAddress.toString()) {
-                    request.reject();
-                }
-            }
-            onLoadingChanged: info => {
-                if (info.status === WebEngineView.LoadSucceededStatus) {
-                    send();
-                } else if (info.status === WebEngineView.LoadFailedStatus) {
-                    view.page.takePdf("");
-                }
-            }
-        }
     }
 }

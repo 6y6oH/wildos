@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(GNUInstallDirs)
 
-find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Network Pdf PrintSupport Qml Quick QuickControls2 ShaderTools Svg WebEngineQuick)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Network Pdf PrintSupport Qml Quick QuickControls2 ShaderTools Svg WebEngineCore WebEngineQuick)
 find_package(Qt6Keychain REQUIRED)
 find_package(KF6Sonnet REQUIRED)
 find_package(KF6StatusNotifierItem REQUIRED)
@@ -156,7 +156,7 @@ qt_add_qml_module(wildos-mail-web
 )
 target_include_directories(wildos-mail-web PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/web)
 target_compile_definitions(wildos-mail-web PRIVATE QT_NO_KEYWORDS)
-target_link_libraries(wildos-mail-web PRIVATE Qt6::Qml Qt6::Quick Qt6::WebEngineQuick)
+target_link_libraries(wildos-mail-web PRIVATE Qt6::Qml Qt6::Quick Qt6::WebEngineCore Qt6::WebEngineQuick)
 install(TARGETS wildos-mail-web LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt6/qml/WildOS/MailWeb)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/qmlmodules/WildOS/MailWeb/qmldir DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt6/qml/WildOS/MailWeb)
 

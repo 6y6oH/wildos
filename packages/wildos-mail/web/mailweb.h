@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QHash>
+#include <QJSValue>
 #include <QPointer>
 #include <QQmlEngine>
 #include <QQuickItem>
@@ -9,6 +10,7 @@
 #include <QWebEngineUrlSchemeHandler>
 
 class PageSource;
+class QWebEngineProfile;
 
 // The browser engine as Mail uses it: no scripts from the message, no
 // cookies, nothing kept on disk, and no way to the web. Every request ends
@@ -34,10 +36,14 @@ public:
     // the word, so nothing else on the console is taken for it.
     Q_INVOKABLE QString script(const QString &word) const;
 
+    // Lays a message out for paper and hands over the PDF, or nothing.
+    Q_INVOKABLE void paper(const QUrl &address, int pageSize, bool landscape, const QJSValue &done);
+
     PageSource *sourceFor(const QString &host) const;
 
 private:
     QQuickWebEngineProfile *m_profile;
+    QWebEngineProfile *m_paperProfile = nullptr;
     QHash<QString, QPointer<QObject>> m_pages;
 };
 

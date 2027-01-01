@@ -2,6 +2,8 @@
 # Runs the tests in a home of their own and checks what they leave on disk.
 export HOME=/tmp/home XDG_RUNTIME_DIR=/tmp/runtime LANG=C.UTF-8
 export QML_XHR_ALLOW_FILE_READ=1 QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software QT_FORCE_STDERR_LOGGING=1
+# The page engine, which won't start its sandbox as root.
+export QML_IMPORT_PATH=/build/qmlmodules QTWEBENGINE_DISABLE_SANDBOX=1
 mkdir -p "$HOME" && mkdir -p -m 700 $XDG_RUNTIME_DIR
 here=/src/tests/accounts
 failed=0
@@ -58,6 +60,10 @@ watch_for() { (while [ ! -e /tmp/watched ]; do holding "$1" >>/tmp/leaks; sleep 
 for part in "$@"; do
     case $part in
     servers) run servers ;;
+    page)
+        python3 "$here/pictures.py" &
+        run page
+        ;;
     hover) run hover ;;
     folders) run folders ;;
     preformatted)

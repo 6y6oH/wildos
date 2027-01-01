@@ -83,6 +83,11 @@ public:
         QFile file(path);
         return file.open(QIODevice::WriteOnly) && file.write(words.toUtf8()) >= 0;
     }
+    Q_INVOKABLE bool keep(const QString &path, const QByteArray &bytes)
+    {
+        QFile file(path);
+        return file.open(QIODevice::WriteOnly) && file.write(bytes) == bytes.size();
+    }
 };
 
 // Stands in for the desktop's notifications, on a connection of its own as

@@ -315,7 +315,7 @@ QByteArray MailPage::document(bool paper) const
     const QString over = u"<style>html,body{height:auto!important;min-height:0!important}pre{white-space:pre-wrap!important}%1</style>"_s;
     QString top;
     if (paper) {
-        head += u"@page{margin:12mm}#wildos-top{font-family:'Albert Sans',sans-serif;color:#5b6275;font-size:13px;line-height:1.35;"
+        head += u"#wildos-top{font-family:'Albert Sans',sans-serif;color:#5b6275;font-size:13px;line-height:1.35;"
                 "border-bottom:1px solid #5b6275;padding-bottom:10px;margin-bottom:17px;text-align:left}"
                 "#wildos-top b{display:block;color:#1f2125;font-size:20px;font-weight:600;margin-bottom:8px;line-height:1.25}"_s;
         if (m_message) {

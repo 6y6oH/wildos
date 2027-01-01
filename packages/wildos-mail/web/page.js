@@ -7,6 +7,18 @@
     const root = document.documentElement;
     const body = document.body;
 
+    // What mail can't play or open inside itself: its own stand-in is shown.
+    for (const el of document.querySelectorAll("video, audio, object, iframe, embed, frameset")) {
+        const inside = [...el.childNodes];
+        if (el.poster && !el.querySelector("img")) {
+            const still = new Image();
+            still.src = el.poster;
+            still.style.maxWidth = "100%";
+            inside.push(still);
+        }
+        el.replaceWith(...inside);
+    }
+
     // How tall the message is, and how wide it insists on being.
     let tallest = 0;
     let lastWidth = 0;
