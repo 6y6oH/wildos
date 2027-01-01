@@ -11922,6 +11922,21 @@ find my mac address is it real
 captive portal asks me to sign in again each time
 physical address changes
 
+[security/network-privacy#block-ads-in-every-app]
+block ads everywhere
+ad blocker for the whole pc
+system wide adblock
+adguard dns
+use adguard
+block trackers in every app
+stop adverts in apps
+block ads with a hosts file
+pihole without a pihole
+is there a built in ad blocker
+turn on ad blocking in settings
+a website broke after turning on adguard
+some ads still show with adguard
+
 [security/network-privacy#encrypted-dns]
 encrypted dns
 websites wont load but wifi is connected on this network
