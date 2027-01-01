@@ -336,8 +336,6 @@ Step 'startup-trim' $false {
             }
         }
     }
-    # Only the host can tell: Windows sees a virtual disk.
-    if ($settings.slowDisk) { New-Item -ItemType File -Force "$state\slow-disk" | Out-Null }
     & "$here\tune.ps1" -Install
 }
 

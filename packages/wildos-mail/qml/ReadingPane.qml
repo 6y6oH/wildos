@@ -275,8 +275,8 @@ Rectangle {
 
     signal printFailed()
 
-    function printMessage() {
-        if (hasMessage && !html.printMessage()) {
+    function print() {
+        if (hasMessage && !html.print()) {
             pane.printFailed();
         }
     }
@@ -584,7 +584,7 @@ Rectangle {
 
         // The message itself. It stays in view while the pane scrolls and
         // draws the part of the message that is on screen.
-        MessageBody {
+        HtmlView {
             id: html
             readonly property real bodyTop: header.height + (paper ? 10 : 0)
             x: paper ? 30 : 26
@@ -615,7 +615,6 @@ Rectangle {
             onLinkActivated: function (url, text) {
                 pane.openLink(url, text);
             }
-            onJumpRequested: y => flick.contentY = Math.max(0, Math.min(flick.contentHeight - flick.height, bodyTop + y - 12))
             onContextRequested: function (link, x, y) {
                 bodyMenu.link = link;
                 bodyMenu.linkText = html.hoveredLinkText;
@@ -792,7 +791,7 @@ Rectangle {
         required property string key
         property Flickable view
         property FindBar finder
-        readonly property MessageBody body: full.item ? full.item.words : null
+        readonly property HtmlView body: full.item ? full.item.words : null
         // Where the card starts in the pane's scrolling content.
         property real contentTop: 0
         readonly property var info: MailEngine.messages.threadRevision >= 0 ? MailEngine.messages.brief(card.key) : ({})
@@ -889,7 +888,7 @@ Rectangle {
             visible: card.unfolded
             sourceComponent: Item {
                 id: opened
-                readonly property MessageBody words: body
+                readonly property HtmlView words: body
                 height: foot.y + foot.height + 16
 
                 MessageView {
@@ -932,7 +931,7 @@ Rectangle {
                     color: "#ffffff"
                 }
                 // Drawn like the open message: only the part on screen.
-                MessageBody {
+                HtmlView {
                     id: body
                     readonly property real start: card.contentTop + 1 + opened.bodyTop
                     readonly property real shownTop: card.view ? Math.min(Math.max(start, card.view.contentY), start + contentHeight) : start
@@ -959,7 +958,6 @@ Rectangle {
                     onLinkActivated: function (url, text) {
                         card.openLink(url, text);
                     }
-                    onJumpRequested: y => card.view.contentY = Math.max(0, Math.min(card.view.contentHeight - card.view.height, start + y - 12))
                     onContextRequested: function (link, x, y) {
                         cardMenu.link = link;
                         cardMenu.linkText = body.hoveredLinkText;
