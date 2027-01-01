@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>Naka-encrypt, at naka-block ang karamihan ng mga ad at tracker sa lahat ng app</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>I-block ang mga ad sa mga web browser</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Idinaragdag ang uBlock Origin sa Firefox, Chrome at Chromium sa susunod na buksan ang mga ito. Nagba-block na ng mga ad ang Brave.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

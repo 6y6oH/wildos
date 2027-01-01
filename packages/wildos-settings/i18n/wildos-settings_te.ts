@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>ఎన్‌క్రిప్ట్ చేయబడింది, ప్రతి యాప్‌లో చాలా ప్రకటనలు, ట్రాకర్లు బ్లాక్ చేయబడతాయి</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>వెబ్ బ్రౌజర్‌లలో ప్రకటనలను బ్లాక్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Firefox, Chrome, Chromium తదుపరిసారి తెరిచినప్పుడు uBlock Origin ను జోడిస్తుంది. Brave ఇప్పటికే ప్రకటనలను బ్లాక్ చేస్తుంది.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

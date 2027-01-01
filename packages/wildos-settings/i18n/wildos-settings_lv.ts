@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>Šifrēts, un lielākā daļa reklāmu un izsekotāju tiek bloķēta visās lietotnēs</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>Bloķēt reklāmas tīmekļa pārlūkos</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Pievieno uBlock Origin pārlūkiem Firefox, Chrome un Chromium, kad tos nākamreiz atvērs. Brave jau bloķē reklāmas.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

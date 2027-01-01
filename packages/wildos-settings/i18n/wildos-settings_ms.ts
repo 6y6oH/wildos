@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>Disulitkan, dan kebanyakan iklan serta penjejak disekat dalam semua aplikasi</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>Sekat iklan dalam pelayar web</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Menambah uBlock Origin pada Firefox, Chrome dan Chromium apabila dibuka kali seterusnya. Brave sudah menyekat iklan.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>Cifrado, y se bloquean la mayoría de los anuncios y rastreadores en todas las aplicaciones</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>Bloquear anuncios en los navegadores web</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Añade uBlock Origin a Firefox, Chrome y Chromium la próxima vez que se abran. Brave ya bloquea los anuncios.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

@@ -1,3 +1,9 @@
+wildos-help (0.1.23) trixie; urgency=medium
+
+  * Answers about blocking ads in web browsers
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 15:19:33 +0000
+
 wildos-help (0.1.22) trixie; urgency=medium
 
   * The newest guides.

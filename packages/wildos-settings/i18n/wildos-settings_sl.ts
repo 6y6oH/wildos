@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>Šifrirano, večina oglasov in sledilnikov pa je blokirana v vseh aplikacijah</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>Blokiraj oglase v spletnih brskalnikih</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Doda uBlock Origin v Firefox, Chrome in Chromium, ko se naslednjič odprejo. Brave oglase že blokira.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

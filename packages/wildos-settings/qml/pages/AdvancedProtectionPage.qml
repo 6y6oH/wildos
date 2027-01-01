@@ -838,6 +838,17 @@ PageScroll {
                     }
                 }
 
+                // uBlock Origin through each browser's policy (the ad_block
+                // hook). It catches what DNS can't: ads that come from the
+                // same address as the page.
+                OptionRow {
+                    glyph: "hand"
+                    title: qsTr("Block ads in web browsers")
+                    description: qsTr("Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.")
+                    on: page.values.ad_block === "on"
+                    onSwitched: on => Advanced.set("ad_block", on)
+                }
+
                 // The kill switch of Advanced network settings itself.
                 OptionRow {
                     glyph: "shield-off"

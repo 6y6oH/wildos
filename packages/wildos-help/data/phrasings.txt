@@ -11937,6 +11937,20 @@ turn on ad blocking in settings
 a website broke after turning on adguard
 some ads still show with adguard
 
+[security/network-privacy#block-ads-in-web-browsers]
+block ads in firefox
+block ads in chrome
+block ads in chromium
+ublock origin
+install ublock origin
+add an ad blocker to my browser
+stop youtube ads
+firefox says managed by your organisation
+chrome says managed by your organisation
+turn off the ad blocker in firefox
+remove ublock origin that wild os added
+does brave block ads
+
 [security/network-privacy#encrypted-dns]
 encrypted dns
 websites wont load but wifi is connected on this network

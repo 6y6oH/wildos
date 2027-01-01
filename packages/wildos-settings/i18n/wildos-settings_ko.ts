@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>암호화되며, 모든 앱에서 대부분의 광고와 추적기가 차단됩니다</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>웹 브라우저에서 광고 차단</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Firefox, Chrome, Chromium을 다음에 열 때 uBlock Origin을 추가합니다. Brave는 이미 광고를 차단합니다.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

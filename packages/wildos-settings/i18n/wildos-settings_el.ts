@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>Κρυπτογραφημένο, και οι περισσότερες διαφημίσεις και ιχνηλάτες αποκλείονται σε όλες τις εφαρμογές</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>Αποκλεισμός διαφημίσεων στα προγράμματα περιήγησης</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Προσθέτει το uBlock Origin στα Firefox, Chrome και Chromium την επόμενη φορά που θα ανοίξουν. Το Brave αποκλείει ήδη τις διαφημίσεις.</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>

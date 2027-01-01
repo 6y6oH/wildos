@@ -1310,6 +1310,14 @@
             <source>Encrypted, and most ads and trackers are blocked in every app</source>
             <translation>এনক্রিপ্ট করা, এবং প্রতিটি অ্যাপে বেশিরভাগ বিজ্ঞাপন ও ট্র্যাকার ব্লক করা হয়</translation>
         </message>
+        <message>
+            <source>Block ads in web browsers</source>
+            <translation>ওয়েব ব্রাউজারে বিজ্ঞাপন ব্লক করুন</translation>
+        </message>
+        <message>
+            <source>Adds uBlock Origin to Firefox, Chrome and Chromium the next time they open. Brave already blocks ads.</source>
+            <translation>Firefox, Chrome ও Chromium পরের বার খুললে uBlock Origin যোগ করে। Brave আগে থেকেই বিজ্ঞাপন ব্লক করে।</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
