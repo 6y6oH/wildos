@@ -6,7 +6,6 @@
 #include <QImageReader>
 #include <QNetworkReply>
 #include <QPainter>
-#include <QPdfDocument>
 #include <QPrinter>
 #include <QRegularExpression>
 #include <QTimer>
@@ -364,9 +363,10 @@ QByteArray MailPage::document(bool paper) const
     return (kind + html + over.arg(paper ? u"body{width:auto!important}"_s : QString())).toUtf8();
 }
 
-void MailPage::takePdf(const QByteArray &pdf)
+void MailPage::takePdf(const QByteArray &pdf, QObject *sheets)
 {
     m_pdf = pdf;
+    m_sheets.reset(sheets);
     if (m_waiting) {
         m_waiting->quit();
     }
@@ -392,6 +392,7 @@ bool MailPage::print()
         QEventLoop loop;
         m_waiting = &loop;
         m_pdf.clear();
+        m_sheets.reset();
         QTimer::singleShot(20000, &loop, &QEventLoop::quit);
         Q_EMIT pdfWanted(wanted.first, wanted.second);
         loop.exec(QEventLoop::ExcludeUserInputEvents);
@@ -408,12 +409,9 @@ bool MailPage::print()
         if (!make(*target)) {
             return false;
         }
-        QBuffer buffer(&pdf);
-        buffer.open(QIODevice::ReadOnly);
-        QPdfDocument document;
-        document.load(&buffer);
+        auto *sheets = qobject_cast<PaperSheets *>(m_sheets.get());
         QPainter painter;
-        if (document.status() != QPdfDocument::Status::Ready || !painter.begin(target)) {
+        if (!sheets || sheets->count() == 0 || !painter.begin(target)) {
             return false;
         }
         painter.setRenderHint(QPainter::SmoothPixmapTransform);
@@ -423,7 +421,7 @@ bool MailPage::print()
         const int dots = dialog.isPreview(target) ? 110 : 300;
         const QPageRanges ranges = target->pageRanges();
         bool first = true;
-        for (int i = 0; i < document.pageCount(); ++i) {
+        for (int i = 0; i < sheets->count(); ++i) {
             if (!ranges.isEmpty() && !ranges.contains(i + 1)) {
                 continue;
             }
@@ -431,8 +429,7 @@ bool MailPage::print()
                 target->newPage();
             }
             first = false;
-            const QSizeF points = document.pagePointSize(i);
-            const QImage image = document.render(i, (points * dots / 72.0).toSize());
+            const QImage image = sheets->draw(i, (sheets->size(i) * dots / 72.0).toSize());
             painter.fillRect(QRectF(-corner, sheet.size()), Qt::white);
             painter.drawImage(QRectF(-corner, sheet.size()), image);
         }

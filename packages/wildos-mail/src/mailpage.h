@@ -9,6 +9,8 @@
 #include <QUrl>
 #include <QtQml/qqmlregistration.h>
 
+#include <memory>
+
 #include "messageview.h"
 #include "pagesource.h"
 
@@ -61,7 +63,7 @@ public:
     // be started; closing the dialog is not a failure.
     Q_INVOKABLE bool print();
     // The answer to pdfWanted. Empty when it couldn't be made.
-    Q_INVOKABLE void takePdf(const QByteArray &pdf);
+    Q_INVOKABLE void takePdf(const QByteArray &pdf, QObject *sheets = nullptr);
     // Words from the message onto the clipboard, kept out of its history
     // when the message was encrypted.
     Q_INVOKABLE void copyWords(const QString &words) const;
@@ -91,5 +93,6 @@ private:
     bool m_renewing = false;
     QHash<QString, QByteArray> m_fetched;
     QByteArray m_pdf;
+    std::unique_ptr<QObject> m_sheets;
     QPointer<QEventLoop> m_waiting;
 };

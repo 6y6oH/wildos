@@ -275,8 +275,8 @@ Rectangle {
 
     signal printFailed()
 
-    function print() {
-        if (hasMessage && !html.print()) {
+    function printMessage() {
+        if (hasMessage && !html.printMessage()) {
             pane.printFailed();
         }
     }

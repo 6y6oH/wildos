@@ -132,6 +132,13 @@ TestCase {
         wait(150);
         picture("dark");
         verify(pixel(120, 300).hslLightness < 0.2);
+        // The sun and moon above a message, with the page staying where it is.
+        view.darken = false;
+        view.paper = true;
+        tryVerify(() => pixel(120, 300).toString() === "#ffffff", 5000);
+        view.darken = true;
+        view.paper = false;
+        tryVerify(() => pixel(120, 300).hslLightness < 0.2, 5000);
     }
     function test_4find() {
         view.findText = "CAFE";

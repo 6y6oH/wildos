@@ -78,7 +78,7 @@ FocusScope {
     function clearSelection(): void {
         page ? page.clearSelection() : plain.clearSelection();
     }
-    function print(): bool {
+    function printMessage(): bool {
         return page ? source.print() : plain.print();
     }
 

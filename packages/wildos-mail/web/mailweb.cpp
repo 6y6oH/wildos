@@ -5,6 +5,7 @@
 #include <QKeyEvent>
 #include <QMouseEvent>
 #include <QPageLayout>
+#include <QPdfDocument>
 #include <QQmlComponent>
 #include <QQmlContext>
 #include <QTimer>
@@ -114,6 +115,39 @@ protected:
 };
 }
 
+// The PDF, drawn a sheet at a time. Its MailPage owns it.
+class Sheets : public QObject, public PaperSheets
+{
+    Q_OBJECT
+    Q_INTERFACES(PaperSheets)
+
+public:
+    explicit Sheets(const QByteArray &pdf)
+        : m_pdf(pdf)
+    {
+        m_buffer.setBuffer(&m_pdf);
+        m_buffer.open(QIODevice::ReadOnly);
+        m_document.load(&m_buffer);
+    }
+    int count() const override
+    {
+        return m_document.status() == QPdfDocument::Status::Ready ? m_document.pageCount() : 0;
+    }
+    QSizeF size(int sheet) const override
+    {
+        return m_document.pagePointSize(sheet);
+    }
+    QImage draw(int sheet, const QSize &dots) override
+    {
+        return m_document.render(sheet, dots);
+    }
+
+private:
+    QByteArray m_pdf;
+    QBuffer m_buffer;
+    QPdfDocument m_document;
+};
+
 MailWeb::MailWeb(QObject *parent)
     : QObject(parent)
 {
@@ -180,7 +214,12 @@ void MailWeb::paper(const QUrl &address, int pageSize, bool landscape, const QJS
     const auto finish = [this, sheet, done](const QByteArray &pdf) {
         sheet->deleteLater();
         if (QJSEngine *engine = qjsEngine(this)) {
-            done.call({engine->toScriptValue(pdf)});
+            QObject *sheets = nullptr;
+            if (!pdf.isEmpty()) {
+                sheets = new Sheets(pdf);
+                QQmlEngine::setObjectOwnership(sheets, QQmlEngine::CppOwnership);
+            }
+            done.call({engine->toScriptValue(pdf), sheets ? engine->newQObject(sheets) : QJSValue(QJSValue::NullValue)});
         }
     };
     connect(sheet, &QWebEnginePage::loadFinished, this, [sheet, finish, pageSize, landscape](bool ok) {
@@ -287,3 +326,5 @@ bool PageInput::eventFilter(QObject *watched, QEvent *event)
         return QObject::eventFilter(watched, event);
     }
 }
+
+#include "mailweb.moc"

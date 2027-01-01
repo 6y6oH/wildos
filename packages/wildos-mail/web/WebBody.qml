@@ -36,6 +36,7 @@ Item {
     property bool broken: false
     // The page before this one can still be talking while this one loads.
     property bool opening: false
+    property string loading
 
     signal linkActivated(string url, string text)
     signal contextRequested(string link, string text, real x, real y)
@@ -89,6 +90,12 @@ Item {
         if (!web) {
             return;
         }
+        const address = page?.address.toString() ?? "";
+        // On its way already, and it asks for the colours when it is here.
+        if (opening && address.length > 0 && address === loading) {
+            return;
+        }
+        loading = address;
         ready = false;
         opening = true;
         moving = false;
@@ -98,16 +105,31 @@ Item {
         selectedText = "";
         hoveredLink = "";
         dragScroll = 0;
-        const address = page?.address.toString() ?? "";
         MailWeb.attach(page, address.split("/")[2] ?? "");
         if (address.length > 0) {
-            web.url = page.address;
+            if (web.url.toString() === address) {
+                web.reload();
+            } else {
+                web.url = page.address;
+            }
         } else {
             contentHeight = 0;
             findRects = [];
         }
     }
     onPageChanged: open()
+    // Dark is put on the page after it has loaded, so the other way round is
+    // the same page again. One still loading asks for the colour at its end.
+    onDarkSurfaceChanged: {
+        if (!opening && contentHeight > 0) {
+            repaint.restart();
+        }
+    }
+    Timer {
+        id: repaint
+        interval: 20
+        onTriggered: view.open()
+    }
     Connections {
         target: view.page
         function onAddressChanged() {
@@ -121,7 +143,7 @@ Item {
         }
         function onPdfWanted(size, landscape) {
             const asking = view.page;
-            MailWeb.paper(asking.paperAddress, size, landscape, pdf => asking.takePdf(pdf));
+            MailWeb.paper(asking.paperAddress, size, landscape, (pdf, sheets) => asking.takePdf(pdf, sheets));
         }
     }
     property var plates: []

@@ -126,7 +126,7 @@ target_include_directories(wildos-mail PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 target_link_libraries(wildos-mail PRIVATE Qt6::Widgets
     resolv
-    Qt6::Gui Qt6::DBus Qt6::Network Qt6::Pdf Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg
+    Qt6::Gui Qt6::DBus Qt6::Network Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg
     qt6keychain
     KF6::SonnetCore
     KF6::StatusNotifierItem
@@ -157,7 +157,7 @@ qt_add_qml_module(wildos-mail-web
 )
 target_include_directories(wildos-mail-web PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/web)
 target_compile_definitions(wildos-mail-web PRIVATE QT_NO_KEYWORDS)
-target_link_libraries(wildos-mail-web PRIVATE Qt6::Qml Qt6::Quick Qt6::WebEngineCore Qt6::WebEngineQuick)
+target_link_libraries(wildos-mail-web PRIVATE Qt6::Pdf Qt6::Qml Qt6::Quick Qt6::WebEngineCore Qt6::WebEngineQuick)
 install(TARGETS wildos-mail-web LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt6/qml/WildOS/MailWeb)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/qmlmodules/WildOS/MailWeb/qmldir DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt6/qml/WildOS/MailWeb)
 
