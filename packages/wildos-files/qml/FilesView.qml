@@ -2279,7 +2279,6 @@ Item {
     // so one on top kept the arrow over the column and pane dividers.
     TapHandler {
         acceptedButtons: Qt.BackButton | Qt.ForwardButton
-        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
         onTapped: (point, button) => button === Qt.BackButton ? root.folder.back() : root.folder.forward()
     }
 

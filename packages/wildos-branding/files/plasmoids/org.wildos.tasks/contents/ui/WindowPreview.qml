@@ -383,7 +383,6 @@ PlasmaCore.Dialog {
 
                     TapHandler {
                         acceptedButtons: Qt.RightButton
-                        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
                         gesturePolicy: TapHandler.ReleaseWithinBounds
                         onTapped: preview.showWindowMenu(tile.index, false)
                     }
@@ -393,12 +392,10 @@ PlasmaCore.Dialog {
                         acceptedButtons: Qt.LeftButton
                         gesturePolicy: TapHandler.ReleaseWithinBounds
                         onTapped: tile.activate()
-                onLongPressed: preview.showWindowMenu(tile.index, false)
                     }
 
                     TapHandler {
                         acceptedButtons: Qt.MiddleButton
-                        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
                         gesturePolicy: TapHandler.ReleaseWithinBounds
                         onTapped: tile.close()
                     }
@@ -606,19 +603,16 @@ PlasmaCore.Dialog {
                     acceptedButtons: Qt.LeftButton
                     gesturePolicy: TapHandler.ReleaseWithinBounds
                     onTapped: preview.activateWindow(line.index)
-                    onLongPressed: preview.showWindowMenu(line.index, false)
                 }
 
                 TapHandler {
                     acceptedButtons: Qt.MiddleButton
-                    acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
                     gesturePolicy: TapHandler.ReleaseWithinBounds
                     onTapped: preview.closeWindow(line.index)
                 }
 
                 TapHandler {
                     acceptedButtons: Qt.RightButton
-                    acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
                     gesturePolicy: TapHandler.ReleaseWithinBounds
                     onTapped: preview.showWindowMenu(line.index, false)
                 }

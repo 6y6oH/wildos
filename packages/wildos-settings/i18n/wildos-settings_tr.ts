@@ -20593,10 +20593,6 @@
     <context>
         <name>Scripts</name>
         <message>
-            <source>Let %1 change your background?</source>
-            <translation>%1 arka planınızı değiştirsin mi?</translation>
-        </message>
-        <message>
             <source>Drivers installed</source>
             <translation>Sürücüler yüklendi</translation>
         </message>

@@ -20623,10 +20623,6 @@
     <context>
         <name>Scripts</name>
         <message>
-            <source>Let %1 change your background?</source>
-            <translation>Leisti programai %1 pakeisti jūsų foną?</translation>
-        </message>
-        <message>
             <source>Drivers installed</source>
             <translation>Tvarkyklės įdiegtos</translation>
         </message>

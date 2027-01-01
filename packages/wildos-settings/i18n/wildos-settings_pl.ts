@@ -20623,10 +20623,6 @@
     <context>
         <name>Scripts</name>
         <message>
-            <source>Let %1 change your background?</source>
-            <translation>Czy zezwolić aplikacji %1 na zmianę Twojego tła?</translation>
-        </message>
-        <message>
             <source>Drivers installed</source>
             <translation>Zainstalowano sterowniki</translation>
         </message>

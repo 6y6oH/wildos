@@ -171,6 +171,8 @@ public Q_SLOTS:
 // Runs the tst_*.qml files named by -input with everything Mail registers.
 int main(int argc, char *argv[])
 {
+    // As Mail itself does, for the page engine.
+    QCoreApplication::setAttribute(Qt::AA_ShareOpenGLContexts);
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-mail"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
