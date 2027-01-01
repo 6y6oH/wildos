@@ -1,3 +1,14 @@
+wildos-shell (0.1.164) trixie; urgency=medium
+
+  * Win+Left and Win+Right in a layout act on the first press on Wayland and
+    stop at the ends of the scrolling strip without a jump.
+  * Moving a window past the edge of the scrolling strip now animates the strip
+    scrolling to the next view, with the active window settling into its new
+    place while the next window enters from the edge.
+  * Win+Up brings back the last minimised window first.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 17:40:00 +0000
+
 wildos-shell (0.1.163) trixie; urgency=medium
 
   * Each window can have its own button on the taskbar, with its name beside
