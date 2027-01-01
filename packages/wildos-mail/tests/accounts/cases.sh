@@ -4,6 +4,9 @@ export HOME=/tmp/home XDG_RUNTIME_DIR=/tmp/runtime LANG=C.UTF-8
 export QML_XHR_ALLOW_FILE_READ=1 QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software QT_FORCE_STDERR_LOGGING=1
 # The page engine, which won't start its sandbox as root.
 export QML_IMPORT_PATH=/build/qmlmodules QTWEBENGINE_DISABLE_SANDBOX=1
+# From the source: some mistakes in it only show when Qt can't use what was
+# compiled, as after an upgrade.
+export QML_DISABLE_DISK_CACHE=1
 mkdir -p "$HOME" && mkdir -p -m 700 $XDG_RUNTIME_DIR
 here=/src/tests/accounts
 failed=0
@@ -81,6 +84,9 @@ for part in "$@"; do
         ;;
     firstday) run firstday ;;
     dayevents) run dayevents ;;
+    lookup)
+        run lookup
+        ;;
     code)
         mkdir -p /tmp/post
         post() { printf 'From: %s\r\nTo: me@good.test\r\nSubject: %s\r\nDate: %s\r\nMessage-ID: <%s@good.test>\r\nMIME-Version: 1.0\r\nContent-Type: text/html; charset=utf-8\r\n\r\n%s\r\n' "$2" "$3" "$(date -R)" "$1" "$4" >"/tmp/post/$1"; }
