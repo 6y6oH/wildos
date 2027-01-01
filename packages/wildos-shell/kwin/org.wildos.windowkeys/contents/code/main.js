@@ -27,6 +27,38 @@
 // (rounding, an app that sizes in steps of a character).
 const slack = 12;
 
+// Windows put away from the keyboard, earliest first. Win+Up brings the
+// last one back first, like a stack, until none are left.
+const minimisedStack = [];
+
+function rememberMinimised(w) {
+    forgetMinimised(w);
+    minimisedStack.push(w);
+}
+
+function forgetMinimised(w) {
+    const at = minimisedStack.indexOf(w);
+    if (at !== -1) {
+        minimisedStack.splice(at, 1);
+    }
+}
+
+function restoreMinimisedFromStack() {
+    while (minimisedStack.length > 0) {
+        const w = minimisedStack.pop();
+        if (!w || w.deleted || !w.minimized) {
+            continue;
+        }
+        if (w.desktops && w.desktops.length === 1 && w.desktops[0] !== workspace.currentDesktop) {
+            workspace.currentDesktop = w.desktops[0];
+        }
+        w.minimized = false;
+        workspace.activeWindow = w;
+        return true;
+    }
+    return false;
+}
+
 function inUse() {
     const w = workspace.activeWindow;
     return w && w.normalWindow && !w.desktopWindow && !w.dock ? w : null;
@@ -57,6 +89,9 @@ function snapped(w) {
 }
 
 function up() {
+    if (restoreMinimisedFromStack()) {
+        return;
+    }
     const w = inUse();
     if (!w || w.maximizeMode === 3 || w.fullScreen) {
         return;
@@ -87,6 +122,7 @@ function down() {
         workspace["slotWindowQuickTile" + at.side]();
     } else if (w.minimizable) {
         w.minimized = true;
+        rememberMinimised(w);
     }
 }
 
@@ -108,6 +144,7 @@ function unstretch() {
         w.setMaximize(false, (w.maximizeMode & 2) !== 0);
     } else if (w.minimizable) {
         w.minimized = true;
+        rememberMinimised(w);
     }
 }
 
@@ -150,7 +187,10 @@ function onTaskbar(w) {
 function bringBack(windows) {
     windows.filter(w => w && w.minimized)
         .sort((a, b) => a.stackingOrder - b.stackingOrder)
-        .forEach(w => { w.minimized = false; });
+        .forEach(w => {
+            w.minimized = false;
+            forgetMinimised(w);
+        });
 }
 
 // Win+Home, which Windows calls Aero Shake.
@@ -171,7 +211,10 @@ function minimiseOthers() {
     }
     // Its own dialogs stay with it.
     const others = workspace.windowList().filter(w => w !== keep && onTaskbar(w) && !w.minimized && w.transientFor !== keep);
-    others.forEach(w => { w.minimized = true; });
+    others.forEach(w => {
+        w.minimized = true;
+        rememberMinimised(w);
+    });
     shaken = others.length > 0 ? { keep: keep, windows: others } : null;
 }
 
@@ -179,7 +222,10 @@ let allMinimised = [];
 
 function minimiseAll() {
     const windows = workspace.windowList().filter(w => onTaskbar(w) && !w.minimized);
-    windows.forEach(w => { w.minimized = true; });
+    windows.forEach(w => {
+        w.minimized = true;
+        rememberMinimised(w);
+    });
     // A second Win+M finds nothing new, and Win+Shift+M still brings back
     // the first lot.
     if (windows.length > 0) {
