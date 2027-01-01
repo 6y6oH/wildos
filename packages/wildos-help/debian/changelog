@@ -1,3 +1,10 @@
+wildos-help (0.1.19) trixie; urgency=medium
+
+  * Help has the guide for using Ganger from your phone, and finds it from
+    the questions people ask.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 11:30:25 +0000
+
 wildos-help (0.1.18) trixie; urgency=medium
 
   * The search box keeps the space before the next word while answers come
