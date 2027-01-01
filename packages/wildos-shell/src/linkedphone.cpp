@@ -130,7 +130,9 @@ void LinkedPhone::apply(const QVariantMap &device)
     const QStringList features = device.value(QStringLiteral("features")).toStringList();
     m_canRing = m_reachable && features.contains(QStringLiteral("findmyphone"));
     m_canHotspot = m_reachable && features.contains(QStringLiteral("hotspot"));
-    m_canShow = m_reachable && features.contains(QStringLiteral("live"));
+    // Wild OS Mobile has long had a feature of that name, and can't do this yet.
+    m_canShow = m_reachable && features.contains(QStringLiteral("live"))
+        && device.value(QStringLiteral("formFactor")).toString() == QLatin1String("android");
     Q_EMIT changed();
 }
 
