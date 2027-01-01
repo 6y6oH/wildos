@@ -1,3 +1,10 @@
+wildos-mail (0.2.89) trixie; urgency=medium
+
+  * A sign-in code that arrives by email can be copied from its
+    notification, and from above the message, as it can from a text.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 14:22:31 +0000
+
 wildos-mail (0.2.88) trixie; urgency=medium
 
   * Links to the guides open in Help.
