@@ -1,3 +1,10 @@
+wildos-settings (0.1.404) trixie; urgency=medium
+
+  * Updates lists what a restart is going to finish as soon as the restart
+    is asked for, not up to an hour later (#725).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 10:44:24 +0000
+
 wildos-settings (0.1.403) trixie; urgency=medium
 
   * The firewall lets Waydroid, containers and virtual machines get an
