@@ -1209,7 +1209,6 @@ PageScroll {
                     Layout.fillWidth: true
                     revealable: true
                     placeholderText: addVpnDialog.editing && !addVpnDialog.revealed ? qsTr("Saved. Leave this empty to keep it") : ""
-                    UI.NoPaste {}
                 }
             }
 
@@ -1224,7 +1223,6 @@ PageScroll {
                     Layout.fillWidth: true
                     revealable: true
                     placeholderText: addVpnDialog.hasPresharedKey && !addVpnDialog.revealed ? qsTr("Saved. Leave this empty to keep it") : ""
-                    UI.NoPaste {}
                 }
             }
 
@@ -1238,7 +1236,6 @@ PageScroll {
                     Layout.fillWidth: true
                     revealable: true
                     placeholderText: addVpnDialog.revealed ? "" : qsTr("Leave this empty to keep the saved one")
-                    UI.NoPaste {}
                 }
             }
 

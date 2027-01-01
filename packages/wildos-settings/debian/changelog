@@ -1,3 +1,10 @@
+wildos-settings (0.1.407) trixie; urgency=medium
+
+  * A VPN's private key, preshared key and password can be pasted when
+    adding or changing a VPN.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 13:52:21 +0000
+
 wildos-settings (0.1.406) trixie; urgency=medium
 
   * When a provider's encrypted DNS stops answering, lookups move to
