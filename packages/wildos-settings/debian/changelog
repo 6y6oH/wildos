@@ -1,3 +1,10 @@
+wildos-settings (0.1.405) trixie; urgency=medium
+
+  * Personalisation has Show an app's icon while it opens, for every app. It
+    is off unless chosen.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 12:17:20 +0000
+
 wildos-settings (0.1.404) trixie; urgency=medium
 
   * Updates lists what a restart is going to finish as soon as the restart
