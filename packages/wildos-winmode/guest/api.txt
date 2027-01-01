@@ -58,6 +58,7 @@ member [mscorlib]Microsoft.Win32.RegistryKey.CreateSubKey :: instance class [msc
 member [mscorlib]Microsoft.Win32.RegistryKey.Dispose :: instance void()
 member [mscorlib]Microsoft.Win32.RegistryKey.GetSubKeyNames :: instance string[]()
 member [mscorlib]Microsoft.Win32.RegistryKey.GetValue :: instance object(string)
+member [mscorlib]Microsoft.Win32.RegistryKey.GetValueNames :: instance string[]()
 member [mscorlib]Microsoft.Win32.RegistryKey.OpenSubKey :: instance class [mscorlib]Microsoft.Win32.RegistryKey(string)
 member [mscorlib]Microsoft.Win32.RegistryKey.SetValue :: instance void(string, object, valuetype [mscorlib]Microsoft.Win32.RegistryValueKind)
 member [mscorlib]System.Action..ctor :: instance void(object, native int)
@@ -117,6 +118,8 @@ member [mscorlib]System.Exception.get_Message :: instance string()
 member [mscorlib]System.FormatException..ctor :: instance void(string)
 member [mscorlib]System.Globalization.CultureInfo.get_InvariantCulture :: class [mscorlib]System.Globalization.CultureInfo()
 member [mscorlib]System.Guid..ctor :: instance void(string)
+member [mscorlib]System.Guid..ctor :: instance void(unsigned int8[])
+member [mscorlib]System.Guid.ToString :: instance string(string)
 member [mscorlib]System.IDisposable.Dispose :: instance void()
 member [mscorlib]System.IO.BinaryWriter..ctor :: instance void(class [mscorlib]System.IO.Stream)
 member [mscorlib]System.IO.BinaryWriter.Flush :: instance void()
@@ -171,6 +174,7 @@ member [mscorlib]System.IntPtr.Zero :: native int
 member [mscorlib]System.IntPtr.get_Size :: int32()
 member [mscorlib]System.IntPtr.op_Equality :: bool(native int, native int)
 member [mscorlib]System.IntPtr.op_Inequality :: bool(native int, native int)
+member [mscorlib]System.InvalidOperationException..ctor :: instance void(string, class [mscorlib]System.Exception)
 member [mscorlib]System.Math.Max :: int32(int32, int32)
 member [mscorlib]System.Math.Max :: int64(int64, int64)
 member [mscorlib]System.Math.Min :: int32(int32, int32)
@@ -239,6 +243,7 @@ member [mscorlib]System.String.StartsWith :: instance bool(string, valuetype [ms
 member [mscorlib]System.String.Substring :: instance string(int32)
 member [mscorlib]System.String.Substring :: instance string(int32, int32)
 member [mscorlib]System.String.ToLowerInvariant :: instance string()
+member [mscorlib]System.String.ToUpperInvariant :: instance string()
 member [mscorlib]System.String.Trim :: instance string()
 member [mscorlib]System.String.Trim :: instance string(char[])
 member [mscorlib]System.String.TrimEnd :: instance string(char[])
@@ -269,6 +274,7 @@ member [mscorlib]System.Threading.Monitor.Exit :: void(object)
 member [mscorlib]System.Threading.Monitor.PulseAll :: void(object)
 member [mscorlib]System.Threading.Monitor.Wait :: bool(object, int32)
 member [mscorlib]System.Threading.Thread..ctor :: instance void(class [mscorlib]System.Threading.ThreadStart)
+member [mscorlib]System.Threading.Thread.Join :: instance void()
 member [mscorlib]System.Threading.Thread.SetApartmentState :: instance void(valuetype [mscorlib]System.Threading.ApartmentState)
 member [mscorlib]System.Threading.Thread.Sleep :: void(int32)
 member [mscorlib]System.Threading.Thread.Start :: instance void()
@@ -560,6 +566,7 @@ type [mscorlib]System.Int16
 type [mscorlib]System.Int32
 type [mscorlib]System.Int64
 type [mscorlib]System.IntPtr
+type [mscorlib]System.InvalidOperationException
 type [mscorlib]System.Math
 type [mscorlib]System.MulticastDelegate
 type [mscorlib]System.NotSupportedException

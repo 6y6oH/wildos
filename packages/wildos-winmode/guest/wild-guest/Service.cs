@@ -649,7 +649,7 @@ namespace WildOS.Guest
 
         // The account's SID, from the profile Windows keeps for it; its
         // registry is loaded while it is signed in, as it is here.
-        static string AccountSid(string name)
+        internal static string AccountSid(string name)
         {
             using (var profiles = Registry.LocalMachine.OpenSubKey(@"SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList"))
             {
