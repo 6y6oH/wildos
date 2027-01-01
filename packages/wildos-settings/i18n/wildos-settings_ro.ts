@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Criptare disc</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Criptat, iar majoritatea reclamelor și a elementelor de urmărire sunt blocate în toate aplicațiile</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13464,6 +13468,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Afișare chei salvate</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Criptat, iar majoritatea reclamelor și a elementelor de urmărire sunt blocate în toate aplicațiile</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard criptat</translation>
         </message>
     </context>
     <context>

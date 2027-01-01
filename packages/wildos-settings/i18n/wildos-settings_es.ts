@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Cifrado del disco</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Cifrado, y se bloquean la mayoría de los anuncios y rastreadores en todas las aplicaciones</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Mostrar las claves guardadas</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Cifrado, y se bloquean la mayoría de los anuncios y rastreadores en todas las aplicaciones</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard cifrado</translation>
         </message>
     </context>
     <context>

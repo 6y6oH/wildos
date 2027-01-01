@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Penyulitan cakera</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Disulitkan, dan kebanyakan iklan serta penjejak disekat dalam semua aplikasi</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Tunjukkan kunci yang disimpan</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Disulitkan, dan kebanyakan iklan serta penjejak disekat dalam semua aplikasi</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard disulitkan</translation>
         </message>
     </context>
     <context>

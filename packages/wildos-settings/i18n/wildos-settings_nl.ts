@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Schijfversleuteling</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Versleuteld, en de meeste advertenties en trackers worden in alle apps geblokkeerd</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>De opgeslagen sleutels tonen</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Versleuteld, en de meeste advertenties en trackers worden in alle apps geblokkeerd</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard versleuteld</translation>
         </message>
     </context>
     <context>

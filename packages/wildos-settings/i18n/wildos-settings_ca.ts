@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Xifratge del disc</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Xifrat, i es bloquegen la majoria d'anuncis i rastrejadors a totes les aplicacions</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Mostra les claus desades</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Xifrat, i es bloquegen la majoria d'anuncis i rastrejadors a totes les aplicacions</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard xifrat</translation>
         </message>
     </context>
     <context>

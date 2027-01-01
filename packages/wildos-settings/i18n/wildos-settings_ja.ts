@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>ディスクの暗号化</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>暗号化され、ほとんどの広告とトラッカーがすべてのアプリでブロックされます</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>保存済みのキーを表示</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>暗号化され、ほとんどの広告とトラッカーがすべてのアプリでブロックされます</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard (暗号化)</translation>
         </message>
     </context>
     <context>

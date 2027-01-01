@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>வட்டுக் குறியாக்கம்</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>குறியாக்கப்பட்டது, மேலும் எல்லா செயலிகளிலும் பெரும்பாலான விளம்பரங்களும் டிராக்கர்களும் தடுக்கப்படுகின்றன</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>சேமித்த விசைகளைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>குறியாக்கப்பட்டது, மேலும் எல்லா செயலிகளிலும் பெரும்பாலான விளம்பரங்களும் டிராக்கர்களும் தடுக்கப்படுகின்றன</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard குறியாக்கப்பட்டது</translation>
         </message>
     </context>
     <context>

@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>디스크 암호화</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>암호화되며, 모든 앱에서 대부분의 광고와 추적기가 차단됩니다</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>저장된 키 표시</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>암호화되며, 모든 앱에서 대부분의 광고와 추적기가 차단됩니다</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard 암호화</translation>
         </message>
     </context>
     <context>

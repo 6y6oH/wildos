@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Шифроване на диска</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Шифровано, а повечето реклами и тракери се блокират във всички приложения</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Показване на запазените ключове</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Шифровано, а повечето реклами и тракери се блокират във всички приложения</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard шифрован</translation>
         </message>
     </context>
     <context>

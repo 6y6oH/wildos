@@ -818,7 +818,9 @@ PageScroll {
                 OptionRow {
                     glyph: "globe-lock"
                     title: qsTr("Encrypted DNS")
-                    description: qsTr("Your internet provider cannot see which sites you look up.")
+                    description: page.values.dns !== "off" && page.values.dns_provider === "adguard"
+                        ? qsTr("Encrypted, and most ads and trackers are blocked in every app")
+                        : qsTr("Your internet provider cannot see which sites you look up.")
                     on: page.values.dns !== "off"
                     onSwitched: on => Advanced.set("dns", on)
 
@@ -828,7 +830,8 @@ PageScroll {
                         Accessible.name: qsTr("Encrypted DNS provider")
                         model: [
                             { value: "quad9", text: "Quad9" },
-                            { value: "cloudflare", text: "Cloudflare" }
+                            { value: "cloudflare", text: "Cloudflare" },
+                            { value: "adguard", text: "AdGuard" }
                         ]
                         currentIndex: Math.max(0, model.findIndex(o => o.value === page.values.dns_provider))
                         onActivated: Advanced.set("dns_provider", currentValue)

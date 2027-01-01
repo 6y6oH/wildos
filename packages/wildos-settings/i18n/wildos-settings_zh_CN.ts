@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>磁盘加密</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>已加密，并在所有应用中拦截大多数广告和跟踪器</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>显示已保存的密钥</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>已加密，并在所有应用中拦截大多数广告和跟踪器</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard 加密</translation>
         </message>
     </context>
     <context>

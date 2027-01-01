@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Disk şifreleme</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Şifreli, ayrıca reklamların ve izleyicilerin çoğu tüm uygulamalarda engellenir</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Kayıtlı anahtarları göster</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Şifreli, ayrıca reklamların ve izleyicilerin çoğu tüm uygulamalarda engellenir</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard şifreli</translation>
         </message>
     </context>
     <context>

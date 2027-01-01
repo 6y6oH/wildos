@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Šifrovanie disku</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Šifrované a väčšina reklám a sledovacích prvkov je blokovaná vo všetkých aplikáciách</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13464,6 +13468,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Zobraziť uložené kľúče</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Šifrované a väčšina reklám a sledovacích prvkov je blokovaná vo všetkých aplikáciách</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard šifrované</translation>
         </message>
     </context>
     <context>

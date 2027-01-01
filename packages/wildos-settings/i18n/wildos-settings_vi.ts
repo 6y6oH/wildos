@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Mã hóa đĩa</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Được mã hóa, và hầu hết quảng cáo cùng trình theo dõi bị chặn trong mọi ứng dụng</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Hiện các khóa đã lưu</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Được mã hóa, và hầu hết quảng cáo cùng trình theo dõi bị chặn trong mọi ứng dụng</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard được mã hóa</translation>
         </message>
     </context>
     <context>

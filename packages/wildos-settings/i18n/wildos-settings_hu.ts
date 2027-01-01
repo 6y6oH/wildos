@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Lemeztitkosítás</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Titkosított, és a legtöbb hirdetés és nyomkövető minden alkalmazásban le van tiltva</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Mentett kulcsok megjelenítése</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Titkosított, és a legtöbb hirdetés és nyomkövető minden alkalmazásban le van tiltva</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard (titkosított)</translation>
         </message>
     </context>
     <context>

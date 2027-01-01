@@ -1,3 +1,12 @@
+wildos-settings (0.1.408) trixie; urgency=medium
+
+  * Encrypted DNS: AdGuard, which blocks most ads and trackers in every app;
+    the switch and its list work again after wildos-network started before
+    NetworkManager; a changed provider and a refused port are noticed in
+    seconds. Home keeps its cards a sensible height in a tall window (#907)
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 14:43:53 +0000
+
 wildos-settings (0.1.407) trixie; urgency=medium
 
   * A VPN's private key, preshared key and password can be pasted when

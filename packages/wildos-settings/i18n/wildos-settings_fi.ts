@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Levyn salaus</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Salattu, ja useimmat mainokset ja seuraimet estetään kaikissa sovelluksissa</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Näytä tallennetut avaimet</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Salattu, ja useimmat mainokset ja seuraimet estetään kaikissa sovelluksissa</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard, salattu</translation>
         </message>
     </context>
     <context>

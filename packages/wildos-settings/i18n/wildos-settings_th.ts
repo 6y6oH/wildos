@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>การเข้ารหัสดิสก์</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>เข้ารหัส และบล็อกโฆษณากับตัวติดตามส่วนใหญ่ในทุกแอป</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13448,6 +13452,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>แสดงคีย์ที่บันทึกไว้</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>เข้ารหัส และบล็อกโฆษณากับตัวติดตามส่วนใหญ่ในทุกแอป</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard แบบเข้ารหัส</translation>
         </message>
     </context>
     <context>

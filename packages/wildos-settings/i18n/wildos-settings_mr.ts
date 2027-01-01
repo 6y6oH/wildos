@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>डिस्क एन्क्रिप्शन</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>एन्क्रिप्ट केलेले, आणि प्रत्येक अ‍ॅपमध्ये बहुतेक जाहिराती व ट्रॅकर ब्लॉक केले जातात</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>सेव्ह केलेल्या की दाखवा</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>एन्क्रिप्ट केलेले, आणि प्रत्येक अ‍ॅपमध्ये बहुतेक जाहिराती व ट्रॅकर ब्लॉक केले जातात</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard एन्क्रिप्टेड</translation>
         </message>
     </context>
     <context>

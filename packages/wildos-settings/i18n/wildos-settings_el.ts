@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Κρυπτογράφηση δίσκου</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Κρυπτογραφημένο, και οι περισσότερες διαφημίσεις και ιχνηλάτες αποκλείονται σε όλες τις εφαρμογές</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Εμφάνιση των αποθηκευμένων κλειδιών</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Κρυπτογραφημένο, και οι περισσότερες διαφημίσεις και ιχνηλάτες αποκλείονται σε όλες τις εφαρμογές</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>Κρυπτογραφημένο AdGuard</translation>
         </message>
     </context>
     <context>

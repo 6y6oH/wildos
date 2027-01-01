@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Diska šifrēšana</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Šifrēts, un lielākā daļa reklāmu un izsekotāju tiek bloķēta visās lietotnēs</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13464,6 +13468,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Rādīt saglabātās atslēgas</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Šifrēts, un lielākā daļa reklāmu un izsekotāju tiek bloķēta visās lietotnēs</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard šifrēts</translation>
         </message>
     </context>
     <context>

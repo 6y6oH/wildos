@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Ketta krüptimine</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Krüpteeritud ning enamik reklaame ja jälgijaid blokeeritakse kõigis rakendustes</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Näita salvestatud võtmeid</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Krüpteeritud ning enamik reklaame ja jälgijaid blokeeritakse kõigis rakendustes</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard krüptitud</translation>
         </message>
     </context>
     <context>

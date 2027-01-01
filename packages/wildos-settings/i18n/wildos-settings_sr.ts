@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Шифровање диска</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Шифровано, а већина огласа и пратилаца је блокирана у свим апликацијама</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13464,6 +13468,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Прикажи сачуване кључеве</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Шифровано, а већина огласа и пратилаца је блокирана у свим апликацијама</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard шифровано</translation>
         </message>
     </context>
     <context>

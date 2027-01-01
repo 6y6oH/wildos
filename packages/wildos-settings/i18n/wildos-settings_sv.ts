@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>Diskkryptering</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Krypterat, och de flesta annonser och spårare blockeras i alla appar</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>Visa de sparade nycklarna</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>Krypterat, och de flesta annonser och spårare blockeras i alla appar</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard krypterad</translation>
         </message>
     </context>
     <context>

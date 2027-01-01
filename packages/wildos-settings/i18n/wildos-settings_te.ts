@@ -1306,6 +1306,10 @@
             <source>Disk encryption</source>
             <translation>డిస్క్ ఎన్‌క్రిప్షన్</translation>
         </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>ఎన్‌క్రిప్ట్ చేయబడింది, ప్రతి యాప్‌లో చాలా ప్రకటనలు, ట్రాకర్లు బ్లాక్ చేయబడతాయి</translation>
+        </message>
     </context>
     <context>
         <name>AntiCheat</name>
@@ -13456,6 +13460,14 @@
         <message>
             <source>Show the saved keys</source>
             <translation>సేవ్ చేసిన కీలను చూపించు</translation>
+        </message>
+        <message>
+            <source>Encrypted, and most ads and trackers are blocked in every app</source>
+            <translation>ఎన్‌క్రిప్ట్ చేయబడింది, ప్రతి యాప్‌లో చాలా ప్రకటనలు, ట్రాకర్లు బ్లాక్ చేయబడతాయి</translation>
+        </message>
+        <message>
+            <source>AdGuard encrypted</source>
+            <translation>AdGuard ఎన్‌క్రిప్ట్ చేయబడింది</translation>
         </message>
     </context>
     <context>
