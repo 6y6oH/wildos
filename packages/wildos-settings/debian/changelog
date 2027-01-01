@@ -1,3 +1,9 @@
+wildos-settings (0.1.410) trixie; urgency=medium
+
+  * Game controllers fills in each button while it is pressed (#932).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 15:51:10 +0000
+
 wildos-settings (0.1.409) trixie; urgency=medium
 
   * Advanced protection: Block ads in web browsers adds uBlock Origin to
