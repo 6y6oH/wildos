@@ -8449,6 +8449,16 @@ essentials after installing
 get zoom for a meeting
 favourite apps people add
 
+[apps/messages#answer-a-message]
+reply to a message from the pop-up
+quote a message when I answer
+new line in a message without sending
+jump to the latest message
+go back to the newest message in a chat
+answer a text from my pc
+type a reply in the notification
+scroll down to the last message
+
 [apps/messages]
 messages app
 chat app on this pc
