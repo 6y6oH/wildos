@@ -1,3 +1,10 @@
+wildos-ui (0.1.145) trixie; urgency=medium
+
+  * Icons for the phone drawer: a camera, recent apps and putting a window
+    back.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 01 Jan 2027 15:00:00 +0000
+
 wildos-ui (0.1.144) trixie; urgency=medium
 
   * Icons: a picture an app sends is stretched to its box when it is smaller

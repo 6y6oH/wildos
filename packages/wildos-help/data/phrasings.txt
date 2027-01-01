@@ -5313,6 +5313,28 @@ nothing shows when i click an app
 bring back the opening icon
 loading screen for apps
 
+[using/linked-devices#use-your-phone-from-your-pc]
+see my phone's screen on my pc
+mirror my phone to the computer
+control my phone with my mouse
+use android apps on my pc from my phone
+type on my phone with my pc keyboard
+screen mirroring android
+cast my phone to the pc
+show my phone on the desktop
+phone screen in the taskbar
+like scrcpy
+open my phone on the computer
+pair my phone over bluetooth to control it
+phone screen is black on the pc
+this app hides its screen
+my banking app doesn't show on the pc
+phone screen stopped showing
+can only watch my phone not click
+take a screenshot of my phone from the pc
+keep my phone window on top
+mouse doesn't work on my phone screen
+
 [using/linked-devices#use-ganger-from-your-phone]
 see my agents on my phone
 ganger on my phone
